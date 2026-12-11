@@ -501,58 +501,65 @@
 
   <!-- NOTEBOOK & SYNC MODAL -->
   <div id="notebookModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
-    <div class="w-full max-w-xl rounded-3xl border border-white/15 bg-slate-900 p-6 shadow-2xl max-h-[90vh] overflow-y-auto">
-      <div class="flex items-center justify-between pb-4 border-b border-white/10">
+    <div class="w-full max-w-2xl rounded-3xl border border-white/15 bg-slate-900 p-5 sm:p-6 shadow-2xl max-h-[90vh] flex flex-col">
+      <div class="flex items-center justify-between pb-3.5 border-b border-white/10 shrink-0">
         <div>
           <h3 class="text-lg font-bold text-white">Sổ Học Tập &amp; Đồng Bộ</h3>
-          <p class="text-xs text-slate-400 mt-0.5">Tự động lưu khi bạn tương tác · Phiên sau tự trộn 70% từ cũ + 30% từ mới</p>
+          <p class="text-xs text-slate-400 mt-0.5">Chạm vào từng từ để nghe phát âm · Mở ngăn xổ để ôn lại câu ví dụ</p>
         </div>
         <button id="btnCloseNotebook" type="button" class="w-8 h-8 rounded-full bg-white/5 hover:bg-white/15 text-slate-300 flex items-center justify-center">✕</button>
       </div>
 
-      <div class="grid grid-cols-3 gap-3 my-4">
-        <div class="rounded-2xl bg-white/5 border border-white/10 p-3 text-center">
-          <div id="statSavedWords" class="text-xl font-bold text-emerald-400">0</div>
+      <div class="grid grid-cols-3 gap-2.5 my-3.5 shrink-0">
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-2.5 text-center">
+          <div id="statSavedWords" class="text-lg sm:text-xl font-bold text-emerald-400">0</div>
           <div class="text-[11px] text-slate-400">Từ đã lưu</div>
         </div>
-        <div class="rounded-2xl bg-white/5 border border-white/10 p-3 text-center">
-          <div id="statTotalPool" class="text-xl font-bold text-amber-300">0</div>
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-2.5 text-center">
+          <div id="statTotalPool" class="text-lg sm:text-xl font-bold text-amber-300">0</div>
           <div class="text-[11px] text-slate-400">Kho từ hiện có</div>
         </div>
-        <div class="rounded-2xl bg-white/5 border border-white/10 p-3 text-center">
-          <div id="statTotalTime" class="text-xl font-bold text-sky-300">0p</div>
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-2.5 text-center">
+          <div id="statTotalTime" class="text-lg sm:text-xl font-bold text-sky-300">0p</div>
           <div class="text-[11px] text-slate-400">Tổng thời gian</div>
         </div>
       </div>
 
-      <div class="mb-5">
-        <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
-          <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Các từ trong sổ của bạn</p>
-          <div class="flex flex-wrap items-center gap-1.5">
-            <button id="btnFilterAll" type="button" class="px-2.5 py-1 rounded-lg text-[11px] font-medium bg-white/15 text-white border border-white/15 transition-all">Tất cả (<span id="countAllSaved">0</span>)</button>
-            <button id="btnFilterShort" type="button" class="px-2.5 py-1 rounded-lg text-[11px] font-medium bg-white/5 text-emerald-300 border border-emerald-500/25 hover:bg-emerald-500/15 transition-all">Từ ngắn · Dễ (<span id="countShortSaved">0</span>)</button>
-            <button id="btnFilterLong" type="button" class="px-2.5 py-1 rounded-lg text-[11px] font-medium bg-white/5 text-rose-300 border border-rose-500/25 hover:bg-rose-500/15 transition-all">Từ dài · Khó (<span id="countLongSaved">0</span>)</button>
-          </div>
+      <!-- Search + Filter Bar -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2.5 shrink-0">
+        <input id="notebookSearchInput" type="search" placeholder="Tìm nhanh từ, chữ Hán, nghĩa..." class="w-full sm:w-56 px-3 py-1.5 rounded-xl bg-black/40 border border-white/15 text-xs text-slate-200 placeholder:text-slate-500 focus:outline-none focus:border-amber-400/70" />
+        <div class="flex flex-wrap items-center gap-1.5">
+          <button id="btnFilterAll" type="button" class="px-2.5 py-1 rounded-lg text-[11px] font-medium bg-white/15 text-white border border-white/15 transition-all">Tất cả (<span id="countAllSaved">0</span>)</button>
+          <button id="btnFilterShort" type="button" class="px-2.5 py-1 rounded-lg text-[11px] font-medium bg-white/5 text-emerald-300 border border-emerald-500/25 hover:bg-emerald-500/15 transition-all">Từ ngắn · Dễ (<span id="countShortSaved">0</span>)</button>
+          <button id="btnFilterLong" type="button" class="px-2.5 py-1 rounded-lg text-[11px] font-medium bg-white/5 text-rose-300 border border-rose-500/25 hover:bg-rose-500/15 transition-all">Từ dài · Khó (<span id="countLongSaved">0</span>)</button>
         </div>
-        <div id="savedWordsList" class="flex flex-wrap gap-2 max-h-36 overflow-y-auto p-3 rounded-2xl bg-black/30 border border-white/10"></div>
       </div>
 
-      <div class="rounded-2xl bg-white/[0.03] border border-white/10 p-4">
-        <p class="text-xs font-semibold text-white mb-1">Chuyển thiết bị không mất sổ (Xuất / Nhập mã)</p>
-        <p class="text-[11px] text-slate-400 mb-3">Copy mã này sang điện thoại hoặc máy tính khác rồi bấm Nhập mã để giữ nguyên tiến độ.</p>
-        <textarea id="syncCodeInput" rows="2" placeholder="Dán mã Sổ học tập vào đây để khôi phục..." class="w-full rounded-xl bg-black/40 border border-white/15 p-2.5 text-xs font-mono text-slate-200 focus:outline-none focus:border-amber-400 mb-2.5"></textarea>
-        <div class="flex flex-wrap items-center gap-2">
-          <button id="btnExportCode" type="button" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-amber-500 hover:bg-amber-400 text-slate-950 transition-all">
-            Xuất &amp; Copy Mã
-          </button>
-          <button id="btnImportCode" type="button" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 border border-emerald-500/30 transition-all">
-            Nhập Mã Khôi Phục
-          </button>
-          <button id="btnResetNotebook" type="button" class="ml-auto px-3 py-2 rounded-xl text-xs font-medium text-rose-300 hover:bg-rose-500/15 transition-all">
-            Xóa Sổ
-          </button>
+      <!-- Ruled Notebook List -->
+      <div id="savedWordsList" class="flex-1 min-h-[180px] max-h-[360px] overflow-y-auto rounded-2xl bg-black/30 border border-white/10 divide-y divide-white/10 mb-3.5"></div>
+
+      <!-- Collapsible Sync & Backup Section -->
+      <div class="rounded-2xl bg-white/[0.03] border border-white/10 shrink-0 overflow-hidden">
+        <button id="btnToggleSyncPanel" type="button" aria-expanded="false" class="w-full flex items-center justify-between px-4 py-2.5 text-left text-xs font-semibold text-slate-300 hover:text-white hover:bg-white/[0.03] transition-colors">
+          <span>Sao lưu &amp; Đồng bộ thiết bị (Xuất / Nhập mã)</span>
+          <span id="syncPanelArrow" class="text-slate-400 transition-transform duration-200">▸</span>
+        </button>
+        <div id="syncPanelBody" class="hidden px-4 pb-4 pt-1 border-t border-white/10">
+          <p class="text-[11px] text-slate-400 mb-2.5">Copy mã này sang điện thoại hoặc máy tính khác rồi bấm Nhập mã để giữ nguyên tiến độ.</p>
+          <textarea id="syncCodeInput" rows="2" placeholder="Dán mã Sổ học tập vào đây để khôi phục..." class="w-full rounded-xl bg-black/40 border border-white/15 p-2.5 text-xs font-mono text-slate-200 focus:outline-none focus:border-amber-400 mb-2.5"></textarea>
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="btnExportCode" type="button" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-amber-500 hover:bg-amber-400 text-slate-950 transition-all">
+              Xuất &amp; Copy Mã
+            </button>
+            <button id="btnImportCode" type="button" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 border border-emerald-500/30 transition-all">
+              Nhập Mã Khôi Phục
+            </button>
+            <button id="btnResetNotebook" type="button" class="ml-auto px-3 py-2 rounded-xl text-xs font-medium text-rose-300 hover:bg-rose-500/15 transition-all">
+              Xóa Sổ
+            </button>
+          </div>
+          <p id="syncStatusMsg" class="hidden text-xs mt-2"></p>
         </div>
-        <p id="syncStatusMsg" class="hidden text-xs mt-2"></p>
       </div>
     </div>
   </div>
@@ -1223,6 +1230,8 @@
       trapScore: 0,
       trapAnswered: false,
       notebookFilter: 'all',
+      notebookSearch: '',
+      expandedNotebookIds: new Set(),
       sessionSeconds: 0,
       notebook: {
         learned: {},
@@ -2146,25 +2155,130 @@
       const listEl = document.getElementById('savedWordsList');
       listEl.innerHTML = '';
 
+      const q = (state.notebookSearch || '').trim().toLowerCase();
       const filtered = learnedEntries.filter(([id]) => {
-        if (state.notebookFilter === 'all') return true;
         const w = WORD_BANK.find(item => item.id === id);
-        return w && w.difficulty === state.notebookFilter;
+        if (!w) return false;
+        if (state.notebookFilter !== 'all' && w.difficulty !== state.notebookFilter) return false;
+        if (!q) return true;
+        return (
+          w.enWord.toLowerCase().includes(q) ||
+          w.label.toLowerCase().includes(q) ||
+          w.zhChar.includes(q) ||
+          w.zhHanViet.toLowerCase().includes(q) ||
+          w.enMeaning.toLowerCase().includes(q)
+        );
       });
 
       if (filtered.length === 0) {
-        listEl.innerHTML = '<span class="text-xs text-slate-500">Chưa có từ nào trong mục này.</span>';
+        listEl.innerHTML = '<div class="p-6 text-center text-xs text-slate-500">Chưa có từ nào khớp với bộ lọc hiện tại.</div>';
         return;
       }
 
       filtered.forEach(([id, info]) => {
         const w = WORD_BANK.find(item => item.id === id);
         if (!w) return;
-        const chip = document.createElement('span');
+        const isExpanded = state.expandedNotebookIds.has(w.id);
         const accent = w.difficulty === 'long' ? 'border-l-2 border-l-rose-400' : 'border-l-2 border-l-emerald-400';
-        chip.className = `inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 ${accent} text-xs text-slate-200`;
-        chip.innerHTML = `<strong class="text-white">${w.enWord}</strong> <span class="text-amber-300 font-hanzi">${w.zhChar}</span> <span class="text-[10px] text-slate-400">×${info.hits}</span>`;
-        listEl.appendChild(chip);
+        const office = OFFICE_SENTENCES[w.id];
+        const genEnClean = w.enSpeakText.replace(/\.\.\./g, ' ').replace(/\s+/g, ' ').trim();
+
+        const rowWrap = document.createElement('div');
+        rowWrap.className = `${accent} bg-white/[0.015] hover:bg-white/[0.035] transition-colors`;
+
+        rowWrap.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2.5">
+            <div class="flex items-center gap-2.5 min-w-0">
+              <button type="button" class="js-nb-speak-en text-sm font-bold text-white hover:text-amber-300 underline decoration-white/15 underline-offset-4 cursor-pointer transition-colors" title="Bấm để nghe phát âm tiếng Anh">
+                ${w.enWord}
+              </button>
+              <button type="button" class="js-nb-speak-zh text-base font-hanzi text-amber-300 hover:text-amber-200 hover:scale-110 cursor-pointer transition-transform" title="Bấm để nghe phát âm tiếng Trung">
+                ${w.zhChar}
+              </button>
+              <span class="text-xs text-slate-400 truncate">${w.label}</span>
+              <span class="text-[10px] font-mono text-slate-500 bg-white/5 px-1.5 py-0.5 rounded">×${info.hits}</span>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" class="js-nb-toggle-ex px-2.5 py-1 rounded-lg text-[11px] font-medium border transition-all ${
+                isExpanded
+                  ? 'bg-amber-500/20 text-amber-300 border-amber-400/40'
+                  : 'bg-white/5 text-slate-300 border-white/10 hover:text-white'
+              }">
+                ${isExpanded ? '▴ Ẩn ví dụ' : '▾ Câu ví dụ'}
+              </button>
+              <button type="button" class="js-nb-study px-2.5 py-1 rounded-lg text-[11px] font-medium bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border border-emerald-500/30 transition-all" title="Đưa từ này lên màn hình Bản chuẩn">
+                ↗ Học lại
+              </button>
+            </div>
+          </div>
+          <div class="js-nb-drawer ${isExpanded ? '' : 'hidden'} px-3.5 pb-3 pt-2 border-t border-white/5 bg-black/25 space-y-2.5 text-xs">
+            <div class="rounded-xl bg-white/[0.03] border border-white/10 p-2.5">
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span class="text-[10px] uppercase tracking-wider font-semibold text-amber-300/90">Thông thường</span>
+                <div class="flex items-center gap-1.5">
+                  <button type="button" class="js-nb-play-gen-en px-2 py-0.5 rounded bg-white/10 hover:bg-white/20 text-[10px] text-slate-200">▶ Nghe Anh</button>
+                  <button type="button" class="js-nb-play-gen-zh px-2 py-0.5 rounded bg-white/10 hover:bg-white/20 text-[10px] text-amber-300">▶ Nghe Trung</button>
+                </div>
+              </div>
+              <p class="text-slate-100 font-medium">${genEnClean}</p>
+              <p class="text-slate-400 text-[11px]">${w.enMeaning}</p>
+              <p class="text-white font-hanzi mt-1">${w.zhSentence} <span class="font-mono text-[10px] text-slate-400 ml-1">${w.zhSentencePinyin}</span></p>
+            </div>
+            ${office ? `
+            <div class="rounded-xl bg-white/[0.03] border border-white/10 p-2.5">
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span class="text-[10px] uppercase tracking-wider font-semibold text-sky-300/90">Công sở</span>
+                <div class="flex items-center gap-1.5">
+                  <button type="button" class="js-nb-play-off-en px-2 py-0.5 rounded bg-white/10 hover:bg-white/20 text-[10px] text-slate-200">▶ Nghe Anh</button>
+                  <button type="button" class="js-nb-play-off-zh px-2 py-0.5 rounded bg-white/10 hover:bg-white/20 text-[10px] text-sky-300">▶ Nghe Trung</button>
+                </div>
+              </div>
+              <p class="text-slate-100 font-medium">${office.speakText}</p>
+              <p class="text-slate-400 text-[11px]">${office.meaning}</p>
+              <p class="text-white font-hanzi mt-1">${office.zhSentence} <span class="font-mono text-[10px] text-slate-400 ml-1">${office.zhSentencePinyin}</span></p>
+            </div>` : ''}
+          </div>
+        `;
+
+        rowWrap.querySelector('.js-nb-speak-en').addEventListener('click', () => {
+          playSoundForStep(w, 0);
+          speakText(w.enWord, 'en-US');
+        });
+        rowWrap.querySelector('.js-nb-speak-zh').addEventListener('click', () => {
+          playSoundForStep(w, 1);
+          speakText(w.zhChar, 'zh-CN');
+        });
+        rowWrap.querySelector('.js-nb-toggle-ex').addEventListener('click', () => {
+          if (state.expandedNotebookIds.has(w.id)) {
+            state.expandedNotebookIds.delete(w.id);
+          } else {
+            state.expandedNotebookIds.add(w.id);
+          }
+          renderNotebookModal();
+        });
+        rowWrap.querySelector('.js-nb-study').addEventListener('click', () => {
+          const existingIdx = state.sessionWords.findIndex(item => item.id === w.id);
+          if (existingIdx !== -1) {
+            state.sceneIdx = existingIdx;
+          } else {
+            state.sessionWords[state.sceneIdx] = w;
+          }
+          state.mode = 'poster';
+          state.trapAnswered = false;
+          state.enGuidedStep = 'need_word';
+          document.getElementById('notebookModal').classList.add('hidden');
+          renderAll();
+          triggerHanziRhythm(false);
+        });
+
+        rowWrap.querySelector('.js-nb-play-gen-en').addEventListener('click', () => speakText(genEnClean, 'en-US'));
+        rowWrap.querySelector('.js-nb-play-gen-zh').addEventListener('click', () => speakText(w.zhSentence, 'zh-CN'));
+        if (office) {
+          rowWrap.querySelector('.js-nb-play-off-en').addEventListener('click', () => speakText(office.speakText, 'en-US'));
+          rowWrap.querySelector('.js-nb-play-off-zh').addEventListener('click', () => speakText(office.zhSentence, 'zh-CN'));
+        }
+
+        listEl.appendChild(rowWrap);
       });
     }
 
@@ -2225,13 +2339,13 @@
     document.getElementById('btnCtxGeneral').addEventListener('click', () => {
       state.enContext = 'general';
       state.enGuidedStep = 'need_word';
-      clearSentenceTimers();
+      clearSentHighlightTimers();
       renderPoster();
     });
     document.getElementById('btnCtxOffice').addEventListener('click', () => {
       state.enContext = 'office';
       state.enGuidedStep = 'need_word';
-      clearSentenceTimers();
+      clearSentHighlightTimers();
       renderPoster();
     });
     document.getElementById('btnPlayEnglishSentence').addEventListener('click', playEnglishSentence);
@@ -2279,6 +2393,18 @@
       document.getElementById('notebookModal').classList.remove('hidden');
     });
 
+    document.getElementById('notebookSearchInput').addEventListener('input', (e) => {
+      state.notebookSearch = e.target.value;
+      renderNotebookModal();
+    });
+    document.getElementById('btnToggleSyncPanel').addEventListener('click', () => {
+      const body = document.getElementById('syncPanelBody');
+      const arrow = document.getElementById('syncPanelArrow');
+      const btn = document.getElementById('btnToggleSyncPanel');
+      const isHidden = body.classList.toggle('hidden');
+      btn.setAttribute('aria-expanded', String(!isHidden));
+      arrow.style.transform = isHidden ? 'rotate(0deg)' : 'rotate(90deg)';
+    });
     document.getElementById('btnFilterAll').addEventListener('click', () => {
       state.notebookFilter = 'all';
       renderNotebookModal();
