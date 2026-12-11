@@ -1,0 +1,2007 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ngôn Ngữ &amp; Cảm Xúc — Học Tiếng Anh &amp; Tiếng Trung qua Typography &amp; Âm Thanh</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Serif+SC:wght@600;700;900&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-primary: #0b0d14;
+      --text-primary: #f8fafc;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      min-height: 100vh;
+      transition: background 0.6s ease, color 0.4s ease;
+      overflow-x: hidden;
+    }
+
+    body.mood-calm {
+      background: radial-gradient(circle at 20% 15%, #181c2e 0%, #0b0d14 55%, #07080d 100%);
+    }
+
+    body.mood-upbeat {
+      background: radial-gradient(circle at 80% 15%, #21143a 0%, #0f1529 50%, #080a12 100%);
+    }
+
+    .font-editorial {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    .font-hanzi {
+      font-family: 'Noto Serif SC', 'PingFang SC', 'Microsoft YaHei', serif;
+    }
+
+    .en-chunk {
+      display: inline-block;
+      transition: opacity 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                  filter 0.3s ease;
+    }
+
+    .en-chunk.hidden-chunk {
+      opacity: 0.12;
+      transform: translateY(6px) scale(0.92);
+      filter: blur(2px);
+    }
+
+    .en-sent-chunk {
+      display: inline-block;
+      padding: 1px 4px;
+      border-radius: 6px;
+      transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .en-sent-chunk.sent-active {
+      background-color: rgba(251, 191, 36, 0.22);
+      color: #fde68a !important;
+      transform: scale(1.04);
+      box-shadow: 0 0 12px rgba(251, 191, 36, 0.3);
+    }
+
+    .en-chunk.active-chunk {
+      transform: scale(1.06);
+      filter: drop-shadow(0 0 14px currentColor);
+    }
+
+    .hanzi-stage {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 165px;
+      height: 165px;
+      user-select: none;
+    }
+
+    @media (min-width: 640px) {
+      .hanzi-stage {
+        width: 190px;
+        height: 190px;
+      }
+    }
+
+    .hanzi-layer {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 132px;
+      line-height: 1;
+      font-weight: 700;
+      transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+                  filter 0.35s ease;
+    }
+
+    @media (min-width: 640px) {
+      .hanzi-layer {
+        font-size: 154px;
+      }
+    }
+
+    .hanzi-layer.hidden-block {
+      opacity: 0;
+      transform: scale(0.86) translateY(8px);
+      filter: blur(4px);
+    }
+
+    .hanzi-layer.active-pulse {
+      filter: drop-shadow(0 0 18px currentColor);
+      transform: scale(1.04);
+    }
+
+    .ghost-badge {
+      position: absolute;
+      width: 24px;
+      height: 24px;
+      border-radius: 9999px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+      color: #0b0d14;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+      transform: translate(-50%, -50%) scale(0.8);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+      z-index: 20;
+    }
+
+    .show-order .ghost-badge {
+      opacity: 0.95;
+      transform: translate(-50%, -50%) scale(1);
+    }
+
+    .pinyin-pill {
+      transition: opacity 0.25s ease, filter 0.25s ease;
+    }
+
+    .pinyin-hidden .pinyin-pill {
+      opacity: 0.18;
+      filter: blur(4px);
+    }
+
+    .pinyin-hidden .hanzi-card:hover .pinyin-pill {
+      opacity: 0.95;
+      filter: blur(0);
+    }
+
+    @keyframes beatBar {
+      0%, 100% { transform: scaleY(0.35); opacity: 0.45; }
+      50% { transform: scaleY(1); opacity: 1; }
+    }
+
+    .eq-bar {
+      animation: beatBar 1.1s ease-in-out infinite;
+      transform-origin: bottom;
+    }
+
+    .paused-eq .eq-bar {
+      animation: none;
+      transform: scaleY(0.35);
+      opacity: 0.35;
+    }
+
+    .trap-option {
+      transition: transform 0.18s ease, border-color 0.2s ease, background-color 0.2s ease;
+    }
+    .trap-option:hover {
+      transform: translateY(-2px);
+    }
+
+    .temp-square {
+      transition: transform 0.2s ease;
+    }
+    .temp-square:hover {
+      transform: scale(1.18);
+    }
+  </style>
+</head>
+<body class="mood-calm antialiased selection:bg-amber-500/30">
+  <div class="max-w-5xl mx-auto px-3 sm:px-5 py-4 sm:py-6 flex flex-col min-h-screen">
+
+    <!-- Top Control Bar -->
+    <header class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-white/10">
+      <div class="flex items-center gap-2.5">
+        <div id="eqVisualizer" class="paused-eq flex items-end gap-0.5 h-5 px-2 py-1 rounded-lg bg-white/5 border border-white/10" aria-hidden="true">
+          <span class="eq-bar w-0.5 h-3 bg-[#fb7185] rounded-full" style="animation-delay: 0s;"></span>
+          <span class="eq-bar w-0.5 h-4 bg-[#fbbf24] rounded-full" style="animation-delay: 0.2s;"></span>
+          <span class="eq-bar w-0.5 h-2.5 bg-[#34d399] rounded-full" style="animation-delay: 0.4s;"></span>
+          <span class="eq-bar w-0.5 h-3.5 bg-[#38bdf8] rounded-full" style="animation-delay: 0.15s;"></span>
+        </div>
+        <div>
+          <h1 class="text-base sm:text-lg font-semibold tracking-tight text-white">Ngôn Ngữ &amp; Cảm Xúc</h1>
+          <p class="text-[11px] text-slate-400 hidden sm:block">Tiếng Anh trục chính · Tiếng Trung nền cảm xúc</p>
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <div class="flex flex-wrap items-center gap-2">
+        <!-- Toggle Switch: Đang Lắng <-> Đang Vui -->
+        <button id="btnMoodToggle" type="button" role="switch" aria-checked="false" class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full border border-white/15 bg-white/5 hover:border-white/30 transition-all" title="Gạt chuyển Đang Lắng / Đang Vui">
+          <span id="labelCalm" class="text-xs font-semibold text-amber-300 transition-colors">Đang Lắng</span>
+          <span id="switchTrack" class="relative w-10 h-5 rounded-full bg-amber-500/30 border border-amber-400/40 transition-colors">
+            <span id="switchKnob" class="absolute top-0.5 left-0.5 w-3.5 h-3.5 rounded-full bg-amber-400 shadow transition-transform duration-300"></span>
+          </span>
+          <span id="labelUpbeat" class="text-xs font-medium text-slate-400 transition-colors">Đang Vui</span>
+        </button>
+
+        <!-- Notebook / Sync Button -->
+        <button id="btnOpenNotebook" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium border border-emerald-400/30 bg-emerald-500/10 text-emerald-300 hover:bg-emerald-500/20 transition-all">
+          <span>Sổ học tập</span>
+          <span id="notebookCountBadge" class="px-1.5 py-0.2 rounded-full bg-emerald-400/20 text-[11px] font-bold">0</span>
+        </button>
+
+        <!-- Audio Mute Toggle -->
+        <button id="btnMute" type="button" class="px-2.5 py-1.5 rounded-full text-xs font-medium border border-white/15 bg-white/5 text-slate-300 hover:text-white transition-all" title="Bật/Tắt âm thanh">
+          <span id="muteIcon">🔊</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Session 5-Word Bar + Difficulty Ratio + Mode Switch -->
+    <div class="flex flex-wrap items-center justify-between gap-2.5 py-3.5">
+      <div class="flex flex-wrap items-center gap-1.5">
+        <div id="sceneTabs" class="flex flex-wrap items-center gap-1.5"></div>
+        <button id="btnNewSession" type="button" class="px-2.5 py-1.5 rounded-full text-xs font-medium bg-white/5 hover:bg-white/15 text-amber-300 border border-amber-400/25 transition-all" title="Trộn lại 5 từ mới (70% từ sổ cũ + 30% từ mới)">
+          ↻ Đổi bộ 5 từ
+        </button>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <button id="btnToggleRatio" type="button" class="px-2.5 py-1 rounded-lg text-[11px] font-medium bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 transition-all" title="Đổi tỷ lệ từ ngắn/dễ và từ dài trong phiên">
+          Tỷ lệ: <span id="ratioText" class="text-amber-300 font-semibold">4 Dễ : 1 Dài</span>
+        </button>
+
+        <div class="inline-flex rounded-lg bg-white/5 p-0.5 border border-white/10">
+          <button id="btnModePoster" type="button" class="px-2.5 py-1 rounded-md text-xs font-medium bg-white/15 text-white transition-all">
+            Poster
+          </button>
+          <button id="btnModeTrap" type="button" class="px-2.5 py-1 rounded-md text-xs font-medium text-slate-400 hover:text-white transition-all">
+            Soi Lỗi
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Stage Wrapper with Top & Left Color-Temperature Coordinate Bars -->
+    <main class="flex-1 flex flex-col justify-center">
+      <div class="relative rounded-3xl border border-white/10 bg-slate-900/65 backdrop-blur-xl shadow-2xl overflow-hidden">
+
+        <!-- TOP HORIZONTAL BAR: Hồng -> Vàng -> Xanh lục -> Xanh biển -->
+        <div class="flex items-center justify-between gap-3 px-4 sm:px-6 py-2 bg-white/[0.03] border-b border-white/10">
+          <div class="flex items-center gap-2">
+            <span class="text-[10px] uppercase tracking-wider text-slate-400 font-medium">Trái → Phải</span>
+            <div class="flex items-center gap-1.5" title="Thứ tự nhiệt độ màu: Hồng → Vàng → Xanh lục → Xanh biển">
+              <span class="temp-square w-3.5 h-3.5 rounded bg-[#fb7185] ring-1 ring-white/20" title="1. Hồng (Viết trước)"></span>
+              <span class="temp-square w-3.5 h-3.5 rounded bg-[#fbbf24] ring-1 ring-white/20" title="2. Vàng (Tiếp theo)"></span>
+              <span class="temp-square w-3.5 h-3.5 rounded bg-[#34d399] ring-1 ring-white/20" title="3. Xanh lục (Sau)"></span>
+              <span class="temp-square w-3.5 h-3.5 rounded bg-[#38bdf8] ring-1 ring-white/20" title="4. Xanh biển (Cuối)"></span>
+            </div>
+          </div>
+          <div class="flex items-center gap-3 text-[11px] text-slate-400">
+            <span>Phiên: <strong id="sessionTimer" class="text-slate-200 font-mono">00:00</strong></span>
+            <span class="hidden sm:inline" id="instrumentIndicator">Âm sắc: Đàn tranh / Sáo / Trống truyền thống</span>
+          </div>
+        </div>
+
+        <!-- Body Grid with LEFT VERTICAL BAR + Content -->
+        <div class="flex">
+          <!-- LEFT VERTICAL BAR: Hồng -> Vàng -> Xanh lục -> Xanh biển -->
+          <aside class="w-9 sm:w-11 shrink-0 flex flex-col items-center justify-center gap-2 py-6 bg-white/[0.02] border-r border-white/10" title="Thứ tự nhiệt độ màu Trên → Dưới: Hồng → Vàng → Xanh lục → Xanh biển">
+            <span class="text-[10px] text-slate-400 font-medium tracking-widest" style="writing-mode: vertical-rl; transform: rotate(180deg);">TRÊN ↓ DƯỚI</span>
+            <div class="flex flex-col gap-1.5 mt-1">
+              <span class="temp-square w-3.5 h-3.5 rounded bg-[#fb7185] ring-1 ring-white/20" title="1. Hồng (Ở trên)"></span>
+              <span class="temp-square w-3.5 h-3.5 rounded bg-[#fbbf24] ring-1 ring-white/20" title="2. Vàng (Ở giữa)"></span>
+              <span class="temp-square w-3.5 h-3.5 rounded bg-[#34d399] ring-1 ring-white/20" title="3. Xanh lục (Dưới)"></span>
+              <span class="temp-square w-3.5 h-3.5 rounded bg-[#38bdf8] ring-1 ring-white/20" title="4. Xanh biển (Cuối)"></span>
+            </div>
+          </aside>
+
+          <!-- Inner Content Area -->
+          <div class="flex-1 p-5 sm:p-8 relative">
+            <div id="ambientGlow" class="pointer-events-none absolute -top-24 -right-24 w-72 h-72 rounded-full blur-3xl opacity-20 bg-amber-500 transition-colors duration-700"></div>
+
+            <!-- POSTER VIEW -->
+            <section id="posterView">
+              <!-- Context Badges -->
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+                <div class="flex items-center gap-2">
+                  <span id="sceneEmotionTag" class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-amber-500/15 text-amber-300 border border-amber-500/25"></span>
+                  <span id="wordDifficultyTag" class="px-2.5 py-1 rounded-full text-[11px] font-medium bg-white/5 text-slate-300 border border-white/10"></span>
+                </div>
+                <span id="sceneRhythmHint" class="text-xs text-slate-400"></span>
+              </div>
+
+              <!-- ENGLISH PRIMARY: 2-COLUMN BALANCED LAYOUT -->
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center mb-7 pb-7 border-b border-white/10">
+                <!-- Left Column: Giant Interactive Focal Word -->
+                <div class="lg:col-span-6 flex flex-col justify-center">
+                  <p class="text-[11px] uppercase tracking-widest text-slate-400 mb-2">Tiếng Anh · Chạm Vào Chữ Để Nghe &amp; Xem Nhịp Thứ Tự</p>
+                  <div id="enFocalWord" class="text-6xl sm:text-7xl lg:text-6xl xl:text-7xl font-editorial font-bold tracking-tight mb-3 leading-none break-words cursor-pointer select-none" title="Chạm vào chữ để chạy hiệu ứng thứ tự màu & phát âm"></div>
+                  <div id="enTypoHint" class="text-xs text-slate-400 flex flex-wrap items-center gap-1.5"></div>
+                </div>
+
+                <!-- Right Column: Example Sentence -->
+                <div class="lg:col-span-6 bg-white/[0.03] border border-white/10 rounded-2xl p-4 sm:p-5 flex flex-col justify-between gap-3.5">
+                  <div>
+                    <p class="text-[11px] uppercase tracking-wider text-slate-400 mb-2">Câu Giao Tiếp Thực Tế <span class="text-slate-500">(chạm từ gạch chân để nghe từ)</span></p>
+                    <div id="enSentenceRhythm" class="text-lg sm:text-xl font-medium text-slate-100 leading-relaxed"></div>
+                    <p id="enMeaningVi" class="text-sm text-slate-400 mt-1.5"></p>
+                  </div>
+                  <div class="pt-1">
+                    <button id="btnPlayEnglishSentence" type="button" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-semibold border border-white/15 transition-all active:scale-95">
+                      <span>▶</span> Nghe Cả Câu Tiếng Anh
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- CHINESE EMOTIONAL COMPANION -->
+              <div class="hanzi-card grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                <div class="md:col-span-5 flex flex-col items-center justify-center py-1">
+                  <div id="hanziStage" class="hanzi-stage font-hanzi cursor-pointer" title="Chạm vào chữ Hán để phát nhịp khối màu & đọc chữ"></div>
+                  <div class="mt-2 flex flex-wrap items-center justify-center gap-2">
+                    <span id="zhPinyin" class="pinyin-pill px-2.5 py-0.5 rounded-md bg-white/10 text-xs font-mono text-slate-200"></span>
+                    <span id="zhHanViet" class="px-2.5 py-0.5 rounded-md bg-amber-500/15 text-amber-300 text-xs font-medium border border-amber-500/20"></span>
+                  </div>
+                </div>
+
+                <div class="md:col-span-7 flex flex-col gap-3.5">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <p class="text-[11px] uppercase tracking-widest text-slate-400">Tiếng Trung · Nền Cảm Xúc</p>
+                    <div class="flex items-center gap-1.5">
+                      <button id="btnToggleOrder" type="button" class="px-2.5 py-1 rounded-full text-[11px] font-medium border border-white/15 bg-white/5 text-slate-300 hover:text-white transition-all">
+                        Số nét: <span id="orderStatusText" class="text-slate-400">Ẩn</span>
+                      </button>
+                      <button id="btnTogglePinyin" type="button" class="px-2.5 py-1 rounded-full text-[11px] font-medium border border-white/15 bg-white/5 text-slate-300 hover:text-white transition-all">
+                        Pinyin: <span id="pinyinStatusText" class="text-slate-400">Ẩn</span>
+                      </button>
+                    </div>
+                  </div>
+
+                  <p id="zhStory" class="text-sm sm:text-base text-slate-200 leading-relaxed"></p>
+
+                  <div class="rounded-xl bg-white/[0.03] border border-white/10 px-3.5 py-2.5 flex flex-wrap items-center justify-between gap-2">
+                    <div>
+                      <span id="zhSentenceText" class="font-hanzi text-base sm:text-lg text-white font-semibold"></span>
+                      <span id="zhSentencePinyin" class="pinyin-pill block text-[11px] font-mono text-slate-400 mt-0.5"></span>
+                    </div>
+                  </div>
+
+                  <div id="zhBlockLegend" class="flex flex-wrap gap-2"></div>
+
+                  <div class="flex flex-wrap items-center gap-2.5 pt-1">
+                    <button id="btnReplayHanzi" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-semibold shadow-lg shadow-amber-500/20 transition-all active:scale-95">
+                      <span>♪</span> Đọc Chữ Tiếng Trung
+                    </button>
+                    <button id="btnPlayZhSentence" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-slate-100 text-xs font-semibold border border-white/15 transition-all active:scale-95">
+                      <span>▶</span> Đọc Câu Tiếng Trung
+                    </button>
+                  </div>
+                  <p id="ttsWarningMsg" class="hidden text-[11px] text-amber-300/90 bg-amber-500/10 border border-amber-500/20 rounded-lg px-3 py-1.5"></p>
+
+                  <!-- Collapsible Chinese TTS Setup Guide (Desktop & Mobile Browser) -->
+                  <div class="pt-1">
+                    <button id="btnToggleTtsGuide" type="button" aria-expanded="false" class="inline-flex items-center gap-1.5 text-[11px] text-slate-400 hover:text-slate-200 transition-colors">
+                      <span id="ttsGuideArrow" class="inline-block transition-transform duration-200">▸</span>
+                      <span>Chưa nghe thấy giọng tiếng Trung? Xem hướng dẫn bật nhanh</span>
+                    </button>
+                    <div id="ttsGuidePanel" class="hidden mt-2 rounded-xl bg-black/30 border border-white/10 p-3.5 text-[11px] text-slate-300 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                      <div class="sm:col-span-2 flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-white/10">
+                        <span id="detectedZhVoices" class="text-slate-300">Đang kiểm tra giọng đọc trình duyệt...</span>
+                        <span class="text-amber-300/90">Lưu ý Windows: Sau khi cài giọng mới, cần <strong>đóng hẳn Chrome/Edge rồi mở lại</strong> để nhận giọng.</span>
+                      </div>
+                      <div>
+                        <p class="font-semibold text-amber-300 mb-1">Trên Máy Tính (Desktop)</p>
+                        <ul class="space-y-1 text-slate-400 leading-relaxed">
+                          <li><strong class="text-slate-200">macOS:</strong> System Settings → Accessibility → Spoken Content → System Voice → Manage Voices → tải <strong class="text-slate-200">Chinese (Mandarin)</strong> rồi tải lại trang.</li>
+                          <li><strong class="text-slate-200">Windows:</strong> Settings → Time &amp; Language → Language &amp; region → Add a language → <strong class="text-slate-200">Chinese (Simplified)</strong> (kèm Text-to-speech).</li>
+                        </ul>
+                      </div>
+                      <div>
+                        <p class="font-semibold text-sky-300 mb-1">Trên Điện Thoại (Mobile Browser)</p>
+                        <ul class="space-y-1 text-slate-400 leading-relaxed">
+                          <li><strong class="text-slate-200">iOS (Safari/Chrome):</strong> Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói → <strong class="text-slate-200">Tiếng Trung</strong> (nhớ tắt gạt im lặng).</li>
+                          <li><strong class="text-slate-200">Android (Chrome):</strong> Cài đặt → Chuyển văn bản thành giọng nói (Google TTS) → Cài đặt dữ liệu thoại → tải <strong class="text-slate-200">Tiếng Trung</strong>.</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- TYPO TRAP VIEW -->
+            <section id="trapView" class="hidden">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+                <div>
+                  <span class="text-xs font-semibold uppercase tracking-wider text-rose-400">Mini-Game Thị Giác</span>
+                  <h2 class="text-xl sm:text-2xl font-bold text-white mt-0.5">Soi Lỗi Thiết Kế</h2>
+                </div>
+                <div class="text-xs text-slate-400 bg-white/5 px-3 py-1.5 rounded-full border border-white/10">
+                  Điểm nhạy: <span id="trapScore" class="text-amber-400 font-bold">0</span>
+                </div>
+              </div>
+
+              <p id="trapPrompt" class="text-sm sm:text-base text-slate-300 mb-5"></p>
+              <div id="trapOptionsGrid" class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-5"></div>
+              <div id="trapFeedback" class="hidden rounded-2xl p-4 text-sm border mb-5"></div>
+
+              <div class="flex items-center justify-between">
+                <button id="btnBackToPoster" type="button" class="px-4 py-2 rounded-xl text-xs font-medium bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 transition-all">
+                  ← Quay lại Poster
+                </button>
+                <button id="btnNextTrap" type="button" class="px-4 py-2 rounded-xl text-xs font-semibold bg-amber-500 hover:bg-amber-400 text-slate-950 transition-all">
+                  Thử Thách Tiếp Theo →
+                </button>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer Navigation -->
+    <footer class="pt-4 mt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-400">
+      <div class="flex items-center gap-2">
+        <button id="btnPrevScene" type="button" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10 transition-all">← Trước</button>
+        <button id="btnNextScene" type="button" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10 transition-all">Tiếp →</button>
+      </div>
+      <p>Thang nhiệt độ màu: <span class="text-[#fb7185]">Hồng</span> → <span class="text-[#fbbf24]">Vàng</span> → <span class="text-[#34d399]">Xanh lục</span> → <span class="text-[#38bdf8]">Xanh biển</span></p>
+    </footer>
+  </div>
+
+  <!-- NOTEBOOK & SYNC MODAL -->
+  <div id="notebookModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+    <div class="w-full max-w-xl rounded-3xl border border-white/15 bg-slate-900 p-6 shadow-2xl max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between pb-4 border-b border-white/10">
+        <div>
+          <h3 class="text-lg font-bold text-white">Sổ Học Tập &amp; Đồng Bộ</h3>
+          <p class="text-xs text-slate-400 mt-0.5">Tự động lưu khi bạn tương tác · Phiên sau tự trộn 70% từ cũ + 30% từ mới</p>
+        </div>
+        <button id="btnCloseNotebook" type="button" class="w-8 h-8 rounded-full bg-white/5 hover:bg-white/15 text-slate-300 flex items-center justify-center">✕</button>
+      </div>
+
+      <div class="grid grid-cols-3 gap-3 my-4">
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-3 text-center">
+          <div id="statSavedWords" class="text-xl font-bold text-emerald-400">0</div>
+          <div class="text-[11px] text-slate-400">Từ đã lưu</div>
+        </div>
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-3 text-center">
+          <div id="statTotalPool" class="text-xl font-bold text-amber-300">0</div>
+          <div class="text-[11px] text-slate-400">Kho từ hiện có</div>
+        </div>
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-3 text-center">
+          <div id="statTotalTime" class="text-xl font-bold text-sky-300">0p</div>
+          <div class="text-[11px] text-slate-400">Tổng thời gian</div>
+        </div>
+      </div>
+
+      <div class="mb-5">
+        <p class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Các từ trong sổ của bạn</p>
+        <div id="savedWordsList" class="flex flex-wrap gap-2 max-h-36 overflow-y-auto p-3 rounded-2xl bg-black/30 border border-white/10"></div>
+      </div>
+
+      <div class="rounded-2xl bg-white/[0.03] border border-white/10 p-4">
+        <p class="text-xs font-semibold text-white mb-1">Chuyển thiết bị không mất sổ (Xuất / Nhập mã)</p>
+        <p class="text-[11px] text-slate-400 mb-3">Copy mã này sang điện thoại hoặc máy tính khác rồi bấm Nhập mã để giữ nguyên tiến độ.</p>
+        <textarea id="syncCodeInput" rows="2" placeholder="Dán mã Sổ học tập vào đây để khôi phục..." class="w-full rounded-xl bg-black/40 border border-white/15 p-2.5 text-xs font-mono text-slate-200 focus:outline-none focus:border-amber-400 mb-2.5"></textarea>
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="btnExportCode" type="button" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-amber-500 hover:bg-amber-400 text-slate-950 transition-all">
+            Xuất &amp; Copy Mã
+          </button>
+          <button id="btnImportCode" type="button" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 border border-emerald-500/30 transition-all">
+            Nhập Mã Khôi Phục
+          </button>
+          <button id="btnResetNotebook" type="button" class="ml-auto px-3 py-2 rounded-xl text-xs font-medium text-rose-300 hover:bg-rose-500/15 transition-all">
+            Xóa Sổ
+          </button>
+        </div>
+        <p id="syncStatusMsg" class="hidden text-xs mt-2"></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const WORD_BANK = [
+      {
+        id: 'missed',
+        label: 'Lỡ mất',
+        difficulty: 'short',
+        calmVoice: 'guzheng',
+        upbeatVoice: 'edm_pluck',
+        emotion: 'Hụt hẫng · Trống trải',
+        enWord: 'missed',
+        enParts: [
+          { text: 'mi', color: '#fb7185', note: '1. đầu từ' },
+          { text: 'ss', color: '#fbbf24', note: '2. cặp s đôi' },
+          { text: 'ed', color: '#34d399', note: '3. đuôi quá khứ' }
+        ],
+        enSentence: [
+          { text: 'I', type: 'fast' },
+          { text: 'MISSED', type: 'stress' },
+          { text: 'the last', type: 'fast' },
+          { text: '[nghỉ 0.5s]', type: 'pause' },
+          { text: 'train.', type: 'fast' }
+        ],
+        enSpeakText: 'I missed the last... train.',
+        enMeaning: 'Tôi đã lỡ mất chuyến tàu cuối cùng.',
+        zhChar: '错',
+        zhPinyin: 'cuò',
+        zhHanViet: 'Hán-Việt: Thác (Lỡ / Sai)',
+        zhLayout: 'Trái → Phải',
+        zhSentence: '我错过了最后一班车。',
+        zhSentencePinyin: 'Wǒ cuòguò le zuìhòu yì bān chē.',
+        zhStory: 'Đứng lặng nhìn đèn hậu chuyến tàu khuất dần. Bên trái (Hồng) là kim loại đường ray, bên phải (Vàng) là chuyện đã qua.',
+        zhBlocks: [
+          { name: '钅 (Kim)', color: '#fb7185', clip: 'inset(0 54% 0 0)', badge: { x: 26, y: 48 } },
+          { name: '昔 (Tích)', color: '#fbbf24', clip: 'inset(0 0 0 46%)', badge: { x: 68, y: 48 } }
+        ],
+        traps: [
+          { display: 'm i s s e d', isTargetFlaw: false },
+          { display: 'm i s e d', isTargetFlaw: true, reason: 'Thiếu 1 chữ "s" trong cặp đối xứng "ss".' },
+          { display: 'm i s s d e', isTargetFlaw: false }
+        ],
+        trapQuestion: 'Tìm bản thiết kế "missed" bị THIẾU NÉT ĐỐI XỨNG:'
+      },
+      {
+        id: 'quiet',
+        label: 'Tĩnh lặng',
+        difficulty: 'short',
+        calmVoice: 'flute',
+        upbeatVoice: 'marimba_pop',
+        emotion: 'Lắng xuống · Một mình',
+        enWord: 'quiet',
+        enParts: [
+          { text: 'qu', color: '#fb7185', note: '1. cụm qu đi đôi' },
+          { text: 'iet', color: '#fbbf24', note: '2. âm lướt nhẹ' }
+        ],
+        enSentence: [
+          { text: 'Everything', type: 'fast' },
+          { text: 'went', type: 'fast' },
+          { text: '[nghỉ 0.6s]', type: 'pause' },
+          { text: 'QUIET.', type: 'stress' }
+        ],
+        enSpeakText: 'Everything went... quiet.',
+        enMeaning: 'Mọi thứ bỗng trở nên im ắng.',
+        zhChar: '静',
+        zhPinyin: 'jìng',
+        zhHanViet: 'Hán-Việt: Tĩnh (Yên ắng)',
+        zhLayout: 'Trái → Phải',
+        zhSentence: '周围突然安静了下来。',
+        zhSentencePinyin: 'Zhōuwéi tūrán ānjìng le xiàlái.',
+        zhStory: 'Tiếng sáo chậm cuối ngày: bên trái (Hồng) là sắc xanh tĩnh tại, bên phải (Vàng) là sự giằng co đã dừng lại.',
+        zhBlocks: [
+          { name: '青 (Thanh)', color: '#fb7185', clip: 'inset(0 49% 0 0)', badge: { x: 27, y: 46 } },
+          { name: '争 (Tranh)', color: '#fbbf24', clip: 'inset(0 0 0 51%)', badge: { x: 72, y: 46 } }
+        ],
+        traps: [
+          { display: 'q u i e t', isTargetFlaw: false },
+          { display: 'q u e i t', isTargetFlaw: true, reason: 'Đảo ngược cặp "ie" thành "ei".' },
+          { display: 'q u i e t', isTargetFlaw: false }
+        ],
+        trapQuestion: 'Tìm bản "quiet" bị ĐẢO NGƯỢC 2 CHỮ CÁI:'
+      },
+      {
+        id: 'wait',
+        label: 'Chờ đợi',
+        difficulty: 'short',
+        calmVoice: 'drum',
+        upbeatVoice: 'funk_bass',
+        emotion: 'Kiên nhẫn · Chậm lại',
+        enWord: 'wait',
+        enParts: [
+          { text: 'w', color: '#fb7185', note: '1. mở rộng' },
+          { text: 'ai', color: '#fbbf24', note: '2. âm kéo dài' },
+          { text: 't', color: '#34d399', note: '3. dừng dứt khoát' }
+        ],
+        enSentence: [
+          { text: 'Just', type: 'fast' },
+          { text: 'WAIT', type: 'stress' },
+          { text: '[nghỉ 0.5s]', type: 'pause' },
+          { text: 'a little longer.', type: 'fast' }
+        ],
+        enSpeakText: 'Just wait... a little longer.',
+        enMeaning: 'Hãy chờ thêm một chút nữa thôi.',
+        zhChar: '等',
+        zhPinyin: 'děng',
+        zhHanViet: 'Hán-Việt: Đẳng (Đợi)',
+        zhLayout: 'Trên → Giữa → Dưới',
+        zhSentence: '再稍微等一会儿吧。',
+        zhSentencePinyin: 'Zài shāowēi děng yíhuìr ba.',
+        zhStory: 'Ba tầng nhịp trống chậm: ngọn trúc trên đầu (Hồng), nền đất ở giữa (Vàng), và một tấc lòng bên dưới (Xanh lục).',
+        zhBlocks: [
+          { name: '竹 (Trúc)', color: '#fb7185', clip: 'inset(0 0 64% 0)', badge: { x: 50, y: 20 } },
+          { name: '土 (Thổ)', color: '#fbbf24', clip: 'inset(36% 0 34% 0)', badge: { x: 50, y: 50 } },
+          { name: '寸 (Thốn)', color: '#34d399', clip: 'inset(66% 0 0 0)', badge: { x: 50, y: 80 } }
+        ],
+        traps: [
+          { display: 'w a i t', isTargetFlaw: false },
+          { display: 'w i a t', isTargetFlaw: true, reason: 'Cặp "ai" bị đảo ngược thành "ia".' },
+          { display: 'w a i t', isTargetFlaw: false }
+        ],
+        trapQuestion: 'Tìm bản "wait" bị SAI CẶP NGUYÊN ÂM:'
+      },
+      {
+        id: 'dream',
+        label: 'Giấc mơ',
+        difficulty: 'short',
+        calmVoice: 'flute',
+        upbeatVoice: 'chiptune',
+        emotion: 'Mơ hồ · Bay bổng',
+        enWord: 'dream',
+        enParts: [
+          { text: 'dr', color: '#fb7185', note: '1. âm trượt' },
+          { text: 'ea', color: '#fbbf24', note: '2. nguyên âm đôi' },
+          { text: 'm', color: '#34d399', note: '3. khép môi' }
+        ],
+        enSentence: [
+          { text: 'It felt', type: 'fast' },
+          { text: 'like a', type: 'fast' },
+          { text: '[nghỉ 0.5s]', type: 'pause' },
+          { text: 'DREAM.', type: 'stress' }
+        ],
+        enSpeakText: 'It felt like a... dream.',
+        enMeaning: 'Cảm giác giống hệt một giấc mơ.',
+        zhChar: '梦',
+        zhPinyin: 'mèng',
+        zhHanViet: 'Hán-Việt: Mộng (Giấc mơ)',
+        zhLayout: 'Trên → Dưới',
+        zhSentence: '感觉就像做了一场梦。',
+        zhSentencePinyin: 'Gǎnjué jiù xiàng zuò le yì chǎng mèng.',
+        zhStory: 'Trên là rừng cây (Lâm - Hồng), dưới là ánh trăng chiều tà (Tịch - Vàng). Bước vào rừng lúc hoàng hôn là Mộng.',
+        zhBlocks: [
+          { name: '林 (Lâm)', color: '#fb7185', clip: 'inset(0 0 47% 0)', badge: { x: 50, y: 27 } },
+          { name: '夕 (Tịch)', color: '#fbbf24', clip: 'inset(53% 0 0 0)', badge: { x: 50, y: 74 } }
+        ],
+        traps: [
+          { display: 'd r e a m', isTargetFlaw: false },
+          { display: 'd r a e m', isTargetFlaw: true, reason: 'Cặp "ea" bị đổi thành "ae".' },
+          { display: 'd r e a m', isTargetFlaw: false }
+        ],
+        trapQuestion: 'Soi xem poster "dream" nào bị ĐẢO ÂM ĐÔI:'
+      },
+      {
+        id: 'fine',
+        label: 'Ổn thôi',
+        difficulty: 'short',
+        calmVoice: 'guzheng',
+        upbeatVoice: 'marimba_pop',
+        emotion: 'Nhẹ nhõm · An ủi',
+        enWord: 'fine',
+        enParts: [
+          { text: 'f', color: '#fb7185', note: '1. chạm răng' },
+          { text: 'in', color: '#fbbf24', note: '2. trục chính' },
+          { text: 'e', color: '#34d399', note: '3. chữ e câm cuối' }
+        ],
+        enSentence: [
+          { text: 'It is', type: 'fast' },
+          { text: 'going to be', type: 'fast' },
+          { text: '[nghỉ 0.4s]', type: 'pause' },
+          { text: 'FINE.', type: 'stress' }
+        ],
+        enSpeakText: 'It is going to be... fine.',
+        enMeaning: 'Rồi mọi chuyện sẽ ổn thôi.',
+        zhChar: '好',
+        zhPinyin: 'hǎo',
+        zhHanViet: 'Hán-Việt: Hảo (Tốt đẹp)',
+        zhLayout: 'Trái → Phải',
+        zhSentence: '一切都会好起来的。',
+        zhSentencePinyin: 'Yíqiè dōu huì hǎo qǐlái de.',
+        zhStory: 'Bên trái (Hồng) là người mẹ (Nữ), bên phải (Vàng) là đứa con (Tử) — hai mảng ghép cạnh nhau tạo cảm giác bình yên.',
+        zhBlocks: [
+          { name: '女 (Nữ)', color: '#fb7185', clip: 'inset(0 52% 0 0)', badge: { x: 26, y: 48 } },
+          { name: '子 (Tử)', color: '#fbbf24', clip: 'inset(0 0 0 48%)', badge: { x: 72, y: 48 } }
+        ],
+        traps: [
+          { display: 'f i n e', isTargetFlaw: false },
+          { display: 'f i e n', isTargetFlaw: true, reason: 'Đổi vị trí "ne" thành "en".' },
+          { display: 'f i n e', isTargetFlaw: false }
+        ],
+        trapQuestion: 'Tìm bản "fine" bị SAI ĐUÔI CHỮ:'
+      },
+      {
+        id: 'fade',
+        label: 'Phai mờ',
+        difficulty: 'short',
+        calmVoice: 'flute',
+        upbeatVoice: 'edm_pluck',
+        emotion: 'Nhạt dần · Nuối tiếc',
+        enWord: 'fade',
+        enParts: [
+          { text: 'fa', color: '#fb7185', note: '1. âm mở' },
+          { text: 'd', color: '#fbbf24', note: '2. chạm nhẹ' },
+          { text: 'e', color: '#34d399', note: '3. e câm mờ dần' }
+        ],
+        enSentence: [
+          { text: 'Memories', type: 'fast' },
+          { text: 'never', type: 'fast' },
+          { text: '[nghỉ 0.4s]', type: 'pause' },
+          { text: 'FADE.', type: 'stress' }
+        ],
+        enSpeakText: 'Memories never... fade.',
+        enMeaning: 'Ký ức chẳng bao giờ phai nhạt.',
+        zhChar: '淡',
+        zhPinyin: 'dàn',
+        zhHanViet: 'Hán-Việt: Đạm (Nhạt)',
+        zhLayout: 'Trái → Phải',
+        zhSentence: '回忆永远不会变淡。',
+        zhSentencePinyin: 'Huíyì yǒngyuǎn búhuì biàn dàn.',
+        zhStory: 'Bên trái (Hồng) là ba giọt nước (Thủy), bên phải (Vàng) là hai ngọn lửa (Viêm) — nước làm dịu lửa nên thành Nhạt/Phai.',
+        zhBlocks: [
+          { name: '氵 (Thủy)', color: '#fb7185', clip: 'inset(0 65% 0 0)', badge: { x: 20, y: 50 } },
+          { name: '炎 (Viêm)', color: '#fbbf24', clip: 'inset(0 0 0 35%)', badge: { x: 66, y: 50 } }
+        ],
+        traps: [
+          { display: 'f a d e', isTargetFlaw: false },
+          { display: 'f a e d', isTargetFlaw: true, reason: 'Đảo "de" thành "ed".' },
+          { display: 'f a d e', isTargetFlaw: false }
+        ],
+        trapQuestion: 'Tìm bản "fade" bị ĐẢO 2 CHỮ CUỐI:'
+      },
+      {
+        id: 'calm',
+        label: 'Bình tâm',
+        difficulty: 'short',
+        calmVoice: 'guzheng',
+        upbeatVoice: 'funk_bass',
+        emotion: 'Vững vàng · Thở sâu',
+        enWord: 'calm',
+        enParts: [
+          { text: 'ca', color: '#fb7185', note: '1. âm trầm' },
+          { text: 'l', color: '#fbbf24', note: '2. chữ l câm' },
+          { text: 'm', color: '#34d399', note: '3. khép môi' }
+        ],
+        enSentence: [
+          { text: 'Stay', type: 'fast' },
+          { text: 'CALM', type: 'stress' },
+          { text: '[nghỉ 0.5s]', type: 'pause' },
+          { text: 'and breathe.', type: 'fast' }
+        ],
+        enSpeakText: 'Stay calm... and breathe.',
+        enMeaning: 'Hãy giữ bình tĩnh và hít thở sâu.',
+        zhChar: '安',
+        zhPinyin: 'ān',
+        zhHanViet: 'Hán-Việt: An (Bình yên)',
+        zhLayout: 'Trên → Dưới',
+        zhSentence: '保持冷静，深呼吸。',
+        zhSentencePinyin: 'Bǎochí lěngjìng, shēn hūxī.',
+        zhStory: 'Trên là mái nhà (Miên - Hồng), dưới là người phụ nữ (Nữ - Vàng). Có mái che chở là Bình An.',
+        zhBlocks: [
+          { name: '宀 (Miên)', color: '#fb7185', clip: 'inset(0 0 60% 0)', badge: { x: 50, y: 24 } },
+          { name: '女 (Nữ)', color: '#fbbf24', clip: 'inset(40% 0 0 0)', badge: { x: 50, y: 68 } }
+        ],
+        traps: [
+          { display: 'c a l m', isTargetFlaw: false },
+          { display: 'c a m l', isTargetFlaw: true, reason: 'Đảo "lm" thành "ml" (quên chữ l câm đứng trước m).' },
+          { display: 'c a l m', isTargetFlaw: false }
+        ],
+        trapQuestion: 'Tìm bản "calm" đặt sai vị trí chữ "l" câm:'
+      },
+      {
+        id: 'glow',
+        label: 'Rực sáng',
+        difficulty: 'short',
+        calmVoice: 'guzheng',
+        upbeatVoice: 'chiptune',
+        emotion: 'Ấm áp · Ánh đèn',
+        enWord: 'glow',
+        enParts: [
+          { text: 'gl', color: '#fb7185', note: '1. cụm gl lướt' },
+          { text: 'ow', color: '#fbbf24', note: '2. âm tròn' }
+        ],
+        enSentence: [
+          { text: 'City lights', type: 'fast' },
+          { text: 'GLOW', type: 'stress' },
+          { text: '[nghỉ 0.4s]', type: 'pause' },
+          { text: 'in the rain.', type: 'fast' }
+        ],
+        enSpeakText: 'City lights glow... in the rain.',
+        enMeaning: 'Ánh đèn thành phố hắt sáng trong mưa.',
+        zhChar: '明',
+        zhPinyin: 'míng',
+        zhHanViet: 'Hán-Việt: Minh (Sáng)',
+        zhLayout: 'Trái → Phải',
+        zhSentence: '雨夜里的灯光很明亮。',
+        zhSentencePinyin: 'Yǔyè lǐ de dēngguāng hěn míngliàng.',
+        zhStory: 'Mặt trời (Nhật - Hồng) đứng cạnh mặt trăng (Nguyệt - Vàng): hai nguồn sáng ghép lại thành Rực Sáng.',
+        zhBlocks: [
+          { name: '日 (Nhật)', color: '#fb7185', clip: 'inset(0 54% 0 0)', badge: { x: 26, y: 48 } },
+          { name: '月 (Nguyệt)', color: '#fbbf24', clip: 'inset(0 0 0 46%)', badge: { x: 70, y: 48 } }
+        ],
+        traps: [
+          { display: 'g l o w', isTargetFlaw: false },
+          { display: 'g o l w', isTargetFlaw: true, reason: 'Đảo "lo" thành "ol".' },
+          { display: 'g l o w', isTargetFlaw: false }
+        ],
+        trapQuestion: 'Tìm bản "glow" bị LỆCH THỨ TỰ CHỮ:'
+      },
+      {
+        id: 'remember',
+        label: 'Nhớ nhung',
+        difficulty: 'long',
+        calmVoice: 'guzheng',
+        upbeatVoice: 'edm_pluck',
+        emotion: 'Hoài niệm · Bất chợt',
+        enWord: 'remember',
+        enParts: [
+          { text: 're', color: '#fb7185', note: '1. quay lại' },
+          { text: 'mem', color: '#fbbf24', note: '2. cặp m kẹp e' },
+          { text: 'ber', color: '#34d399', note: '3. đuôi trầm' }
+        ],
+        enSentence: [
+          { text: 'I still', type: 'fast' },
+          { text: 'REMEMBER', type: 'stress' },
+          { text: '[nghỉ 0.5s]', type: 'pause' },
+          { text: 'your voice.', type: 'fast' }
+        ],
+        enSpeakText: 'I still remember... your voice.',
+        enMeaning: 'Tôi vẫn nhớ giọng nói của bạn.',
+        zhChar: '念',
+        zhPinyin: 'niàn',
+        zhHanViet: 'Hán-Việt: Niệm (Nhớ)',
+        zhLayout: 'Trên → Dưới',
+        zhSentence: '我还记得你的声音。',
+        zhSentencePinyin: 'Wǒ hái jìde nǐ de shēngyīn.',
+        zhStory: 'Trên là "Kim" (hiện tại - Hồng), đè lên dưới là "Tâm" (trái tim - Vàng). Đặt hiện tại vào tim là Nhớ.',
+        zhBlocks: [
+          { name: '今 (Kim)', color: '#fb7185', clip: 'inset(0 0 42% 0)', badge: { x: 50, y: 24 } },
+          { name: '心 (Tâm)', color: '#fbbf24', clip: 'inset(58% 0 0 0)', badge: { x: 50, y: 76 } }
+        ],
+        traps: [
+          { display: 'r e m e m b e r', isTargetFlaw: false },
+          { display: 'r e n e m b e r', isTargetFlaw: true, reason: 'Chữ "m" đầu bị biến thành "n" (renember).' },
+          { display: 'r e m e m b e r', isTargetFlaw: false }
+        ],
+        trapQuestion: 'Tìm bản "remember" bị LỆCH 1 CHÂN CHỮ ("m" thành "n"):'
+      },
+      {
+        id: 'atmosphere',
+        label: 'Không khí',
+        difficulty: 'long',
+        calmVoice: 'flute',
+        upbeatVoice: 'marimba_pop',
+        emotion: 'Bao trùm · Không gian',
+        enWord: 'atmosphere',
+        enParts: [
+          { text: 'atmo', color: '#fb7185', note: '1. hơi thở' },
+          { text: 'sph', color: '#fbbf24', note: '2. cụm ph đọc f' },
+          { text: 'ere', color: '#34d399', note: '3. âm vọng cuối' }
+        ],
+        enSentence: [
+          { text: 'The café has a', type: 'fast' },
+          { text: 'cozy', type: 'fast' },
+          { text: '[nghỉ 0.4s]', type: 'pause' },
+          { text: 'ATMOSPHERE.', type: 'stress' }
+        ],
+        enSpeakText: 'The cafe has a cozy... atmosphere.',
+        enMeaning: 'Quán cà phê có một bầu không khí thật ấm cúng.',
+        zhChar: '境',
+        zhPinyin: 'jìng',
+        zhHanViet: 'Hán-Việt: Cảnh (Không gian)',
+        zhLayout: 'Trái → Phải',
+        zhSentence: '这家咖啡馆的氛围很舒服。',
+        zhSentencePinyin: 'Zhè jiā kāfēiguǎn de fēnwéi hěn shūfu.',
+        zhStory: 'Bên trái (Hồng) là đất (Thổ), bên phải (Vàng) là ranh giới âm thanh (Cánh) — tạo thành bầu không gian xung quanh.',
+        zhBlocks: [
+          { name: '土 (Thổ)', color: '#fb7185', clip: 'inset(0 64% 0 0)', badge: { x: 20, y: 50 } },
+          { name: '竟 (Cánh)', color: '#fbbf24', clip: 'inset(0 0 0 36%)', badge: { x: 66, y: 50 } }
+        ],
+        traps: [
+          { display: 'a t m o s p h e r e', isTargetFlaw: false },
+          { display: 'a t m o s f e r e', isTargetFlaw: true, reason: 'Viết nhầm cụm "ph" thành chữ "f".' },
+          { display: 'a t m o s p h e r e', isTargetFlaw: false }
+        ],
+        trapQuestion: 'Tìm bản "atmosphere" bị VIẾT NHẦM CỤM "ph":'
+      },
+      {
+        id: 'overwhelmed',
+        label: 'Choáng ngợp',
+        difficulty: 'long',
+        calmVoice: 'drum',
+        upbeatVoice: 'funk_bass',
+        emotion: 'Nặng nề · Quá tải',
+        enWord: 'overwhelmed',
+        enParts: [
+          { text: 'over', color: '#fb7185', note: '1. tràn qua' },
+          { text: 'wh', color: '#fbbf24', note: '2. chữ h câm ẩn' },
+          { text: 'el', color: '#34d399', note: '3. âm nhấn' },
+          { text: 'med', color: '#38bdf8', note: '4. đuôi khép' }
+        ],
+        enSentence: [
+          { text: 'I feel', type: 'fast' },
+          { text: 'a bit', type: 'fast' },
+          { text: '[nghỉ 0.5s]', type: 'pause' },
+          { text: 'OVERWHELMED.', type: 'stress' }
+        ],
+        enSpeakText: 'I feel a bit... overwhelmed.',
+        enMeaning: 'Tôi cảm thấy hơi bị choáng ngợp.',
+        zhChar: '累',
+        zhPinyin: 'lèi',
+        zhHanViet: 'Hán-Việt: Lụy (Mệt mỏi)',
+        zhLayout: 'Trên → Dưới',
+        zhSentence: '我感觉有点累了。',
+        zhSentencePinyin: 'Wǒ gǎnjué yǒudiǎn lèi le.',
+        zhStory: 'Trên là ruộng đồng nặng trĩu (Điền - Hồng), dưới là sợi tơ buộc chặt (Mịch - Vàng): mang vác quá nhiều nên Mệt.',
+        zhBlocks: [
+          { name: '田 (Điền)', color: '#fb7185', clip: 'inset(0 0 54% 0)', badge: { x: 50, y: 26 } },
+          { name: '系 (Mịch)', color: '#fbbf24', clip: 'inset(46% 0 0 0)', badge: { x: 50, y: 74 } }
+        ],
+        traps: [
+          { display: 'o v e r w h e l m e d', isTargetFlaw: false },
+          { display: 'o v e r w e l m e d', isTargetFlaw: true, reason: 'Bị rơi mất chữ "h" câm sau chữ "w" (wh).' },
+          { display: 'o v e r w h e l m e d', isTargetFlaw: false }
+        ],
+        trapQuestion: 'Tìm bản "overwhelmed" bị RƠI MẤT CHỮ "h" CÂM:'
+      },
+      {
+        id: 'serendipity',
+        label: 'Tình cờ đẹp',
+        difficulty: 'long',
+        calmVoice: 'guzheng',
+        upbeatVoice: 'chiptune',
+        emotion: 'Bất ngờ · Duyên',
+        enWord: 'serendipity',
+        enParts: [
+          { text: 'seren', color: '#fb7185', note: '1. êm ả' },
+          { text: 'dip', color: '#fbbf24', note: '2. nhịp rơi' },
+          { text: 'i', color: '#34d399', note: '3. nối âm' },
+          { text: 'ty', color: '#38bdf8', note: '4. đuôi danh từ' }
+        ],
+        enSentence: [
+          { text: 'Meeting you was', type: 'fast' },
+          { text: 'pure', type: 'fast' },
+          { text: '[nghỉ 0.5s]', type: 'pause' },
+          { text: 'SERENDIPITY.', type: 'stress' }
+        ],
+        enSpeakText: 'Meeting you was pure... serendipity.',
+        enMeaning: 'Gặp được bạn là một sự tình cờ tuyệt đẹp.',
+        zhChar: '缘',
+        zhPinyin: 'yuán',
+        zhHanViet: 'Hán-Việt: Duyên',
+        zhLayout: 'Trái → Phải',
+        zhSentence: '遇见你是一种缘分。',
+        zhSentencePinyin: 'Yùjiàn nǐ shì yì zhǒng yuánfèn.',
+        zhStory: 'Bên trái (Hồng) là sợi tơ mảnh (Mịch), bên phải (Vàng) là mối nối (Thoán) — những sợi chỉ vô hình tình cờ nối lại thành Duyên.',
+        zhBlocks: [
+          { name: '纟 (Mịch)', color: '#fb7185', clip: 'inset(0 64% 0 0)', badge: { x: 20, y: 48 } },
+          { name: '彖 (Thoán)', color: '#fbbf24', clip: 'inset(0 0 0 36%)', badge: { x: 66, y: 48 } }
+        ],
+        traps: [
+          { display: 's e r e n d i p i t y', isTargetFlaw: false },
+          { display: 's e r e n d e p i t y', isTargetFlaw: true, reason: 'Chữ "i" ở giữa bị đổi thành "e" (serendepity).' },
+          { display: 's e r e n d i p i t y', isTargetFlaw: false }
+        ],
+        trapQuestion: 'Soi nhanh xem bản "serendipity" nào bị SAI 1 CHỮ "i" Ở GIỮA:'
+      }
+    ];
+
+    const STORAGE_KEY = 'sac_nhip_notebook_v2';
+
+    const state = {
+      sessionWords: [],
+      sceneIdx: 0,
+      ratioMode: '4-1',
+      mood: 'calm',
+      showOrder: false,
+      showPinyin: false,
+      muted: false,
+      mode: 'poster',
+      trapScore: 0,
+      trapAnswered: false,
+      sessionSeconds: 0,
+      notebook: {
+        learned: {},
+        totalSeconds: 0
+      }
+    };
+
+    function loadNotebook() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            state.notebook.learned = parsed.learned || {};
+            state.notebook.totalSeconds = Number(parsed.totalSeconds) || 0;
+          }
+        }
+      } catch (_) {}
+    }
+
+    function saveNotebook() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state.notebook));
+      } catch (_) {}
+      document.getElementById('notebookCountBadge').textContent = String(Object.keys(state.notebook.learned).length);
+    }
+
+    function markWordTouched(wordId) {
+      if (!wordId) return;
+      const existing = state.notebook.learned[wordId] || { hits: 0, lastSeen: 0 };
+      existing.hits += 1;
+      existing.lastSeen = Date.now();
+      state.notebook.learned[wordId] = existing;
+      saveNotebook();
+      renderTabs();
+    }
+
+    function pickRandom(arr) {
+      return arr[Math.floor(Math.random() * arr.length)];
+    }
+
+    function generateSessionSet() {
+      const targetLong = state.ratioMode === '4-1' ? 1 : 2;
+      const targetShort = 5 - targetLong;
+
+      const learnedIds = new Set(Object.keys(state.notebook.learned));
+      const allShorts = WORD_BANK.filter(w => w.difficulty === 'short');
+      const allLongs = WORD_BANK.filter(w => w.difficulty === 'long');
+
+      function pickPool(pool, count, preferOldRatio = 0.7) {
+        const chosen = [];
+        const oldPool = pool.filter(w => learnedIds.has(w.id));
+        const newPool = pool.filter(w => !learnedIds.has(w.id));
+
+        for (let i = 0; i < count; i++) {
+          const useOld = oldPool.length > 0 && (Math.random() < preferOldRatio || newPool.length === 0);
+          const source = useOld ? oldPool : (newPool.length > 0 ? newPool : oldPool);
+          const available = source.filter(w => !chosen.some(c => c.id === w.id));
+          if (available.length > 0) {
+            chosen.push(pickRandom(available));
+          } else {
+            const fallback = pool.filter(w => !chosen.some(c => c.id === w.id));
+            if (fallback.length > 0) chosen.push(pickRandom(fallback));
+          }
+        }
+        return chosen;
+      }
+
+      const shorts = pickPool(allShorts, targetShort, 0.7);
+      const longs = pickPool(allLongs, targetLong, 0.7);
+
+      const combined = [];
+      let sIdx = 0, lIdx = 0;
+      for (let i = 0; i < 5; i++) {
+        if ((i === 2 || i === 4) && lIdx < longs.length) {
+          combined.push(longs[lIdx++]);
+        } else if (sIdx < shorts.length) {
+          combined.push(shorts[sIdx++]);
+        } else if (lIdx < longs.length) {
+          combined.push(longs[lIdx++]);
+        }
+      }
+
+      state.sessionWords = combined;
+      state.sceneIdx = 0;
+      state.trapAnswered = false;
+    }
+
+    // Web Audio API Synthesizer (Rich Calm & Rich Upbeat palettes)
+    let audioCtx = null;
+
+    function ensureAudio() {
+      if (state.muted) return null;
+      if (!audioCtx) {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextClass) return null;
+        audioCtx = new AudioContextClass();
+      }
+      if (audioCtx.state === 'suspended') {
+        audioCtx.resume().catch(() => {});
+      }
+      return audioCtx;
+    }
+
+    const PENTATONIC = [261.63, 293.66, 329.63, 392.00, 440.00, 523.25, 587.33];
+
+    // --- CALM INSTRUMENTS ---
+    function playGuzhengKS(freqIndex = 0) {
+      const ctx = ensureAudio();
+      if (!ctx) return;
+      const freq = PENTATONIC[freqIndex % PENTATONIC.length];
+      const duration = 1.6;
+      const sampleRate = ctx.sampleRate;
+      const totalSamples = Math.floor(sampleRate * duration);
+      const period = Math.max(2, Math.round(sampleRate / freq));
+      const buffer = ctx.createBuffer(1, totalSamples, sampleRate);
+      const data = buffer.getChannelData(0);
+      const ring = new Float32Array(period);
+      for (let i = 0; i < period; i++) ring[i] = (Math.random() * 2 - 1) * 0.85;
+      const damping = 0.9945;
+      let ptr = 0;
+      for (let i = 0; i < totalSamples; i++) {
+        const nextPtr = (ptr + 1) % period;
+        const avg = 0.5 * (ring[ptr] + ring[nextPtr]) * damping;
+        ring[ptr] = avg;
+        data[i] = avg;
+        ptr = nextPtr;
+      }
+      const src = ctx.createBufferSource();
+      src.buffer = buffer;
+      const bodyFilter = ctx.createBiquadFilter();
+      bodyFilter.type = 'lowpass';
+      bodyFilter.frequency.setValueAtTime(3200, ctx.currentTime);
+      const gain = ctx.createGain();
+      gain.gain.setValueAtTime(0.45, ctx.currentTime);
+      src.connect(bodyFilter);
+      bodyFilter.connect(gain);
+      gain.connect(ctx.destination);
+      src.start();
+    }
+
+    function playFlute(freqIndex = 2) {
+      const ctx = ensureAudio();
+      if (!ctx) return;
+      const now = ctx.currentTime;
+      const freq = PENTATONIC[freqIndex % PENTATONIC.length] * 1.5;
+      const dur = 0.95;
+      const osc = ctx.createOscillator();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(freq * 0.97, now);
+      osc.frequency.exponentialRampToValueAtTime(freq, now + 0.08);
+      const lfo = ctx.createOscillator();
+      const lfoGain = ctx.createGain();
+      lfo.frequency.setValueAtTime(5.2, now);
+      lfoGain.gain.setValueAtTime(4.5, now);
+      lfo.connect(lfoGain);
+      lfoGain.connect(osc.frequency);
+      const gain = ctx.createGain();
+      gain.gain.setValueAtTime(0.001, now);
+      gain.gain.linearRampToValueAtTime(0.22, now + 0.12);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + dur);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      lfo.start(now);
+      osc.stop(now + dur);
+      lfo.stop(now + dur);
+    }
+
+    function playTradDrum(step = 0) {
+      const ctx = ensureAudio();
+      if (!ctx) return;
+      const now = ctx.currentTime;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = 'sine';
+      const base = step === 0 ? 115 : 145;
+      osc.frequency.setValueAtTime(base * 1.4, now);
+      osc.frequency.exponentialRampToValueAtTime(base * 0.72, now + 0.25);
+      gain.gain.setValueAtTime(0.35, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.42);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + 0.45);
+    }
+
+    // --- UPBEAT INSTRUMENTS (4 Diverse Electronic / Fun Voices) ---
+    // 1. 8-Bit Chiptune Arpeggio + Sub-Bass
+    function playUpbeatChiptune(step = 0) {
+      const ctx = ensureAudio();
+      if (!ctx) return;
+      const now = ctx.currentTime;
+      const freq = PENTATONIC[(step + 2) % PENTATONIC.length] * 1.5;
+
+      const bass = ctx.createOscillator();
+      const bassGain = ctx.createGain();
+      bass.type = 'triangle';
+      bass.frequency.setValueAtTime(110, now);
+      bass.frequency.exponentialRampToValueAtTime(55, now + 0.14);
+      bassGain.gain.setValueAtTime(0.32, now);
+      bassGain.gain.exponentialRampToValueAtTime(0.001, now + 0.16);
+      bass.connect(bassGain);
+      bassGain.connect(ctx.destination);
+      bass.start(now);
+      bass.stop(now + 0.17);
+
+      const arp = ctx.createOscillator();
+      const arpGain = ctx.createGain();
+      arp.type = 'square';
+      arp.frequency.setValueAtTime(freq, now);
+      arp.frequency.setValueAtTime(freq * 1.25, now + 0.06);
+      arp.frequency.setValueAtTime(freq * 1.5, now + 0.12);
+      arpGain.gain.setValueAtTime(0.09, now);
+      arpGain.gain.exponentialRampToValueAtTime(0.001, now + 0.22);
+      arp.connect(arpGain);
+      arpGain.connect(ctx.destination);
+      arp.start(now);
+      arp.stop(now + 0.23);
+    }
+
+    // 2. EDM Future-Bass Pluck + Crisp Snare Tick
+    function playUpbeatEdmPluck(step = 0) {
+      const ctx = ensureAudio();
+      if (!ctx) return;
+      const now = ctx.currentTime;
+      const root = PENTATONIC[(step + 1) % PENTATONIC.length];
+
+      // Detuned chord pluck (root + fifth)
+      [root, root * 1.498].forEach(f => {
+        const osc = ctx.createOscillator();
+        const filter = ctx.createBiquadFilter();
+        const gain = ctx.createGain();
+        osc.type = 'sawtooth';
+        osc.frequency.setValueAtTime(f, now);
+
+        filter.type = 'lowpass';
+        filter.frequency.setValueAtTime(4200, now);
+        filter.frequency.exponentialRampToValueAtTime(380, now + 0.28);
+
+        gain.gain.setValueAtTime(0.001, now);
+        gain.gain.linearRampToValueAtTime(0.16, now + 0.01);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
+
+        osc.connect(filter);
+        filter.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now);
+        osc.stop(now + 0.31);
+      });
+
+      // Snappy snare/clap noise burst
+      const nBuf = ctx.createBuffer(1, Math.floor(ctx.sampleRate * 0.09), ctx.sampleRate);
+      const nData = nBuf.getChannelData(0);
+      for (let i = 0; i < nData.length; i++) nData[i] = (Math.random() * 2 - 1) * Math.exp(-i / (nData.length * 0.3));
+      const noise = ctx.createBufferSource();
+      noise.buffer = nBuf;
+      const hpf = ctx.createBiquadFilter();
+      hpf.type = 'highpass';
+      hpf.frequency.setValueAtTime(1800, now);
+      const nGain = ctx.createGain();
+      nGain.gain.setValueAtTime(0.18, now);
+      noise.connect(hpf);
+      hpf.connect(nGain);
+      nGain.connect(ctx.destination);
+      noise.start(now);
+    }
+
+    // 3. Funk Synth Bass Groove + Crisp Hi-Hat
+    function playUpbeatFunkBass(step = 0) {
+      const ctx = ensureAudio();
+      if (!ctx) return;
+      const now = ctx.currentTime;
+      const bassFreq = (PENTATONIC[step % PENTATONIC.length]) * 0.5;
+
+      const osc = ctx.createOscillator();
+      const filter = ctx.createBiquadFilter();
+      const gain = ctx.createGain();
+      osc.type = 'sawtooth';
+      osc.frequency.setValueAtTime(bassFreq, now);
+
+      filter.type = 'lowpass';
+      filter.Q.setValueAtTime(6, now);
+      filter.frequency.setValueAtTime(1600, now);
+      filter.frequency.exponentialRampToValueAtTime(180, now + 0.22);
+
+      gain.gain.setValueAtTime(0.32, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.26);
+
+      osc.connect(filter);
+      filter.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + 0.27);
+
+      // Double hi-hat tick
+      [0, 0.09].forEach(offset => {
+        const hBuf = ctx.createBuffer(1, Math.floor(ctx.sampleRate * 0.04), ctx.sampleRate);
+        const hData = hBuf.getChannelData(0);
+        for (let i = 0; i < hData.length; i++) hData[i] = (Math.random() * 2 - 1) * Math.exp(-i / 350);
+        const hat = ctx.createBufferSource();
+        hat.buffer = hBuf;
+        const hpf = ctx.createBiquadFilter();
+        hpf.type = 'highpass';
+        hpf.frequency.setValueAtTime(5500, now + offset);
+        const hGain = ctx.createGain();
+        hGain.gain.setValueAtTime(0.16, now + offset);
+        hat.connect(hpf);
+        hpf.connect(hGain);
+        hGain.connect(ctx.destination);
+        hat.start(now + offset);
+      });
+    }
+
+    // 4. Tropical Marimba / Pop Kalimba + Bouncy Kick
+    function playUpbeatMarimbaPop(step = 0) {
+      const ctx = ensureAudio();
+      if (!ctx) return;
+      const now = ctx.currentTime;
+      const freq = PENTATONIC[(step + 3) % PENTATONIC.length] * 1.5;
+
+      // Bouncy kick
+      const kick = ctx.createOscillator();
+      const kGain = ctx.createGain();
+      kick.type = 'sine';
+      kick.frequency.setValueAtTime(150, now);
+      kick.frequency.exponentialRampToValueAtTime(52, now + 0.12);
+      kGain.gain.setValueAtTime(0.28, now);
+      kGain.gain.exponentialRampToValueAtTime(0.001, now + 0.14);
+      kick.connect(kGain);
+      kGain.connect(ctx.destination);
+      kick.start(now);
+      kick.stop(now + 0.15);
+
+      // Percussive marimba ping (fundamental + 4th harmonic)
+      [freq, freq * 3.98].forEach((f, idx) => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(f, now);
+        gain.gain.setValueAtTime(idx === 0 ? 0.25 : 0.08, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + (idx === 0 ? 0.28 : 0.07));
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now);
+        osc.stop(now + 0.3);
+      });
+    }
+
+    function playSoundForStep(sc, stepIdx) {
+      if (state.mood === 'upbeat') {
+        if (sc.upbeatVoice === 'edm_pluck') {
+          playUpbeatEdmPluck(stepIdx);
+        } else if (sc.upbeatVoice === 'funk_bass') {
+          playUpbeatFunkBass(stepIdx);
+        } else if (sc.upbeatVoice === 'marimba_pop') {
+          playUpbeatMarimbaPop(stepIdx);
+        } else {
+          playUpbeatChiptune(stepIdx);
+        }
+        return;
+      }
+
+      if (sc.calmVoice === 'flute') {
+        playFlute(stepIdx + 1);
+      } else if (sc.calmVoice === 'drum') {
+        playTradDrum(stepIdx);
+      } else {
+        playGuzhengKS(stepIdx + (state.sceneIdx % 3));
+      }
+    }
+
+    function playChimeFeedback(success = true) {
+      const ctx = ensureAudio();
+      if (!ctx) return;
+      if (success) {
+        if (state.mood === 'upbeat') {
+          playUpbeatMarimbaPop(2);
+          setTimeout(() => playUpbeatMarimbaPop(4), 110);
+        } else {
+          playGuzhengKS(4);
+          setTimeout(() => playGuzhengKS(5), 110);
+        }
+      } else {
+        const now = ctx.currentTime;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(175, now);
+        osc.frequency.linearRampToValueAtTime(130, now + 0.24);
+        gain.gain.setValueAtTime(0.18, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.25);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now);
+        osc.stop(now + 0.26);
+      }
+    }
+
+    // Improved SpeechSynthesis: prefer local OS voices (e.g. Microsoft Huihui), avoid Chrome queue stall
+    let availableVoices = [];
+    function refreshVoices() {
+      if (!('speechSynthesis' in window)) return;
+      availableVoices = window.speechSynthesis.getVoices() || [];
+      const zhVoices = availableVoices.filter(v => v.lang.toLowerCase().startsWith('zh'));
+      const statusEl = document.getElementById('detectedZhVoices');
+      if (statusEl) {
+        if (zhVoices.length > 0) {
+          statusEl.innerHTML = `<span class="text-emerald-300 font-semibold">✓ Trình duyệt đã nhận ${zhVoices.length} giọng Trung:</span> ${zhVoices.map(v => v.name).slice(0, 2).join(', ')}`;
+        } else {
+          statusEl.innerHTML = `<span class="text-rose-300 font-semibold">✗ Trình duyệt chưa thấy giọng tiếng Trung nào</span> (tổng ${availableVoices.length} giọng).`;
+        }
+      }
+    }
+    if ('speechSynthesis' in window) {
+      refreshVoices();
+      window.speechSynthesis.onvoiceschanged = refreshVoices;
+    }
+
+    function speakText(text, lang) {
+      const warnEl = document.getElementById('ttsWarningMsg');
+      if (warnEl) warnEl.classList.add('hidden');
+      if (state.muted || !('speechSynthesis' in window)) return;
+
+      refreshVoices();
+      const langPrefix = lang.split('-')[0].toLowerCase();
+      const candidates = availableVoices.filter(v => v.lang.toLowerCase().startsWith(langPrefix));
+      const matchedVoice =
+        candidates.find(v => v.localService && v.lang.toLowerCase() === lang.toLowerCase()) ||
+        candidates.find(v => v.localService) ||
+        candidates.find(v => v.lang.toLowerCase() === lang.toLowerCase()) ||
+        candidates[0];
+
+      if (langPrefix === 'zh' && availableVoices.length > 0 && !matchedVoice && warnEl) {
+        warnEl.textContent = 'Trình duyệt chưa nhận giọng tiếng Trung (nếu mới cài trên Windows, hãy tắt hẳn trình duyệt rồi mở lại).';
+        warnEl.classList.remove('hidden');
+      }
+
+      try {
+        if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
+          window.speechSynthesis.cancel();
+        }
+        window.speechSynthesis.resume();
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = matchedVoice ? matchedVoice.lang : lang;
+        if (matchedVoice) utter.voice = matchedVoice;
+        utter.volume = 1.0;
+        utter.rate = state.mood === 'calm' ? 0.86 : 1.02;
+        utter.pitch = 1.0;
+        window.speechSynthesis.speak(utter);
+      } catch (_) {}
+    }
+
+    function setEqActive(active) {
+      document.getElementById('eqVisualizer').classList.toggle('paused-eq', !active);
+    }
+
+    function renderTabs() {
+      const container = document.getElementById('sceneTabs');
+      container.innerHTML = '';
+      state.sessionWords.forEach((sc, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        const isActive = idx === state.sceneIdx;
+        const isSaved = Boolean(state.notebook.learned[sc.id]);
+        const diffDot = sc.difficulty === 'long' ? '◆' : '•';
+
+        btn.className = `inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium transition-all border ${
+          isActive
+            ? 'bg-amber-500/20 text-amber-300 border-amber-500/40'
+            : 'bg-white/5 text-slate-400 border-white/10 hover:text-white'
+        }`;
+
+        btn.innerHTML = `<span>${idx + 1}. ${sc.label}</span><span class="text-[10px] opacity-70" title="${sc.difficulty === 'long' ? 'Từ dài thử thách' : 'Từ ngắn dễ nhớ'}">${diffDot}</span>${isSaved ? '<span class="w-1.5 h-1.5 rounded-full bg-emerald-400" title="Đã lưu trong Sổ"></span>' : ''}`;
+
+        btn.addEventListener('click', () => {
+          state.sceneIdx = idx;
+          state.trapAnswered = false;
+          renderAll();
+          if (state.mode === 'poster') triggerHanziRhythm(false);
+        });
+        container.appendChild(btn);
+      });
+    }
+
+    function renderPoster() {
+      const sc = state.sessionWords[state.sceneIdx];
+      if (!sc) return;
+
+      document.getElementById('sceneEmotionTag').textContent = sc.emotion;
+      document.getElementById('wordDifficultyTag').textContent = sc.difficulty === 'long' ? 'Từ dài · Thử thách' : 'Từ ngắn · Dễ nhớ';
+      document.getElementById('sceneRhythmHint').textContent =
+        state.mood === 'calm'
+          ? `Nhịp Lắng · ${sc.zhLayout} · Khoảng nghỉ 0.5s`
+          : `Nhịp Vui · ${sc.zhLayout} · Nhịp nảy`;
+
+      const wordEl = document.getElementById('enFocalWord');
+      wordEl.innerHTML = sc.enParts
+        .map((p, i) => `<span class="en-chunk" data-chunk-idx="${i}" style="color: ${p.color};">${p.text}</span>`)
+        .join('');
+
+      const hintEl = document.getElementById('enTypoHint');
+      hintEl.innerHTML = sc.enParts
+        .map(
+          p => `<span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md bg-white/5 border border-white/10">
+            <span class="w-2 h-2 rounded-full" style="background:${p.color};"></span>
+            <span class="font-mono text-slate-200">${p.text}</span>
+            <span class="text-slate-400">(${p.note})</span>
+          </span>`
+        )
+        .join('');
+
+      const sentEl = document.getElementById('enSentenceRhythm');
+      sentEl.innerHTML = sc.enSentence
+        .map((chunk, idx) => {
+          if (chunk.type === 'pause') return '';
+          const nextIsPause = sc.enSentence[idx + 1] && sc.enSentence[idx + 1].type === 'pause';
+          const pauseAttr = nextIsPause ? ' data-pause-after="true"' : '';
+          if (chunk.type === 'stress') {
+            return `<button type="button"${pauseAttr} class="en-sent-chunk js-speak-en-word font-bold text-white tracking-wide underline decoration-amber-400/70 decoration-2 underline-offset-4 mx-0.5 hover:text-amber-300 cursor-pointer" title="Chạm để nghe phát âm từ này">${chunk.text}</button>`;
+          }
+          return `<span${pauseAttr} class="en-sent-chunk text-slate-300 font-normal mx-0.5">${chunk.text}</span>`;
+        })
+        .filter(Boolean)
+        .join(' ');
+
+      sentEl.querySelectorAll('.js-speak-en-word').forEach(btn => {
+        btn.addEventListener('click', () => {
+          markWordTouched(sc.id);
+          setEqActive(true);
+          playSoundForStep(sc, 0);
+          speakText(sc.enWord, 'en-US');
+          setTimeout(() => setEqActive(false), 1100);
+        });
+      });
+
+      document.getElementById('enMeaningVi').textContent = sc.enMeaning;
+
+      const stage = document.getElementById('hanziStage');
+      stage.innerHTML = '';
+
+      sc.zhBlocks.forEach((blk, bIdx) => {
+        const layer = document.createElement('span');
+        layer.className = 'hanzi-layer';
+        layer.style.color = blk.color;
+        layer.style.clipPath = blk.clip;
+        layer.textContent = sc.zhChar;
+        stage.appendChild(layer);
+
+        const badge = document.createElement('span');
+        badge.className = 'ghost-badge';
+        badge.style.backgroundColor = blk.color;
+        badge.style.left = `${blk.badge.x}%`;
+        badge.style.top = `${blk.badge.y}%`;
+        badge.textContent = String(bIdx + 1);
+        stage.appendChild(badge);
+      });
+
+      document.getElementById('zhPinyin').textContent = sc.zhPinyin;
+      document.getElementById('zhHanViet').textContent = sc.zhHanViet;
+      document.getElementById('zhStory').textContent = sc.zhStory;
+      document.getElementById('zhSentenceText').textContent = sc.zhSentence;
+      document.getElementById('zhSentencePinyin').textContent = sc.zhSentencePinyin;
+
+      const legendEl = document.getElementById('zhBlockLegend');
+      legendEl.innerHTML = sc.zhBlocks
+        .map(
+          (blk, i) => `<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs">
+            <span class="w-2.5 h-2.5 rounded-sm" style="background:${blk.color};"></span>
+            <span class="text-slate-300">${i + 1}. ${blk.name}</span>
+          </div>`
+        )
+        .join('');
+    }
+
+    let revealTimers = [];
+    function clearRevealTimers() {
+      revealTimers.forEach(t => clearTimeout(t));
+      revealTimers = [];
+    }
+
+    function triggerEnglishWordRhythm() {
+      clearRevealTimers();
+      const sc = state.sessionWords[state.sceneIdx];
+      if (!sc) return;
+      markWordTouched(sc.id);
+
+      const chunks = Array.from(document.querySelectorAll('#enFocalWord .en-chunk'));
+      if (!chunks.length) return;
+
+      chunks.forEach(c => {
+        c.classList.add('hidden-chunk');
+        c.classList.remove('active-chunk');
+      });
+
+      setEqActive(true);
+      const stepDelay = state.mood === 'calm' ? 380 : 210;
+
+      chunks.forEach((chunk, idx) => {
+        const t = setTimeout(() => {
+          chunk.classList.remove('hidden-chunk');
+          chunk.classList.add('active-chunk');
+          playSoundForStep(sc, idx);
+          setTimeout(() => chunk.classList.remove('active-chunk'), 320);
+        }, 80 + idx * stepDelay);
+        revealTimers.push(t);
+      });
+
+      const endDelay = 80 + chunks.length * stepDelay + 180;
+      const endTimer = setTimeout(() => {
+        speakText(sc.enWord, 'en-US');
+        setEqActive(false);
+      }, endDelay);
+      revealTimers.push(endTimer);
+    }
+
+    function triggerHanziRhythm(speakZh = true) {
+      clearRevealTimers();
+      const sc = state.sessionWords[state.sceneIdx];
+      if (!sc) return;
+      if (speakZh) markWordTouched(sc.id);
+
+      const layers = Array.from(document.querySelectorAll('#hanziStage .hanzi-layer'));
+      if (!layers.length) return;
+
+      layers.forEach(l => {
+        l.classList.add('hidden-block');
+        l.classList.remove('active-pulse');
+      });
+
+      setEqActive(true);
+      const stepDelay = state.mood === 'calm' ? 520 : 260;
+
+      sc.zhBlocks.forEach((_, idx) => {
+        const t = setTimeout(() => {
+          const layer = layers[idx];
+          if (!layer) return;
+          layer.classList.remove('hidden-block');
+          layer.classList.add('active-pulse');
+          playSoundForStep(sc, idx);
+          setTimeout(() => layer.classList.remove('active-pulse'), 380);
+        }, 120 + idx * stepDelay);
+        revealTimers.push(t);
+      });
+
+      if (speakZh) speakText(sc.zhChar, 'zh-CN');
+      const endDelay = 120 + sc.zhBlocks.length * stepDelay + 240;
+      const endTimer = setTimeout(() => {
+        setEqActive(false);
+      }, endDelay);
+      revealTimers.push(endTimer);
+    }
+
+    let sentHighlightTimers = [];
+    function clearSentHighlightTimers() {
+      sentHighlightTimers.forEach(t => clearTimeout(t));
+      sentHighlightTimers = [];
+    }
+
+    function playEnglishSentence() {
+      clearSentHighlightTimers();
+      const sc = state.sessionWords[state.sceneIdx];
+      if (!sc) return;
+      markWordTouched(sc.id);
+      setEqActive(true);
+      playSoundForStep(sc, 0);
+      speakText(sc.enSpeakText, 'en-US');
+
+      const chunks = Array.from(document.querySelectorAll('#enSentenceRhythm .en-sent-chunk'));
+      chunks.forEach(c => c.classList.remove('sent-active'));
+
+      let cursorMs = 60;
+      const baseStep = state.mood === 'calm' ? 460 : 340;
+      chunks.forEach(chunk => {
+        const hasPause = chunk.dataset.pauseAfter === 'true';
+        const dur = baseStep + (hasPause ? 420 : 0);
+        const startT = setTimeout(() => {
+          chunks.forEach(c => c.classList.remove('sent-active'));
+          chunk.classList.add('sent-active');
+        }, cursorMs);
+        sentHighlightTimers.push(startT);
+        cursorMs += dur;
+      });
+
+      const endT = setTimeout(() => {
+        chunks.forEach(c => c.classList.remove('sent-active'));
+        setEqActive(false);
+      }, cursorMs + 220);
+      sentHighlightTimers.push(endT);
+    }
+
+    function playChineseSentence() {
+      const sc = state.sessionWords[state.sceneIdx];
+      if (!sc) return;
+      markWordTouched(sc.id);
+      setEqActive(true);
+      playSoundForStep(sc, 1);
+      speakText(sc.zhSentence, 'zh-CN');
+      setTimeout(() => setEqActive(false), 2000);
+    }
+
+    function renderTrap() {
+      const sc = state.sessionWords[state.sceneIdx];
+      if (!sc) return;
+      state.trapAnswered = false;
+      document.getElementById('trapPrompt').textContent = sc.trapQuestion;
+      document.getElementById('trapScore').textContent = String(state.trapScore);
+
+      const feedback = document.getElementById('trapFeedback');
+      feedback.classList.add('hidden');
+
+      const grid = document.getElementById('trapOptionsGrid');
+      grid.innerHTML = '';
+
+      const shuffled = [...sc.traps].sort(() => Math.random() - 0.5);
+
+      shuffled.forEach(opt => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'trap-option rounded-2xl border border-white/15 bg-white/[0.04] hover:bg-white/[0.08] p-6 text-center cursor-pointer flex flex-col items-center justify-center min-h-[115px]';
+        btn.innerHTML = `<span class="font-editorial text-2xl sm:text-3xl font-bold tracking-wider text-white">${opt.display}</span>`;
+
+        btn.addEventListener('click', () => {
+          if (state.trapAnswered) return;
+          state.trapAnswered = true;
+          markWordTouched(sc.id);
+
+          if (opt.isTargetFlaw) {
+            state.trapScore += 1;
+            document.getElementById('trapScore').textContent = String(state.trapScore);
+            btn.classList.add('border-emerald-400', 'bg-emerald-500/15');
+            feedback.className = 'rounded-2xl p-4 text-sm border mb-5 bg-emerald-500/10 border-emerald-500/30 text-emerald-200';
+            feedback.textContent = `Chuẩn mắt thiết kế! ${opt.reason}`;
+            playChimeFeedback(true);
+          } else {
+            btn.classList.add('border-rose-400', 'bg-rose-500/15');
+            const flaw = sc.traps.find(t => t.isTargetFlaw);
+            feedback.className = 'rounded-2xl p-4 text-sm border mb-5 bg-rose-500/10 border-rose-500/30 text-rose-200';
+            feedback.textContent = `Chữ này viết đúng rồi! Lỗi nằm ở bản khác: ${flaw ? flaw.reason : ''}`;
+            playChimeFeedback(false);
+          }
+          feedback.classList.remove('hidden');
+        });
+
+        grid.appendChild(btn);
+      });
+    }
+
+    function renderGlobalClasses() {
+      const body = document.body;
+      body.classList.toggle('mood-calm', state.mood === 'calm');
+      body.classList.toggle('mood-upbeat', state.mood === 'upbeat');
+      body.classList.toggle('show-order', state.showOrder);
+      body.classList.toggle('pinyin-hidden', !state.showPinyin);
+
+      const toggleBtn = document.getElementById('btnMoodToggle');
+      toggleBtn.setAttribute('aria-checked', state.mood === 'upbeat' ? 'true' : 'false');
+
+      const labelCalm = document.getElementById('labelCalm');
+      const labelUpbeat = document.getElementById('labelUpbeat');
+      const switchTrack = document.getElementById('switchTrack');
+      const switchKnob = document.getElementById('switchKnob');
+      const glow = document.getElementById('ambientGlow');
+      const instText = document.getElementById('instrumentIndicator');
+
+      if (state.mood === 'calm') {
+        labelCalm.className = 'text-xs font-semibold text-amber-300 transition-colors';
+        labelUpbeat.className = 'text-xs font-medium text-slate-400 transition-colors';
+        switchTrack.className = 'relative w-10 h-5 rounded-full bg-amber-500/30 border border-amber-400/40 transition-colors';
+        switchKnob.className = 'absolute top-0.5 left-0.5 w-3.5 h-3.5 rounded-full bg-amber-400 shadow transition-transform duration-300 translate-x-0';
+        glow.className = 'pointer-events-none absolute -top-24 -right-24 w-72 h-72 rounded-full blur-3xl opacity-20 bg-amber-500 transition-colors duration-700';
+        instText.textContent = 'Âm sắc: Đàn tranh / Sáo / Trống truyền thống';
+      } else {
+        labelCalm.className = 'text-xs font-medium text-slate-400 transition-colors';
+        labelUpbeat.className = 'text-xs font-semibold text-fuchsia-300 transition-colors';
+        switchTrack.className = 'relative w-10 h-5 rounded-full bg-fuchsia-500/35 border border-fuchsia-400/50 transition-colors';
+        switchKnob.className = 'absolute top-0.5 left-0.5 w-3.5 h-3.5 rounded-full bg-fuchsia-400 shadow transition-transform duration-300 translate-x-5';
+        glow.className = 'pointer-events-none absolute -top-24 -right-24 w-72 h-72 rounded-full blur-3xl opacity-25 bg-fuchsia-500 transition-colors duration-700';
+        instText.textContent = 'Âm sắc: 8-bit / Synth Bass / EDM Pluck / Pop Percussion';
+      }
+
+      document.getElementById('orderStatusText').textContent = state.showOrder ? 'Hiện' : 'Ẩn';
+      document.getElementById('orderStatusText').className = state.showOrder ? 'text-amber-400 font-semibold' : 'text-slate-400';
+
+      document.getElementById('pinyinStatusText').textContent = state.showPinyin ? 'Hiện' : 'Ẩn';
+      document.getElementById('pinyinStatusText').className = state.showPinyin ? 'text-sky-400 font-semibold' : 'text-slate-400';
+
+      document.getElementById('ratioText').textContent = state.ratioMode === '4-1' ? '4 Dễ : 1 Dài' : '3 Ngắn : 2 Dài';
+      document.getElementById('muteIcon').textContent = state.muted ? '🔇' : '🔊';
+
+      const posterView = document.getElementById('posterView');
+      const trapView = document.getElementById('trapView');
+      const btnPoster = document.getElementById('btnModePoster');
+      const btnTrap = document.getElementById('btnModeTrap');
+
+      if (state.mode === 'poster') {
+        posterView.classList.remove('hidden');
+        trapView.classList.add('hidden');
+        btnPoster.className = 'px-2.5 py-1 rounded-md text-xs font-medium bg-white/15 text-white transition-all';
+        btnTrap.className = 'px-2.5 py-1 rounded-md text-xs font-medium text-slate-400 hover:text-white transition-all';
+      } else {
+        posterView.classList.add('hidden');
+        trapView.classList.remove('hidden');
+        btnTrap.className = 'px-2.5 py-1 rounded-md text-xs font-medium bg-rose-500/30 text-rose-200 transition-all';
+        btnPoster.className = 'px-2.5 py-1 rounded-md text-xs font-medium text-slate-400 hover:text-white transition-all';
+      }
+    }
+
+    function renderNotebookModal() {
+      const learnedEntries = Object.entries(state.notebook.learned);
+      document.getElementById('statSavedWords').textContent = String(learnedEntries.length);
+      document.getElementById('statTotalPool').textContent = String(WORD_BANK.length);
+      document.getElementById('statTotalTime').textContent = `${Math.max(1, Math.round(state.notebook.totalSeconds / 60))}p`;
+
+      const listEl = document.getElementById('savedWordsList');
+      listEl.innerHTML = '';
+
+      if (learnedEntries.length === 0) {
+        listEl.innerHTML = '<span class="text-xs text-slate-500">Chưa có từ nào được lưu. Hãy nghe âm hoặc chạm vào chữ để tự động lưu!</span>';
+        return;
+      }
+
+      learnedEntries.forEach(([id, info]) => {
+        const w = WORD_BANK.find(item => item.id === id);
+        if (!w) return;
+        const chip = document.createElement('span');
+        chip.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200';
+        chip.innerHTML = `<strong class="text-white">${w.enWord}</strong> <span class="text-amber-300 font-hanzi">${w.zhChar}</span> <span class="text-[10px] text-slate-400">×${info.hits}</span>`;
+        listEl.appendChild(chip);
+      });
+    }
+
+    function renderAll() {
+      renderGlobalClasses();
+      renderTabs();
+      if (state.mode === 'poster') {
+        renderPoster();
+      } else {
+        renderTrap();
+      }
+    }
+
+    // Event Bindings
+    document.getElementById('btnMoodToggle').addEventListener('click', () => {
+      state.mood = state.mood === 'calm' ? 'upbeat' : 'calm';
+      renderAll();
+      const sc = state.sessionWords[state.sceneIdx];
+      if (sc) playSoundForStep(sc, 0);
+    });
+
+    document.getElementById('btnToggleOrder').addEventListener('click', () => {
+      state.showOrder = !state.showOrder;
+      renderGlobalClasses();
+    });
+
+    document.getElementById('btnTogglePinyin').addEventListener('click', () => {
+      state.showPinyin = !state.showPinyin;
+      renderGlobalClasses();
+    });
+
+    document.getElementById('btnMute').addEventListener('click', () => {
+      state.muted = !state.muted;
+      if (state.muted && 'speechSynthesis' in window) window.speechSynthesis.cancel();
+      renderGlobalClasses();
+    });
+
+    document.getElementById('btnToggleRatio').addEventListener('click', () => {
+      state.ratioMode = state.ratioMode === '4-1' ? '3-2' : '4-1';
+      generateSessionSet();
+      renderAll();
+    });
+
+    document.getElementById('btnNewSession').addEventListener('click', () => {
+      generateSessionSet();
+      renderAll();
+      if (state.mode === 'poster') triggerHanziRhythm(false);
+    });
+
+    document.getElementById('btnModePoster').addEventListener('click', () => {
+      state.mode = 'poster';
+      renderAll();
+    });
+
+    document.getElementById('btnModeTrap').addEventListener('click', () => {
+      state.mode = 'trap';
+      renderAll();
+    });
+
+    document.getElementById('enFocalWord').addEventListener('click', triggerEnglishWordRhythm);
+    document.getElementById('btnPlayEnglishSentence').addEventListener('click', playEnglishSentence);
+    document.getElementById('btnReplayHanzi').addEventListener('click', () => triggerHanziRhythm(true));
+    document.getElementById('hanziStage').addEventListener('click', () => triggerHanziRhythm(true));
+    document.getElementById('btnPlayZhSentence').addEventListener('click', playChineseSentence);
+
+    document.getElementById('btnToggleTtsGuide').addEventListener('click', () => {
+      const panel = document.getElementById('ttsGuidePanel');
+      const arrow = document.getElementById('ttsGuideArrow');
+      const btn = document.getElementById('btnToggleTtsGuide');
+      const isHidden = panel.classList.contains('hidden');
+      panel.classList.toggle('hidden', !isHidden);
+      arrow.style.transform = isHidden ? 'rotate(90deg)' : 'rotate(0deg)';
+      btn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+    });
+
+    document.getElementById('btnPrevScene').addEventListener('click', () => {
+      state.sceneIdx = (state.sceneIdx - 1 + state.sessionWords.length) % state.sessionWords.length;
+      renderAll();
+      if (state.mode === 'poster') triggerHanziRhythm(false);
+    });
+
+    document.getElementById('btnNextScene').addEventListener('click', () => {
+      state.sceneIdx = (state.sceneIdx + 1) % state.sessionWords.length;
+      renderAll();
+      if (state.mode === 'poster') triggerHanziRhythm(false);
+    });
+
+    document.getElementById('btnBackToPoster').addEventListener('click', () => {
+      state.mode = 'poster';
+      renderAll();
+    });
+
+    document.getElementById('btnNextTrap').addEventListener('click', () => {
+      state.sceneIdx = (state.sceneIdx + 1) % state.sessionWords.length;
+      renderAll();
+    });
+
+    document.getElementById('btnOpenNotebook').addEventListener('click', () => {
+      renderNotebookModal();
+      document.getElementById('syncStatusMsg').classList.add('hidden');
+      document.getElementById('notebookModal').classList.remove('hidden');
+    });
+
+    document.getElementById('btnCloseNotebook').addEventListener('click', () => {
+      document.getElementById('notebookModal').classList.add('hidden');
+    });
+
+    document.getElementById('btnExportCode').addEventListener('click', () => {
+      const code = btoa(unescape(encodeURIComponent(JSON.stringify(state.notebook))));
+      const input = document.getElementById('syncCodeInput');
+      input.value = code;
+      input.select();
+      let copied = false;
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(code);
+          copied = true;
+        }
+      } catch (_) {}
+      if (!copied) {
+        try { document.execCommand('copy'); copied = true; } catch (_) {}
+      }
+      const msg = document.getElementById('syncStatusMsg');
+      msg.className = 'text-xs mt-2 text-emerald-300';
+      msg.textContent = copied ? 'Đã xuất và copy mã Sổ học tập!' : 'Đã xuất mã vào ô bên trên, hãy copy để lưu.';
+      msg.classList.remove('hidden');
+    });
+
+    document.getElementById('btnImportCode').addEventListener('click', () => {
+      const raw = document.getElementById('syncCodeInput').value.trim();
+      const msg = document.getElementById('syncStatusMsg');
+      try {
+        const decoded = JSON.parse(decodeURIComponent(escape(atob(raw))));
+        if (!decoded || typeof decoded !== 'object' || !decoded.learned) throw new Error('Invalid');
+        state.notebook.learned = decoded.learned;
+        state.notebook.totalSeconds = Number(decoded.totalSeconds) || 0;
+        saveNotebook();
+        generateSessionSet();
+        renderNotebookModal();
+        renderAll();
+        msg.className = 'text-xs mt-2 text-emerald-300';
+        msg.textContent = 'Đã khôi phục Sổ học tập thành công!';
+      } catch (_) {
+        msg.className = 'text-xs mt-2 text-rose-300';
+        msg.textContent = 'Mã không hợp lệ, vui lòng kiểm tra lại.';
+      }
+      msg.classList.remove('hidden');
+    });
+
+    document.getElementById('btnResetNotebook').addEventListener('click', () => {
+      state.notebook = { learned: {}, totalSeconds: 0 };
+      saveNotebook();
+      renderNotebookModal();
+      renderTabs();
+      const msg = document.getElementById('syncStatusMsg');
+      msg.className = 'text-xs mt-2 text-amber-300';
+      msg.textContent = 'Đã làm mới Sổ học tập.';
+      msg.classList.remove('hidden');
+    });
+
+    let activeWordSeconds = 0;
+    let lastWordId = null;
+
+    setInterval(() => {
+      state.sessionSeconds += 1;
+      state.notebook.totalSeconds += 1;
+
+      const mins = String(Math.floor(state.sessionSeconds / 60)).padStart(2, '0');
+      const secs = String(state.sessionSeconds % 60).padStart(2, '0');
+      document.getElementById('sessionTimer').textContent = `${mins}:${secs}`;
+
+      const sc = state.sessionWords[state.sceneIdx];
+      if (sc) {
+        if (sc.id !== lastWordId) {
+          lastWordId = sc.id;
+          activeWordSeconds = 0;
+        } else {
+          activeWordSeconds += 1;
+          if (activeWordSeconds === 5 && !state.notebook.learned[sc.id]) {
+            markWordTouched(sc.id);
+          }
+        }
+      }
+
+      if (state.sessionSeconds % 10 === 0) {
+        saveNotebook();
+      }
+    }, 1000);
+
+    loadNotebook();
+    document.getElementById('notebookCountBadge').textContent = String(Object.keys(state.notebook.learned).length);
+    generateSessionSet();
+    renderAll();
+  </script>
+</body>
+</html>
