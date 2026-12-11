@@ -14,6 +14,26 @@
       --text-primary: #f8fafc;
     }
 
+    html {
+      scrollbar-gutter: stable;
+    }
+    @keyframes guidePulseYellow {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.55); border-color: rgba(251, 191, 36, 0.9); }
+      50% { box-shadow: 0 0 0 6px rgba(251, 191, 36, 0); border-color: rgba(251, 191, 36, 0.45); }
+    }
+    .guide-pulse-btn {
+      animation: guidePulseYellow 1.15s ease-in-out infinite;
+      background-color: rgba(251, 191, 36, 0.18) !important;
+      color: #fde68a !important;
+      border-color: rgba(251, 191, 36, 0.85) !important;
+    }
+    .guide-pulse-word {
+      animation: guidePulseYellow 1.15s ease-in-out infinite;
+      background-color: rgba(251, 191, 36, 0.22);
+      color: #fde68a !important;
+      border-radius: 6px;
+      padding: 0 5px;
+    }
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       background-color: var(--bg-primary);
@@ -201,7 +221,7 @@
         </div>
         <div>
           <h1 class="text-base sm:text-lg font-semibold tracking-tight text-white">Ngôn Ngữ &amp; Cảm Xúc</h1>
-          <p class="text-[11px] text-slate-400 hidden sm:block">Tiếng Anh trục chính · Tiếng Trung nền cảm xúc</p>
+          <p class="text-[11px] text-slate-400 hidden sm:block">Chạm sắc chữ · Ghi vào tim</p>
         </div>
       </div>
 
@@ -229,82 +249,96 @@
       </div>
     </header>
 
-    <!-- Session 5-Word Bar + Difficulty Ratio + Mode Switch -->
-    <div class="flex flex-wrap items-center justify-between gap-2.5 py-3.5">
-      <div class="flex flex-wrap items-center gap-1.5">
-        <div id="sceneTabs" class="flex flex-wrap items-center gap-1.5"></div>
-        <button id="btnNewSession" type="button" class="px-2.5 py-1.5 rounded-full text-xs font-medium bg-white/5 hover:bg-white/15 text-amber-300 border border-amber-400/25 transition-all" title="Trộn lại 5 từ mới (70% từ sổ cũ + 30% từ mới)">
-          ↻ Đổi bộ 5 từ
-        </button>
-      </div>
-
-      <div class="flex flex-wrap items-center gap-2">
-        <button id="btnToggleRatio" type="button" class="px-2.5 py-1 rounded-lg text-[11px] font-medium bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 transition-all" title="Đổi tỷ lệ từ ngắn/dễ và từ dài trong phiên">
-          Tỷ lệ: <span id="ratioText" class="text-amber-300 font-semibold">4 Dễ : 1 Dài</span>
-        </button>
-
-        <div class="inline-flex rounded-lg bg-white/5 p-0.5 border border-white/10">
-          <button id="btnModePoster" type="button" class="px-2.5 py-1 rounded-md text-xs font-medium bg-white/15 text-white transition-all">
-            Poster
+    <!-- Difficulty Ratio, Refresh & Mode Switch (Row 1) + Session 5-Word Tabs (Row 2) -->
+    <div class="flex flex-col gap-2.5 py-3.5">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="btnNewSession" type="button" class="px-2.5 py-1 rounded-full text-xs font-medium bg-white/5 hover:bg-white/15 text-amber-300 border border-amber-400/25 transition-all" title="Trộn lại 5 từ mới (70% từ sổ cũ + 30% từ mới)">
+            ↻ Đổi bộ 5 từ
           </button>
-          <button id="btnModeTrap" type="button" class="px-2.5 py-1 rounded-md text-xs font-medium text-slate-400 hover:text-white transition-all">
-            Soi Lỗi
+          <button id="btnToggleRatio" type="button" class="px-2.5 py-1 rounded-lg text-[11px] font-medium bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 transition-all" title="Đổi tỷ lệ từ ngắn/dễ và từ dài trong phiên">
+            Tỷ lệ: <span id="ratioText" class="text-amber-300 font-semibold">4 Dễ : 1 Dài</span>
+          </button>
+        </div>
+
+        <div class="inline-flex items-center rounded-lg bg-white/5 p-0.5 border border-white/10 shrink-0">
+          <button id="btnModePoster" type="button" class="inline-flex items-center justify-center gap-1.5 min-w-[104px] px-3 py-1 rounded-md text-xs font-medium bg-white/15 text-white transition-all">
+            <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+            </svg>
+            <span>Bản chuẩn</span>
+          </button>
+          <button id="btnModeTrap" type="button" class="inline-flex items-center justify-center gap-1.5 min-w-[104px] px-3 py-1 rounded-md text-xs font-medium text-slate-400 hover:text-white transition-all">
+            <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="m20 20-3.5-3.5"></path>
+            </svg>
+            <span>Soi Lỗi</span>
           </button>
         </div>
       </div>
+
+      <div id="sceneTabs" class="flex flex-wrap items-center gap-1.5"></div>
     </div>
 
-    <!-- Main Stage Wrapper with Top & Left Color-Temperature Coordinate Bars -->
+    <!-- Main Stage Wrapper with Full-Height Left Spine & Horizontal Color-Temperature Bars -->
     <main class="flex-1 flex flex-col justify-center">
-      <div class="relative rounded-3xl border border-white/10 bg-slate-900/65 backdrop-blur-xl shadow-2xl overflow-hidden">
+      <div class="relative rounded-3xl border border-white/10 bg-slate-900/65 backdrop-blur-xl shadow-2xl overflow-hidden flex">
 
-        <!-- TOP HORIZONTAL BAR: Hồng -> Vàng -> Xanh lục -> Xanh biển -->
-        <div class="flex items-center justify-between gap-3 px-4 sm:px-6 py-2 bg-white/[0.03] border-b border-white/10">
-          <div class="flex items-center gap-2">
-            <span class="text-[10px] uppercase tracking-wider text-slate-400 font-medium">Trái → Phải</span>
-            <div class="flex items-center gap-1.5" title="Thứ tự nhiệt độ màu: Hồng → Vàng → Xanh lục → Xanh biển">
-              <span class="temp-square w-3.5 h-3.5 rounded bg-[#fb7185] ring-1 ring-white/20" title="1. Hồng (Viết trước)"></span>
-              <span class="temp-square w-3.5 h-3.5 rounded bg-[#fbbf24] ring-1 ring-white/20" title="2. Vàng (Tiếp theo)"></span>
-              <span class="temp-square w-3.5 h-3.5 rounded bg-[#34d399] ring-1 ring-white/20" title="3. Xanh lục (Sau)"></span>
-              <span class="temp-square w-3.5 h-3.5 rounded bg-[#38bdf8] ring-1 ring-white/20" title="4. Xanh biển (Cuối)"></span>
-            </div>
+        <!-- FULL-HEIGHT LEFT VERTICAL SPINE -->
+        <aside class="w-9 sm:w-11 shrink-0 flex flex-col bg-white/[0.03] border-r border-white/10 select-none">
+          <!-- Top Half (English Section): Larger amber prompt -->
+          <div class="flex-1 flex flex-col items-center justify-center py-6 px-1" title="Gợi mở khám phá chữ Hán">
+            <span class="text-xs text-amber-300/90 italic font-semibold tracking-wider" style="writing-mode: vertical-rl;">Xem chữ Trung Quốc</span>
           </div>
-          <div class="flex items-center gap-3 text-[11px] text-slate-400">
-            <span>Phiên: <strong id="sessionTimer" class="text-slate-200 font-mono">00:00</strong></span>
-            <span class="hidden sm:inline" id="instrumentIndicator">Âm sắc: Đàn tranh / Sáo / Trống truyền thống</span>
-          </div>
-        </div>
 
-        <!-- Body Grid with LEFT VERTICAL BAR + Content -->
-        <div class="flex">
-          <!-- LEFT VERTICAL BAR: Hồng -> Vàng -> Xanh lục -> Xanh biển -->
-          <aside class="w-9 sm:w-11 shrink-0 flex flex-col items-center justify-center gap-2 py-6 bg-white/[0.02] border-r border-white/10" title="Thứ tự nhiệt độ màu Trên → Dưới: Hồng → Vàng → Xanh lục → Xanh biển">
-            <span class="text-[10px] text-slate-400 font-medium tracking-widest" style="writing-mode: vertical-rl; transform: rotate(180deg);">TRÊN ↓ DƯỚI</span>
-            <div class="flex flex-col gap-1.5 mt-1">
+          <!-- Bottom Half (Chinese Section): TRÊN -> DƯỚI color guide -->
+          <div class="flex-1 flex flex-col items-center justify-center gap-2.5 py-6 px-1" title="Thứ tự nhiệt độ màu Trên → Dưới: Hồng → Vàng → Xanh lục → Xanh biển">
+            <span class="text-[10px] text-slate-400 font-medium tracking-wider uppercase" style="writing-mode: vertical-rl;">TRÊN → DƯỚI</span>
+            <div class="flex flex-col gap-1.5">
               <span class="temp-square w-3.5 h-3.5 rounded bg-[#fb7185] ring-1 ring-white/20" title="1. Hồng (Ở trên)"></span>
               <span class="temp-square w-3.5 h-3.5 rounded bg-[#fbbf24] ring-1 ring-white/20" title="2. Vàng (Ở giữa)"></span>
               <span class="temp-square w-3.5 h-3.5 rounded bg-[#34d399] ring-1 ring-white/20" title="3. Xanh lục (Dưới)"></span>
               <span class="temp-square w-3.5 h-3.5 rounded bg-[#38bdf8] ring-1 ring-white/20" title="4. Xanh biển (Cuối)"></span>
             </div>
-          </aside>
+          </div>
+        </aside>
 
-          <!-- Inner Content Area -->
-          <div class="flex-1 p-5 sm:p-8 relative">
-            <div id="ambientGlow" class="pointer-events-none absolute -top-24 -right-24 w-72 h-72 rounded-full blur-3xl opacity-20 bg-amber-500 transition-colors duration-700"></div>
+        <!-- RIGHT MAIN COLUMN -->
+        <div class="flex-1 min-w-0 flex flex-col relative">
+          <div id="ambientGlow" class="pointer-events-none absolute -top-24 -right-24 w-72 h-72 rounded-full blur-3xl opacity-20 bg-amber-500 transition-colors duration-700"></div>
 
-            <!-- POSTER VIEW -->
-            <section id="posterView">
+          <!-- TOP HORIZONTAL BAR: Hồng -> Vàng -> Xanh lục -> Xanh biển (shifted right to align with content) -->
+          <div class="flex items-center justify-between gap-3 px-5 sm:px-8 py-2 bg-white/[0.03] border-b border-white/10">
+            <div class="flex items-center gap-2 pl-2 sm:pl-4">
+              <span class="text-[10px] uppercase tracking-wider text-slate-400 font-medium">Trái → Phải</span>
+              <div class="flex items-center gap-1.5" title="Thứ tự nhiệt độ màu: Hồng → Vàng → Xanh lục → Xanh biển">
+                <span class="temp-square w-3.5 h-3.5 rounded bg-[#fb7185] ring-1 ring-white/20" title="1. Hồng (Viết trước)"></span>
+                <span class="temp-square w-3.5 h-3.5 rounded bg-[#fbbf24] ring-1 ring-white/20" title="2. Vàng (Tiếp theo)"></span>
+                <span class="temp-square w-3.5 h-3.5 rounded bg-[#34d399] ring-1 ring-white/20" title="3. Xanh lục (Sau)"></span>
+                <span class="temp-square w-3.5 h-3.5 rounded bg-[#38bdf8] ring-1 ring-white/20" title="4. Xanh biển (Cuối)"></span>
+              </div>
+            </div>
+            <div class="flex items-center gap-3 text-[11px] text-slate-400">
+              <span>Phiên: <strong id="sessionTimer" class="text-slate-200 font-mono">00:00</strong></span>
+            </div>
+          </div>
+
+          <!-- POSTER VIEW -->
+          <section id="posterView">
+            <!-- ENGLISH SECTION (padded) -->
+            <div class="p-5 sm:p-8 pb-7 border-b border-white/10">
               <!-- Context Badges -->
               <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
-                <div class="flex items-center gap-2">
-                  <span id="sceneEmotionTag" class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-amber-500/15 text-amber-300 border border-amber-500/25"></span>
-                  <span id="wordDifficultyTag" class="px-2.5 py-1 rounded-full text-[11px] font-medium bg-white/5 text-slate-300 border border-white/10"></span>
+                <div class="flex flex-wrap items-center gap-3">
+                  <span id="sceneEmotionTag" class="text-xs font-medium text-amber-300/90 italic"></span>
+                  <span id="wordDifficultyTag" class="inline-flex items-center gap-1.5 text-[11px] font-medium text-slate-300 border-l-2 border-emerald-400/70 pl-2"></span>
                 </div>
-                <span id="sceneRhythmHint" class="text-xs text-slate-400"></span>
               </div>
 
               <!-- ENGLISH PRIMARY: 2-COLUMN BALANCED LAYOUT -->
-              <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center mb-7 pb-7 border-b border-white/10">
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
                 <!-- Left Column: Giant Interactive Focal Word -->
                 <div class="lg:col-span-6 flex flex-col justify-center">
                   <p class="text-[11px] uppercase tracking-widest text-slate-400 mb-2">Tiếng Anh · Chạm Vào Chữ Để Nghe &amp; Xem Nhịp Thứ Tự</p>
@@ -315,7 +349,17 @@
                 <!-- Right Column: Example Sentence -->
                 <div class="lg:col-span-6 bg-white/[0.03] border border-white/10 rounded-2xl p-4 sm:p-5 flex flex-col justify-between gap-3.5">
                   <div>
-                    <p class="text-[11px] uppercase tracking-wider text-slate-400 mb-2">Câu Giao Tiếp Thực Tế <span class="text-slate-500">(chạm từ gạch chân để nghe từ)</span></p>
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+                      <p class="text-[11px] uppercase tracking-wider text-slate-400">Câu Giao Tiếp Thực Tế <span class="text-slate-500">(chạm từ gạch chân)</span></p>
+                      <div class="inline-flex items-center rounded-lg bg-white/5 p-0.5 border border-white/10 shrink-0" role="group" aria-label="Chọn tình huống câu ví dụ">
+                        <button id="btnCtxGeneral" type="button" class="inline-flex items-center justify-center text-center leading-none px-3 py-1.5 rounded-md text-[11px] font-medium bg-amber-500/20 text-amber-300 border border-amber-400/30 transition-all">
+                          Thông thường
+                        </button>
+                        <button id="btnCtxOffice" type="button" class="inline-flex items-center justify-center text-center leading-none px-3 py-1.5 rounded-md text-[11px] font-medium text-slate-400 hover:text-white border border-transparent transition-all">
+                          Công sở
+                        </button>
+                      </div>
+                    </div>
                     <div id="enSentenceRhythm" class="text-lg sm:text-xl font-medium text-slate-100 leading-relaxed"></div>
                     <p id="enMeaningVi" class="text-sm text-slate-400 mt-1.5"></p>
                   </div>
@@ -327,9 +371,25 @@
                 </div>
               </div>
 
-              <!-- CHINESE EMOTIONAL COMPANION -->
-              <div class="hanzi-card grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
-                <div class="md:col-span-5 flex flex-col items-center justify-center py-1">
+            </div>
+
+            <!-- CHINESE EMOTIONAL COMPANION -->
+            <div class="hanzi-card flex flex-col">
+              <!-- Chinese Section Horizontal Color-Temperature Bar (shifted right to match top bar) -->
+              <div class="flex items-center gap-2 px-5 sm:px-8 py-2 bg-white/[0.03] border-b border-white/10">
+                <div class="flex items-center gap-2 pl-2 sm:pl-4">
+                  <span class="text-[10px] uppercase tracking-wider text-slate-400 font-medium">Trái → Phải</span>
+                  <div class="flex items-center gap-1.5" title="Thứ tự nhiệt độ màu: Hồng → Vàng → Xanh lục → Xanh biển">
+                    <span class="temp-square w-3.5 h-3.5 rounded bg-[#fb7185] ring-1 ring-white/20" title="1. Hồng (Viết trước)"></span>
+                    <span class="temp-square w-3.5 h-3.5 rounded bg-[#fbbf24] ring-1 ring-white/20" title="2. Vàng (Tiếp theo)"></span>
+                    <span class="temp-square w-3.5 h-3.5 rounded bg-[#34d399] ring-1 ring-white/20" title="3. Xanh lục (Sau)"></span>
+                    <span class="temp-square w-3.5 h-3.5 rounded bg-[#38bdf8] ring-1 ring-white/20" title="4. Xanh biển (Cuối)"></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="p-5 sm:p-8 grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                    <div class="md:col-span-5 flex flex-col items-center justify-center py-1">
                   <div id="hanziStage" class="hanzi-stage font-hanzi cursor-pointer" title="Chạm vào chữ Hán để phát nhịp khối màu & đọc chữ"></div>
                   <div class="mt-2 flex flex-wrap items-center justify-center gap-2">
                     <span id="zhPinyin" class="pinyin-pill px-2.5 py-0.5 rounded-md bg-white/10 text-xs font-mono text-slate-200"></span>
@@ -344,9 +404,6 @@
                       <button id="btnToggleOrder" type="button" class="px-2.5 py-1 rounded-full text-[11px] font-medium border border-white/15 bg-white/5 text-slate-300 hover:text-white transition-all">
                         Số nét: <span id="orderStatusText" class="text-slate-400">Ẩn</span>
                       </button>
-                      <button id="btnTogglePinyin" type="button" class="px-2.5 py-1 rounded-full text-[11px] font-medium border border-white/15 bg-white/5 text-slate-300 hover:text-white transition-all">
-                        Pinyin: <span id="pinyinStatusText" class="text-slate-400">Ẩn</span>
-                      </button>
                     </div>
                   </div>
 
@@ -356,6 +413,7 @@
                     <div>
                       <span id="zhSentenceText" class="font-hanzi text-base sm:text-lg text-white font-semibold"></span>
                       <span id="zhSentencePinyin" class="pinyin-pill block text-[11px] font-mono text-slate-400 mt-0.5"></span>
+                      <p id="zhSentenceEn" class="text-xs text-slate-400 mt-1.5"></p>
                     </div>
                   </div>
 
@@ -398,12 +456,12 @@
                       </div>
                     </div>
                   </div>
+                  </div>
                 </div>
-              </div>
             </section>
 
-            <!-- TYPO TRAP VIEW -->
-            <section id="trapView" class="hidden">
+          <!-- TYPO TRAP VIEW -->
+          <section id="trapView" class="hidden p-5 sm:p-8">
               <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
                 <div>
                   <span class="text-xs font-semibold uppercase tracking-wider text-rose-400">Mini-Game Thị Giác</span>
@@ -420,14 +478,13 @@
 
               <div class="flex items-center justify-between">
                 <button id="btnBackToPoster" type="button" class="px-4 py-2 rounded-xl text-xs font-medium bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 transition-all">
-                  ← Quay lại Poster
+                  ← Quay lại Bản chuẩn
                 </button>
                 <button id="btnNextTrap" type="button" class="px-4 py-2 rounded-xl text-xs font-semibold bg-amber-500 hover:bg-amber-400 text-slate-950 transition-all">
                   Thử Thách Tiếp Theo →
                 </button>
               </div>
-            </section>
-          </div>
+          </section>
         </div>
       </div>
     </main>
@@ -469,7 +526,14 @@
       </div>
 
       <div class="mb-5">
-        <p class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Các từ trong sổ của bạn</p>
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+          <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Các từ trong sổ của bạn</p>
+          <div class="flex flex-wrap items-center gap-1.5">
+            <button id="btnFilterAll" type="button" class="px-2.5 py-1 rounded-lg text-[11px] font-medium bg-white/15 text-white border border-white/15 transition-all">Tất cả (<span id="countAllSaved">0</span>)</button>
+            <button id="btnFilterShort" type="button" class="px-2.5 py-1 rounded-lg text-[11px] font-medium bg-white/5 text-emerald-300 border border-emerald-500/25 hover:bg-emerald-500/15 transition-all">Từ ngắn · Dễ (<span id="countShortSaved">0</span>)</button>
+            <button id="btnFilterLong" type="button" class="px-2.5 py-1 rounded-lg text-[11px] font-medium bg-white/5 text-rose-300 border border-rose-500/25 hover:bg-rose-500/15 transition-all">Từ dài · Khó (<span id="countLongSaved">0</span>)</button>
+          </div>
+        </div>
         <div id="savedWordsList" class="flex flex-wrap gap-2 max-h-36 overflow-y-auto p-3 rounded-2xl bg-black/30 border border-white/10"></div>
       </div>
 
@@ -969,17 +1033,196 @@
 
     const STORAGE_KEY = 'sac_nhip_notebook_v2';
 
+    const OFFICE_SENTENCES = {
+      missed: {
+        chunks: [
+          { type: 'normal', text: 'Sorry, I' },
+          { type: 'stress', text: 'MISSED' },
+          { type: 'pause', ms: 400 },
+          { type: 'normal', text: 'your call' },
+          { type: 'normal', text: 'earlier.' }
+        ],
+        speakText: 'Sorry, I missed your call earlier.',
+        meaning: 'Xin lỗi, lúc nãy tôi đã lỡ cuộc gọi của bạn.',
+        zhSentence: '不好意思，刚才我错过了您的来电。',
+        zhSentencePinyin: 'Bù hǎoyìsi, gāngcái wǒ cuòguò le nín de láidiàn.'
+      },
+      quiet: {
+        chunks: [
+          { type: 'normal', text: 'Please keep' },
+          { type: 'normal', text: 'it' },
+          { type: 'stress', text: 'QUIET' },
+          { type: 'pause', ms: 450 },
+          { type: 'normal', text: 'during the' },
+          { type: 'normal', text: 'meeting.' }
+        ],
+        speakText: 'Please keep it quiet during the meeting.',
+        meaning: 'Vui lòng giữ trật tự trong suốt cuộc họp.',
+        zhSentence: '开会期间请大家保持安静。',
+        zhSentencePinyin: 'Kāihuì qījiān qǐng dàjiā bǎochí ānjìng.'
+      },
+      wait: {
+        chunks: [
+          { type: 'normal', text: 'Could you' },
+          { type: 'stress', text: 'WAIT' },
+          { type: 'pause', ms: 400 },
+          { type: 'normal', text: 'for my' },
+          { type: 'normal', text: 'final' },
+          { type: 'normal', text: 'approval?' }
+        ],
+        speakText: 'Could you wait for my final approval?',
+        meaning: 'Bạn có thể chờ tôi phê duyệt lần cuối được không?',
+        zhSentence: '请您稍等一下我的最终确认。',
+        zhSentencePinyin: 'Qǐng nín shāoděng yíxià wǒ de zuìzhōng quèrèn.'
+      },
+      dream: {
+        chunks: [
+          { type: 'normal', text: 'This project' },
+          { type: 'normal', text: 'is a' },
+          { type: 'stress', text: 'DREAM' },
+          { type: 'pause', ms: 400 },
+          { type: 'normal', text: 'opportunity' },
+          { type: 'normal', text: 'for us.' }
+        ],
+        speakText: 'This project is a dream opportunity for us.',
+        meaning: 'Dự án này là một cơ hội mơ ước đối với chúng ta.',
+        zhSentence: '这个项目对我们来说是梦想中的机会。',
+        zhSentencePinyin: 'Zhège xiàngmù duì wǒmen láishuō shì mèngxiǎng zhōng de jīhuì.'
+      },
+      fine: {
+        chunks: [
+          { type: 'normal', text: 'The updated' },
+          { type: 'normal', text: 'timeline' },
+          { type: 'normal', text: 'looks' },
+          { type: 'stress', text: 'FINE' },
+          { type: 'pause', ms: 400 },
+          { type: 'normal', text: 'to me.' }
+        ],
+        speakText: 'The updated timeline looks fine to me.',
+        meaning: 'Lịch trình cập nhật này với tôi là ổn rồi.',
+        zhSentence: '更新后的时间表我看没问题，很好。',
+        zhSentencePinyin: 'Gēngxīn hòu de shíjiānbiǎo wǒ kàn méi wèntí, hěn hǎo.'
+      },
+      fade: {
+        chunks: [
+          { type: 'normal', text: 'Strong brands' },
+          { type: 'normal', text: 'never' },
+          { type: 'stress', text: 'FADE' },
+          { type: 'pause', ms: 450 },
+          { type: 'normal', text: 'from the' },
+          { type: 'normal', text: 'market.' }
+        ],
+        speakText: 'Strong brands never fade from the market.',
+        meaning: 'Những thương hiệu mạnh không bao giờ phai mờ khỏi thị trường.',
+        zhSentence: '强大的品牌永远不会在市场上褪色。',
+        zhSentencePinyin: 'Qiángdà de pǐnpái yǒngyuǎn búhuì zài shìchǎng shàng tuìsè.'
+      },
+      calm: {
+        chunks: [
+          { type: 'normal', text: 'Let us stay' },
+          { type: 'stress', text: 'CALM' },
+          { type: 'pause', ms: 450 },
+          { type: 'normal', text: 'and review' },
+          { type: 'normal', text: 'the data.' }
+        ],
+        speakText: 'Let us stay calm and review the data.',
+        meaning: 'Hãy giữ bình tĩnh và cùng xem lại dữ liệu.',
+        zhSentence: '我们先保持冷静，再一起核对数据。',
+        zhSentencePinyin: 'Wǒmen xiān bǎochí lěngjìng, zài yìqǐ héduì shùjù.'
+      },
+      glow: {
+        chunks: [
+          { type: 'normal', text: 'Good feedback' },
+          { type: 'normal', text: 'makes the' },
+          { type: 'normal', text: 'whole team' },
+          { type: 'stress', text: 'GLOW.' }
+        ],
+        speakText: 'Good feedback makes the whole team glow.',
+        meaning: 'Phản hồi tích cực khiến cả nhóm rạng rỡ hẳn lên.',
+        zhSentence: '客户的正面反馈让整个团队容光焕发。',
+        zhSentencePinyin: 'Kèhù de zhèngmiàn fǎnkuì ràng zhěnggè tuánduì róngguāng-huànfā.'
+      },
+      remember: {
+        chunks: [
+          { type: 'normal', text: 'Please' },
+          { type: 'stress', text: 'REMEMBER' },
+          { type: 'pause', ms: 450 },
+          { type: 'normal', text: 'to attach' },
+          { type: 'normal', text: 'the report.' }
+        ],
+        speakText: 'Please remember to attach the report.',
+        meaning: 'Vui lòng nhớ đính kèm bản báo cáo nhé.',
+        zhSentence: '发送邮件时请记得附上报告。',
+        zhSentencePinyin: 'Fāsòng yóujiàn shí qǐng jìde fùshàng bàogào.'
+      },
+      atmosphere: {
+        chunks: [
+          { type: 'normal', text: 'Our office' },
+          { type: 'normal', text: 'has a very' },
+          { type: 'normal', text: 'collaborative' },
+          { type: 'stress', text: 'ATMOSPHERE.' }
+        ],
+        speakText: 'Our office has a very collaborative atmosphere.',
+        meaning: 'Văn phòng chúng tôi có bầu không khí hợp tác rất tốt.',
+        zhSentence: '我们办公室的工作氛围非常融洽。',
+        zhSentencePinyin: 'Wǒmen bàngōngshì de gōngzuò fēnwéi fēicháng róngqià.'
+      },
+      overwhelmed: {
+        chunks: [
+          { type: 'normal', text: 'I feel' },
+          { type: 'stress', text: 'OVERWHELMED' },
+          { type: 'pause', ms: 450 },
+          { type: 'normal', text: 'by today’s' },
+          { type: 'normal', text: 'workload.' }
+        ],
+        speakText: 'I feel overwhelmed by today’s workload.',
+        meaning: 'Tôi thấy hơi quá tải với khối lượng công việc hôm nay.',
+        zhSentence: '今天的工作量让我感到有点压得喘不过气。',
+        zhSentencePinyin: 'Jīntiān de gōngzuòliàng ràng wǒ gǎndào yǒudiǎn yā de chuǎnbúguòqì.'
+      },
+      serendipity: {
+        chunks: [
+          { type: 'normal', text: 'Finding the' },
+          { type: 'normal', text: 'right partner' },
+          { type: 'normal', text: 'was pure' },
+          { type: 'stress', text: 'SERENDIPITY.' }
+        ],
+        speakText: 'Finding the right partner was pure serendipity.',
+        meaning: 'Tìm được đúng đối tác thực sự là một cái duyên tình cờ.',
+        zhSentence: '能遇到合适的合作伙伴真是一场美丽的巧合。',
+        zhSentencePinyin: 'Néng yùdào héshì de hézuò huǒbàn zhēnshì yìchǎng měilì de qiǎohé.'
+      }
+    };
+
+    const SECOND_TRAP_MAP = {
+      missed: { display: 'm i s e d', isTargetFlaw: true, reason: 'Thiếu mất 1 chữ "s" ở cặp "ss".' },
+      quiet: { display: 'q u i t e', isTargetFlaw: true, reason: 'Đảo vị trí "e" và "t" thành quite.' },
+      wait: { display: 'w i a t', isTargetFlaw: true, reason: 'Đảo ngược cặp nguyên âm "ai" thành "ia".' },
+      dream: { display: 'd r e e m', isTargetFlaw: true, reason: 'Viết sai "ea" thành "ee".' },
+      fine: { display: 'f i e n', isTargetFlaw: true, reason: 'Đảo "ne" ở cuối thành "en".' },
+      fade: { display: 'f a d d', isTargetFlaw: true, reason: 'Sai chữ "e" câm ở cuối thành "d".' },
+      calm: { display: 'c l a m', isTargetFlaw: true, reason: 'Đảo chữ "l" câm lên trước "a".' },
+      glow: { display: 'g l w o', isTargetFlaw: true, reason: 'Đảo cặp "ow" ở cuối thành "wo".' },
+      remember: { display: 'r e m e m b r e', isTargetFlaw: true, reason: 'Đảo "er" ở cuối thành "re".' },
+      atmosphere: { display: 'a t m o s p h r e', isTargetFlaw: true, reason: 'Thiếu chữ "e" trước "re" ở cuối.' },
+      overwhelmed: { display: 'o v e r w h e m l e d', isTargetFlaw: true, reason: 'Đảo "lm" thành "ml".' },
+      serendipity: { display: 's e r e n d i p t y', isTargetFlaw: true, reason: 'Rơi mất chữ "i" trước "ty".' }
+    };
+
     const state = {
       sessionWords: [],
       sceneIdx: 0,
       ratioMode: '4-1',
       mood: 'calm',
       showOrder: false,
-      showPinyin: false,
+      showPinyin: true,
       muted: false,
       mode: 'poster',
+      enContext: 'general',
+      enGuidedStep: 'need_word',
       trapScore: 0,
       trapAnswered: false,
+      notebookFilter: 'all',
       sessionSeconds: 0,
       notebook: {
         learned: {},
@@ -1381,22 +1624,31 @@
 
     // Improved SpeechSynthesis: prefer local OS voices (e.g. Microsoft Huihui), avoid Chrome queue stall
     let availableVoices = [];
+    let speakDelayTimer = null;
+    function isChineseVoice(v) {
+      const l = (v.lang || '').toLowerCase().replace('_', '-');
+      const n = (v.name || '').toLowerCase();
+      return l.startsWith('zh') || l.startsWith('cmn') ||
+        /chinese|mandarin|cantonese|huihui|kangkang|yaoyao|xiaoxiao|yunxi|tracy|hanhan|yating|zhiwei|中文|普通话|國語/.test(n);
+    }
     function refreshVoices() {
       if (!('speechSynthesis' in window)) return;
       availableVoices = window.speechSynthesis.getVoices() || [];
-      const zhVoices = availableVoices.filter(v => v.lang.toLowerCase().startsWith('zh'));
+      const zhVoices = availableVoices.filter(isChineseVoice);
       const statusEl = document.getElementById('detectedZhVoices');
       if (statusEl) {
         if (zhVoices.length > 0) {
           statusEl.innerHTML = `<span class="text-emerald-300 font-semibold">✓ Trình duyệt đã nhận ${zhVoices.length} giọng Trung:</span> ${zhVoices.map(v => v.name).slice(0, 2).join(', ')}`;
         } else {
-          statusEl.innerHTML = `<span class="text-rose-300 font-semibold">✗ Trình duyệt chưa thấy giọng tiếng Trung nào</span> (tổng ${availableVoices.length} giọng).`;
+          statusEl.innerHTML = `<span class="text-rose-300 font-semibold">✗ Trình duyệt chưa thấy giọng tiếng Trung nào</span> (tổng ${availableVoices.length} giọng). Nếu bạn đang dùng Brave, Brave thường chặn giọng SAPI/Google TTS — thử mở bằng Edge hoặc Chrome.`;
         }
       }
     }
     if ('speechSynthesis' in window) {
       refreshVoices();
       window.speechSynthesis.onvoiceschanged = refreshVoices;
+      setTimeout(refreshVoices, 350);
+      setTimeout(refreshVoices, 1200);
     }
 
     function speakText(text, lang) {
@@ -1406,30 +1658,46 @@
 
       refreshVoices();
       const langPrefix = lang.split('-')[0].toLowerCase();
-      const candidates = availableVoices.filter(v => v.lang.toLowerCase().startsWith(langPrefix));
+      const candidates = langPrefix === 'zh'
+        ? availableVoices.filter(isChineseVoice)
+        : availableVoices.filter(v => (v.lang || '').toLowerCase().startsWith(langPrefix));
       const matchedVoice =
-        candidates.find(v => v.localService && v.lang.toLowerCase() === lang.toLowerCase()) ||
+        candidates.find(v => v.localService && (v.lang || '').toLowerCase().replace('_', '-') === lang.toLowerCase()) ||
         candidates.find(v => v.localService) ||
-        candidates.find(v => v.lang.toLowerCase() === lang.toLowerCase()) ||
+        candidates.find(v => (v.lang || '').toLowerCase().replace('_', '-') === lang.toLowerCase()) ||
         candidates[0];
 
-      if (langPrefix === 'zh' && availableVoices.length > 0 && !matchedVoice && warnEl) {
-        warnEl.textContent = 'Trình duyệt chưa nhận giọng tiếng Trung (nếu mới cài trên Windows, hãy tắt hẳn trình duyệt rồi mở lại).';
+      if (langPrefix === 'zh' && !matchedVoice && warnEl) {
+        warnEl.textContent = availableVoices.length === 0
+          ? 'Trình duyệt hiện chưa cấp danh sách giọng đọc (Brave thường chặn Web Speech API trong khung nhúng; hãy mở bằng Microsoft Edge hoặc Chrome để đọc tiếng Trung trực tiếp).'
+          : 'Trình duyệt hiện tại (ví dụ Brave) chưa nhận giọng tiếng Trung dù Windows đã cài. Bạn hãy mở app bằng Microsoft Edge hoặc Chrome để nhận ngay giọng Microsoft Huihui.';
         warnEl.classList.remove('hidden');
       }
 
       try {
-        if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
+        if (speakDelayTimer) clearTimeout(speakDelayTimer);
+        const wasBusy = window.speechSynthesis.speaking || window.speechSynthesis.pending;
+        if (wasBusy) {
           window.speechSynthesis.cancel();
         }
-        window.speechSynthesis.resume();
-        const utter = new SpeechSynthesisUtterance(text);
-        utter.lang = matchedVoice ? matchedVoice.lang : lang;
-        if (matchedVoice) utter.voice = matchedVoice;
-        utter.volume = 1.0;
-        utter.rate = state.mood === 'calm' ? 0.86 : 1.02;
-        utter.pitch = 1.0;
-        window.speechSynthesis.speak(utter);
+        const doSpeak = () => {
+          try {
+            window.speechSynthesis.resume();
+            const utter = new SpeechSynthesisUtterance(text);
+            window.__activeUtter = utter;
+            utter.lang = matchedVoice ? matchedVoice.lang : lang;
+            if (matchedVoice) utter.voice = matchedVoice;
+            utter.volume = 1.0;
+            utter.rate = state.mood === 'calm' ? 0.86 : 1.02;
+            utter.pitch = 1.0;
+            window.speechSynthesis.speak(utter);
+          } catch (_) {}
+        };
+        if (wasBusy) {
+          speakDelayTimer = setTimeout(doSpeak, 70);
+        } else {
+          doSpeak();
+        }
       } catch (_) {}
     }
 
@@ -1445,19 +1713,23 @@
         btn.type = 'button';
         const isActive = idx === state.sceneIdx;
         const isSaved = Boolean(state.notebook.learned[sc.id]);
-        const diffDot = sc.difficulty === 'long' ? '◆' : '•';
 
-        btn.className = `inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium transition-all border ${
+        btn.className = `inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-medium transition-all border ${
           isActive
             ? 'bg-amber-500/20 text-amber-300 border-amber-500/40'
             : 'bg-white/5 text-slate-400 border-white/10 hover:text-white'
         }`;
 
-        btn.innerHTML = `<span>${idx + 1}. ${sc.label}</span><span class="text-[10px] opacity-70" title="${sc.difficulty === 'long' ? 'Từ dài thử thách' : 'Từ ngắn dễ nhớ'}">${diffDot}</span>${isSaved ? '<span class="w-1.5 h-1.5 rounded-full bg-emerald-400" title="Đã lưu trong Sổ"></span>' : ''}`;
+        const statusDot = isSaved
+          ? '<span class="w-1.5 h-1.5 rounded-full bg-emerald-400" title="Đã học &amp; lưu trong Sổ"></span>'
+          : '<span class="w-1.5 h-1.5 rounded-full bg-orange-400" title="Chưa lưu vào Sổ"></span>';
+
+        btn.innerHTML = `<span>${idx + 1}. ${sc.label}</span>${statusDot}`;
 
         btn.addEventListener('click', () => {
           state.sceneIdx = idx;
           state.trapAnswered = false;
+          state.enGuidedStep = 'need_word';
           renderAll();
           if (state.mode === 'poster') triggerHanziRhythm(false);
         });
@@ -1470,11 +1742,12 @@
       if (!sc) return;
 
       document.getElementById('sceneEmotionTag').textContent = sc.emotion;
-      document.getElementById('wordDifficultyTag').textContent = sc.difficulty === 'long' ? 'Từ dài · Thử thách' : 'Từ ngắn · Dễ nhớ';
-      document.getElementById('sceneRhythmHint').textContent =
-        state.mood === 'calm'
-          ? `Nhịp Lắng · ${sc.zhLayout} · Khoảng nghỉ 0.5s`
-          : `Nhịp Vui · ${sc.zhLayout} · Nhịp nảy`;
+      const diffTagEl = document.getElementById('wordDifficultyTag');
+      diffTagEl.textContent = sc.difficulty === 'long' ? 'Nhóm: Từ dài · Thử thách' : 'Nhóm: Từ ngắn · Dễ nhớ';
+      diffTagEl.className = sc.difficulty === 'long'
+        ? 'inline-flex items-center gap-1.5 text-[11px] font-medium text-rose-300/90 border-l-2 border-rose-400 pl-2'
+        : 'inline-flex items-center gap-1.5 text-[11px] font-medium text-emerald-300/90 border-l-2 border-emerald-400 pl-2';
+
 
       const wordEl = document.getElementById('enFocalWord');
       wordEl.innerHTML = sc.enParts
@@ -1492,14 +1765,31 @@
         )
         .join('');
 
+      const isOffice = state.enContext === 'office' && OFFICE_SENTENCES[sc.id];
+      const activeChunks = isOffice ? OFFICE_SENTENCES[sc.id].chunks : sc.enSentence;
+      const activeMeaning = isOffice ? OFFICE_SENTENCES[sc.id].meaning : sc.enMeaning;
+
+      const btnGen = document.getElementById('btnCtxGeneral');
+      const btnOff = document.getElementById('btnCtxOffice');
+      if (btnGen && btnOff) {
+        btnGen.className = !isOffice
+          ? 'inline-flex items-center justify-center text-center leading-none px-3 py-1.5 rounded-md text-[11px] font-medium bg-amber-500/20 text-amber-300 border border-amber-400/30 transition-all'
+          : 'inline-flex items-center justify-center text-center leading-none px-3 py-1.5 rounded-md text-[11px] font-medium text-slate-400 hover:text-white border border-transparent transition-all';
+        btnOff.className = isOffice
+          ? 'inline-flex items-center justify-center text-center leading-none px-3 py-1.5 rounded-md text-[11px] font-medium bg-sky-500/20 text-sky-300 border border-sky-400/30 transition-all'
+          : 'inline-flex items-center justify-center text-center leading-none px-3 py-1.5 rounded-md text-[11px] font-medium text-slate-400 hover:text-white border border-transparent transition-all';
+      }
+
       const sentEl = document.getElementById('enSentenceRhythm');
-      sentEl.innerHTML = sc.enSentence
+      sentEl.innerHTML = activeChunks
         .map((chunk, idx) => {
           if (chunk.type === 'pause') return '';
-          const nextIsPause = sc.enSentence[idx + 1] && sc.enSentence[idx + 1].type === 'pause';
+          const nextIsPause = activeChunks[idx + 1] && activeChunks[idx + 1].type === 'pause';
           const pauseAttr = nextIsPause ? ' data-pause-after="true"' : '';
           if (chunk.type === 'stress') {
-            return `<button type="button"${pauseAttr} class="en-sent-chunk js-speak-en-word font-bold text-white tracking-wide underline decoration-amber-400/70 decoration-2 underline-offset-4 mx-0.5 hover:text-amber-300 cursor-pointer" title="Chạm để nghe phát âm từ này">${chunk.text}</button>`;
+            const rawWord = chunk.text.toLowerCase();
+            const displayWord = idx === 0 ? rawWord.charAt(0).toUpperCase() + rawWord.slice(1) : rawWord;
+            return `<button type="button"${pauseAttr} class="en-sent-chunk js-speak-en-word font-bold text-white tracking-wide underline decoration-amber-400/70 decoration-2 underline-offset-4 mx-0.5 hover:text-amber-300 cursor-pointer transition-all" title="Chạm để nghe phát âm từ này">${displayWord}</button>`;
           }
           return `<span${pauseAttr} class="en-sent-chunk text-slate-300 font-normal mx-0.5">${chunk.text}</span>`;
         })
@@ -1512,11 +1802,22 @@
           setEqActive(true);
           playSoundForStep(sc, 0);
           speakText(sc.enWord, 'en-US');
+          btn.classList.remove('guide-pulse-word');
+          if (state.enGuidedStep === 'need_word') {
+            state.enGuidedStep = 'word_done';
+            const playBtn = document.getElementById('btnPlayEnglishSentence');
+            if (playBtn) playBtn.classList.add('guide-pulse-btn');
+          }
           setTimeout(() => setEqActive(false), 1100);
         });
       });
 
-      document.getElementById('enMeaningVi').textContent = sc.enMeaning;
+      const playBtnEl = document.getElementById('btnPlayEnglishSentence');
+      if (playBtnEl) {
+        playBtnEl.classList.toggle('guide-pulse-btn', state.enGuidedStep === 'word_done');
+      }
+
+      document.getElementById('enMeaningVi').textContent = activeMeaning;
 
       const stage = document.getElementById('hanziStage');
       stage.innerHTML = '';
@@ -1541,8 +1842,9 @@
       document.getElementById('zhPinyin').textContent = sc.zhPinyin;
       document.getElementById('zhHanViet').textContent = sc.zhHanViet;
       document.getElementById('zhStory').textContent = sc.zhStory;
-      document.getElementById('zhSentenceText').textContent = sc.zhSentence;
-      document.getElementById('zhSentencePinyin').textContent = sc.zhSentencePinyin;
+      document.getElementById('zhSentenceText').textContent = isOffice ? OFFICE_SENTENCES[sc.id].zhSentence : sc.zhSentence;
+      document.getElementById('zhSentencePinyin').textContent = isOffice ? OFFICE_SENTENCES[sc.id].zhSentencePinyin : sc.zhSentencePinyin;
+      document.getElementById('zhSentenceEn').textContent = (isOffice ? OFFICE_SENTENCES[sc.id].speakText : sc.enSpeakText).replace(/\.\.\./g, ' ').replace(/\s+/g, ' ').trim();
 
       const legendEl = document.getElementById('zhBlockLegend');
       legendEl.innerHTML = sc.zhBlocks
@@ -1643,10 +1945,22 @@
       clearSentHighlightTimers();
       const sc = state.sessionWords[state.sceneIdx];
       if (!sc) return;
+      if (state.enGuidedStep === 'need_word') {
+        const wordBtn = document.querySelector('#enSentenceRhythm .js-speak-en-word');
+        if (wordBtn) {
+          wordBtn.classList.add('guide-pulse-word');
+          wordBtn.focus({ preventScroll: true });
+        }
+        return;
+      }
+      state.enGuidedStep = 'sent_done';
+      const playBtn = document.getElementById('btnPlayEnglishSentence');
+      if (playBtn) playBtn.classList.remove('guide-pulse-btn');
       markWordTouched(sc.id);
       setEqActive(true);
       playSoundForStep(sc, 0);
-      speakText(sc.enSpeakText, 'en-US');
+      const isOffice = state.enContext === 'office' && OFFICE_SENTENCES[sc.id];
+      speakText(isOffice ? OFFICE_SENTENCES[sc.id].speakText : sc.enSpeakText, 'en-US');
 
       const chunks = Array.from(document.querySelectorAll('#enSentenceRhythm .en-sent-chunk'));
       chunks.forEach(c => c.classList.remove('sent-active'));
@@ -1677,7 +1991,8 @@
       markWordTouched(sc.id);
       setEqActive(true);
       playSoundForStep(sc, 1);
-      speakText(sc.zhSentence, 'zh-CN');
+      const isOffice = state.enContext === 'office' && OFFICE_SENTENCES[sc.id];
+      speakText(isOffice ? OFFICE_SENTENCES[sc.id].zhSentence : sc.zhSentence, 'zh-CN');
       setTimeout(() => setEqActive(false), 2000);
     }
 
@@ -1685,40 +2000,57 @@
       const sc = state.sessionWords[state.sceneIdx];
       if (!sc) return;
       state.trapAnswered = false;
-      document.getElementById('trapPrompt').textContent = sc.trapQuestion;
+      document.getElementById('trapPrompt').textContent = `Chọn 2 ô "${sc.enWord}" bị viết SAI để mở khóa nút đi tiếp:`;
       document.getElementById('trapScore').textContent = String(state.trapScore);
 
       const feedback = document.getElementById('trapFeedback');
       feedback.classList.add('hidden');
 
+      const btnNext = document.getElementById('btnNextTrap');
+      btnNext.disabled = true;
+      btnNext.className = 'px-4 py-2 rounded-xl text-xs font-semibold bg-amber-500/20 text-amber-300/40 border border-amber-500/20 cursor-not-allowed transition-all';
+
       const grid = document.getElementById('trapOptionsGrid');
       grid.innerHTML = '';
 
-      const shuffled = [...sc.traps].sort(() => Math.random() - 0.5);
+      const rightOpt = sc.traps.find(t => !t.isTargetFlaw) || { display: sc.enWord.split('').join(' '), isTargetFlaw: false };
+      const flaw1 = sc.traps.find(t => t.isTargetFlaw);
+      const flaw2 = SECOND_TRAP_MAP[sc.id] || { display: `${sc.enWord}x`.split('').join(' '), isTargetFlaw: true, reason: 'Sai chính tả.' };
+      const shuffled = [rightOpt, flaw1, flaw2].filter(Boolean).sort(() => Math.random() - 0.5);
 
-      shuffled.forEach(opt => {
+      const foundSet = new Set();
+
+      shuffled.forEach((opt, optIdx) => {
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.className = 'trap-option rounded-2xl border border-white/15 bg-white/[0.04] hover:bg-white/[0.08] p-6 text-center cursor-pointer flex flex-col items-center justify-center min-h-[115px]';
         btn.innerHTML = `<span class="font-editorial text-2xl sm:text-3xl font-bold tracking-wider text-white">${opt.display}</span>`;
 
         btn.addEventListener('click', () => {
-          if (state.trapAnswered) return;
-          state.trapAnswered = true;
+          if (state.trapAnswered || foundSet.has(optIdx)) return;
           markWordTouched(sc.id);
 
           if (opt.isTargetFlaw) {
+            foundSet.add(optIdx);
             state.trapScore += 1;
             document.getElementById('trapScore').textContent = String(state.trapScore);
-            btn.classList.add('border-emerald-400', 'bg-emerald-500/15');
-            feedback.className = 'rounded-2xl p-4 text-sm border mb-5 bg-emerald-500/10 border-emerald-500/30 text-emerald-200';
-            feedback.textContent = `Chuẩn mắt thiết kế! ${opt.reason}`;
+            btn.classList.add('border-emerald-400', 'bg-emerald-500/15', 'cursor-default');
+
+            if (foundSet.size < 2) {
+              feedback.className = 'rounded-2xl p-4 text-sm border mb-5 bg-amber-500/10 border-amber-500/30 text-amber-200';
+              feedback.textContent = `Đã tìm thấy 1/2 ô sai: ${opt.reason} Hãy chọn thêm 1 ô sai nữa.`;
+            } else {
+              state.trapAnswered = true;
+              feedback.className = 'rounded-2xl p-4 text-sm border mb-5 bg-emerald-500/10 border-emerald-500/30 text-emerald-200';
+              feedback.textContent = `Chuẩn mắt thiết kế! Đã tìm đủ 2/2 ô sai (${opt.reason}). Bấm "Thử Thách Tiếp Theo →" để đi tiếp.`;
+              btnNext.disabled = false;
+              btnNext.className = 'px-4 py-2 rounded-xl text-xs font-semibold bg-amber-500 hover:bg-amber-400 text-slate-950 shadow-lg shadow-amber-500/20 cursor-pointer transition-all';
+            }
             playChimeFeedback(true);
           } else {
             btn.classList.add('border-rose-400', 'bg-rose-500/15');
-            const flaw = sc.traps.find(t => t.isTargetFlaw);
             feedback.className = 'rounded-2xl p-4 text-sm border mb-5 bg-rose-500/10 border-rose-500/30 text-rose-200';
-            feedback.textContent = `Chữ này viết đúng rồi! Lỗi nằm ở bản khác: ${flaw ? flaw.reason : ''}`;
+            feedback.textContent = `Ô này viết ĐÚNG rồi! Hãy tìm 2 ô bị viết sai nhé (${foundSet.size}/2).`;
             playChimeFeedback(false);
           }
           feedback.classList.remove('hidden');
@@ -1733,7 +2065,7 @@
       body.classList.toggle('mood-calm', state.mood === 'calm');
       body.classList.toggle('mood-upbeat', state.mood === 'upbeat');
       body.classList.toggle('show-order', state.showOrder);
-      body.classList.toggle('pinyin-hidden', !state.showPinyin);
+      body.classList.remove('pinyin-hidden');
 
       const toggleBtn = document.getElementById('btnMoodToggle');
       toggleBtn.setAttribute('aria-checked', state.mood === 'upbeat' ? 'true' : 'false');
@@ -1743,7 +2075,6 @@
       const switchTrack = document.getElementById('switchTrack');
       const switchKnob = document.getElementById('switchKnob');
       const glow = document.getElementById('ambientGlow');
-      const instText = document.getElementById('instrumentIndicator');
 
       if (state.mood === 'calm') {
         labelCalm.className = 'text-xs font-semibold text-amber-300 transition-colors';
@@ -1751,21 +2082,18 @@
         switchTrack.className = 'relative w-10 h-5 rounded-full bg-amber-500/30 border border-amber-400/40 transition-colors';
         switchKnob.className = 'absolute top-0.5 left-0.5 w-3.5 h-3.5 rounded-full bg-amber-400 shadow transition-transform duration-300 translate-x-0';
         glow.className = 'pointer-events-none absolute -top-24 -right-24 w-72 h-72 rounded-full blur-3xl opacity-20 bg-amber-500 transition-colors duration-700';
-        instText.textContent = 'Âm sắc: Đàn tranh / Sáo / Trống truyền thống';
       } else {
         labelCalm.className = 'text-xs font-medium text-slate-400 transition-colors';
         labelUpbeat.className = 'text-xs font-semibold text-fuchsia-300 transition-colors';
         switchTrack.className = 'relative w-10 h-5 rounded-full bg-fuchsia-500/35 border border-fuchsia-400/50 transition-colors';
         switchKnob.className = 'absolute top-0.5 left-0.5 w-3.5 h-3.5 rounded-full bg-fuchsia-400 shadow transition-transform duration-300 translate-x-5';
         glow.className = 'pointer-events-none absolute -top-24 -right-24 w-72 h-72 rounded-full blur-3xl opacity-25 bg-fuchsia-500 transition-colors duration-700';
-        instText.textContent = 'Âm sắc: 8-bit / Synth Bass / EDM Pluck / Pop Percussion';
       }
 
       document.getElementById('orderStatusText').textContent = state.showOrder ? 'Hiện' : 'Ẩn';
       document.getElementById('orderStatusText').className = state.showOrder ? 'text-amber-400 font-semibold' : 'text-slate-400';
 
-      document.getElementById('pinyinStatusText').textContent = state.showPinyin ? 'Hiện' : 'Ẩn';
-      document.getElementById('pinyinStatusText').className = state.showPinyin ? 'text-sky-400 font-semibold' : 'text-slate-400';
+
 
       document.getElementById('ratioText').textContent = state.ratioMode === '4-1' ? '4 Dễ : 1 Dài' : '3 Ngắn : 2 Dài';
       document.getElementById('muteIcon').textContent = state.muted ? '🔇' : '🔊';
@@ -1778,13 +2106,13 @@
       if (state.mode === 'poster') {
         posterView.classList.remove('hidden');
         trapView.classList.add('hidden');
-        btnPoster.className = 'px-2.5 py-1 rounded-md text-xs font-medium bg-white/15 text-white transition-all';
-        btnTrap.className = 'px-2.5 py-1 rounded-md text-xs font-medium text-slate-400 hover:text-white transition-all';
+        btnPoster.className = 'inline-flex items-center justify-center gap-1.5 min-w-[104px] px-3 py-1 rounded-md text-xs font-medium bg-white/15 text-white transition-all';
+        btnTrap.className = 'inline-flex items-center justify-center gap-1.5 min-w-[104px] px-3 py-1 rounded-md text-xs font-medium text-slate-400 hover:text-white transition-all';
       } else {
         posterView.classList.add('hidden');
         trapView.classList.remove('hidden');
-        btnTrap.className = 'px-2.5 py-1 rounded-md text-xs font-medium bg-rose-500/30 text-rose-200 transition-all';
-        btnPoster.className = 'px-2.5 py-1 rounded-md text-xs font-medium text-slate-400 hover:text-white transition-all';
+        btnTrap.className = 'inline-flex items-center justify-center gap-1.5 min-w-[104px] px-3 py-1 rounded-md text-xs font-medium bg-rose-500/30 text-rose-200 transition-all';
+        btnPoster.className = 'inline-flex items-center justify-center gap-1.5 min-w-[104px] px-3 py-1 rounded-md text-xs font-medium text-slate-400 hover:text-white transition-all';
       }
     }
 
@@ -1794,19 +2122,47 @@
       document.getElementById('statTotalPool').textContent = String(WORD_BANK.length);
       document.getElementById('statTotalTime').textContent = `${Math.max(1, Math.round(state.notebook.totalSeconds / 60))}p`;
 
+      let shortCount = 0;
+      let longCount = 0;
+      learnedEntries.forEach(([id]) => {
+        const w = WORD_BANK.find(item => item.id === id);
+        if (w) {
+          if (w.difficulty === 'long') longCount += 1;
+          else shortCount += 1;
+        }
+      });
+
+      document.getElementById('countAllSaved').textContent = String(learnedEntries.length);
+      document.getElementById('countShortSaved').textContent = String(shortCount);
+      document.getElementById('countLongSaved').textContent = String(longCount);
+
+      const fAll = document.getElementById('btnFilterAll');
+      const fShort = document.getElementById('btnFilterShort');
+      const fLong = document.getElementById('btnFilterLong');
+      fAll.className = `px-2.5 py-1 rounded-lg text-[11px] font-medium border transition-all ${state.notebookFilter === 'all' ? 'bg-white/20 text-white border-white/30' : 'bg-white/5 text-slate-400 border-white/10 hover:text-white'}`;
+      fShort.className = `px-2.5 py-1 rounded-lg text-[11px] font-medium border transition-all ${state.notebookFilter === 'short' ? 'bg-emerald-500/25 text-emerald-200 border-emerald-400/50' : 'bg-white/5 text-emerald-300/80 border-emerald-500/20 hover:bg-emerald-500/15'}`;
+      fLong.className = `px-2.5 py-1 rounded-lg text-[11px] font-medium border transition-all ${state.notebookFilter === 'long' ? 'bg-rose-500/25 text-rose-200 border-rose-400/50' : 'bg-white/5 text-rose-300/80 border-rose-500/20 hover:bg-rose-500/15'}`;
+
       const listEl = document.getElementById('savedWordsList');
       listEl.innerHTML = '';
 
-      if (learnedEntries.length === 0) {
-        listEl.innerHTML = '<span class="text-xs text-slate-500">Chưa có từ nào được lưu. Hãy nghe âm hoặc chạm vào chữ để tự động lưu!</span>';
+      const filtered = learnedEntries.filter(([id]) => {
+        if (state.notebookFilter === 'all') return true;
+        const w = WORD_BANK.find(item => item.id === id);
+        return w && w.difficulty === state.notebookFilter;
+      });
+
+      if (filtered.length === 0) {
+        listEl.innerHTML = '<span class="text-xs text-slate-500">Chưa có từ nào trong mục này.</span>';
         return;
       }
 
-      learnedEntries.forEach(([id, info]) => {
+      filtered.forEach(([id, info]) => {
         const w = WORD_BANK.find(item => item.id === id);
         if (!w) return;
         const chip = document.createElement('span');
-        chip.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-200';
+        const accent = w.difficulty === 'long' ? 'border-l-2 border-l-rose-400' : 'border-l-2 border-l-emerald-400';
+        chip.className = `inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 ${accent} text-xs text-slate-200`;
         chip.innerHTML = `<strong class="text-white">${w.enWord}</strong> <span class="text-amber-300 font-hanzi">${w.zhChar}</span> <span class="text-[10px] text-slate-400">×${info.hits}</span>`;
         listEl.appendChild(chip);
       });
@@ -1835,10 +2191,7 @@
       renderGlobalClasses();
     });
 
-    document.getElementById('btnTogglePinyin').addEventListener('click', () => {
-      state.showPinyin = !state.showPinyin;
-      renderGlobalClasses();
-    });
+
 
     document.getElementById('btnMute').addEventListener('click', () => {
       state.muted = !state.muted;
@@ -1869,6 +2222,18 @@
     });
 
     document.getElementById('enFocalWord').addEventListener('click', triggerEnglishWordRhythm);
+    document.getElementById('btnCtxGeneral').addEventListener('click', () => {
+      state.enContext = 'general';
+      state.enGuidedStep = 'need_word';
+      clearSentenceTimers();
+      renderPoster();
+    });
+    document.getElementById('btnCtxOffice').addEventListener('click', () => {
+      state.enContext = 'office';
+      state.enGuidedStep = 'need_word';
+      clearSentenceTimers();
+      renderPoster();
+    });
     document.getElementById('btnPlayEnglishSentence').addEventListener('click', playEnglishSentence);
     document.getElementById('btnReplayHanzi').addEventListener('click', () => triggerHanziRhythm(true));
     document.getElementById('hanziStage').addEventListener('click', () => triggerHanziRhythm(true));
@@ -1886,12 +2251,14 @@
 
     document.getElementById('btnPrevScene').addEventListener('click', () => {
       state.sceneIdx = (state.sceneIdx - 1 + state.sessionWords.length) % state.sessionWords.length;
+      state.enGuidedStep = 'need_word';
       renderAll();
       if (state.mode === 'poster') triggerHanziRhythm(false);
     });
 
     document.getElementById('btnNextScene').addEventListener('click', () => {
       state.sceneIdx = (state.sceneIdx + 1) % state.sessionWords.length;
+      state.enGuidedStep = 'need_word';
       renderAll();
       if (state.mode === 'poster') triggerHanziRhythm(false);
     });
@@ -1910,6 +2277,19 @@
       renderNotebookModal();
       document.getElementById('syncStatusMsg').classList.add('hidden');
       document.getElementById('notebookModal').classList.remove('hidden');
+    });
+
+    document.getElementById('btnFilterAll').addEventListener('click', () => {
+      state.notebookFilter = 'all';
+      renderNotebookModal();
+    });
+    document.getElementById('btnFilterShort').addEventListener('click', () => {
+      state.notebookFilter = 'short';
+      renderNotebookModal();
+    });
+    document.getElementById('btnFilterLong').addEventListener('click', () => {
+      state.notebookFilter = 'long';
+      renderNotebookModal();
     });
 
     document.getElementById('btnCloseNotebook').addEventListener('click', () => {
