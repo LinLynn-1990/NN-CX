@@ -700,15 +700,28 @@
     }
 
     /* Notebook Modal adapts to Light, Rain, and Dark themes */
-    body.theme-light #notebookModal > div {
+    body.theme-light #notebookModal > div,
+    body.theme-light #resetNotebookConfirmModal > div {
       background-color: rgba(255, 252, 246, 0.97) !important;
       border-color: rgba(15, 23, 42, 0.16) !important;
       color: #0f172a !important;
     }
-    body.theme-rain #notebookModal > div {
+    body.theme-rain #notebookModal > div,
+    body.theme-rain #resetNotebookConfirmModal > div {
       background-color: rgba(235, 240, 246, 0.97) !important;
       border-color: rgba(51, 65, 85, 0.22) !important;
       color: #0f172a !important;
+    }
+    body.theme-light #resetNotebookConfirmModal input,
+    body.theme-rain #resetNotebookConfirmModal input {
+      background-color: rgba(15, 23, 42, 0.05) !important;
+      border-color: rgba(15, 23, 42, 0.18) !important;
+      color: #0f172a !important;
+    }
+    body.theme-light #resetNotebookConfirmModal #btnCancelResetNotebook,
+    body.theme-rain #resetNotebookConfirmModal #btnCancelResetNotebook {
+      background-color: rgba(15, 23, 42, 0.08) !important;
+      color: #334155 !important;
     }
     body.theme-light #notebookModal .bg-black\/25,
     body.theme-light #notebookModal .bg-black\/30,
@@ -1241,7 +1254,7 @@
       <div class="rounded-2xl bg-white/[0.03] border border-white/10 shrink-0 overflow-hidden">
         <button id="btnToggleSyncPanel" type="button" aria-expanded="false" class="w-full flex items-center justify-between px-4 py-2.5 text-left text-xs font-semibold text-slate-300 hover:text-white hover:bg-white/[0.03] transition-colors">
           <span>Sao lưu &amp; Đồng bộ thiết bị (Xuất / Nhập mã)</span>
-          <span id="syncPanelArrow" class="text-slate-400 transition-transform duration-200">▸</span>
+          <span id="syncPanelArrow" class="text-[20px] leading-none inline-flex items-center justify-center text-slate-400 transition-transform duration-200">▸</span>
         </button>
         <div id="syncPanelBody" class="hidden px-4 pb-4 pt-1 border-t border-white/10">
           <p class="text-[11px] text-slate-400 mb-2.5">Copy mã này sang điện thoại hoặc máy tính khác rồi bấm Nhập mã để giữ nguyên tiến độ.</p>
@@ -1259,6 +1272,32 @@
           </div>
           <p id="syncStatusMsg" class="hidden text-xs mt-2"></p>
         </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESET NOTEBOOK CONFIRM MODAL -->
+  <div id="resetNotebookConfirmModal" class="hidden fixed inset-0 z-[60] flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+    <div class="w-full max-w-sm rounded-3xl border border-rose-500/30 bg-slate-900 p-5 shadow-2xl">
+      <div class="flex items-start justify-between gap-3 mb-2">
+        <div class="flex items-center gap-2 text-rose-400">
+          <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          <h4 class="text-base font-bold">Xác nhận xóa Sổ học tập</h4>
+        </div>
+        <button id="btnCloseResetConfirm" type="button" class="w-7 h-7 rounded-full bg-white/5 hover:bg-white/15 text-slate-400 flex items-center justify-center text-xs">✕</button>
+      </div>
+      <p id="resetConfirmDesc" class="text-xs text-slate-300 leading-relaxed mb-3">Hành động này sẽ xóa toàn bộ từ đã lưu và tổng thời gian học. Bạn không thể hoàn tác.</p>
+      <label for="resetNotebookConfirmInput" class="block text-xs font-medium text-slate-300 mb-1.5">
+        Gõ chữ <span class="font-bold text-rose-400">có</span> để xác nhận xóa:
+      </label>
+      <input id="resetNotebookConfirmInput" type="text" autocomplete="off" placeholder='Gõ chữ "có"...' class="w-full px-3 py-2 rounded-xl bg-black/40 border border-white/15 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:border-rose-400 mb-4" />
+      <div class="flex items-center justify-end gap-2">
+        <button id="btnCancelResetNotebook" type="button" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-white/10 hover:bg-white/15 text-slate-200 transition-all">
+          Hủy
+        </button>
+        <button id="btnConfirmResetNotebook" type="button" disabled class="px-4 py-2 rounded-xl text-xs font-semibold bg-rose-600 text-white transition-all opacity-40 cursor-not-allowed">
+          Xóa vĩnh viễn
+        </button>
       </div>
     </div>
   </div>
@@ -3470,15 +3509,59 @@
       msg.classList.remove('hidden');
     });
 
-    document.getElementById('btnResetNotebook').addEventListener('click', () => {
+    const resetConfirmModal = document.getElementById('resetNotebookConfirmModal');
+    const resetConfirmInput = document.getElementById('resetNotebookConfirmInput');
+    const btnConfirmReset = document.getElementById('btnConfirmResetNotebook');
+    const resetConfirmDesc = document.getElementById('resetConfirmDesc');
+
+    function updateResetConfirmBtn() {
+      const ok = resetConfirmInput.value.trim().toLowerCase() === 'có';
+      btnConfirmReset.disabled = !ok;
+      btnConfirmReset.classList.toggle('opacity-40', !ok);
+      btnConfirmReset.classList.toggle('cursor-not-allowed', !ok);
+      btnConfirmReset.classList.toggle('hover:bg-rose-500', ok);
+    }
+
+    function closeResetConfirmModal() {
+      resetConfirmModal.classList.add('hidden');
+      resetConfirmInput.value = '';
+      updateResetConfirmBtn();
+    }
+
+    function executeNotebookReset() {
+      if (resetConfirmInput.value.trim().toLowerCase() !== 'có') return;
       state.notebook = { learned: {}, totalSeconds: 0 };
       saveNotebook();
       renderNotebookModal();
       renderTabs();
+      closeResetConfirmModal();
       const msg = document.getElementById('syncStatusMsg');
       msg.className = 'text-xs mt-2 text-amber-300';
       msg.textContent = 'Đã làm mới Sổ học tập.';
       msg.classList.remove('hidden');
+    }
+
+    document.getElementById('btnResetNotebook').addEventListener('click', () => {
+      const count = Object.keys(state.notebook.learned || {}).length;
+      resetConfirmDesc.textContent = count > 0
+        ? `Hành động này sẽ xóa toàn bộ ${count} từ đã lưu và tổng thời gian học. Bạn không thể hoàn tác.`
+        : 'Hành động này sẽ đặt lại toàn bộ dữ liệu Sổ học tập và tổng thời gian học.';
+      resetConfirmInput.value = '';
+      updateResetConfirmBtn();
+      resetConfirmModal.classList.remove('hidden');
+      setTimeout(() => resetConfirmInput.focus(), 40);
+    });
+
+    resetConfirmInput.addEventListener('input', updateResetConfirmBtn);
+    resetConfirmInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') executeNotebookReset();
+      if (e.key === 'Escape') closeResetConfirmModal();
+    });
+    btnConfirmReset.addEventListener('click', executeNotebookReset);
+    document.getElementById('btnCancelResetNotebook').addEventListener('click', closeResetConfirmModal);
+    document.getElementById('btnCloseResetConfirm').addEventListener('click', closeResetConfirmModal);
+    resetConfirmModal.addEventListener('click', (e) => {
+      if (e.target === resetConfirmModal) closeResetConfirmModal();
     });
 
     let activeWordSeconds = 0;
