@@ -1,0 +1,6043 @@
+{
+  "name": "Gói 1 · Cảm xúc & Giao tiếp (50 từ)",
+  "words": [
+    {
+      "id": "tender",
+      "label": "Dịu êm",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Mềm mại · Dịu dàng",
+      "enWord": "tender",
+      "enParts": [
+        {
+          "text": "ten",
+          "color": "#fb7185",
+          "note": "1. âm ten"
+        },
+        {
+          "text": "der",
+          "color": "#fbbf24",
+          "note": "2. đuôi -der"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Keep a",
+          "type": "fast"
+        },
+        {
+          "text": "TENDER",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "heart today.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Keep a tender heart... today.",
+      "enMeaning": "Giữ một trái tim dịu dàng trong hôm nay.",
+      "zhChar": "柔",
+      "zhPinyin": "róu",
+      "zhHanViet": "Hán-Việt: Nhu (Êm ái)",
+      "zhLayout": "Trên → Dưới",
+      "zhSentence": "他的眼神温柔而坚定。",
+      "zhSentencePinyin": "Tā de yǎnshén wēnróu ér jiāndìng.",
+      "zhStory": "Trên (Hồng) là nét uốn mềm, dưới (Vàng) là cành cây non.",
+      "zhBlocks": [
+        {
+          "name": "矛 (Mâu)",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "木 (Mộc)",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "t e n d e r",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "t e n d r e",
+          "isTargetFlaw": true,
+          "reason": "Đảo \"er\" thành \"re\"."
+        },
+        {
+          "display": "t e n d e r",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"tender\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Handle this"
+          },
+          {
+            "type": "stress",
+            "text": "TENDER"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "topic with care."
+          }
+        ],
+        "speakText": "Handle this tender topic with care.",
+        "meaning": "Hãy xử lý chủ đề nhạy cảm này thật khéo léo.",
+        "zhSentence": "请谨慎处理这个敏感话题。",
+        "zhSentencePinyin": "Qǐng jǐnshèn chǔlǐ zhège mǐngǎn huàtí."
+      },
+      "secondTrap": {
+        "display": "t e n d a r",
+        "isTargetFlaw": true,
+        "reason": "Nhầm \"er\" thành \"ar\"."
+      }
+    },
+    {
+      "id": "linger",
+      "label": "Vấn vương",
+      "difficulty": "short",
+      "calmVoice": "flute",
+      "upbeatVoice": "chime_arp",
+      "emotion": "Lưu luyến · Chậm tan",
+      "enWord": "linger",
+      "enParts": [
+        {
+          "text": "lin",
+          "color": "#fb7185",
+          "note": "1. âm lin"
+        },
+        {
+          "text": "ger",
+          "color": "#fbbf24",
+          "note": "2. đuôi -ger"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Sweet memories",
+          "type": "fast"
+        },
+        {
+          "text": "LINGER",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "after dusk.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Sweet memories linger... after dusk.",
+      "enMeaning": "Ký ức ngọt ngào còn vương lại sau hoàng hôn.",
+      "zhChar": "留",
+      "zhPinyin": "liú",
+      "zhHanViet": "Hán-Việt: Lưu (Ở lại)",
+      "zhLayout": "Trên → Dưới",
+      "zhSentence": "香味在空气中久久停留。",
+      "zhSentencePinyin": "Xiāngwèi zài kōngqì zhōng jiǔjiǔ tíngliú.",
+      "zhStory": "Trên (Hồng) là dấu chân dừng lại, dưới (Vàng) là mảnh ruộng giữ hương.",
+      "zhBlocks": [
+        {
+          "name": "卯 (Mão)",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "田 (Điền)",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "l i n g e r",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "l i n g r e",
+          "isTargetFlaw": true,
+          "reason": "Đảo \"er\" thành \"re\"."
+        },
+        {
+          "display": "l i n g e r",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"linger\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Do not let"
+          },
+          {
+            "type": "fast",
+            "text": "doubts"
+          },
+          {
+            "type": "stress",
+            "text": "LINGER"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "after the call."
+          }
+        ],
+        "speakText": "Do not let doubts linger after the call.",
+        "meaning": "Đừng để băn khoăn kéo dài sau cuộc gọi nhé.",
+        "zhSentence": "通话结束后别让疑虑一直留着。",
+        "zhSentencePinyin": "Tōnghuà jiéshù hòu bié ràng yílǜ yìzhí liúzhe."
+      },
+      "secondTrap": {
+        "display": "l e n g e r",
+        "isTargetFlaw": true,
+        "reason": "Nhầm \"i\" thành \"e\"."
+      }
+    },
+    {
+      "id": "cherish",
+      "label": "Trân quý",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Nâng niu · Trân trọng",
+      "enWord": "cherish",
+      "enParts": [
+        {
+          "text": "che",
+          "color": "#fb7185",
+          "note": "1. âm che"
+        },
+        {
+          "text": "rish",
+          "color": "#fbbf24",
+          "note": "2. đuôi -rish"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Always",
+          "type": "fast"
+        },
+        {
+          "text": "CHERISH",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "quiet mornings.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Always cherish... quiet mornings.",
+      "enMeaning": "Hãy luôn trân quý những buổi sáng bình yên.",
+      "zhChar": "惜",
+      "zhPinyin": "xī",
+      "zhHanViet": "Hán-Việt: Tích (Quý trọng)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "珍惜眼前拥有的时光。",
+      "zhSentencePinyin": "Zhēnxī yǎnqián yōngyǒu de shíguāng.",
+      "zhStory": "Bên trái (Hồng) là trái tim, bên phải (Vàng) là ngày xưa đáng nhớ.",
+      "zhBlocks": [
+        {
+          "name": "忄 (Tâm)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "昔 (Tích)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "c h e r i s h",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "c h e r r i s h",
+          "isTargetFlaw": true,
+          "reason": "Thừa 1 chữ \"r\"."
+        },
+        {
+          "display": "c h e r i s h",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"cherish\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "We"
+          },
+          {
+            "type": "stress",
+            "text": "CHERISH"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "long-term partnerships."
+          }
+        ],
+        "speakText": "We cherish long-term partnerships.",
+        "meaning": "Chúng tôi luôn trân trọng mối quan hệ hợp tác dài lâu.",
+        "zhSentence": "我们非常珍惜长期的合作关系。",
+        "zhSentencePinyin": "Wǒmen fēicháng zhēnxī chángqī de hézuò guānxì."
+      },
+      "secondTrap": {
+        "display": "s h e r i s h",
+        "isTargetFlaw": true,
+        "reason": "Nhầm \"ch\" thành \"sh\"."
+      }
+    },
+    {
+      "id": "soothe",
+      "label": "Xoa dịu",
+      "difficulty": "short",
+      "calmVoice": "flute",
+      "upbeatVoice": "chime_arp",
+      "emotion": "Êm dịu · Lắng lại",
+      "enWord": "soothe",
+      "enParts": [
+        {
+          "text": "soo",
+          "color": "#fb7185",
+          "note": "1. âm u dài"
+        },
+        {
+          "text": "the",
+          "color": "#fbbf24",
+          "note": "2. đuôi -the"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Warm tea",
+          "type": "fast"
+        },
+        {
+          "text": "helps",
+          "type": "fast"
+        },
+        {
+          "text": "SOOTHE",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "tired nerves.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Warm tea helps soothe... tired nerves.",
+      "enMeaning": "Trà ấm giúp xoa dịu tinh thần mệt mỏi.",
+      "zhChar": "抚",
+      "zhPinyin": "fǔ",
+      "zhHanViet": "Hán-Việt: Phủ (Vỗ về)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "轻音乐能抚平焦虑的心情。",
+      "zhSentencePinyin": "Qīngyīnyuè néng fǔpíng jiāolǜ de xīnqíng.",
+      "zhStory": "Bên trái (Hồng) là bàn tay, bên phải (Vàng) là cử chỉ vỗ về nhẹ nhàng.",
+      "zhBlocks": [
+        {
+          "name": "扌 (Thủ)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "无 (Vô)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "s o o t h e",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "s o o t h",
+          "isTargetFlaw": true,
+          "reason": "Thiếu chữ \"e\" cuối."
+        },
+        {
+          "display": "s o o t h e",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"soothe\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "A quick"
+          },
+          {
+            "type": "fast",
+            "text": "reply will"
+          },
+          {
+            "type": "stress",
+            "text": "SOOTHE"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "client worries."
+          }
+        ],
+        "speakText": "A quick reply will soothe client worries.",
+        "meaning": "Phản hồi sớm sẽ giúp khách hàng yên tâm ngay.",
+        "zhSentence": "及时回复能安抚客户的担忧。",
+        "zhSentencePinyin": "Jíshí huífù néng ānfǔ kèhù de dānyōu."
+      },
+      "secondTrap": {
+        "display": "s u t h e",
+        "isTargetFlaw": true,
+        "reason": "Nhầm \"oo\" thành \"u\"."
+      }
+    },
+    {
+      "id": "anchor",
+      "label": "Điểm tựa",
+      "difficulty": "short",
+      "calmVoice": "guzheng",
+      "upbeatVoice": "marimba_pop",
+      "emotion": "Vững chãi · Cố định",
+      "enWord": "anchor",
+      "enParts": [
+        {
+          "text": "an",
+          "color": "#fb7185",
+          "note": "1. âm an"
+        },
+        {
+          "text": "chor",
+          "color": "#fbbf24",
+          "note": "2. ch đọc k"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "You are",
+          "type": "fast"
+        },
+        {
+          "text": "my",
+          "type": "fast"
+        },
+        {
+          "text": "ANCHOR",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "in rough seas.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "You are my anchor... in rough seas.",
+      "enMeaning": "Bạn là điểm tựa vững vàng của tôi giữa sóng gió.",
+      "zhChar": "锚",
+      "zhPinyin": "máo",
+      "zhHanViet": "Hán-Việt: Miêu (Mỏ neo)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "内心平静就是最好的锚。",
+      "zhSentencePinyin": "Nèixīn píngjìng jiùshì zuì hǎo de máo.",
+      "zhStory": "Bên trái (Hồng) là kim loại nặng, bên phải (Vàng) là phần bám chắc.",
+      "zhBlocks": [
+        {
+          "name": "钅 (Kim)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "苗 (Miêu)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "a n c h o r",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "a n k o r",
+          "isTargetFlaw": true,
+          "reason": "Nhầm \"ch\" thành \"k\"."
+        },
+        {
+          "display": "a n c h o r",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"anchor\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Use data"
+          },
+          {
+            "type": "fast",
+            "text": "to"
+          },
+          {
+            "type": "stress",
+            "text": "ANCHOR"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "your proposal."
+          }
+        ],
+        "speakText": "Use data to anchor your proposal.",
+        "meaning": "Hãy dùng số liệu làm điểm tựa cho đề xuất của bạn.",
+        "zhSentence": "用数据来支撑你的方案。",
+        "zhSentencePinyin": "Yòng shùjù lái zhīchēng nǐ de fāng’àn."
+      },
+      "secondTrap": {
+        "display": "a n c h e r",
+        "isTargetFlaw": true,
+        "reason": "Nhầm \"or\" thành \"er\"."
+      }
+    },
+    {
+      "id": "breeze",
+      "label": "Làn gió nhẹ",
+      "difficulty": "short",
+      "calmVoice": "flute",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Mát mẻ · Dễ chịu",
+      "enWord": "breeze",
+      "enParts": [
+        {
+          "text": "br",
+          "color": "#fb7185",
+          "note": "1. cụm br"
+        },
+        {
+          "text": "ee",
+          "color": "#fbbf24",
+          "note": "2. e đôi"
+        },
+        {
+          "text": "ze",
+          "color": "#34d399",
+          "note": "3. đuôi -ze"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "A cool",
+          "type": "fast"
+        },
+        {
+          "text": "BREEZE",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "entered the room.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "A cool breeze... entered the room.",
+      "enMeaning": "Một làn gió mát khẽ ùa vào căn phòng.",
+      "zhChar": "风",
+      "zhPinyin": "fēng",
+      "zhHanViet": "Hán-Việt: Phong (Gió)",
+      "zhLayout": "Ngoài → Trong",
+      "zhSentence": "傍晚的微风让人神清气爽。",
+      "zhSentencePinyin": "Bàngwǎn de wēifēng ràng rén shénqīng-qìshuǎng.",
+      "zhStory": "Ngoài (Hồng) là khung gió mở, trong (Vàng) là luồng khí chuyển động.",
+      "zhBlocks": [
+        {
+          "name": "几 (Kỷ)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "乂 (Nghệ)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "b r e e z e",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "b r e a z e",
+          "isTargetFlaw": true,
+          "reason": "Nhầm \"ee\" thành \"ea\"."
+        },
+        {
+          "display": "b r e e z e",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"breeze\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "The setup"
+          },
+          {
+            "type": "fast",
+            "text": "was a"
+          },
+          {
+            "type": "stress",
+            "text": "BREEZE"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "with this guide."
+          }
+        ],
+        "speakText": "The setup was a breeze with this guide.",
+        "meaning": "Việc cài đặt diễn ra nhẹ nhàng nhờ hướng dẫn này.",
+        "zhSentence": "有了这份指南，配置过程非常轻松。",
+        "zhSentencePinyin": "Yǒu le zhè fèn zhǐnán, pèizhì guòchéng fēicháng qīngsōng."
+      },
+      "secondTrap": {
+        "display": "b r e e s e",
+        "isTargetFlaw": true,
+        "reason": "Nhầm \"ze\" thành \"se\"."
+      }
+    },
+    {
+      "id": "haven",
+      "label": "Bến đỗ bình yên",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "chime_arp",
+      "emotion": "An toàn · Che chở",
+      "enWord": "haven",
+      "enParts": [
+        {
+          "text": "ha",
+          "color": "#fb7185",
+          "note": "1. âm hei"
+        },
+        {
+          "text": "ven",
+          "color": "#fbbf24",
+          "note": "2. đuôi -ven"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Home is",
+          "type": "fast"
+        },
+        {
+          "text": "a quiet",
+          "type": "fast"
+        },
+        {
+          "text": "HAVEN",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "for my soul.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Home is a quiet haven... for my soul.",
+      "enMeaning": "Nhà là bến đỗ bình yên cho tâm hồn tôi.",
+      "zhChar": "港",
+      "zhPinyin": "gǎng",
+      "zhHanViet": "Hán-Việt: Cảng (Bến cảng)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "家永远是最温暖的避风港。",
+      "zhSentencePinyin": "Jiā yǒngyuǎn shì zuì wēnnuǎn de bìfēnggǎng.",
+      "zhStory": "Bên trái (Hồng) là mặt nước lặng, bên phải (Vàng) là bến neo đậu.",
+      "zhBlocks": [
+        {
+          "name": "氵 (Thủy)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "巷 (Hạng)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "h a v e n",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "h e a v e n",
+          "isTargetFlaw": true,
+          "reason": "Nhầm sang \"heaven\" (thiên đường)."
+        },
+        {
+          "display": "h a v e n",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"haven\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Our lounge"
+          },
+          {
+            "type": "fast",
+            "text": "is a"
+          },
+          {
+            "type": "stress",
+            "text": "HAVEN"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "for deep focus."
+          }
+        ],
+        "speakText": "Our lounge is a haven for deep focus.",
+        "meaning": "Khu vực yên tĩnh là nơi lý tưởng để tập trung sâu.",
+        "zhSentence": "我们的休息区很适合安静专注。",
+        "zhSentencePinyin": "Wǒmen de xiūxiqū hěn shìhé ānjìng zhuānzhù."
+      },
+      "secondTrap": {
+        "display": "h a v i n",
+        "isTargetFlaw": true,
+        "reason": "Nhầm \"en\" thành \"in\"."
+      }
+    },
+    {
+      "id": "sparkle",
+      "label": "Lấp lánh",
+      "difficulty": "short",
+      "calmVoice": "chime_arp",
+      "upbeatVoice": "synth_joy",
+      "emotion": "Rực rỡ · Tươi vui",
+      "enWord": "sparkle",
+      "enParts": [
+        {
+          "text": "spar",
+          "color": "#fb7185",
+          "note": "1. âm spa"
+        },
+        {
+          "text": "kle",
+          "color": "#fbbf24",
+          "note": "2. đuôi -kle"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Raindrops",
+          "type": "fast"
+        },
+        {
+          "text": "SPARKLE",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "under morning sun.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Raindrops sparkle... under morning sun.",
+      "enMeaning": "Giọt mưa lấp lánh dưới nắng sớm.",
+      "zhChar": "闪",
+      "zhPinyin": "shǎn",
+      "zhHanViet": "Hán-Việt: Thiểm (Ánh chớp)",
+      "zhLayout": "Ngoài → Trong",
+      "zhSentence": "湖面在阳光下闪闪发光。",
+      "zhSentencePinyin": "Húmiàn zài yángguāng xià shǎnshǎn fāguāng.",
+      "zhStory": "Ngoài (Hồng) là khung cửa, trong (Vàng) là bóng người lướt qua tia sáng.",
+      "zhBlocks": [
+        {
+          "name": "门 (Môn)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "人 (Nhân)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "s p a r k l e",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "s p a r k e l",
+          "isTargetFlaw": true,
+          "reason": "Đảo \"le\" thành \"el\"."
+        },
+        {
+          "display": "s p a r k l e",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"sparkle\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Add a little"
+          },
+          {
+            "type": "stress",
+            "text": "SPARKLE"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "to the hero banner."
+          }
+        ],
+        "speakText": "Add a little sparkle to the hero banner.",
+        "meaning": "Thêm chút điểm nhấn sáng cho banner đầu trang nhé.",
+        "zhSentence": "给首页横幅增加一点亮点吧。",
+        "zhSentencePinyin": "Gěi shǒuyè héngfú zēngjiā yìdiǎn liàngdiǎn ba."
+      },
+      "secondTrap": {
+        "display": "s p a c k l e",
+        "isTargetFlaw": true,
+        "reason": "Thiếu chữ \"r\"."
+      }
+    },
+    {
+      "id": "mellow",
+      "label": "Êm dịu",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Chín chắn · Nhẹ nhàng",
+      "enWord": "mellow",
+      "enParts": [
+        {
+          "text": "mel",
+          "color": "#fb7185",
+          "note": "1. âm mel"
+        },
+        {
+          "text": "low",
+          "color": "#fbbf24",
+          "note": "2. đuôi -low"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Evening light",
+          "type": "fast"
+        },
+        {
+          "text": "feels",
+          "type": "fast"
+        },
+        {
+          "text": "MELLOW",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "and soft.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Evening light feels mellow... and soft.",
+      "enMeaning": "Ánh chiều buông thật êm dịu và mềm mại.",
+      "zhChar": "醇",
+      "zhPinyin": "chún",
+      "zhHanViet": "Hán-Việt: Thuần (Êm đằm)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "这首曲子的旋律非常柔和醇厚。",
+      "zhSentencePinyin": "Zhè shǒu qǔzi de xuánlǜ fēicháng róuhé chúnhòu.",
+      "zhStory": "Bên trái (Hồng) là bình ủ lâu năm, bên phải (Vàng) là hương vị đằm thắm.",
+      "zhBlocks": [
+        {
+          "name": "酉 (Dậu)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "享 (Hưởng)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "m e l l o w",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "m e l o w",
+          "isTargetFlaw": true,
+          "reason": "Thiếu 1 chữ \"l\" ở cặp \"ll\"."
+        },
+        {
+          "display": "m e l l o w",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"mellow\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Keep the"
+          },
+          {
+            "type": "fast",
+            "text": "color tone"
+          },
+          {
+            "type": "stress",
+            "text": "MELLOW"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "for reading."
+          }
+        ],
+        "speakText": "Keep the color tone mellow for reading.",
+        "meaning": "Giữ tông màu dịu mắt để người dùng đọc lâu không mỏi.",
+        "zhSentence": "保持柔和的色调以方便阅读。",
+        "zhSentencePinyin": "Bǎochí róuhé de sèdiào yǐ fāngbiàn yuèdú."
+      },
+      "secondTrap": {
+        "display": "m e l l o",
+        "isTargetFlaw": true,
+        "reason": "Thiếu chữ \"w\" ở cuối."
+      }
+    },
+    {
+      "id": "thrive",
+      "label": "Phát triển mạnh",
+      "difficulty": "short",
+      "calmVoice": "guzheng",
+      "upbeatVoice": "synth_joy",
+      "emotion": "Vươn lên · Sung sức",
+      "enWord": "thrive",
+      "enParts": [
+        {
+          "text": "th",
+          "color": "#fb7185",
+          "note": "1. cụm th"
+        },
+        {
+          "text": "ri",
+          "color": "#fbbf24",
+          "note": "2. âm rai"
+        },
+        {
+          "text": "ve",
+          "color": "#34d399",
+          "note": "3. đuôi -ve"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Plants",
+          "type": "fast"
+        },
+        {
+          "text": "THRIVE",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "when cared for daily.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Plants thrive... when cared for daily.",
+      "enMeaning": "Cây cối vươn xanh khi được chăm sóc mỗi ngày.",
+      "zhChar": "兴",
+      "zhPinyin": "xīng",
+      "zhHanViet": "Hán-Việt: Hưng (Hưng thịnh)",
+      "zhLayout": "Trên → Dưới",
+      "zhSentence": "团队在良性竞争中不断成长。",
+      "zhSentencePinyin": "Tuánduì zài liángxìng jìngzhēng zhōng búduàn chéngzhǎng.",
+      "zhStory": "Trên (Hồng) là đôi tay cùng nâng, dưới (Vàng) là nền tảng vững vàng.",
+      "zhBlocks": [
+        {
+          "name": "同 (Đồng)",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "八 (Bát)",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "t h r i v e",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "t r i v e",
+          "isTargetFlaw": true,
+          "reason": "Thiếu chữ \"h\" sau \"t\"."
+        },
+        {
+          "display": "t h r i v e",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"thrive\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Remote teams"
+          },
+          {
+            "type": "stress",
+            "text": "THRIVE"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "with clear docs."
+          }
+        ],
+        "speakText": "Remote teams thrive with clear docs.",
+        "meaning": "Nhóm làm từ xa phát triển rất tốt khi tài liệu rõ ràng.",
+        "zhSentence": "清晰的文档能让远程团队高效成长。",
+        "zhSentencePinyin": "Qīngxī de wéndàng néng ràng yuǎnchéng tuánduì gāoxiào chéngzhǎng."
+      },
+      "secondTrap": {
+        "display": "t h r i v",
+        "isTargetFlaw": true,
+        "reason": "Thiếu chữ \"e\" cuối."
+      }
+    },
+    {
+      "id": "align",
+      "label": "Đồng bộ",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "marimba_pop",
+      "emotion": "Thẳng hàng · Thống nhất",
+      "enWord": "align",
+      "enParts": [
+        {
+          "text": "a",
+          "color": "#fb7185",
+          "note": "1. âm nhẹ"
+        },
+        {
+          "text": "lign",
+          "color": "#fbbf24",
+          "note": "2. g câm"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Take time",
+          "type": "fast"
+        },
+        {
+          "text": "to",
+          "type": "fast"
+        },
+        {
+          "text": "ALIGN",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "heart and mind.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Take time to align... heart and mind.",
+      "enMeaning": "Dành thời gian để tâm và trí đồng điệu.",
+      "zhChar": "齐",
+      "zhPinyin": "qí",
+      "zhHanViet": "Hán-Việt: Tề (Đều đặn)",
+      "zhLayout": "Trên → Dưới",
+      "zhSentence": "我们先把目标对齐一下。",
+      "zhSentencePinyin": "Wǒmen xiān bǎ mùbiāo duìqí yíxià.",
+      "zhStory": "Trên (Hồng) là mũi nhọn thẳng tắp, dưới (Vàng) là hàng ngũ ngay ngắn.",
+      "zhBlocks": [
+        {
+          "name": "文 (Văn)",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "刂 (Đao)",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "a l i g n",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "a l i n e",
+          "isTargetFlaw": true,
+          "reason": "Sai g câm thành -line."
+        },
+        {
+          "display": "a l i g n",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"align\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Let us"
+          },
+          {
+            "type": "stress",
+            "text": "ALIGN"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "on priorities today."
+          }
+        ],
+        "speakText": "Let us align on priorities today.",
+        "meaning": "Hôm nay mình cùng thống nhất lại các việc ưu tiên nhé.",
+        "zhSentence": "今天我们先就工作重点达成一致。",
+        "zhSentencePinyin": "Jīntiān wǒmen xiān jiù gōngzuò zhòngdiǎn dáchéng yízhì."
+      },
+      "secondTrap": {
+        "display": "a l l i g n",
+        "isTargetFlaw": true,
+        "reason": "Thừa 1 chữ \"l\"."
+      }
+    },
+    {
+      "id": "bright",
+      "label": "Tươi sáng",
+      "difficulty": "short",
+      "calmVoice": "chime_arp",
+      "upbeatVoice": "synth_joy",
+      "emotion": "Rạng rỡ · Lạc quan",
+      "enWord": "bright",
+      "enParts": [
+        {
+          "text": "br",
+          "color": "#fb7185",
+          "note": "1. cụm br"
+        },
+        {
+          "text": "ight",
+          "color": "#fbbf24",
+          "note": "2. gh câm"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Look toward",
+          "type": "fast"
+        },
+        {
+          "text": "the",
+          "type": "fast"
+        },
+        {
+          "text": "BRIGHT",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "morning sky.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Look toward the bright... morning sky.",
+      "enMeaning": "Ngước nhìn bầu trời buổi sớm thật tươi sáng.",
+      "zhChar": "明",
+      "zhPinyin": "míng",
+      "zhHanViet": "Hán-Việt: Minh (Sáng suốt)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "今天的阳光格外明亮。",
+      "zhSentencePinyin": "Jīntiān de yángguāng géwài míngliàng.",
+      "zhStory": "Bên trái (Hồng) là mặt trời, bên phải (Vàng) là mặt trăng cùng tỏa sáng.",
+      "zhBlocks": [
+        {
+          "name": "日 (Nhật)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "月 (Nguyệt)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "b r i g h t",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "b r i t e",
+          "isTargetFlaw": true,
+          "reason": "Bỏ mất cụm \"gh\" câm."
+        },
+        {
+          "display": "b r i g h t",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"bright\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "The outlook"
+          },
+          {
+            "type": "fast",
+            "text": "looks very"
+          },
+          {
+            "type": "stress",
+            "text": "BRIGHT"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "this year."
+          }
+        ],
+        "speakText": "The outlook looks very bright this year.",
+        "meaning": "Triển vọng năm nay trông rất khả quan.",
+        "zhSentence": "今年的前景看起来非常光明。",
+        "zhSentencePinyin": "Jīnnián de qiánjǐng kànqǐlái fēicháng guāngmíng."
+      },
+      "secondTrap": {
+        "display": "b r i g t h",
+        "isTargetFlaw": true,
+        "reason": "Đảo \"ht\" thành \"th\"."
+      }
+    },
+    {
+      "id": "at_peace",
+      "label": "An yên",
+      "difficulty": "short",
+      "calmVoice": "flute",
+      "upbeatVoice": "chime_arp",
+      "emotion": "Thanh thản · Nhẹ lòng",
+      "enWord": "at peace",
+      "enParts": [
+        {
+          "text": "at",
+          "color": "#fb7185",
+          "note": "1. cụm trạng"
+        },
+        {
+          "text": "pea",
+          "color": "#fbbf24",
+          "note": "2. âm i dài"
+        },
+        {
+          "text": "ce",
+          "color": "#34d399",
+          "note": "3. đuôi -ce"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "She felt",
+          "type": "fast"
+        },
+        {
+          "text": "AT PEACE",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "by the lake.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "She felt at peace... by the lake.",
+      "enMeaning": "Cô ấy thấy lòng an yên bên mặt hồ.",
+      "zhChar": "宁",
+      "zhPinyin": "níng",
+      "zhHanViet": "Hán-Việt: Ninh (Yên ổn)",
+      "zhLayout": "Trên → Dưới",
+      "zhSentence": "坐在湖边让人内心很安宁。",
+      "zhSentencePinyin": "Zuò zài húbiān ràng rén nèixīn hěn ānníng.",
+      "zhStory": "Trên (Hồng) là mái che bình an, dưới (Vàng) là trái tim tĩnh tại.",
+      "zhBlocks": [
+        {
+          "name": "宀 (Miên)",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "心丁 (Tâm Đinh)",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "a t   p e a c e",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "a t   p i e c e",
+          "isTargetFlaw": true,
+          "reason": "Nhầm sang \"piece\"."
+        },
+        {
+          "display": "a t   p e a c e",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"at peace\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "The team is"
+          },
+          {
+            "type": "stress",
+            "text": "AT PEACE"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "with the final choice."
+          }
+        ],
+        "speakText": "The team is at peace with the final choice.",
+        "meaning": "Cả nhóm hoàn toàn thoải mái với lựa chọn cuối cùng.",
+        "zhSentence": "团队对最终决定都很安心。",
+        "zhSentencePinyin": "Tuánduì duì zuìzhōng juédìng dōu hěn ānxīn."
+      },
+      "secondTrap": {
+        "display": "a t   p e a s e",
+        "isTargetFlaw": true,
+        "reason": "Nhầm \"ce\" thành \"se\"."
+      }
+    },
+    {
+      "id": "on_board",
+      "label": "Đồng thuận tham gia",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "marimba_pop",
+      "emotion": "Sẵn sàng · Góp sức",
+      "enWord": "on board",
+      "enParts": [
+        {
+          "text": "on",
+          "color": "#fb7185",
+          "note": "1. cụm mở"
+        },
+        {
+          "text": "bo",
+          "color": "#fbbf24",
+          "note": "2. âm bo"
+        },
+        {
+          "text": "ard",
+          "color": "#34d399",
+          "note": "3. đuôi -ard"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Welcome",
+          "type": "fast"
+        },
+        {
+          "text": "ON BOARD",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "with us today.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Welcome on board... with us today.",
+      "enMeaning": "Chào mừng bạn đồng hành cùng chúng tôi hôm nay.",
+      "zhChar": "入",
+      "zhPinyin": "rù",
+      "zhHanViet": "Hán-Việt: Nhập (Tham gia)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "欢迎加入我们的新项目。",
+      "zhSentencePinyin": "Huānyíng jiārù wǒmen de xīn xiàngmù.",
+      "zhStory": "Hai nét chụm vào nhau tượng trưng cho sự gia nhập chung đường.",
+      "zhBlocks": [
+        {
+          "name": "丿 (Phiệt)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "乀 (Phất)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "o n   b o a r d",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "o n   b o r d",
+          "isTargetFlaw": true,
+          "reason": "Thiếu chữ \"a\" trong \"oa\"."
+        },
+        {
+          "display": "o n   b o a r d",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"on board\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "All leads are"
+          },
+          {
+            "type": "stress",
+            "text": "ON BOARD"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "with the new plan."
+          }
+        ],
+        "speakText": "All leads are on board with the new plan.",
+        "meaning": "Các trưởng nhóm đều đã đồng thuận với kế hoạch mới.",
+        "zhSentence": "所有负责人都认可这个新计划。",
+        "zhSentencePinyin": "Suǒyǒu fùzérén dōu rènkě zhège xīn jìhuà."
+      },
+      "secondTrap": {
+        "display": "o n   b a o r d",
+        "isTargetFlaw": true,
+        "reason": "Đảo \"oa\" thành \"ao\"."
+      }
+    },
+    {
+      "id": "follow_up",
+      "label": "Theo sát tiếp nối",
+      "difficulty": "short",
+      "calmVoice": "kalimba_pop",
+      "upbeatVoice": "edm_pluck",
+      "emotion": "Chu đáo · Chủ động",
+      "enWord": "follow up",
+      "enParts": [
+        {
+          "text": "fol",
+          "color": "#fb7185",
+          "note": "1. âm fo"
+        },
+        {
+          "text": "low",
+          "color": "#fbbf24",
+          "note": "2. ll đôi"
+        },
+        {
+          "text": "up",
+          "color": "#34d399",
+          "note": "3. tiếp nối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "I will",
+          "type": "fast"
+        },
+        {
+          "text": "FOLLOW UP",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "tomorrow morning.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "I will follow up... tomorrow morning.",
+      "enMeaning": "Tôi sẽ hỏi thăm lại vào sáng mai.",
+      "zhChar": "跟",
+      "zhPinyin": "gēn",
+      "zhHanViet": "Hán-Việt: Cân (Theo sát)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "明天我再跟进一下进展。",
+      "zhSentencePinyin": "Míngtiān wǒ zài gēnjìn yíxià jìnzhǎn.",
+      "zhStory": "Bên trái (Hồng) là bước chân, bên phải (Vàng) là dấu mốc theo sát.",
+      "zhBlocks": [
+        {
+          "name": "足 (Túc)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "艮 (Cấn)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "f o l l o w   u p",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "f o l o w   u p",
+          "isTargetFlaw": true,
+          "reason": "Thiếu 1 chữ \"l\"."
+        },
+        {
+          "display": "f o l l o w   u p",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"follow up\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Please"
+          },
+          {
+            "type": "stress",
+            "text": "FOLLOW UP"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "with the vendor today."
+          }
+        ],
+        "speakText": "Please follow up with the vendor today.",
+        "meaning": "Nhờ bạn theo sát lại bên nhà cung cấp trong hôm nay nhé.",
+        "zhSentence": "请今天跟进一下供应商。",
+        "zhSentencePinyin": "Qǐng jīntiān gēnjìn yíxià gōngyìngshāng."
+      },
+      "secondTrap": {
+        "display": "f o l l o w   o p",
+        "isTargetFlaw": true,
+        "reason": "Nhầm \"up\" thành \"op\"."
+      }
+    },
+    {
+      "id": "wrap_up",
+      "label": "Gói gọn kết thúc",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "marimba_pop",
+      "emotion": "Hoàn tất · Gọn gàng",
+      "enWord": "wrap up",
+      "enParts": [
+        {
+          "text": "wr",
+          "color": "#fb7185",
+          "note": "1. w câm"
+        },
+        {
+          "text": "ap",
+          "color": "#fbbf24",
+          "note": "2. vần -ap"
+        },
+        {
+          "text": "up",
+          "color": "#34d399",
+          "note": "3. gói gọn"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Let us",
+          "type": "fast"
+        },
+        {
+          "text": "WRAP UP",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "before sunset.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Let us wrap up... before sunset.",
+      "enMeaning": "Mình gói gọn mọi thứ trước khi mặt trời lặn nhé.",
+      "zhChar": "收",
+      "zhPinyin": "shōu",
+      "zhHanViet": "Hán-Việt: Thu (Thu gọn)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "我们准备收尾结束今天的工作。",
+      "zhSentencePinyin": "Wǒmen zhǔnbèi shōuwěi jiéshù jīntiān de gōngzuò.",
+      "zhStory": "Bên trái (Hồng) là sợi dây thu lại, bên phải (Vàng) là bàn tay hoàn tất.",
+      "zhBlocks": [
+        {
+          "name": "丩 (Cưu)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "攵 (Phộc)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "w r a p   u p",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "r a p   u p",
+          "isTargetFlaw": true,
+          "reason": "Rơi mất chữ \"w\" câm."
+        },
+        {
+          "display": "w r a p   u p",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"wrap up\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Let us"
+          },
+          {
+            "type": "stress",
+            "text": "WRAP UP"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "the meeting in five."
+          }
+        ],
+        "speakText": "Let us wrap up the meeting in five.",
+        "meaning": "Mình chốt lại cuộc họp trong 5 phút nữa nhé.",
+        "zhSentence": "我们在五分钟内结束这次会议。",
+        "zhSentencePinyin": "Wǒmen zài wǔ fēnzhōng nèi jiéshù zhè cì huìyì."
+      },
+      "secondTrap": {
+        "display": "w r a p p   u p",
+        "isTargetFlaw": true,
+        "reason": "Gấp đôi nhầm chữ \"p\"."
+      }
+    },
+    {
+      "id": "break_down",
+      "label": "Chia nhỏ ra",
+      "difficulty": "short",
+      "calmVoice": "guzheng",
+      "upbeatVoice": "edm_pluck",
+      "emotion": "Rành mạch · Dễ hiểu",
+      "enWord": "break down",
+      "enParts": [
+        {
+          "text": "br",
+          "color": "#fb7185",
+          "note": "1. cụm br"
+        },
+        {
+          "text": "eak",
+          "color": "#fbbf24",
+          "note": "2. đọc êi"
+        },
+        {
+          "text": "down",
+          "color": "#34d399",
+          "note": "3. tách nhỏ"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Let us",
+          "type": "fast"
+        },
+        {
+          "text": "BREAK DOWN",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "one step at a time.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Let us break down... one step at a time.",
+      "enMeaning": "Hãy chia nhỏ ra để làm từng bước một.",
+      "zhChar": "拆",
+      "zhPinyin": "chāi",
+      "zhHanViet": "Hán-Việt: Sách (Tách nhỏ)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "把大目标拆解成小任务。",
+      "zhSentencePinyin": "Bǎ dà mùbiāo chāijiě chéng xiǎo rènwu.",
+      "zhStory": "Bên trái (Hồng) là bàn tay, bên phải (Vàng) là nhát cắt tách gọn.",
+      "zhBlocks": [
+        {
+          "name": "扌 (Thủ)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "斥 (Xích)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "b r e a k   d o w n",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "b r a k e   d o w n",
+          "isTargetFlaw": true,
+          "reason": "Nhầm sang \"brake\" (phanh xe)."
+        },
+        {
+          "display": "b r e a k   d o w n",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"break down\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Can you"
+          },
+          {
+            "type": "stress",
+            "text": "BREAK DOWN"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "the cost by phase?"
+          }
+        ],
+        "speakText": "Can you break down the cost by phase?",
+        "meaning": "Bạn tách nhỏ chi phí theo từng giai đoạn giúp mình được không?",
+        "zhSentence": "你能按阶段拆分一下费用吗？",
+        "zhSentencePinyin": "Níng néng àn jiēduàn chāifēn yíxià fèiyòng ma?"
+      },
+      "secondTrap": {
+        "display": "b r e e k   d o w n",
+        "isTargetFlaw": true,
+        "reason": "Nhầm \"ea\" thành \"ee\"."
+      }
+    },
+    {
+      "id": "check_in",
+      "label": "Hỏi thăm / Điểm danh",
+      "difficulty": "short",
+      "calmVoice": "kalimba_pop",
+      "upbeatVoice": "synth_joy",
+      "emotion": "Quan tâm · Kết nối",
+      "enWord": "check in",
+      "enParts": [
+        {
+          "text": "ch",
+          "color": "#fb7185",
+          "note": "1. cụm ch"
+        },
+        {
+          "text": "eck",
+          "color": "#fbbf24",
+          "note": "2. vần -eck"
+        },
+        {
+          "text": "in",
+          "color": "#34d399",
+          "note": "3. kết nối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Just wanted to",
+          "type": "fast"
+        },
+        {
+          "text": "CHECK IN",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "on how you feel.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Just wanted to check in... on how you feel.",
+      "enMeaning": "Chỉ muốn hỏi thăm xem hôm nay bạn thấy thế nào.",
+      "zhChar": "问",
+      "zhPinyin": "wèn",
+      "zhHanViet": "Hán-Việt: Vấn (Hỏi thăm)",
+      "zhLayout": "Ngoài → Trong",
+      "zhSentence": "今天特地来问候你一下。",
+      "zhSentencePinyin": "Jīntiān tèdì lái wènhòu nǐ yíxià.",
+      "zhStory": "Ngoài (Hồng) là cánh cửa, trong (Vàng) là lời hỏi thăm ân cần.",
+      "zhBlocks": [
+        {
+          "name": "门 (Môn)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "口 (Khẩu)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "c h e c k   i n",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "c h e k   i n",
+          "isTargetFlaw": true,
+          "reason": "Thiếu chữ \"c\" trước \"k\"."
+        },
+        {
+          "display": "c h e c k   i n",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"check in\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "We have a"
+          },
+          {
+            "type": "fast",
+            "text": "quick"
+          },
+          {
+            "type": "stress",
+            "text": "CHECK IN"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "every Monday."
+          }
+        ],
+        "speakText": "We have a quick check in every Monday.",
+        "meaning": "Nhóm có buổi cập nhật nhanh vào mỗi sáng thứ Hai.",
+        "zhSentence": "我们每周一都有简短的进度同步。",
+        "zhSentencePinyin": "Wǒmen měi zhōuyī dōu yǒu jiǎnduǎn de jìndù tóngbù."
+      },
+      "secondTrap": {
+        "display": "s h e c k   i n",
+        "isTargetFlaw": true,
+        "reason": "Nhầm \"ch\" thành \"sh\"."
+      }
+    },
+    {
+      "id": "look_forward",
+      "label": "Mong chờ",
+      "difficulty": "long",
+      "calmVoice": "chime_arp",
+      "upbeatVoice": "synth_joy",
+      "emotion": "Háo hức · Kỳ vọng",
+      "enWord": "look forward",
+      "enParts": [
+        {
+          "text": "look",
+          "color": "#fb7185",
+          "note": "1. hướng nhìn"
+        },
+        {
+          "text": "for",
+          "color": "#fbbf24",
+          "note": "2. phía trước"
+        },
+        {
+          "text": "ward",
+          "color": "#34d399",
+          "note": "3. tiến về"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "I",
+          "type": "fast"
+        },
+        {
+          "text": "LOOK FORWARD",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "to seeing you.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "I look forward... to seeing you.",
+      "enMeaning": "Tôi rất mong chờ ngày được gặp lại bạn.",
+      "zhChar": "盼",
+      "zhPinyin": "pàn",
+      "zhHanViet": "Hán-Việt: Phán (Mong ngóng)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "我很期待与你再次见面。",
+      "zhSentencePinyin": "Wǒ hěn qīdài yǔ nǐ zàicì jiànmiàn.",
+      "zhStory": "Bên trái (Hồng) là ánh mắt, bên phải (Vàng) là tia nhìn hướng về phía trước.",
+      "zhBlocks": [
+        {
+          "name": "目 (Mục)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "分 (Phân)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "l o o k   f o r w a r d",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "l o o k   f o w a r d",
+          "isTargetFlaw": true,
+          "reason": "Thiếu chữ \"r\" đầu tiên trong \"forward\"."
+        },
+        {
+          "display": "l o o k   f o r w a r d",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"look forward\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "We"
+          },
+          {
+            "type": "stress",
+            "text": "LOOK FORWARD"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "to your feedback."
+          }
+        ],
+        "speakText": "We look forward to your feedback.",
+        "meaning": "Chúng tôi rất mong nhận được phản hồi từ bạn.",
+        "zhSentence": "期待收到您的宝贵反馈。",
+        "zhSentencePinyin": "Qīdài shōudào nín de bǎoguì fǎnkuì."
+      },
+      "secondTrap": {
+        "display": "l o k   f o r w a r d",
+        "isTargetFlaw": true,
+        "reason": "Thiếu 1 chữ \"o\" trong \"look\"."
+      }
+    },
+    {
+      "id": "balanced",
+      "label": "Cân bằng",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Hài hòa · Vững vàng",
+      "enWord": "balanced",
+      "enParts": [
+        {
+          "text": "ba",
+          "color": "#fb7185",
+          "note": "1. âm ba"
+        },
+        {
+          "text": "lan",
+          "color": "#fbbf24",
+          "note": "2. âm nhẹ"
+        },
+        {
+          "text": "ced",
+          "color": "#34d399",
+          "note": "3. đuôi -ced"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "A",
+          "type": "fast"
+        },
+        {
+          "text": "BALANCED",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "day feels lighter.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "A balanced... day feels lighter.",
+      "enMeaning": "Một ngày cân bằng khiến lòng nhẹ nhàng hơn nhiều.",
+      "zhChar": "衡",
+      "zhPinyin": "héng",
+      "zhHanViet": "Hán-Việt: Hành (Cân bằng)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "保持均衡的作息很重要。",
+      "zhSentencePinyin": "Bǎochí jūnhéng de zuòxī hěn zhòngyào.",
+      "zhStory": "Bên trái (Hồng) là bước đi, bên phải (Vàng) là cán cân chuẩn xác.",
+      "zhBlocks": [
+        {
+          "name": "彳 (Xích)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "鱼大 (Ngư Đại)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "b a l a n c e d",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "b a l l a n c e d",
+          "isTargetFlaw": true,
+          "reason": "Thừa 1 chữ \"l\"."
+        },
+        {
+          "display": "b a l a n c e d",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"balanced\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "We need a"
+          },
+          {
+            "type": "stress",
+            "text": "BALANCED"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "workload across teams."
+          }
+        ],
+        "speakText": "We need a balanced workload across teams.",
+        "meaning": "Mình cần phân bổ khối lượng công việc cân bằng giữa các nhóm.",
+        "zhSentence": "我们需要均衡分配各团队的工作量。",
+        "zhSentencePinyin": "Wǒmen xūyào jūnhéng fēnpèi gè tuánduì de gōngzuòliàng."
+      },
+      "secondTrap": {
+        "display": "b a l a n s e d",
+        "isTargetFlaw": true,
+        "reason": "Nhầm \"ce\" thành \"se\"."
+      }
+    },
+    {
+      "id": "thoughtful",
+      "label": "Chu đáo",
+      "difficulty": "long",
+      "calmVoice": "flute",
+      "upbeatVoice": "chime_arp",
+      "emotion": "Sâu sắc · Tinh tế",
+      "enWord": "thoughtful",
+      "enParts": [
+        {
+          "text": "though",
+          "color": "#fb7185",
+          "note": "1. gh câm"
+        },
+        {
+          "text": "t",
+          "color": "#fbbf24",
+          "note": "2. âm t"
+        },
+        {
+          "text": "ful",
+          "color": "#34d399",
+          "note": "3. đuôi -ful 1 l"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "That was a",
+          "type": "fast"
+        },
+        {
+          "text": "THOUGHTFUL",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "gesture today.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "That was a thoughtful... gesture today.",
+      "enMeaning": "Hành động hôm nay thật sự rất chu đáo.",
+      "zhChar": "贴",
+      "zhPinyin": "tiē",
+      "zhHanViet": "Hán-Việt: Thiếp (Ân cần)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "你考虑得真是太周到体贴了。",
+      "zhSentencePinyin": "Nǐ kǎolǜ de zhēnshì tài zhōudào tǐtiē le.",
+      "zhStory": "Bên trái (Hồng) là tấm lòng quý giá, bên phải (Vàng) là sự chăm chút tỉ mỉ.",
+      "zhBlocks": [
+        {
+          "name": "贝 (Bối)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "占 (Chiếm)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "t h o u g h t f u l",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "t h o u g h t f u l l",
+          "isTargetFlaw": true,
+          "reason": "Thừa 1 chữ \"l\" ở cuối."
+        },
+        {
+          "display": "t h o u g h t f u l",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"thoughtful\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Thank you for"
+          },
+          {
+            "type": "fast",
+            "text": "your"
+          },
+          {
+            "type": "stress",
+            "text": "THOUGHTFUL"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "review notes."
+          }
+        ],
+        "speakText": "Thank you for your thoughtful review notes.",
+        "meaning": "Cảm ơn những ghi chú góp ý rất tâm huyết của bạn.",
+        "zhSentence": "感谢您细心周到的评审意见。",
+        "zhSentencePinyin": "Gǎnxiè nín xìxīn zhōudào de píngshěn yìjiàn."
+      },
+      "secondTrap": {
+        "display": "t h o u g t f u l",
+        "isTargetFlaw": true,
+        "reason": "Thiếu chữ \"h\" trong \"gh\"."
+      }
+    },
+    {
+      "id": "confident",
+      "label": "Tự tin",
+      "difficulty": "long",
+      "calmVoice": "guzheng",
+      "upbeatVoice": "synth_joy",
+      "emotion": "Vững vàng · Tin mình",
+      "enWord": "confident",
+      "enParts": [
+        {
+          "text": "con",
+          "color": "#fb7185",
+          "note": "1. tiền tố con"
+        },
+        {
+          "text": "fi",
+          "color": "#fbbf24",
+          "note": "2. trọng âm"
+        },
+        {
+          "text": "dent",
+          "color": "#34d399",
+          "note": "3. đuôi -dent"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Speak with a",
+          "type": "fast"
+        },
+        {
+          "text": "CONFIDENT",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "and calm tone.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Speak with a confident... and calm tone.",
+      "enMeaning": "Nói với giọng điệu tự tin và điềm tĩnh.",
+      "zhChar": "信",
+      "zhPinyin": "xìn",
+      "zhHanViet": "Hán-Việt: Tín (Tự tin)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "准备充分就会更加自信。",
+      "zhSentencePinyin": "Zhǔnbèi chōngfèn jiù huì gèngjiā zìxìn.",
+      "zhStory": "Bên trái (Hồng) là con người, bên phải (Vàng) là lời nói chắc chắn.",
+      "zhBlocks": [
+        {
+          "name": "亻 (Nhân)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "言 (Ngôn)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "c o n f i d e n t",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "c o n f i d a n t",
+          "isTargetFlaw": true,
+          "reason": "Nhầm \"ent\" thành \"ant\"."
+        },
+        {
+          "display": "c o n f i d e n t",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"confident\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "We feel"
+          },
+          {
+            "type": "stress",
+            "text": "CONFIDENT"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "about Friday launch."
+          }
+        ],
+        "speakText": "We feel confident about Friday launch.",
+        "meaning": "Chúng tôi rất tự tin cho đợt ra mắt vào thứ Sáu.",
+        "zhSentence": "我们对周五的上线非常有信心。",
+        "zhSentencePinyin": "Wǒmen duì zhōuwǔ de shàngxiàn fēicháng yǒu xìnxīn."
+      },
+      "secondTrap": {
+        "display": "c o m f i d e n t",
+        "isTargetFlaw": true,
+        "reason": "Nhầm \"con\" thành \"com\"."
+      }
+    },
+    {
+      "id": "refreshing",
+      "label": "Tươi mát",
+      "difficulty": "long",
+      "calmVoice": "chime_arp",
+      "upbeatVoice": "marimba_pop",
+      "emotion": "Sảng khoái · Mới mẻ",
+      "enWord": "refreshing",
+      "enParts": [
+        {
+          "text": "re",
+          "color": "#fb7185",
+          "note": "1. tiền tố re"
+        },
+        {
+          "text": "fresh",
+          "color": "#fbbf24",
+          "note": "2. tươi mới"
+        },
+        {
+          "text": "ing",
+          "color": "#34d399",
+          "note": "3. đuôi -ing"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Morning rain",
+          "type": "fast"
+        },
+        {
+          "text": "feels so",
+          "type": "fast"
+        },
+        {
+          "text": "REFRESHING",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "today.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Morning rain feels so refreshing... today.",
+      "enMeaning": "Cơn mưa buổi sáng hôm nay thật sảng khoái.",
+      "zhChar": "爽",
+      "zhPinyin": "shuǎng",
+      "zhHanViet": "Hán-Việt: Sảng (Sảng khoái)",
+      "zhLayout": "Trên → Dưới",
+      "zhSentence": "雨后的空气令人神清气爽。",
+      "zhSentencePinyin": "Yǔhòu de kōngqì lìng rén shénqīng-qìshuǎng.",
+      "zhStory": "Trên (Hồng) là bầu trời mở rộng, dưới (Vàng) là luồng gió mát lan tỏa.",
+      "zhBlocks": [
+        {
+          "name": "大 (Đại)",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "爻 (Hào)",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "r e f r e s h i n g",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "r e f e s h i n g",
+          "isTargetFlaw": true,
+          "reason": "Thiếu chữ \"r\" trong \"fresh\"."
+        },
+        {
+          "display": "r e f r e s h i n g",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"refreshing\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Your perspective"
+          },
+          {
+            "type": "fast",
+            "text": "is truly"
+          },
+          {
+            "type": "stress",
+            "text": "REFRESHING"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "for the team."
+          }
+        ],
+        "speakText": "Your perspective is truly refreshing for the team.",
+        "meaning": "Góc nhìn của bạn thực sự mang lại luồng gió mới cho nhóm.",
+        "zhSentence": "你的视角为团队带来了全新的启发。",
+        "zhSentencePinyin": "Nǐ de shìjiǎo wèi tuánduì dàilái le quánxīn de qǐfā."
+      },
+      "secondTrap": {
+        "display": "r e f r e c h i n g",
+        "isTargetFlaw": true,
+        "reason": "Nhầm \"sh\" thành \"ch\"."
+      }
+    },
+    {
+      "id": "comfort",
+      "label": "An ủi",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Dịu dàng · Che chở",
+      "enWord": "comfort",
+      "enParts": [
+        {
+          "text": "com",
+          "color": "#fb7185",
+          "note": "1. tiền tố com"
+        },
+        {
+          "text": "fort",
+          "color": "#fbbf24",
+          "note": "2. âm fơt"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Quiet presence",
+          "type": "fast"
+        },
+        {
+          "text": "brings",
+          "type": "fast"
+        },
+        {
+          "text": "COMFORT",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "to the heart.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Quiet presence brings comfort... to the heart.",
+      "enMeaning": "Sự hiện diện lặng lẽ mang lại niềm an ủi cho trái tim.",
+      "zhChar": "慰",
+      "zhPinyin": "wèi",
+      "zhHanViet": "Hán-Việt: Úy (An ủi)",
+      "zhLayout": "Trên → Dưới",
+      "zhSentence": "朋友的一句安慰让人暖心。",
+      "zhSentencePinyin": "Péngyou de yí jù ānwèi ràng rén nuǎnxīn.",
+      "zhStory": "Trên (Hồng) là sự chăm sóc ân cần, dưới (Vàng) là trái tim được vỗ về.",
+      "zhBlocks": [
+        {
+          "name": "尉 (Úy)",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "心 (Tâm)",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "c o m f o r t",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "c o n f o r t",
+          "isTargetFlaw": true,
+          "reason": "Nhầm \"com\" thành \"con\"."
+        },
+        {
+          "display": "c o m f o r t",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"comfort\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Stay within"
+          },
+          {
+            "type": "fast",
+            "text": "your"
+          },
+          {
+            "type": "stress",
+            "text": "COMFORT"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "zone or stretch gently."
+          }
+        ],
+        "speakText": "Stay within your comfort zone or stretch gently.",
+        "meaning": "Giữ nhịp thoải mái hoặc thử thách bản thân từng chút một.",
+        "zhSentence": "在舒适区外温和地拓展能力。",
+        "zhSentencePinyin": "Zài shūshìqū wài wēnhé de tuòzhǎn nénglì."
+      },
+      "secondTrap": {
+        "display": "c o m f e r t",
+        "isTargetFlaw": true,
+        "reason": "Nhầm \"or\" thành \"er\"."
+      }
+    },
+    {
+      "id": "dedicated",
+      "label": "Tận tâm",
+      "difficulty": "long",
+      "calmVoice": "guzheng",
+      "upbeatVoice": "marimba_pop",
+      "emotion": "Chuyên chú · Bền bỉ",
+      "enWord": "dedicated",
+      "enParts": [
+        {
+          "text": "de",
+          "color": "#fb7185",
+          "note": "1. âm de"
+        },
+        {
+          "text": "di",
+          "color": "#fbbf24",
+          "note": "2. âm di"
+        },
+        {
+          "text": "ca",
+          "color": "#34d399",
+          "note": "3. trọng âm"
+        },
+        {
+          "text": "ted",
+          "color": "#38bdf8",
+          "note": "4. đuôi -ted"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "She stayed",
+          "type": "fast"
+        },
+        {
+          "text": "DEDICATED",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "to her craft.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "She stayed dedicated... to her craft.",
+      "enMeaning": "Cô ấy luôn tận tâm với nghề mình đã chọn.",
+      "zhChar": "敬",
+      "zhPinyin": "jìng",
+      "zhHanViet": "Hán-Việt: Kính (Tôn kính / Tận tụy)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "她对待每一件作品都很敬业。",
+      "zhSentencePinyin": "Tā duìdài měi yí jiàn zuòpǐn dōu hěn jìngyè.",
+      "zhStory": "Bên trái (Hồng) là sự cẩn trọng, bên phải (Vàng) là hành động dốc lòng.",
+      "zhBlocks": [
+        {
+          "name": "苟 (Cẩu)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "攵 (Phộc)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "d e d i c a t e d",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "d e d i c a t t e d",
+          "isTargetFlaw": true,
+          "reason": "Thừa 1 chữ \"t\"."
+        },
+        {
+          "display": "d e d i c a t e d",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"dedicated\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "We have a"
+          },
+          {
+            "type": "stress",
+            "text": "DEDICATED"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "channel for urgent bugs."
+          }
+        ],
+        "speakText": "We have a dedicated channel for urgent bugs.",
+        "meaning": "Chúng ta có kênh riêng chuyên xử lý các lỗi khẩn cấp.",
+        "zhSentence": "我们有专门处理紧急问题的频道。",
+        "zhSentencePinyin": "Wǒmen yǒu zhuānmén chǔlǐ jǐnjí wèntí de píndào."
+      },
+      "secondTrap": {
+        "display": "d e d e c a t e d",
+        "isTargetFlaw": true,
+        "reason": "Nhầm \"i\" thành \"e\"."
+      }
+    },
+    {
+      "id": "serene",
+      "label": "Thanh tịnh",
+      "difficulty": "short",
+      "calmVoice": "flute",
+      "upbeatVoice": "chime_arp",
+      "emotion": "Yên ả · Trong trẻo",
+      "enWord": "serene",
+      "enParts": [
+        {
+          "text": "se",
+          "color": "#fb7185",
+          "note": "1. âm nhẹ"
+        },
+        {
+          "text": "rene",
+          "color": "#fbbf24",
+          "note": "2. âm i dài"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "The lake",
+          "type": "fast"
+        },
+        {
+          "text": "looked",
+          "type": "fast"
+        },
+        {
+          "text": "SERENE",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "at dawn.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "The lake looked serene... at dawn.",
+      "enMeaning": "Mặt hồ trông thật thanh tịnh lúc bình minh.",
+      "zhChar": "澄",
+      "zhPinyin": "chéng",
+      "zhHanViet": "Hán-Việt: Trừng (Trong vắt)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "清晨的湖面澄澈宁静。",
+      "zhSentencePinyin": "Qīngchén de húmiàn chéngchè níngjìng.",
+      "zhStory": "Bên trái (Hồng) là mặt nước, bên phải (Vàng) là ánh sáng lắng trong.",
+      "zhBlocks": [
+        {
+          "name": "氵 (Thủy)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "登 (Đăng)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "s e r e n e",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "s e r e e n",
+          "isTargetFlaw": true,
+          "reason": "Sai đuôi \"-ene\" thành \"-een\"."
+        },
+        {
+          "display": "s e r e n e",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"serene\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Keep the"
+          },
+          {
+            "type": "fast",
+            "text": "interface"
+          },
+          {
+            "type": "stress",
+            "text": "SERENE"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "and uncluttered."
+          }
+        ],
+        "speakText": "Keep the interface serene and uncluttered.",
+        "meaning": "Giữ giao diện thanh thoát và gọn gàng nhé.",
+        "zhSentence": "保持界面清爽简洁。",
+        "zhSentencePinyin": "Bǎochí jièmiàn qīngshuǎng jiǎnjié."
+      },
+      "secondTrap": {
+        "display": "s a r e n e",
+        "isTargetFlaw": true,
+        "reason": "Nhầm \"e\" thành \"a\"."
+      }
+    },
+    {
+      "id": "cherished",
+      "label": "Được nâng niu",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Quý giá · Ấm lòng",
+      "enWord": "cherished",
+      "enParts": [
+        {
+          "text": "che",
+          "color": "#fb7185",
+          "note": "1. âm che"
+        },
+        {
+          "text": "ris",
+          "color": "#fbbf24",
+          "note": "2. âm ris"
+        },
+        {
+          "text": "hed",
+          "color": "#34d399",
+          "note": "3. đuôi -ed"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "A",
+          "type": "fast"
+        },
+        {
+          "text": "CHERISHED",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "letter stays forever.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "A cherished... letter stays forever.",
+      "enMeaning": "Một lá thư được nâng niu sẽ ở lại mãi.",
+      "zhChar": "珍",
+      "zhPinyin": "zhēn",
+      "zhHanViet": "Hán-Việt: Trân (Quý báu)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "这是一份被珍藏多年的回忆。",
+      "zhSentencePinyin": "Zhè shì yí fèn bèi zhēncáng duō nián de huíyì.",
+      "zhStory": "Bên trái (Hồng) là viên ngọc quý, bên phải (Vàng) là nét chạm tinh xảo.",
+      "zhBlocks": [
+        {
+          "name": "王 (Ngọc)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "㐱 (Chẩn)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "c h e r i s h e d",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "c h e r i s h d",
+          "isTargetFlaw": true,
+          "reason": "Thiếu chữ \"e\" ở đuôi \"-ed\"."
+        },
+        {
+          "display": "c h e r i s h e d",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"cherished\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Customer trust"
+          },
+          {
+            "type": "fast",
+            "text": "is our most"
+          },
+          {
+            "type": "stress",
+            "text": "CHERISHED"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "asset."
+          }
+        ],
+        "speakText": "Customer trust is our most cherished asset.",
+        "meaning": "Niềm tin khách hàng là tài sản quý giá nhất của chúng ta.",
+        "zhSentence": "客户的信任是我们最珍贵的资产。",
+        "zhSentencePinyin": "Kèhù de xìnrèn shì wǒmen zuì zhēnguì de zīchǎn."
+      },
+      "secondTrap": {
+        "display": "c h e r r i s h e d",
+        "isTargetFlaw": true,
+        "reason": "Thừa 1 chữ \"r\"."
+      }
+    },
+    {
+      "id": "mindful",
+      "label": "Chánh niệm / Để tâm",
+      "difficulty": "long",
+      "calmVoice": "flute",
+      "upbeatVoice": "chime_arp",
+      "emotion": "Tỉnh thức · Chú tâm",
+      "enWord": "mindful",
+      "enParts": [
+        {
+          "text": "mind",
+          "color": "#fb7185",
+          "note": "1. tâm trí"
+        },
+        {
+          "text": "ful",
+          "color": "#fbbf24",
+          "note": "2. đuôi -ful 1 l"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Be",
+          "type": "fast"
+        },
+        {
+          "text": "MINDFUL",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "of each breath.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Be mindful... of each breath.",
+      "enMeaning": "Hãy để tâm cảm nhận từng nhịp thở.",
+      "zhChar": "觉",
+      "zhPinyin": "jué",
+      "zhHanViet": "Hán-Việt: Giác (Tỉnh thức)",
+      "zhLayout": "Trên → Dưới",
+      "zhSentence": "专注当下，觉察自己的呼吸。",
+      "zhSentencePinyin": "Zhuānzhù dāngxià, juéchá zìjǐ de hūxī.",
+      "zhStory": "Trên (Hồng) là ánh sáng nhận biết, dưới (Vàng) là đôi mắt nhìn sâu.",
+      "zhBlocks": [
+        {
+          "name": "𰀁 (Học)",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "见 (Kiến)",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "m i n d f u l",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "m i n d f u l l",
+          "isTargetFlaw": true,
+          "reason": "Thừa 1 chữ \"l\" ở cuối."
+        },
+        {
+          "display": "m i n d f u l",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"mindful\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Please be"
+          },
+          {
+            "type": "stress",
+            "text": "MINDFUL"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "of mobile bandwidth."
+          }
+        ],
+        "speakText": "Please be mindful of mobile bandwidth.",
+        "meaning": "Vui lòng lưu ý dung lượng mạng khi chạy trên điện thoại.",
+        "zhSentence": "请注意移动端页面的流量大小。",
+        "zhSentencePinyin": "Qǐng zhùyì yídòngduān yèmiàn de liúliàng dàxiǎo."
+      },
+      "secondTrap": {
+        "display": "m i n f u l",
+        "isTargetFlaw": true,
+        "reason": "Thiếu chữ \"d\" ở \"mind\"."
+      }
+    },
+    {
+      "id": "patiently",
+      "label": "Một cách kiên nhẫn",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Nhẫn nại · Bình tĩnh",
+      "enWord": "patiently",
+      "enParts": [
+        {
+          "text": "pa",
+          "color": "#fb7185",
+          "note": "1. âm pei"
+        },
+        {
+          "text": "tient",
+          "color": "#fbbf24",
+          "note": "2. âm shənt"
+        },
+        {
+          "text": "ly",
+          "color": "#34d399",
+          "note": "3. đuôi -ly"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Wait",
+          "type": "fast"
+        },
+        {
+          "text": "PATIENTLY",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "for spring to arrive.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Wait patiently... for spring to arrive.",
+      "enMeaning": "Hãy kiên nhẫn chờ mùa xuân ghé tới.",
+      "zhChar": "耐",
+      "zhPinyin": "nài",
+      "zhHanViet": "Hán-Việt: Nại (Bền bỉ)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "他静静地、耐心地等待着结果。",
+      "zhSentencePinyin": "Tā jìngjìng de, nàixīn de děngdàizhe jiéguǒ.",
+      "zhStory": "Bên trái (Hồng) là tháng năm dài, bên phải (Vàng) là bàn tay giữ nhịp.",
+      "zhBlocks": [
+        {
+          "name": "而 (Nhi)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "寸 (Thốn)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "p a t i e n t l y",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "p a t i e n t y",
+          "isTargetFlaw": true,
+          "reason": "Thiếu chữ \"l\" ở đuôi \"-ly\"."
+        },
+        {
+          "display": "p a t i e n t l y",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"patiently\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "She explained"
+          },
+          {
+            "type": "fast",
+            "text": "every step"
+          },
+          {
+            "type": "stress",
+            "text": "PATIENTLY"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "to the user."
+          }
+        ],
+        "speakText": "She explained every step patiently to the user.",
+        "meaning": "Cô ấy đã giải thích từng bước thật kiên nhẫn cho người dùng.",
+        "zhSentence": "她耐心地向用户解释了每一步。",
+        "zhSentencePinyin": "Tā nàixīn de xiàng yònghù jiěshì le měi yí bù."
+      },
+      "secondTrap": {
+        "display": "p a t i e n s l y",
+        "isTargetFlaw": true,
+        "reason": "Nhầm chữ \"t\" thành \"s\"."
+      }
+    },
+    {
+      "id": "simplify",
+      "label": "Đơn giản hóa",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "marimba_pop",
+      "emotion": "Gọn gàng · Tinh giản",
+      "enWord": "simplify",
+      "enParts": [
+        {
+          "text": "sim",
+          "color": "#fb7185",
+          "note": "1. âm sim"
+        },
+        {
+          "text": "pli",
+          "color": "#fbbf24",
+          "note": "2. âm nhẹ"
+        },
+        {
+          "text": "fy",
+          "color": "#34d399",
+          "note": "3. đuôi -fy"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Life feels",
+          "type": "fast"
+        },
+        {
+          "text": "lighter when we",
+          "type": "fast"
+        },
+        {
+          "text": "SIMPLIFY",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "our needs.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Life feels lighter when we simplify... our needs.",
+      "enMeaning": "Cuộc sống nhẹ nhõm hơn khi ta biết tối giản.",
+      "zhChar": "简",
+      "zhPinyin": "jiǎn",
+      "zhHanViet": "Hán-Việt: Giản (Đơn giản)",
+      "zhLayout": "Trên → Dưới",
+      "zhSentence": "把复杂的事情尽量简化。",
+      "zhSentencePinyin": "Bǎ fùzá de shìqing jǐnliàng jiǎnhuà.",
+      "zhStory": "Trên (Hồng) là thẻ trúc gọn, dưới (Vàng) là khoảng trống thoáng đãng.",
+      "zhBlocks": [
+        {
+          "name": "竹 (Trúc)",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "间 (Gian)",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "s i m p l i f y",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "s i m p l y f y",
+          "isTargetFlaw": true,
+          "reason": "Nhầm \"i\" thành \"y\"."
+        },
+        {
+          "display": "s i m p l i f y",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"simplify\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Let us"
+          },
+          {
+            "type": "stress",
+            "text": "SIMPLIFY"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "the header on mobile."
+          }
+        ],
+        "speakText": "Let us simplify the header on mobile.",
+        "meaning": "Hãy tối giản phần đầu trang trên giao diện điện thoại.",
+        "zhSentence": "让我们简化移动端的顶部栏。",
+        "zhSentencePinyin": "Ràng wǒmen jiǎnhuà yídòngduān de dǐngbùlán."
+      },
+      "secondTrap": {
+        "display": "s i m p l e f y",
+        "isTargetFlaw": true,
+        "reason": "Nhầm \"i\" thành \"e\"."
+      }
+    },
+    {
+      "id": "prioritize",
+      "label": "Ưu tiên hàng đầu",
+      "difficulty": "long",
+      "calmVoice": "guzheng",
+      "upbeatVoice": "edm_pluck",
+      "emotion": "Sáng suốt · Chọn lọc",
+      "enWord": "prioritize",
+      "enParts": [
+        {
+          "text": "pri",
+          "color": "#fb7185",
+          "note": "1. âm prai"
+        },
+        {
+          "text": "o",
+          "color": "#fbbf24",
+          "note": "2. âm nhẹ"
+        },
+        {
+          "text": "ri",
+          "color": "#34d399",
+          "note": "3. âm nhẹ"
+        },
+        {
+          "text": "tize",
+          "color": "#38bdf8",
+          "note": "4. đuôi -tize"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Learn to",
+          "type": "fast"
+        },
+        {
+          "text": "PRIORITIZE",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "what truly matters.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Learn to prioritize... what truly matters.",
+      "enMeaning": "Hãy học cách ưu tiên những điều thực sự quan trọng.",
+      "zhChar": "先",
+      "zhPinyin": "xiān",
+      "zhHanViet": "Hán-Việt: Tiên (Trước hết)",
+      "zhLayout": "Trên → Dưới",
+      "zhSentence": "先优先处理最重要的事。",
+      "zhSentencePinyin": "Xiān yōuxiān chǔlǐ zuì zhòngyào de shì.",
+      "zhStory": "Trên (Hồng) là mầm vươn lên trước, dưới (Vàng) là bước chân dẫn đầu.",
+      "zhBlocks": [
+        {
+          "name": "牛 (Ngưu)",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "儿 (Nhi)",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "p r i o r i t i z e",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "p r i o r a t i z e",
+          "isTargetFlaw": true,
+          "reason": "Nhầm \"i\" thành \"a\"."
+        },
+        {
+          "display": "p r i o r i t i z e",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"prioritize\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "We should"
+          },
+          {
+            "type": "stress",
+            "text": "PRIORITIZE"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "readability first."
+          }
+        ],
+        "speakText": "We should prioritize readability first.",
+        "meaning": "Chúng ta nên ưu tiên khả năng đọc rõ trước tiên.",
+        "zhSentence": "我们应该优先保证可读性。",
+        "zhSentencePinyin": "Wǒmen yīnggāi yōuxiān bǎozhèng kědúxìng."
+      },
+      "secondTrap": {
+        "display": "p r i o t i z e",
+        "isTargetFlaw": true,
+        "reason": "Rơi mất chữ \"r\" thứ hai."
+      }
+    },
+    {
+      "id": "reliable",
+      "label": "Đáng tin cậy",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "marimba_pop",
+      "emotion": "Vững vàng · Chắc chắn",
+      "enWord": "reliable",
+      "enParts": [
+        {
+          "text": "re",
+          "color": "#fb7185",
+          "note": "1. tiền tố re"
+        },
+        {
+          "text": "li",
+          "color": "#fbbf24",
+          "note": "2. âm lai"
+        },
+        {
+          "text": "able",
+          "color": "#34d399",
+          "note": "3. đuôi -able"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "A",
+          "type": "fast"
+        },
+        {
+          "text": "RELIABLE",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "friend never fades.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "A reliable... friend never fades.",
+      "enMeaning": "Một người bạn đáng tin cậy luôn ở lại bên ta.",
+      "zhChar": "稳",
+      "zhPinyin": "wěn",
+      "zhHanViet": "Hán-Việt: Ổn (Đáng tin)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "他是个非常可靠的朋友。",
+      "zhSentencePinyin": "Tā shì gè fēicháng kěkào de péngyou.",
+      "zhStory": "Bên trái (Hồng) là cây lúa chắc hạt, bên phải (Vàng) là tay giữ vững.",
+      "zhBlocks": [
+        {
+          "name": "禾 (Hòa)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "急 (Cấp)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "r e l i a b l e",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "r e l y a b l e",
+          "isTargetFlaw": true,
+          "reason": "Nhầm \"i\" thành \"y\"."
+        },
+        {
+          "display": "r e l i a b l e",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"reliable\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "We need a"
+          },
+          {
+            "type": "stress",
+            "text": "RELIABLE"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "backup plan ready."
+          }
+        ],
+        "speakText": "We need a reliable backup plan ready.",
+        "meaning": "Mình cần chuẩn bị sẵn một phương án dự phòng tin cậy.",
+        "zhSentence": "我们需要准备好可靠的备用方案。",
+        "zhSentencePinyin": "Wǒmen xūyào zhǔnbèi hǎo kěkào de bèiyòng fāng’àn."
+      },
+      "secondTrap": {
+        "display": "r e l i b l e",
+        "isTargetFlaw": true,
+        "reason": "Thiếu chữ \"a\" trong \"-able\"."
+      }
+    },
+    {
+      "id": "smoothly",
+      "label": "Trôi chảy",
+      "difficulty": "short",
+      "calmVoice": "flute",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Êm ái · Suôn sẻ",
+      "enWord": "smoothly",
+      "enParts": [
+        {
+          "text": "sm",
+          "color": "#fb7185",
+          "note": "1. cụm sm"
+        },
+        {
+          "text": "oo",
+          "color": "#fbbf24",
+          "note": "2. o đôi"
+        },
+        {
+          "text": "thly",
+          "color": "#34d399",
+          "note": "3. đuôi -thly"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Everything",
+          "type": "fast"
+        },
+        {
+          "text": "flowed",
+          "type": "fast"
+        },
+        {
+          "text": "SMOOTHLY",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "all evening.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Everything flowed smoothly... all evening.",
+      "enMeaning": "Mọi thứ trôi chảy êm đềm suốt cả buổi tối.",
+      "zhChar": "顺",
+      "zhPinyin": "shùn",
+      "zhHanViet": "Hán-Việt: Thuận (Suôn sẻ)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "一切都进行得很顺利。",
+      "zhSentencePinyin": "Yíqiè dōu jìnxíng de hěn shùnlì.",
+      "zhStory": "Bên trái (Hồng) là dòng nước xuôi chiều, bên phải (Vàng) là hướng thẳng.",
+      "zhBlocks": [
+        {
+          "name": "川 (Xuyên)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "页 (Hiệt)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "s m o o t h l y",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "s m o t h l y",
+          "isTargetFlaw": true,
+          "reason": "Thiếu 1 chữ \"o\"."
+        },
+        {
+          "display": "s m o o t h l y",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"smoothly\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "The migration"
+          },
+          {
+            "type": "fast",
+            "text": "went"
+          },
+          {
+            "type": "stress",
+            "text": "SMOOTHLY"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "zero downtime."
+          }
+        ],
+        "speakText": "The migration went smoothly, zero downtime.",
+        "meaning": "Quá trình chuyển đổi diễn ra suôn sẻ, không gián đoạn.",
+        "zhSentence": "迁移过程非常顺利，没有停机。",
+        "zhSentencePinyin": "Qiānyí guòchéng fēicháng shùnlì, méiyǒu tíngjī."
+      },
+      "secondTrap": {
+        "display": "s m o o t l y",
+        "isTargetFlaw": true,
+        "reason": "Thiếu chữ \"h\" trong \"th\"."
+      }
+    },
+    {
+      "id": "clarity_of_mind",
+      "label": "Tâm trí sáng rõ",
+      "difficulty": "long",
+      "calmVoice": "chime_arp",
+      "upbeatVoice": "synth_joy",
+      "emotion": "Thông suốt · Tĩnh tại",
+      "enWord": "clear mind",
+      "enParts": [
+        {
+          "text": "cl",
+          "color": "#fb7185",
+          "note": "1. cụm cl"
+        },
+        {
+          "text": "ear",
+          "color": "#fbbf24",
+          "note": "2. vần -ear"
+        },
+        {
+          "text": "mind",
+          "color": "#34d399",
+          "note": "3. tâm trí"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Walking early",
+          "type": "fast"
+        },
+        {
+          "text": "gives a",
+          "type": "fast"
+        },
+        {
+          "text": "CLEAR MIND",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "all day.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Walking early gives a clear mind... all day.",
+      "enMeaning": "Đi bộ sớm giúp đầu óc minh mẫn suốt cả ngày.",
+      "zhChar": "清",
+      "zhPinyin": "qīng",
+      "zhHanViet": "Hán-Việt: Thanh (Trong sáng)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "散步能让人头脑清醒。",
+      "zhSentencePinyin": "Sànbù néng ràng rén tóunǎo qīngxǐng.",
+      "zhStory": "Bên trái (Hồng) là nước suối mát, bên phải (Vàng) là sắc xanh trong trẻo.",
+      "zhBlocks": [
+        {
+          "name": "氵 (Thủy)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "青 (Thanh)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "c l e a r   m i n d",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "c l e e r   m i n d",
+          "isTargetFlaw": true,
+          "reason": "Sai \"ea\" thành \"ee\"."
+        },
+        {
+          "display": "c l e a r   m i n d",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"clear mind\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Start the sprint"
+          },
+          {
+            "type": "fast",
+            "text": "with a"
+          },
+          {
+            "type": "stress",
+            "text": "CLEAR MIND"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "and clean board."
+          }
+        ],
+        "speakText": "Start the sprint with a clear mind and clean board.",
+        "meaning": "Bắt đầu tuần mới với đầu óc sáng suốt và bảng việc gọn gàng.",
+        "zhSentence": "以清晰的思路开启新一轮冲刺。",
+        "zhSentencePinyin": "Yǐ qīngxī de sīlù kāiqǐ xīn yì lún chōngcì."
+      },
+      "secondTrap": {
+        "display": "c l e a r   m i n",
+        "isTargetFlaw": true,
+        "reason": "Thiếu chữ \"d\" ở cuối."
+      }
+    },
+    {
+      "id": "at_heart",
+      "label": "Từ tận đáy lòng",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Chân thật · Sâu lắng",
+      "enWord": "at heart",
+      "enParts": [
+        {
+          "text": "at",
+          "color": "#fb7185",
+          "note": "1. cụm mở"
+        },
+        {
+          "text": "hea",
+          "color": "#fbbf24",
+          "note": "2. âm ha"
+        },
+        {
+          "text": "rt",
+          "color": "#34d399",
+          "note": "3. đuôi -rt"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "We are",
+          "type": "fast"
+        },
+        {
+          "text": "dreamers",
+          "type": "fast"
+        },
+        {
+          "text": "AT HEART",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "always.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "We are dreamers at heart... always.",
+      "enMeaning": "Từ sâu thẳm trái tim, chúng ta luôn là những người mộng mơ.",
+      "zhChar": "心",
+      "zhPinyin": "xīn",
+      "zhHanViet": "Hán-Việt: Tâm (Trái tim)",
+      "zhLayout": "Trên → Dưới",
+      "zhSentence": "他内心深处非常善良。",
+      "zhSentencePinyin": "Tā nèixīn shēnchù fēicháng shànliáng.",
+      "zhStory": "Trên (Hồng) là nhịp đập mở ra, dưới (Vàng) là lòng chứa đựng yêu thương.",
+      "zhBlocks": [
+        {
+          "name": "丶 (Chủ)",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "心 (Tâm)",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "a t   h e a r t",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "a t   h a r t",
+          "isTargetFlaw": true,
+          "reason": "Thiếu chữ \"e\" trong \"heart\"."
+        },
+        {
+          "display": "a t   h e a r t",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"at heart\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Our product"
+          },
+          {
+            "type": "fast",
+            "text": "puts users"
+          },
+          {
+            "type": "stress",
+            "text": "AT HEART"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "every release."
+          }
+        ],
+        "speakText": "Our product puts users at heart every release.",
+        "meaning": "Sản phẩm luôn đặt trải nghiệm người dùng làm trọng tâm.",
+        "zhSentence": "我们的每次发布都以用户为核心。",
+        "zhSentencePinyin": "Wǒmen de měi cì fābù dōu yǐ yònghù wéi héxīn."
+      },
+      "secondTrap": {
+        "display": "a t   h e r t",
+        "isTargetFlaw": true,
+        "reason": "Thiếu chữ \"a\" trong \"heart\"."
+      }
+    },
+    {
+      "id": "in_detail",
+      "label": "Tỉ mỉ chi tiết",
+      "difficulty": "short",
+      "calmVoice": "guzheng",
+      "upbeatVoice": "marimba_pop",
+      "emotion": "Cẩn thận · Kỹ lưỡng",
+      "enWord": "in detail",
+      "enParts": [
+        {
+          "text": "in",
+          "color": "#fb7185",
+          "note": "1. cụm trạng"
+        },
+        {
+          "text": "de",
+          "color": "#fbbf24",
+          "note": "2. âm di"
+        },
+        {
+          "text": "tail",
+          "color": "#34d399",
+          "note": "3. đuôi -tail"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Describe the",
+          "type": "fast"
+        },
+        {
+          "text": "memory",
+          "type": "fast"
+        },
+        {
+          "text": "IN DETAIL",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "to remember.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Describe the memory in detail... to remember.",
+      "enMeaning": "Kể lại kỷ niệm thật chi tiết để nhớ mãi.",
+      "zhChar": "详",
+      "zhPinyin": "xiáng",
+      "zhHanViet": "Hán-Việt: Tường (Tường tận)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "请详细说明一下具体情况。",
+      "zhSentencePinyin": "Qǐng xiángxì shuōmíng yíxià jùtǐ qíngkuàng.",
+      "zhStory": "Bên trái (Hồng) là lời nói, bên phải (Vàng) là từng nét tỉ mỉ.",
+      "zhBlocks": [
+        {
+          "name": "讠 (Ngôn)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "羊 (Dương)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "i n   d e t a i l",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "i n   d e t a l e",
+          "isTargetFlaw": true,
+          "reason": "Sai \"-tail\" thành \"-tale\"."
+        },
+        {
+          "display": "i n   d e t a i l",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"in detail\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Let us review"
+          },
+          {
+            "type": "fast",
+            "text": "the spec"
+          },
+          {
+            "type": "stress",
+            "text": "IN DETAIL"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "this afternoon."
+          }
+        ],
+        "speakText": "Let us review the spec in detail this afternoon.",
+        "meaning": "Chiều nay mình cùng rà soát bản mô tả thật chi tiết nhé.",
+        "zhSentence": "今天下午我们详细过一遍需求文档。",
+        "zhSentencePinyin": "Jīntiān xiàwǔ wǒmen xiángxì guò yíbiàn xūqiú wéndàng."
+      },
+      "secondTrap": {
+        "display": "i n   d i t a i l",
+        "isTargetFlaw": true,
+        "reason": "Nhầm \"de\" thành \"di\"."
+      }
+    },
+    {
+      "id": "by_heart",
+      "label": "Thuộc nằm lòng",
+      "difficulty": "short",
+      "calmVoice": "kalimba_pop",
+      "upbeatVoice": "synth_joy",
+      "emotion": "Ghi nhớ · Sâu sắc",
+      "enWord": "by heart",
+      "enParts": [
+        {
+          "text": "by",
+          "color": "#fb7185",
+          "note": "1. phương thức"
+        },
+        {
+          "text": "hea",
+          "color": "#fbbf24",
+          "note": "2. âm ha"
+        },
+        {
+          "text": "rt",
+          "color": "#34d399",
+          "note": "3. trái tim"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "I know",
+          "type": "fast"
+        },
+        {
+          "text": "this song",
+          "type": "fast"
+        },
+        {
+          "text": "BY HEART",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "since childhood.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "I know this song by heart... since childhood.",
+      "enMeaning": "Tôi thuộc nằm lòng bài hát này từ hồi nhỏ.",
+      "zhChar": "记",
+      "zhPinyin": "jì",
+      "zhHanViet": "Hán-Việt: Ký (Ghi nhớ)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "这首诗我早就牢记在心了。",
+      "zhSentencePinyin": "Zhè shǒu shī wǒ zǎo jiù láojì zài xīn le.",
+      "zhStory": "Bên trái (Hồng) là lời nói, bên phải (Vàng) là bản thân tự ghi khắc.",
+      "zhBlocks": [
+        {
+          "name": "讠 (Ngôn)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "己 (Kỷ)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "b y   h e a r t",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "b y   h e r t",
+          "isTargetFlaw": true,
+          "reason": "Thiếu chữ \"a\" trong \"heart\"."
+        },
+        {
+          "display": "b y   h e a r t",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"by heart\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "She knows"
+          },
+          {
+            "type": "fast",
+            "text": "all shortcuts"
+          },
+          {
+            "type": "stress",
+            "text": "BY HEART"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "already."
+          }
+        ],
+        "speakText": "She knows all shortcuts by heart already.",
+        "meaning": "Cô ấy đã thuộc làu hết các phím tắt rồi.",
+        "zhSentence": "她已经熟记所有快捷键了。",
+        "zhSentencePinyin": "Tā yǐjīng shújì suǒyǒu kuàijiéjiàn le."
+      },
+      "secondTrap": {
+        "display": "b i   h e a r t",
+        "isTargetFlaw": true,
+        "reason": "Nhầm \"by\" thành \"bi\"."
+      }
+    },
+    {
+      "id": "on_purpose",
+      "label": "Có chủ đích",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "edm_pluck",
+      "emotion": "Rõ ràng · Có ý",
+      "enWord": "on purpose",
+      "enParts": [
+        {
+          "text": "on",
+          "color": "#fb7185",
+          "note": "1. cụm trạng"
+        },
+        {
+          "text": "pur",
+          "color": "#fbbf24",
+          "note": "2. âm pơ"
+        },
+        {
+          "text": "pose",
+          "color": "#34d399",
+          "note": "3. đuôi -pose"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Leave white",
+          "type": "fast"
+        },
+        {
+          "text": "space",
+          "type": "fast"
+        },
+        {
+          "text": "ON PURPOSE",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "for breathing room.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Leave white space on purpose... for breathing room.",
+      "enMeaning": "Chừa khoảng trắng có chủ đích để khung hình dễ thở.",
+      "zhChar": "意",
+      "zhPinyin": "yì",
+      "zhHanViet": "Hán-Việt: Ý (Chủ ý)",
+      "zhLayout": "Trên → Dưới",
+      "zhSentence": "这里的留白是刻意设计的。",
+      "zhSentencePinyin": "Zhèlǐ de liúbái shì kèyì shèjì de.",
+      "zhStory": "Trên (Hồng) là ý tưởng cất tiếng, dưới (Vàng) là tâm trí đặt vào.",
+      "zhBlocks": [
+        {
+          "name": "音 (Âm)",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "心 (Tâm)",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "o n   p u r p o s e",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "o n   p e r p o s e",
+          "isTargetFlaw": true,
+          "reason": "Nhầm \"pur\" thành \"per\"."
+        },
+        {
+          "display": "o n   p u r p o s e",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"on purpose\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "We hid"
+          },
+          {
+            "type": "fast",
+            "text": "extra buttons"
+          },
+          {
+            "type": "stress",
+            "text": "ON PURPOSE"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "on small screens."
+          }
+        ],
+        "speakText": "We hid extra buttons on purpose on small screens.",
+        "meaning": "Chúng tôi chủ đích ẩn bớt nút phụ trên màn hình nhỏ.",
+        "zhSentence": "我们在小屏幕上刻意隐藏了多余按钮。",
+        "zhSentencePinyin": "Wǒmen zài xiǎo píngmù shàng kèyì yǐncáng le duōyú ànniǔ."
+      },
+      "secondTrap": {
+        "display": "o n   p u r p u s e",
+        "isTargetFlaw": true,
+        "reason": "Nhầm \"pose\" thành \"puse\"."
+      }
+    },
+    {
+      "id": "in_advance",
+      "label": "Trước / Sớm hơn",
+      "difficulty": "long",
+      "calmVoice": "guzheng",
+      "upbeatVoice": "marimba_pop",
+      "emotion": "Chủ động · Chuẩn bị",
+      "enWord": "in advance",
+      "enParts": [
+        {
+          "text": "in",
+          "color": "#fb7185",
+          "note": "1. cụm trạng"
+        },
+        {
+          "text": "ad",
+          "color": "#fbbf24",
+          "note": "2. tiền tố ad"
+        },
+        {
+          "text": "vance",
+          "color": "#34d399",
+          "note": "3. đuôi -vance"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Prepare",
+          "type": "fast"
+        },
+        {
+          "text": "warm tea",
+          "type": "fast"
+        },
+        {
+          "text": "IN ADVANCE",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "for guests.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Prepare warm tea in advance... for guests.",
+      "enMeaning": "Pha sẵn trà ấm trước khi khách ghé chơi.",
+      "zhChar": "预",
+      "zhPinyin": "yù",
+      "zhHanViet": "Hán-Việt: Dự (Chuẩn bị trước)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "提前做好准备心里更踏实。",
+      "zhSentencePinyin": "Tíqián zuòhǎo zhǔnbèi xīnlǐ gèng tāshi.",
+      "zhStory": "Bên trái (Hồng) là sự trao gửi, bên phải (Vàng) là tầm nhìn hướng trước.",
+      "zhBlocks": [
+        {
+          "name": "予 (Dư)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "页 (Hiệt)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "i n   a d v a n c e",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "i n   a d v a n s e",
+          "isTargetFlaw": true,
+          "reason": "Nhầm \"ce\" thành \"se\"."
+        },
+        {
+          "display": "i n   a d v a n c e",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"in advance\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Thanks for"
+          },
+          {
+            "type": "fast",
+            "text": "sharing slides"
+          },
+          {
+            "type": "stress",
+            "text": "IN ADVANCE"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "today."
+          }
+        ],
+        "speakText": "Thanks for sharing slides in advance today.",
+        "meaning": "Cảm ơn bạn đã gửi trước tài liệu trình bày hôm nay.",
+        "zhSentence": "感谢您提前分享今天的演示文稿。",
+        "zhSentencePinyin": "Gǎnxiè nín tíqián fēnxiǎng jīntiān de yǎnshì wéngǎo."
+      },
+      "secondTrap": {
+        "display": "i n   a v a n c e",
+        "isTargetFlaw": true,
+        "reason": "Thiếu chữ \"d\" sau \"a\"."
+      }
+    },
+    {
+      "id": "keep_up",
+      "label": "Giữ vững nhịp",
+      "difficulty": "short",
+      "calmVoice": "chime_arp",
+      "upbeatVoice": "synth_joy",
+      "emotion": "Bền sức · Theo kịp",
+      "enWord": "keep up",
+      "enParts": [
+        {
+          "text": "ke",
+          "color": "#fb7185",
+          "note": "1. âm ki"
+        },
+        {
+          "text": "ep",
+          "color": "#fbbf24",
+          "note": "2. e đôi"
+        },
+        {
+          "text": "up",
+          "color": "#34d399",
+          "note": "3. duy trì"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Keep",
+          "type": "fast"
+        },
+        {
+          "text": "KEEP UP",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "your gentle habit.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Keep up... your gentle habit.",
+      "enMeaning": "Duy trì thói quen nhẹ nhàng này mỗi ngày nhé.",
+      "zhChar": "持",
+      "zhPinyin": "chí",
+      "zhHanViet": "Hán-Việt: Trì (Giữ vững)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "继续保持这样好的节奏。",
+      "zhSentencePinyin": "Jìxù bǎochí zhèyàng hǎo de jiézòu.",
+      "zhStory": "Bên trái (Hồng) là bàn tay, bên phải (Vàng) là sự kiên trì bền bỉ.",
+      "zhBlocks": [
+        {
+          "name": "扌 (Thủ)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "寺 (Tự)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "k e e p   u p",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "k e a p   u p",
+          "isTargetFlaw": true,
+          "reason": "Nhầm \"ee\" thành \"ea\"."
+        },
+        {
+          "display": "k e e p   u p",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"keep up\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Great job—"
+          },
+          {
+            "type": "stress",
+            "text": "KEEP UP"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "the steady pace!"
+          }
+        ],
+        "speakText": "Great job—keep up the steady pace!",
+        "meaning": "Làm tốt lắm — hãy giữ vững nhịp độ ổn định này nhé!",
+        "zhSentence": "做得很好，继续保持这个稳健的节奏！",
+        "zhSentencePinyin": "Zuò de hěn hǎo, jìxù bǎochí zhège wěnjiàn de jiézòu!"
+      },
+      "secondTrap": {
+        "display": "k e p   u p",
+        "isTargetFlaw": true,
+        "reason": "Thiếu 1 chữ \"e\"."
+      }
+    },
+    {
+      "id": "settle_down",
+      "label": "Lắng dịu lại",
+      "difficulty": "long",
+      "calmVoice": "flute",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Ổn định · Bình tâm",
+      "enWord": "settle down",
+      "enParts": [
+        {
+          "text": "set",
+          "color": "#fb7185",
+          "note": "1. âm set"
+        },
+        {
+          "text": "tle",
+          "color": "#fbbf24",
+          "note": "2. tt đôi"
+        },
+        {
+          "text": "down",
+          "color": "#34d399",
+          "note": "3. lắng xuống"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Wait for",
+          "type": "fast"
+        },
+        {
+          "text": "the dust to",
+          "type": "fast"
+        },
+        {
+          "text": "SETTLE DOWN",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "gently.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Wait for the dust to settle down... gently.",
+      "enMeaning": "Chờ lớp bụi lắng dịu xuống thật nhẹ nhàng.",
+      "zhChar": "定",
+      "zhPinyin": "dìng",
+      "zhHanViet": "Hán-Việt: Định (Yên định)",
+      "zhLayout": "Trên → Dưới",
+      "zhSentence": "等心情安定下来再做决定。",
+      "zhSentencePinyin": "Děng xīnqíng āndìng xiàlái zài zuò juédìng.",
+      "zhStory": "Trên (Hồng) là mái nhà yên ấm, dưới (Vàng) là bước chân dừng nghỉ.",
+      "zhBlocks": [
+        {
+          "name": "宀 (Miên)",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "疋 (Sơ)",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "s e t t l e   d o w n",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "s e t l e   d o w n",
+          "isTargetFlaw": true,
+          "reason": "Thiếu 1 chữ \"t\" trong \"tt\"."
+        },
+        {
+          "display": "s e t t l e   d o w n",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"settle down\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Let things"
+          },
+          {
+            "type": "stress",
+            "text": "SETTLE DOWN"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "after the launch."
+          }
+        ],
+        "speakText": "Let things settle down after the launch.",
+        "meaning": "Đợi mọi thứ ổn định lại sau ngày ra mắt rồi đánh giá tiếp.",
+        "zhSentence": "等上线后的情况稳定下来再看。",
+        "zhSentencePinyin": "Děng shàngxiàn hòu de qíngkuàng wěndìng xiàlái zài kàn."
+      },
+      "secondTrap": {
+        "display": "s e t t e l   d o w n",
+        "isTargetFlaw": true,
+        "reason": "Đảo \"le\" thành \"el\"."
+      }
+    },
+    {
+      "id": "carry_on",
+      "label": "Tiếp tục bước",
+      "difficulty": "short",
+      "calmVoice": "guzheng",
+      "upbeatVoice": "marimba_pop",
+      "emotion": "Kiên định · Tiếp nối",
+      "enWord": "carry on",
+      "enParts": [
+        {
+          "text": "car",
+          "color": "#fb7185",
+          "note": "1. âm ke"
+        },
+        {
+          "text": "ry",
+          "color": "#fbbf24",
+          "note": "2. rr đôi"
+        },
+        {
+          "text": "on",
+          "color": "#34d399",
+          "note": "3. tiếp tục"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Breathe deep",
+          "type": "fast"
+        },
+        {
+          "text": "and",
+          "type": "fast"
+        },
+        {
+          "text": "CARRY ON",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "with grace.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Breathe deep and carry on... with grace.",
+      "enMeaning": "Hít sâu một hơi rồi ung dung bước tiếp.",
+      "zhChar": "续",
+      "zhPinyin": "xù",
+      "zhHanViet": "Hán-Việt: Tục (Tiếp nối)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "休息好了就继续往前走。",
+      "zhSentencePinyin": "Xiūxi hǎo le jiù jìxù wǎngqián zǒu.",
+      "zhStory": "Bên trái (Hồng) là sợi tơ nối dài, bên phải (Vàng) là mạch chảy tiếp nối.",
+      "zhBlocks": [
+        {
+          "name": "纟 (Mịch)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "卖 (Mại)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "c a r r y   o n",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "c a r y   o n",
+          "isTargetFlaw": true,
+          "reason": "Thiếu 1 chữ \"r\" trong \"rr\"."
+        },
+        {
+          "display": "c a r r y   o n",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"carry on\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "We can"
+          },
+          {
+            "type": "stress",
+            "text": "CARRY ON"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "with phase two tomorrow."
+          }
+        ],
+        "speakText": "We can carry on with phase two tomorrow.",
+        "meaning": "Ngày mai mình có thể tiếp tục triển khai giai đoạn hai.",
+        "zhSentence": "明天我们可以继续推进第二阶段。",
+        "zhSentencePinyin": "Míngtiān wǒmen kěyǐ jìxù tuījìn dì-èr jiēduàn."
+      },
+      "secondTrap": {
+        "display": "k a r r y   o n",
+        "isTargetFlaw": true,
+        "reason": "Nhầm \"c\" thành \"k\"."
+      }
+    },
+    {
+      "id": "calm_down",
+      "label": "Bình tĩnh lại",
+      "difficulty": "short",
+      "calmVoice": "flute",
+      "upbeatVoice": "chime_arp",
+      "emotion": "Hạ nhiệt · An tĩnh",
+      "enWord": "calm down",
+      "enParts": [
+        {
+          "text": "ca",
+          "color": "#fb7185",
+          "note": "1. âm ka"
+        },
+        {
+          "text": "lm",
+          "color": "#fbbf24",
+          "note": "2. l câm"
+        },
+        {
+          "text": "down",
+          "color": "#34d399",
+          "note": "3. dịu xuống"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Listen to",
+          "type": "fast"
+        },
+        {
+          "text": "rain and",
+          "type": "fast"
+        },
+        {
+          "text": "CALM DOWN",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "slowly.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Listen to rain and calm down... slowly.",
+      "enMeaning": "Nghe tiếng mưa rơi và từ từ bình tĩnh lại.",
+      "zhChar": "静",
+      "zhPinyin": "jìng",
+      "zhHanViet": "Hán-Việt: Tĩnh (Lắng dịu)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "深呼吸，让自己冷静下来。",
+      "zhSentencePinyin": "Shēn hūxī, ràng zìjǐ lěngjìng xiàlái.",
+      "zhStory": "Bên trái (Hồng) là sắc xanh tĩnh, bên phải (Vàng) là sự tranh chấp lắng xuống.",
+      "zhBlocks": [
+        {
+          "name": "青 (Thanh)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "争 (Tranh)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "c a l m   d o w n",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "c l a m   d o w n",
+          "isTargetFlaw": true,
+          "reason": "Đảo \"al\" thành \"la\"."
+        },
+        {
+          "display": "c a l m   d o w n",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"calm down\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Once tensions"
+          },
+          {
+            "type": "stress",
+            "text": "CALM DOWN"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "solutions appear."
+          }
+        ],
+        "speakText": "Once tensions calm down, solutions appear.",
+        "meaning": "Khi không khí dịu lại, hướng giải quyết sẽ tự hiện ra.",
+        "zhSentence": "情绪平复下来后，办法自然就有了。",
+        "zhSentencePinyin": "Qíngxù píngfù xiàlái hòu, bànfǎ zìrán jiù yǒu le."
+      },
+      "secondTrap": {
+        "display": "c a l m   d o n w",
+        "isTargetFlaw": true,
+        "reason": "Đảo \"wn\" thành \"nw\"."
+      }
+    },
+    {
+      "id": "cheer_up",
+      "label": "Vui lên nào",
+      "difficulty": "short",
+      "calmVoice": "kalimba_pop",
+      "upbeatVoice": "synth_joy",
+      "emotion": "Ấm áp · Khích lệ",
+      "enWord": "cheer up",
+      "enParts": [
+        {
+          "text": "ch",
+          "color": "#fb7185",
+          "note": "1. cụm ch"
+        },
+        {
+          "text": "eer",
+          "color": "#fbbf24",
+          "note": "2. ee đôi"
+        },
+        {
+          "text": "up",
+          "color": "#34d399",
+          "note": "3. nâng lên"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Take a walk",
+          "type": "fast"
+        },
+        {
+          "text": "and",
+          "type": "fast"
+        },
+        {
+          "text": "CHEER UP",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "my friend.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Take a walk and cheer up... my friend.",
+      "enMeaning": "Đi dạo một vòng cho vui lên nào bạn ơi.",
+      "zhChar": "欢",
+      "zhPinyin": "huān",
+      "zhHanViet": "Hán-Việt: Hoan (Vui vẻ)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "振作起来，开心一点吧！",
+      "zhSentencePinyin": "Zhènzuò qǐlái, kāixīn yìdiǎn ba!",
+      "zhStory": "Bên trái (Hồng) là bàn tay trao niềm vui, bên phải (Vàng) là dáng người mỉm cười.",
+      "zhBlocks": [
+        {
+          "name": "又 (Hựu)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "欠 (Khiếm)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "c h e e r   u p",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "c h e a r   u p",
+          "isTargetFlaw": true,
+          "reason": "Nhầm \"ee\" thành \"ea\"."
+        },
+        {
+          "display": "c h e e r   u p",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"cheer up\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Good news"
+          },
+          {
+            "type": "fast",
+            "text": "will"
+          },
+          {
+            "type": "stress",
+            "text": "CHEER UP"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "the whole squad."
+          }
+        ],
+        "speakText": "Good news will cheer up the whole squad.",
+        "meaning": "Tin vui này chắc chắn sẽ làm cả đội phấn chấn hẳn lên.",
+        "zhSentence": "这个好消息会让整个团队振奋起来。",
+        "zhSentencePinyin": "Zhège hǎo xiāoxi huì ràng zhěnggè tuánduì zhènfèn qǐlái."
+      },
+      "secondTrap": {
+        "display": "c h e r   u p",
+        "isTargetFlaw": true,
+        "reason": "Thiếu 1 chữ \"e\"."
+      }
+    },
+    {
+      "id": "warm_up",
+      "label": "Ấm dần lên",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Thân quen · Dễ gần",
+      "enWord": "warm up",
+      "enParts": [
+        {
+          "text": "wa",
+          "color": "#fb7185",
+          "note": "1. âm wo"
+        },
+        {
+          "text": "rm",
+          "color": "#fbbf24",
+          "note": "2. cụm rm"
+        },
+        {
+          "text": "up",
+          "color": "#34d399",
+          "note": "3. tăng dần"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Tea helps",
+          "type": "fast"
+        },
+        {
+          "text": "hands",
+          "type": "fast"
+        },
+        {
+          "text": "WARM UP",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "in winter.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Tea helps hands warm up... in winter.",
+      "enMeaning": "Ly trà giúp đôi tay ấm dần lên trong mùa đông.",
+      "zhChar": "温",
+      "zhPinyin": "wēn",
+      "zhHanViet": "Hán-Việt: Ôn (Ấm áp)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "喝口热茶暖和一下。",
+      "zhSentencePinyin": "Hē kǒu rèchá nuǎnhuo yíxià.",
+      "zhStory": "Bên trái (Hồng) là dòng nước ấm, bên phải (Vàng) là chén trà tỏa hơi.",
+      "zhBlocks": [
+        {
+          "name": "氵 (Thủy)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "昷 (Ôn)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "w a r m   u p",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "w o r m   u p",
+          "isTargetFlaw": true,
+          "reason": "Nhầm \"a\" thành \"o\"."
+        },
+        {
+          "display": "w a r m   u p",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"warm up\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Let us do"
+          },
+          {
+            "type": "fast",
+            "text": "a quick"
+          },
+          {
+            "type": "stress",
+            "text": "WARM UP"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "before brainstorming."
+          }
+        ],
+        "speakText": "Let us do a quick warm up before brainstorming.",
+        "meaning": "Mình khởi động nhẹ vài phút trước khi cùng lên ý tưởng nhé.",
+        "zhSentence": "头脑风暴前我们先简单热个身。",
+        "zhSentencePinyin": "Tóunǎo fēngbào qián wǒmen xiān jiǎndān rè gè shēn."
+      },
+      "secondTrap": {
+        "display": "w a m   u p",
+        "isTargetFlaw": true,
+        "reason": "Thiếu chữ \"r\"."
+      }
+    },
+    {
+      "id": "slow_down",
+      "label": "Chậm lại",
+      "difficulty": "short",
+      "calmVoice": "flute",
+      "upbeatVoice": "chime_arp",
+      "emotion": "Thư thả · Nhẹ nhịp",
+      "enWord": "slow down",
+      "enParts": [
+        {
+          "text": "sl",
+          "color": "#fb7185",
+          "note": "1. cụm sl"
+        },
+        {
+          "text": "ow",
+          "color": "#fbbf24",
+          "note": "2. âm âu"
+        },
+        {
+          "text": "down",
+          "color": "#34d399",
+          "note": "3. hạ nhịp"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Remember to",
+          "type": "fast"
+        },
+        {
+          "text": "SLOW DOWN",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.5s]",
+          "type": "pause"
+        },
+        {
+          "text": "and enjoy life.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Remember to slow down... and enjoy life.",
+      "enMeaning": "Nhớ chậm lại một chút để tận hưởng cuộc sống.",
+      "zhChar": "缓",
+      "zhPinyin": "huǎn",
+      "zhHanViet": "Hán-Việt: Hoãn (Chậm rãi)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "偶尔放慢脚步也很好。",
+      "zhSentencePinyin": "Ǒu’ěr fàngmàn jiǎobù yě hěn hǎo.",
+      "zhStory": "Bên trái (Hồng) là sợi dây nới lỏng, bên phải (Vàng) là nhịp bước thong thả.",
+      "zhBlocks": [
+        {
+          "name": "纟 (Mịch)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "爰 (Viên)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "s l o w   d o w n",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "s l o w e   d o w n",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ \"e\" sau \"slow\"."
+        },
+        {
+          "display": "s l o w   d o w n",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"slow down\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Let us"
+          },
+          {
+            "type": "stress",
+            "text": "SLOW DOWN"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "to double-check QA."
+          }
+        ],
+        "speakText": "Let us slow down to double-check QA.",
+        "meaning": "Mình chậm lại một nhịp để kiểm tra kỹ chất lượng nhé.",
+        "zhSentence": "我们放慢一点节奏，仔细复核测试。",
+        "zhSentencePinyin": "Wǒmen fàngmàn yìdiǎn jiézòu, zǐxì fùhé cèshì."
+      },
+      "secondTrap": {
+        "display": "s l o w   d o n w",
+        "isTargetFlaw": true,
+        "reason": "Đảo \"wn\" thành \"nw\"."
+      }
+    },
+    {
+      "id": "look_after",
+      "label": "Chăm sóc / Trông nom",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Ân cần · Bảo bọc",
+      "enWord": "look after",
+      "enParts": [
+        {
+          "text": "look",
+          "color": "#fb7185",
+          "note": "1. dõi theo"
+        },
+        {
+          "text": "af",
+          "color": "#fbbf24",
+          "note": "2. âm af"
+        },
+        {
+          "text": "ter",
+          "color": "#34d399",
+          "note": "3. đuôi -ter"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Take time to",
+          "type": "fast"
+        },
+        {
+          "text": "LOOK AFTER",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "your own health.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Take time to look after... your own health.",
+      "enMeaning": "Nhớ dành thời gian chăm sóc sức khỏe bản thân.",
+      "zhChar": "护",
+      "zhPinyin": "hù",
+      "zhHanViet": "Hán-Việt: Hộ (Bảo vệ)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "工作再忙也要照顾好自己。",
+      "zhSentencePinyin": "Gōngzuò zài máng yě yào zhàogù hǎo zìjǐ.",
+      "zhStory": "Bên trái (Hồng) là bàn tay che chở, bên phải (Vàng) là cánh cửa giữ bình an.",
+      "zhBlocks": [
+        {
+          "name": "扌 (Thủ)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "户 (Hộ)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "l o o k   a f t e r",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "l o o k   a f t r e",
+          "isTargetFlaw": true,
+          "reason": "Đảo \"er\" thành \"re\"."
+        },
+        {
+          "display": "l o o k   a f t e r",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"look after\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Who will"
+          },
+          {
+            "type": "stress",
+            "text": "LOOK AFTER"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "the inbox on Friday?"
+          }
+        ],
+        "speakText": "Who will look after the inbox on Friday?",
+        "meaning": "Thứ Sáu này ai sẽ phụ trách theo dõi hộp thư chung?",
+        "zhSentence": "周五谁来负责照看收件箱？",
+        "zhSentencePinyin": "Zhōuwǔ shéi lái fùzé zhàokàn shōujiànxiāng?"
+      },
+      "secondTrap": {
+        "display": "l o k   a f t e r",
+        "isTargetFlaw": true,
+        "reason": "Thiếu 1 chữ \"o\"."
+      }
+    },
+    {
+      "id": "bring_up",
+      "label": "Đề cập đến",
+      "difficulty": "short",
+      "calmVoice": "guzheng",
+      "upbeatVoice": "marimba_pop",
+      "emotion": "Gợi mở · Nêu ra",
+      "enWord": "bring up",
+      "enParts": [
+        {
+          "text": "br",
+          "color": "#fb7185",
+          "note": "1. cụm br"
+        },
+        {
+          "text": "ing",
+          "color": "#fbbf24",
+          "note": "2. đuôi -ing"
+        },
+        {
+          "text": "up",
+          "color": "#34d399",
+          "note": "3. đưa lên"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Glad you",
+          "type": "fast"
+        },
+        {
+          "text": "chose to",
+          "type": "fast"
+        },
+        {
+          "text": "BRING UP",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "that memory.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Glad you chose to bring up... that memory.",
+      "enMeaning": "Thật vui khi bạn nhắc lại kỷ niệm đó.",
+      "zhChar": "提",
+      "zhPinyin": "tí",
+      "zhHanViet": "Hán-Việt: Đề (Nêu lên)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "谢谢你主动提起这件事。",
+      "zhSentencePinyin": "Xièxie nǐ zhǔdòng tíqǐ zhè jiàn shì.",
+      "zhStory": "Bên trái (Hồng) là bàn tay nâng, bên phải (Vàng) là điều đúng đắn đưa lên.",
+      "zhBlocks": [
+        {
+          "name": "扌 (Thủ)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "是 (Thị)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "b r i n g   u p",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "b r i n g   u p p",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ \"p\"."
+        },
+        {
+          "display": "b r i n g   u p",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"bring up\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Please"
+          },
+          {
+            "type": "stress",
+            "text": "BRING UP"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "this point in standup."
+          }
+        ],
+        "speakText": "Please bring up this point in standup.",
+        "meaning": "Nhờ bạn nêu điểm này trong buổi họp đầu ngày nhé.",
+        "zhSentence": "请在站会时提出这一点。",
+        "zhSentencePinyin": "Qǐng zài zhànhuì shí tíchū zhè yì diǎn."
+      },
+      "secondTrap": {
+        "display": "b i n g   u p",
+        "isTargetFlaw": true,
+        "reason": "Thiếu chữ \"r\"."
+      }
+    },
+    {
+      "id": "sort_out",
+      "label": "Gỡ rối / Sắp xếp",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "edm_pluck",
+      "emotion": "Rành mạch · Giải quyết",
+      "enWord": "sort out",
+      "enParts": [
+        {
+          "text": "so",
+          "color": "#fb7185",
+          "note": "1. âm so"
+        },
+        {
+          "text": "rt",
+          "color": "#fbbf24",
+          "note": "2. cụm rt"
+        },
+        {
+          "text": "out",
+          "color": "#34d399",
+          "note": "3. tách rõ"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Give me an",
+          "type": "fast"
+        },
+        {
+          "text": "hour to",
+          "type": "fast"
+        },
+        {
+          "text": "SORT OUT",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "my thoughts.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Give me an hour to sort out... my thoughts.",
+      "enMeaning": "Cho tôi một tiếng để sắp xếp lại suy nghĩ.",
+      "zhChar": "理",
+      "zhPinyin": "lǐ",
+      "zhHanViet": "Hán-Việt: Lý (Sắp xếp)",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "我需要时间把头绪理清楚。",
+      "zhSentencePinyin": "Wǒ xūyào shíjiān bǎ tóuxù lǐ qīngchu.",
+      "zhStory": "Bên trái (Hồng) là viên ngọc, bên phải (Vàng) là đường vân ngay ngắn.",
+      "zhBlocks": [
+        {
+          "name": "王 (Ngọc)",
+          "color": "#fb7185",
+          "clip": "inset(0 50% 0 0)",
+          "badge": {
+            "x": 27,
+            "y": 48
+          }
+        },
+        {
+          "name": "里 (Lý)",
+          "color": "#fbbf24",
+          "clip": "inset(0 0 0 50%)",
+          "badge": {
+            "x": 73,
+            "y": 48
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "s o r t   o u t",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "s h o r t   o u t",
+          "isTargetFlaw": true,
+          "reason": "Nhầm \"sort\" thành \"short\"."
+        },
+        {
+          "display": "s o r t   o u t",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"sort out\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "We will"
+          },
+          {
+            "type": "stress",
+            "text": "SORT OUT"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "the permission issue."
+          }
+        ],
+        "speakText": "We will sort out the permission issue.",
+        "meaning": "Chúng tôi sẽ xử lý dứt điểm vấn đề phân quyền ngay.",
+        "zhSentence": "我们会尽快解决权限问题。",
+        "zhSentencePinyin": "Wǒmen huì jǐnkuài jiějué quánxiàn wèntí."
+      },
+      "secondTrap": {
+        "display": "s o t   o u t",
+        "isTargetFlaw": true,
+        "reason": "Thiếu chữ \"r\"."
+      }
+    },
+    {
+      "id": "open_minded",
+      "label": "Cởi mở tiếp thu",
+      "difficulty": "long",
+      "calmVoice": "chime_arp",
+      "upbeatVoice": "synth_joy",
+      "emotion": "Rộng lòng · Cầu thị",
+      "enWord": "open-minded",
+      "enParts": [
+        {
+          "text": "o",
+          "color": "#fb7185",
+          "note": "1. âm âu"
+        },
+        {
+          "text": "pen",
+          "color": "#fbbf24",
+          "note": "2. âm nhẹ"
+        },
+        {
+          "text": "mind",
+          "color": "#34d399",
+          "note": "3. tâm trí"
+        },
+        {
+          "text": "ed",
+          "color": "#38bdf8",
+          "note": "4. đuôi -ed"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Stay",
+          "type": "fast"
+        },
+        {
+          "text": "OPEN-MINDED",
+          "type": "stress"
+        },
+        {
+          "text": "[nghỉ 0.4s]",
+          "type": "pause"
+        },
+        {
+          "text": "about new paths.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Stay open-minded... about new paths.",
+      "enMeaning": "Giữ tâm thế cởi mở trước những ngã rẽ mới.",
+      "zhChar": "宽",
+      "zhPinyin": "kuān",
+      "zhHanViet": "Hán-Việt: Khoan (Rộng rãi)",
+      "zhLayout": "Trên → Dưới",
+      "zhSentence": "保持开放的心态去倾听。",
+      "zhSentencePinyin": "Bǎochí kāifàng de xīntài qù qīngtīng.",
+      "zhStory": "Trên (Hồng) là mái vòm rộng, dưới (Vàng) là ánh nhìn bao dung.",
+      "zhBlocks": [
+        {
+          "name": "宀 (Miên)",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "苋 (Hiện)",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "o p e n - m i n d e d",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "o p e n - m i n e d",
+          "isTargetFlaw": true,
+          "reason": "Thiếu chữ \"d\" ở \"mind\"."
+        },
+        {
+          "display": "o p e n - m i n d e d",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"open-minded\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "An"
+          },
+          {
+            "type": "stress",
+            "text": "OPEN-MINDED"
+          },
+          {
+            "type": "pause",
+            "ms": 400
+          },
+          {
+            "type": "fast",
+            "text": "team innovates faster."
+          }
+        ],
+        "speakText": "An open-minded team innovates faster.",
+        "meaning": "Một tập thể cởi mở luôn đổi mới nhanh hơn.",
+        "zhSentence": "心态开放的团队创新更快。",
+        "zhSentencePinyin": "Xīntài kāifàng de tuánduì chuàngxīn gèng kuài."
+      },
+      "secondTrap": {
+        "display": "o p p e n - m i n d e d",
+        "isTargetFlaw": true,
+        "reason": "Thừa 1 chữ \"p\"."
+      }
+    }
+  ]
+}
