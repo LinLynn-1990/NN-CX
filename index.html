@@ -796,6 +796,11 @@
     body:not(.theme-light) #hanziStage {
       filter: drop-shadow(0 3px 12px rgba(0, 0, 0, 0.52));
     }
+    @media (max-width: 1023px) {
+      body.theme-pine #themeBackdrop {
+        background-position: 86% bottom !important;
+      }
+    }
   </style>
 </head>
 <body class="mood-calm antialiased selection:bg-amber-500/30">
@@ -1057,12 +1062,14 @@
                   <p id="ttsWarningMsg" class="hidden sm:hidden text-[11px] text-amber-300/90 bg-amber-500/10 border border-amber-500/20 rounded-lg px-3 py-1.5"></p>
 
                   <!-- Collapsible Chinese TTS Setup Guide (Desktop & Mobile Browser) -->
-                  <div class="pt-1 flex items-start sm:block gap-2">
-                    <button id="btnTtsWarnIcon" type="button" aria-expanded="false" aria-label="Thông báo giọng đọc" title="Xem thông báo giọng đọc" class="hidden sm:!hidden w-5 h-5 mt-0.5 rounded-full bg-amber-500/15 border border-amber-500/40 text-amber-300 text-[11px] font-bold items-center justify-center shrink-0">!</button>
-                    <button id="btnToggleTtsGuide" type="button" aria-expanded="false" class="inline-flex items-start sm:items-center gap-1.5 text-[11px] text-slate-400 hover:text-slate-200 transition-colors text-left">
-                      <span id="ttsGuideArrow" class="inline-block transition-transform duration-200 mt-0.5 sm:mt-0">▸</span>
-                      <span>Chưa nghe thấy giọng tiếng Trung?<br class="sm:hidden" /> Xem hướng dẫn bật nhanh</span>
-                    </button>
+                  <div class="pt-1">
+                    <div class="flex items-center gap-2">
+                      <button id="btnTtsWarnIcon" type="button" aria-expanded="false" aria-label="Thông báo giọng đọc" title="Xem thông báo giọng đọc" class="hidden sm:!hidden w-5 h-5 rounded-full bg-amber-500/15 border border-amber-500/40 text-amber-300 text-[11px] font-bold items-center justify-center shrink-0">!</button>
+                      <button id="btnToggleTtsGuide" type="button" aria-expanded="false" class="inline-flex items-center gap-1.5 text-[11px] text-slate-400 hover:text-slate-200 transition-colors text-left">
+                        <span id="ttsGuideArrow" class="inline-block text-[18px] leading-none transition-transform duration-200 shrink-0">▸</span>
+                        <span>Chưa nghe thấy giọng tiếng Trung? Xem hướng dẫn bật nhanh</span>
+                      </button>
+                    </div>
                     <div id="ttsGuidePanel" class="hidden mt-2 rounded-xl bg-black/30 border border-white/10 p-3.5 text-[11px] text-slate-300 grid grid-cols-1 sm:grid-cols-2 gap-3">
                       <div class="sm:col-span-2 flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-white/10">
                         <span id="detectedZhVoices" class="text-slate-300">Đang kiểm tra giọng đọc trình duyệt...</span>
@@ -3180,11 +3187,22 @@
       }
     }
 
+    const MOOD_THEME_POOLS = {
+      calm: ['nightsea', 'rain', 'pine'],
+      upbeat: ['bamboo', 'lotus', 'flower']
+    };
+    function pickRandomThemeForMood(mood) {
+      const pool = MOOD_THEME_POOLS[mood] || MOOD_THEME_POOLS.calm;
+      const candidates = pool.filter(id => id !== state.themeId);
+      const list = candidates.length ? candidates : pool;
+      return list[Math.floor(Math.random() * list.length)];
+    }
+
     // Event Bindings
     document.getElementById('btnMoodToggle').addEventListener('click', () => {
       state.mood = state.mood === 'calm' ? 'upbeat' : 'calm';
       if (state.themeSyncMood) {
-        state.themeId = state.mood === 'calm' ? 'bamboo' : 'flower';
+        state.themeId = pickRandomThemeForMood(state.mood);
         saveThemePrefs();
         applyTheme();
       }
@@ -3615,6 +3633,7 @@
 
       document.body.classList.toggle('theme-light', !theme.isDark);
       document.body.classList.toggle('theme-rain', Boolean(theme.isRain));
+      document.body.classList.toggle('theme-pine', theme.id === 'pine');
       document.body.classList.toggle('theme-dark-art', theme.isDark && Boolean(theme.bgImage));
 
       if (backdrop) {
@@ -3720,7 +3739,7 @@
     document.getElementById('chkThemeSyncMood').addEventListener('change', (e) => {
       state.themeSyncMood = e.target.checked;
       if (state.themeSyncMood) {
-        state.themeId = state.mood === 'calm' ? 'bamboo' : 'flower';
+        state.themeId = pickRandomThemeForMood(state.mood);
         applyTheme();
       }
       saveThemePrefs();

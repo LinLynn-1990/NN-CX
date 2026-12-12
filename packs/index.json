@@ -1,5 +1,8 @@
 {
   "packs": [
-    "packs/pack-1.json"
+    "packs/pack-1.json",
+    "packs/pack-2.json",
+    "packs/pack-3.json",
+    "packs/pack-4.json"
   ]
 }
