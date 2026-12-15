@@ -1069,7 +1069,7 @@
       align-items: center;
       justify-content: center;
       gap: 4px 6px;
-      padding: 11px 16px;
+      padding: 11px 64px 11px 16px;
       border-radius: 0;
       background-color: rgba(16, 24, 39, 0.80);
       background-color: color-mix(in srgb, color-mix(in srgb, var(--theme-accent-solid, #0f172a) 70%, #101827) 80%, transparent);
@@ -1081,6 +1081,78 @@
     }
     .color-scale-bar .scale-arrow {
       color: #e2e8f0 !important;
+    }
+    @media (min-width: 768px) {
+      .color-scale-bar {
+        padding: 11px 16px;
+      }
+    }
+
+    /* Notebook Modal high-contrast overrides for Light & Rain themes */
+    body.theme-light #notebookModal #btnFilterAll,
+    body.theme-rain #notebookModal #btnFilterAll {
+      color: #334155 !important;
+      background-color: rgba(15, 23, 42, 0.06) !important;
+      border-color: rgba(15, 23, 42, 0.16) !important;
+    }
+    body.theme-light #notebookModal #btnFilterAll.nb-filter-active,
+    body.theme-rain #notebookModal #btnFilterAll.nb-filter-active {
+      color: #ffffff !important;
+      background-color: #1e293b !important;
+      border-color: #1e293b !important;
+    }
+    body.theme-light #notebookModal #btnFilterShort,
+    body.theme-rain #notebookModal #btnFilterShort {
+      color: #065f46 !important;
+      background-color: rgba(16, 185, 129, 0.12) !important;
+      border-color: rgba(5, 150, 105, 0.35) !important;
+    }
+    body.theme-light #notebookModal #btnFilterShort.nb-filter-active,
+    body.theme-rain #notebookModal #btnFilterShort.nb-filter-active {
+      color: #ffffff !important;
+      background-color: #059669 !important;
+      border-color: #059669 !important;
+    }
+    body.theme-light #notebookModal #btnFilterLong,
+    body.theme-rain #notebookModal #btnFilterLong {
+      color: #9f1239 !important;
+      background-color: rgba(244, 63, 94, 0.12) !important;
+      border-color: rgba(225, 29, 72, 0.35) !important;
+    }
+    body.theme-light #notebookModal #btnFilterLong.nb-filter-active,
+    body.theme-rain #notebookModal #btnFilterLong.nb-filter-active {
+      color: #ffffff !important;
+      background-color: #e11d48 !important;
+      border-color: #e11d48 !important;
+    }
+    body.theme-light #notebookModal .js-nb-speak-en,
+    body.theme-rain #notebookModal .js-nb-speak-en {
+      color: #0f172a !important;
+    }
+    body.theme-light #notebookModal .js-nb-speak-zh,
+    body.theme-rain #notebookModal .js-nb-speak-zh {
+      color: #b45309 !important;
+    }
+    body.theme-light #notebookModal .nb-meaning,
+    body.theme-rain #notebookModal .nb-meaning {
+      color: #475569 !important;
+    }
+    body.theme-light #notebookModal .nb-hits,
+    body.theme-rain #notebookModal .nb-hits {
+      color: #334155 !important;
+      background-color: rgba(15, 23, 42, 0.08) !important;
+    }
+    body.theme-light #notebookModal .js-nb-toggle-ex,
+    body.theme-rain #notebookModal .js-nb-toggle-ex {
+      color: #334155 !important;
+      background-color: rgba(15, 23, 42, 0.05) !important;
+      border-color: rgba(15, 23, 42, 0.16) !important;
+    }
+    body.theme-light #notebookModal .js-nb-study,
+    body.theme-rain #notebookModal .js-nb-study {
+      color: #065f46 !important;
+      background-color: rgba(16, 185, 129, 0.14) !important;
+      border-color: rgba(5, 150, 105, 0.35) !important;
     }
   </style>
 </head>
@@ -1447,13 +1519,15 @@
 
   <div class="color-scale-bar">
     <span>Thang nhiệt độ màu:</span>
-    <span class="text-[#fb7185] font-semibold">Hồng</span>
-    <span class="scale-arrow">→</span>
-    <span class="text-[#fbbf24] font-semibold">Vàng</span>
-    <span class="scale-arrow">→</span>
-    <span class="text-[#34d399] font-semibold">Xanh lục</span>
-    <span class="scale-arrow">→</span>
-    <span class="text-[#38bdf8] font-semibold">Xanh biển</span>
+    <span class="inline-flex items-center gap-1.5 whitespace-nowrap">
+      <span class="text-[#fb7185] font-semibold">Hồng</span>
+      <span class="scale-arrow">→</span>
+      <span class="text-[#fbbf24] font-semibold">Vàng</span>
+      <span class="scale-arrow">→</span>
+      <span class="text-[#34d399] font-semibold">Xanh lục</span>
+      <span class="scale-arrow">→</span>
+      <span class="text-[#38bdf8] font-semibold">Xanh biển</span>
+    </span>
   </div>
 
   <!-- FLOATING SCROLL TO ENGLISH SECTION BUTTON -->
@@ -2535,19 +2609,43 @@
 
     function loadNotebook() {
       try {
-        const raw = localStorage.getItem(STORAGE_KEY);
-        if (raw) {
+        const merged = {};
+        let maxSec = 0;
+        ['sac_nhip_notebook_v1', STORAGE_KEY].forEach(k => {
+          const raw = localStorage.getItem(k);
+          if (!raw) return;
           const parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
-            state.notebook.learned = parsed.learned || {};
-            state.notebook.totalSeconds = Number(parsed.totalSeconds) || 0;
+            Object.entries(parsed.learned || {}).forEach(([id, info]) => {
+              const prev = merged[id];
+              if (!prev) merged[id] = info;
+              else merged[id] = { hits: Math.max(prev.hits || 0, info.hits || 0), lastSeen: Math.max(prev.lastSeen || 0, info.lastSeen || 0) };
+            });
+            maxSec = Math.max(maxSec, Number(parsed.totalSeconds) || 0);
           }
-        }
+        });
+        state.notebook.learned = merged;
+        state.notebook.totalSeconds = maxSec;
       } catch (_) {}
     }
 
-    function saveNotebook() {
+    function saveNotebook(forceOverwrite = false) {
       try {
+        const raw = !forceOverwrite ? localStorage.getItem(STORAGE_KEY) : null;
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object' && parsed.learned) {
+            Object.entries(parsed.learned).forEach(([id, info]) => {
+              const cur = state.notebook.learned[id];
+              if (!cur) state.notebook.learned[id] = info;
+              else {
+                cur.hits = Math.max(cur.hits || 0, info.hits || 0);
+                cur.lastSeen = Math.max(cur.lastSeen || 0, info.lastSeen || 0);
+              }
+            });
+            state.notebook.totalSeconds = Math.max(state.notebook.totalSeconds, Number(parsed.totalSeconds) || 0);
+          }
+        }
         localStorage.setItem(STORAGE_KEY, JSON.stringify(state.notebook));
       } catch (_) {}
       document.getElementById('notebookCountBadge').textContent = String(Object.keys(state.notebook.learned).length);
@@ -3483,9 +3581,9 @@
       const fAll = document.getElementById('btnFilterAll');
       const fShort = document.getElementById('btnFilterShort');
       const fLong = document.getElementById('btnFilterLong');
-      fAll.className = `px-2.5 py-1 rounded-lg text-[11px] font-medium border transition-all ${state.notebookFilter === 'all' ? 'bg-white/20 text-white border-white/30' : 'bg-white/5 text-slate-400 border-white/10 hover:text-white'}`;
-      fShort.className = `px-2.5 py-1 rounded-lg text-[11px] font-medium border transition-all ${state.notebookFilter === 'short' ? 'bg-emerald-500/25 text-emerald-200 border-emerald-400/50' : 'bg-white/5 text-emerald-300/80 border-emerald-500/20 hover:bg-emerald-500/15'}`;
-      fLong.className = `px-2.5 py-1 rounded-lg text-[11px] font-medium border transition-all ${state.notebookFilter === 'long' ? 'bg-rose-500/25 text-rose-200 border-rose-400/50' : 'bg-white/5 text-rose-300/80 border-rose-500/20 hover:bg-rose-500/15'}`;
+      fAll.className = `px-2.5 py-1 rounded-lg text-[11px] font-medium border transition-all ${state.notebookFilter === 'all' ? 'nb-filter-active bg-white/20 text-white border-white/30' : 'bg-white/5 text-slate-400 border-white/10 hover:text-white'}`;
+      fShort.className = `px-2.5 py-1 rounded-lg text-[11px] font-medium border transition-all ${state.notebookFilter === 'short' ? 'nb-filter-active bg-emerald-500/25 text-emerald-200 border-emerald-400/50' : 'bg-white/5 text-emerald-300/80 border-emerald-500/20 hover:bg-emerald-500/15'}`;
+      fLong.className = `px-2.5 py-1 rounded-lg text-[11px] font-medium border transition-all ${state.notebookFilter === 'long' ? 'nb-filter-active bg-rose-500/25 text-rose-200 border-rose-400/50' : 'bg-white/5 text-rose-300/80 border-rose-500/20 hover:bg-rose-500/15'}`;
 
       const listEl = document.getElementById('savedWordsList');
       listEl.innerHTML = '';
@@ -3522,28 +3620,32 @@
         rowWrap.className = `${accent} bg-white/[0.015] hover:bg-white/[0.035] transition-colors`;
 
         rowWrap.innerHTML = `
-          <div class="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2.5">
-            <div class="flex items-center gap-2.5 min-w-0">
+          <div class="flex flex-wrap items-center justify-between gap-x-2.5 gap-y-1.5 px-3.5 py-2.5">
+            <div class="flex items-center gap-2 shrink-0">
               <button type="button" class="js-nb-speak-en text-sm font-bold text-white hover:text-amber-300 underline decoration-white/15 underline-offset-4 cursor-pointer transition-colors" title="Bấm để nghe phát âm tiếng Anh">
                 ${w.enWord}
               </button>
               <button type="button" class="js-nb-speak-zh text-base font-hanzi text-amber-300 hover:text-amber-200 hover:scale-110 cursor-pointer transition-transform" title="Bấm để nghe phát âm tiếng Trung">
                 ${w.zhChar}
               </button>
-              <span class="text-xs text-slate-400 truncate">${w.label}</span>
-              <span class="text-[10px] font-mono text-slate-500 bg-white/5 px-1.5 py-0.5 rounded">×${info.hits}</span>
             </div>
-            <div class="flex items-center gap-1.5 shrink-0">
-              <button type="button" class="js-nb-toggle-ex px-2.5 py-1 rounded-lg text-[11px] font-medium border transition-all ${
-                isExpanded
-                  ? 'bg-amber-500/20 text-amber-300 border-amber-400/40'
-                  : 'bg-white/5 text-slate-300 border-white/10 hover:text-white'
-              }">
-                ${isExpanded ? '▴ Ẩn ví dụ' : '▾ Câu ví dụ'}
-              </button>
-              <button type="button" class="js-nb-study px-2.5 py-1 rounded-lg text-[11px] font-medium bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border border-emerald-500/30 transition-all" title="Đưa từ này lên màn hình Bản chuẩn">
-                ↗ Học lại
-              </button>
+            <div class="flex items-center justify-between gap-2 flex-1 min-w-[220px]">
+              <div class="flex items-center gap-1.5 min-w-0">
+                <span class="nb-meaning text-xs text-slate-400 truncate">${w.label}</span>
+                <span class="nb-hits text-[10px] font-mono text-slate-500 bg-white/5 px-1.5 py-0.5 rounded shrink-0">×${info.hits}</span>
+              </div>
+              <div class="flex items-center gap-1.5 shrink-0 ml-auto">
+                <button type="button" class="js-nb-toggle-ex px-2.5 py-1 rounded-lg text-[11px] font-medium border transition-all ${
+                  isExpanded
+                    ? 'bg-amber-500/20 text-amber-300 border-amber-400/40'
+                    : 'bg-white/5 text-slate-300 border-white/10 hover:text-white'
+                }">
+                  ${isExpanded ? '▴ Ẩn ví dụ' : '▾ Câu ví dụ'}
+                </button>
+                <button type="button" class="js-nb-study px-2.5 py-1 rounded-lg text-[11px] font-medium bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border border-emerald-500/30 transition-all" title="Đưa từ này lên màn hình Bản chuẩn">
+                  ↗ Học lại
+                </button>
+              </div>
             </div>
           </div>
           <div class="js-nb-drawer ${isExpanded ? '' : 'hidden'} px-3.5 pb-3 pt-2 border-t border-white/5 bg-black/25 space-y-2.5 text-xs">
@@ -3856,7 +3958,8 @@
     function executeNotebookReset() {
       if (resetConfirmInput.value.trim().toLowerCase() !== 'có') return;
       state.notebook = { learned: {}, totalSeconds: 0 };
-      saveNotebook();
+      try { localStorage.removeItem('sac_nhip_notebook_v1'); } catch (_) {}
+      saveNotebook(true);
       renderNotebookModal();
       renderTabs();
       closeResetConfirmModal();
