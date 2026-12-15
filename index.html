@@ -400,25 +400,29 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: 30px;
-      height: 30px;
-      border-radius: 10px;
-      background: var(--theme-accent-bg, rgba(255, 255, 255, 0.08));
-      border: 1px solid var(--theme-accent-border, rgba(255, 255, 255, 0.18));
+      background: transparent;
+      border: none;
+      padding: 2px;
       color: var(--theme-accent-text, #fcd34d);
       flex-shrink: 0;
+      transition: transform 0.14s ease, filter 0.14s ease, opacity 0.14s ease;
+    }
+    .word-concept-icon.icon-rhythm-beat {
+      transform: scale(1.1);
+      filter: drop-shadow(0 0 8px var(--theme-accent-border, rgba(251, 191, 36, 0.65)));
     }
     .word-concept-icon svg {
-      width: 17px;
-      height: 17px;
+      width: 41px;
+      height: 41px;
     }
     .pos-badge-btn {
       display: inline-flex;
       align-items: center;
-      gap: 3px;
-      padding: 2px 9px;
-      border-radius: 9999px;
-      font-size: 11px;
+      gap: 2px;
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-size: 10px;
+      line-height: 1.2;
       font-weight: 700;
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
       background: var(--theme-accent-bg, rgba(56, 189, 248, 0.12));
@@ -1184,21 +1188,6 @@
                 </span>
               </button>
               <div class="flex-1 min-w-0">
-              <!-- Context Badges -->
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
-                <div class="flex flex-wrap items-center gap-2.5 sm:gap-3">
-                  <span id="wordConceptIcon" class="word-concept-icon" aria-hidden="true"></span>
-                  <span id="sceneEmotionTag" class="text-xs font-medium text-amber-300/90 italic"></span>
-                  <div class="relative inline-flex items-center">
-                    <button id="wordPosBadge" type="button" aria-expanded="false" aria-controls="posPopover" class="pos-badge-btn" title="Chạm để xem giải thích từ loại"></button>
-                    <div id="posPopover" class="pos-popover hidden" role="dialog" aria-label="Giải thích từ loại">
-                      <p id="posPopoverTitle" class="text-xs font-bold text-sky-300 mb-1"></p>
-                      <p id="posPopoverDesc" class="text-[11px] text-slate-300 leading-relaxed"></p>
-                    </div>
-                  </div>
-                  <span id="wordDifficultyTag" class="inline-flex items-center gap-1.5 text-[11px] font-medium text-slate-300 border-l-2 border-emerald-400/70 pl-2"></span>
-                </div>
-              </div>
 
               <!-- ENGLISH PRIMARY: 2-COLUMN BALANCED LAYOUT -->
               <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
@@ -1207,6 +1196,21 @@
                   <p class="text-[11px] uppercase tracking-widest text-slate-400 mb-2">Tiếng Anh · Chạm Vào Chữ Để Nghe &amp; Xem Nhịp Thứ Tự</p>
                   <div id="enFocalWord" class="text-[clamp(2.35rem,11.5vw,4.25rem)] sm:text-7xl lg:text-6xl xl:text-7xl font-editorial font-bold tracking-tight mb-3 leading-none break-words cursor-pointer select-none" title="Chạm vào chữ để chạy hiệu ứng thứ tự màu & phát âm"></div>
                   <div id="enTypoHint" class="text-xs text-slate-400 flex flex-wrap items-center gap-1.5"></div>
+                  <!-- Context Badges -->
+                  <div class="flex flex-wrap items-center justify-between gap-2 mt-4">
+                    <div class="flex flex-wrap items-center gap-2.5 sm:gap-3">
+                      <span id="wordConceptIcon" class="word-concept-icon" aria-hidden="true"></span>
+                      <span id="sceneEmotionTag" class="text-xs font-medium text-amber-300/90 italic"></span>
+                      <div class="relative inline-flex items-center">
+                        <button id="wordPosBadge" type="button" aria-expanded="false" aria-controls="posPopover" class="pos-badge-btn" title="Chạm để xem giải thích từ loại"></button>
+                        <div id="posPopover" class="pos-popover hidden" role="dialog" aria-label="Giải thích từ loại">
+                          <p id="posPopoverTitle" class="text-xs font-bold text-sky-300 mb-1"></p>
+                          <p id="posPopoverDesc" class="text-[11px] text-slate-300 leading-relaxed"></p>
+                        </div>
+                      </div>
+                      <span id="wordDifficultyTag" class="inline-flex items-center gap-1.5 text-[11px] font-medium text-slate-300 border-l-2 border-emerald-400/70 pl-2"></span>
+                    </div>
+                  </div>
                 </div>
 
                 <!-- Right Column: Example Sentence -->
@@ -1418,7 +1422,7 @@
       <div class="flex items-center justify-between pb-3 border-b border-white/10">
         <div>
           <h3 class="text-base font-bold text-white">Góp Ý &amp; Báo Lỗi</h3>
-          <p class="text-[11px] text-slate-400 mt-0.5">Tin nhắn và ảnh được gửi thẳng tới tác giả (không lưu tên/email cá nhân).</p>
+          <p class="text-[11px] text-slate-400 mt-0.5 leading-relaxed">Tin nhắn và ảnh được gửi thẳng tới tác giả<br>(không lưu tên/email cá nhân).</p>
         </div>
         <button id="btnCloseFeedback" type="button" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-slate-300 flex items-center justify-center text-sm" aria-label="Đóng">✕</button>
       </div>
@@ -1624,7 +1628,7 @@
         calmVoice: 'flute',
         upbeatVoice: 'marimba_pop',
         emotion: 'Lắng xuống · Một mình',
-        pos: 'adj', icon: 'moon',
+        pos: 'adj', icon: 'quiet',
         synonyms: [{"word": "calm", "note": "tĩnh lặng bên trong tâm trí, ít xao động"}, {"word": "serene", "note": "thanh bình, trong trẻo và trang nhã"}, {"word": "hushed", "note": "khẽ khàng, hạ giọng để giữ sự yên ắng"}],
         enWord: 'quiet',
         enParts: [
@@ -1747,7 +1751,7 @@
         calmVoice: 'guzheng',
         upbeatVoice: 'marimba_pop',
         emotion: 'Nhẹ nhõm · An ủi',
-        pos: 'adj', icon: 'peace',
+        pos: 'adj', icon: 'fine',
         synonyms: [{"word": "alright", "note": "ổn thỏa ở mức chấp nhận được, thân mật"}, {"word": "steady", "note": "vững vàng, đều đặn, không chao đảo"}, {"word": "composed", "note": "điềm tĩnh, giữ được sự cân bằng nội tâm"}],
         enWord: 'fine',
         enParts: [
@@ -1788,7 +1792,7 @@
         calmVoice: 'flute',
         upbeatVoice: 'edm_pluck',
         emotion: 'Nhạt dần · Nuối tiếc',
-        pos: 'v', icon: 'cloud',
+        pos: 'v', icon: 'fade',
         synonyms: [{"word": "dim", "note": "mờ dần về ánh sáng hoặc độ rõ nét"}, {"word": "dissolve", "note": "tan biến dần vào không gian một cách êm ái"}, {"word": "wane", "note": "suy giảm từ từ theo thời gian (như trăng khuyết)"}],
         enWord: 'fade',
         enParts: [
@@ -2550,6 +2554,7 @@
       combined.sort((a, b) => a.label.length - b.label.length);
       state.sessionWords = combined;
       state.sceneIdx = 0;
+      state.melodyIdx = ((state.melodyIdx || 0) + 1) % 4;
       state.trapAnswered = false;
     }
 
@@ -2569,22 +2574,40 @@
       return audioCtx;
     }
 
-    const PENTATONIC = [261.63, 293.66, 329.63, 392.00, 440.00, 523.25, 587.33];
+    // Thang âm Ngũ Cung Đàn Tranh (Đang Lắng: C4 D4 E4 G4 A4 C5 D5 E5)
+    const PENTATONIC = [261.63, 293.66, 329.63, 392.00, 440.00, 523.25, 587.33, 659.25];
+    // Thang âm Trưởng 7 nốt quãng cao sáng (Đang Vui: Đô Rê Mi Pha Sol La Si Đô' Rê' Mi')
+    const MAJOR_SCALE = [523.25, 587.33, 659.25, 698.46, 783.99, 880.00, 987.77, 1046.50, 1174.66, 1318.51];
 
-    // --- CALM INSTRUMENTS ---
-    function playGuzhengKS(freqIndex = 0) {
+    // 4 đoạn nhạc 5 ô nhịp (tương ứng Từ 1 -> Từ 5) cho bên Đang Lắng
+    const CALM_MELODIES = [
+      [[0, 1, 2, 3], [2, 3, 4, 5], [4, 5, 6, 5], [4, 3, 2, 1], [2, 1, 0, 0]],
+      [[2, 3, 4, 2], [4, 5, 6, 4], [5, 6, 7, 5], [4, 3, 2, 3], [1, 2, 0, 0]],
+      [[0, 2, 4, 3], [3, 4, 5, 4], [6, 5, 4, 3], [2, 3, 4, 2], [1, 0, 2, 0]],
+      [[4, 3, 2, 1], [0, 2, 3, 4], [5, 6, 5, 4], [3, 2, 1, 2], [3, 2, 0, 0]],
+    ];
+
+    // 4 đoạn nhạc 5 ô nhịp (Đô Rê Mi Pha Sol La Si Đô') cho bên Đang Vui
+    const UPBEAT_MELODIES = [
+      [[0, 2, 4, 5], [4, 5, 6, 7], [7, 8, 7, 5], [4, 3, 2, 1], [2, 4, 7, 7]],
+      [[0, 1, 2, 4], [3, 4, 5, 7], [6, 7, 8, 7], [5, 4, 2, 3], [4, 2, 0, 4]],
+      [[4, 5, 4, 2], [0, 2, 4, 7], [7, 6, 5, 4], [3, 4, 5, 6], [7, 5, 4, 7]],
+      [[2, 4, 5, 7], [5, 6, 7, 8], [9, 8, 7, 5], [4, 2, 3, 4], [5, 6, 7, 7]],
+    ];
+
+    // --- ACOUSTIC INSTRUMENTS FOR BOTH MOODS ---
+    function playGuzhengByFreq(freq, isUpbeat = false) {
       const ctx = ensureAudio();
       if (!ctx) return;
-      const freq = PENTATONIC[freqIndex % PENTATONIC.length];
-      const duration = 1.6;
+      const duration = isUpbeat ? 1.1 : 1.6;
       const sampleRate = ctx.sampleRate;
       const totalSamples = Math.floor(sampleRate * duration);
       const period = Math.max(2, Math.round(sampleRate / freq));
       const buffer = ctx.createBuffer(1, totalSamples, sampleRate);
       const data = buffer.getChannelData(0);
       const ring = new Float32Array(period);
-      for (let i = 0; i < period; i++) ring[i] = (Math.random() * 2 - 1) * 0.85;
-      const damping = 0.9945;
+      for (let i = 0; i < period; i++) ring[i] = (Math.random() * 2 - 1) * (isUpbeat ? 0.92 : 0.85);
+      const damping = isUpbeat ? 0.992 : 0.9945;
       let ptr = 0;
       for (let i = 0; i < totalSamples; i++) {
         const nextPtr = (ptr + 1) % period;
@@ -2597,34 +2620,34 @@
       src.buffer = buffer;
       const bodyFilter = ctx.createBiquadFilter();
       bodyFilter.type = 'lowpass';
-      bodyFilter.frequency.setValueAtTime(3200, ctx.currentTime);
+      bodyFilter.frequency.setValueAtTime(isUpbeat ? 5400 : 3200, ctx.currentTime);
       const gain = ctx.createGain();
-      gain.gain.setValueAtTime(0.45, ctx.currentTime);
+      gain.gain.setValueAtTime(isUpbeat ? 0.5 : 0.45, ctx.currentTime);
       src.connect(bodyFilter);
       bodyFilter.connect(gain);
       gain.connect(ctx.destination);
       src.start();
     }
 
-    function playFlute(freqIndex = 2) {
+    function playFluteByFreq(freq, isUpbeat = false) {
       const ctx = ensureAudio();
       if (!ctx) return;
       const now = ctx.currentTime;
-      const freq = PENTATONIC[freqIndex % PENTATONIC.length] * 1.5;
-      const dur = 0.95;
+      const playFreq = isUpbeat ? freq : freq * 1.5;
+      const dur = isUpbeat ? 0.55 : 0.95;
       const osc = ctx.createOscillator();
       osc.type = 'sine';
-      osc.frequency.setValueAtTime(freq * 0.97, now);
-      osc.frequency.exponentialRampToValueAtTime(freq, now + 0.08);
+      osc.frequency.setValueAtTime(playFreq * (isUpbeat ? 0.985 : 0.97), now);
+      osc.frequency.exponentialRampToValueAtTime(playFreq, now + (isUpbeat ? 0.04 : 0.08));
       const lfo = ctx.createOscillator();
       const lfoGain = ctx.createGain();
-      lfo.frequency.setValueAtTime(5.2, now);
-      lfoGain.gain.setValueAtTime(4.5, now);
+      lfo.frequency.setValueAtTime(isUpbeat ? 6.4 : 5.2, now);
+      lfoGain.gain.setValueAtTime(isUpbeat ? 3.5 : 4.5, now);
       lfo.connect(lfoGain);
       lfoGain.connect(osc.frequency);
       const gain = ctx.createGain();
       gain.gain.setValueAtTime(0.001, now);
-      gain.gain.linearRampToValueAtTime(0.22, now + 0.12);
+      gain.gain.linearRampToValueAtTime(isUpbeat ? 0.24 : 0.22, now + (isUpbeat ? 0.06 : 0.12));
       gain.gain.exponentialRampToValueAtTime(0.001, now + dur);
       osc.connect(gain);
       gain.connect(ctx.destination);
@@ -2634,206 +2657,41 @@
       lfo.stop(now + dur);
     }
 
-    function playTradDrum(step = 0) {
+    function playTradDrum(step = 0, isUpbeat = false) {
       const ctx = ensureAudio();
       if (!ctx) return;
       const now = ctx.currentTime;
       const osc = ctx.createOscillator();
       const gain = ctx.createGain();
       osc.type = 'sine';
-      const base = step === 0 ? 115 : 145;
-      osc.frequency.setValueAtTime(base * 1.4, now);
-      osc.frequency.exponentialRampToValueAtTime(base * 0.72, now + 0.25);
-      gain.gain.setValueAtTime(0.35, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.42);
+      const base = isUpbeat ? (step % 2 === 0 ? 165 : 210) : (step === 0 ? 115 : 145);
+      osc.frequency.setValueAtTime(base * 1.45, now);
+      osc.frequency.exponentialRampToValueAtTime(base * 0.72, now + (isUpbeat ? 0.14 : 0.25));
+      gain.gain.setValueAtTime(isUpbeat ? 0.34 : 0.35, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + (isUpbeat ? 0.24 : 0.42));
       osc.connect(gain);
       gain.connect(ctx.destination);
       osc.start(now);
-      osc.stop(now + 0.45);
-    }
-
-    // --- UPBEAT INSTRUMENTS (4 Diverse Electronic / Fun Voices) ---
-    // 1. 8-Bit Chiptune Arpeggio + Sub-Bass
-    function playUpbeatChiptune(step = 0) {
-      const ctx = ensureAudio();
-      if (!ctx) return;
-      const now = ctx.currentTime;
-      const freq = PENTATONIC[(step + 2) % PENTATONIC.length] * 1.5;
-
-      const bass = ctx.createOscillator();
-      const bassGain = ctx.createGain();
-      bass.type = 'triangle';
-      bass.frequency.setValueAtTime(110, now);
-      bass.frequency.exponentialRampToValueAtTime(55, now + 0.14);
-      bassGain.gain.setValueAtTime(0.32, now);
-      bassGain.gain.exponentialRampToValueAtTime(0.001, now + 0.16);
-      bass.connect(bassGain);
-      bassGain.connect(ctx.destination);
-      bass.start(now);
-      bass.stop(now + 0.17);
-
-      const arp = ctx.createOscillator();
-      const arpGain = ctx.createGain();
-      arp.type = 'square';
-      arp.frequency.setValueAtTime(freq, now);
-      arp.frequency.setValueAtTime(freq * 1.25, now + 0.06);
-      arp.frequency.setValueAtTime(freq * 1.5, now + 0.12);
-      arpGain.gain.setValueAtTime(0.09, now);
-      arpGain.gain.exponentialRampToValueAtTime(0.001, now + 0.22);
-      arp.connect(arpGain);
-      arpGain.connect(ctx.destination);
-      arp.start(now);
-      arp.stop(now + 0.23);
-    }
-
-    // 2. EDM Future-Bass Pluck + Crisp Snare Tick
-    function playUpbeatEdmPluck(step = 0) {
-      const ctx = ensureAudio();
-      if (!ctx) return;
-      const now = ctx.currentTime;
-      const root = PENTATONIC[(step + 1) % PENTATONIC.length];
-
-      // Detuned chord pluck (root + fifth)
-      [root, root * 1.498].forEach(f => {
-        const osc = ctx.createOscillator();
-        const filter = ctx.createBiquadFilter();
-        const gain = ctx.createGain();
-        osc.type = 'sawtooth';
-        osc.frequency.setValueAtTime(f, now);
-
-        filter.type = 'lowpass';
-        filter.frequency.setValueAtTime(4200, now);
-        filter.frequency.exponentialRampToValueAtTime(380, now + 0.28);
-
-        gain.gain.setValueAtTime(0.001, now);
-        gain.gain.linearRampToValueAtTime(0.16, now + 0.01);
-        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
-
-        osc.connect(filter);
-        filter.connect(gain);
-        gain.connect(ctx.destination);
-        osc.start(now);
-        osc.stop(now + 0.31);
-      });
-
-      // Snappy snare/clap noise burst
-      const nBuf = ctx.createBuffer(1, Math.floor(ctx.sampleRate * 0.09), ctx.sampleRate);
-      const nData = nBuf.getChannelData(0);
-      for (let i = 0; i < nData.length; i++) nData[i] = (Math.random() * 2 - 1) * Math.exp(-i / (nData.length * 0.3));
-      const noise = ctx.createBufferSource();
-      noise.buffer = nBuf;
-      const hpf = ctx.createBiquadFilter();
-      hpf.type = 'highpass';
-      hpf.frequency.setValueAtTime(1800, now);
-      const nGain = ctx.createGain();
-      nGain.gain.setValueAtTime(0.18, now);
-      noise.connect(hpf);
-      hpf.connect(nGain);
-      nGain.connect(ctx.destination);
-      noise.start(now);
-    }
-
-    // 3. Funk Synth Bass Groove + Crisp Hi-Hat
-    function playUpbeatFunkBass(step = 0) {
-      const ctx = ensureAudio();
-      if (!ctx) return;
-      const now = ctx.currentTime;
-      const bassFreq = (PENTATONIC[step % PENTATONIC.length]) * 0.5;
-
-      const osc = ctx.createOscillator();
-      const filter = ctx.createBiquadFilter();
-      const gain = ctx.createGain();
-      osc.type = 'sawtooth';
-      osc.frequency.setValueAtTime(bassFreq, now);
-
-      filter.type = 'lowpass';
-      filter.Q.setValueAtTime(6, now);
-      filter.frequency.setValueAtTime(1600, now);
-      filter.frequency.exponentialRampToValueAtTime(180, now + 0.22);
-
-      gain.gain.setValueAtTime(0.32, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.26);
-
-      osc.connect(filter);
-      filter.connect(gain);
-      gain.connect(ctx.destination);
-      osc.start(now);
-      osc.stop(now + 0.27);
-
-      // Double hi-hat tick
-      [0, 0.09].forEach(offset => {
-        const hBuf = ctx.createBuffer(1, Math.floor(ctx.sampleRate * 0.04), ctx.sampleRate);
-        const hData = hBuf.getChannelData(0);
-        for (let i = 0; i < hData.length; i++) hData[i] = (Math.random() * 2 - 1) * Math.exp(-i / 350);
-        const hat = ctx.createBufferSource();
-        hat.buffer = hBuf;
-        const hpf = ctx.createBiquadFilter();
-        hpf.type = 'highpass';
-        hpf.frequency.setValueAtTime(5500, now + offset);
-        const hGain = ctx.createGain();
-        hGain.gain.setValueAtTime(0.16, now + offset);
-        hat.connect(hpf);
-        hpf.connect(hGain);
-        hGain.connect(ctx.destination);
-        hat.start(now + offset);
-      });
-    }
-
-    // 4. Tropical Marimba / Pop Kalimba + Bouncy Kick
-    function playUpbeatMarimbaPop(step = 0) {
-      const ctx = ensureAudio();
-      if (!ctx) return;
-      const now = ctx.currentTime;
-      const freq = PENTATONIC[(step + 3) % PENTATONIC.length] * 1.5;
-
-      // Bouncy kick
-      const kick = ctx.createOscillator();
-      const kGain = ctx.createGain();
-      kick.type = 'sine';
-      kick.frequency.setValueAtTime(150, now);
-      kick.frequency.exponentialRampToValueAtTime(52, now + 0.12);
-      kGain.gain.setValueAtTime(0.28, now);
-      kGain.gain.exponentialRampToValueAtTime(0.001, now + 0.14);
-      kick.connect(kGain);
-      kGain.connect(ctx.destination);
-      kick.start(now);
-      kick.stop(now + 0.15);
-
-      // Percussive marimba ping (fundamental + 4th harmonic)
-      [freq, freq * 3.98].forEach((f, idx) => {
-        const osc = ctx.createOscillator();
-        const gain = ctx.createGain();
-        osc.type = 'sine';
-        osc.frequency.setValueAtTime(f, now);
-        gain.gain.setValueAtTime(idx === 0 ? 0.25 : 0.08, now);
-        gain.gain.exponentialRampToValueAtTime(0.001, now + (idx === 0 ? 0.28 : 0.07));
-        osc.connect(gain);
-        gain.connect(ctx.destination);
-        osc.start(now);
-        osc.stop(now + 0.3);
-      });
+      osc.stop(now + (isUpbeat ? 0.26 : 0.45));
     }
 
     function playSoundForStep(sc, stepIdx) {
-      if (state.mood === 'upbeat') {
-        if (sc.upbeatVoice === 'edm_pluck') {
-          playUpbeatEdmPluck(stepIdx);
-        } else if (sc.upbeatVoice === 'funk_bass') {
-          playUpbeatFunkBass(stepIdx);
-        } else if (sc.upbeatVoice === 'marimba_pop') {
-          playUpbeatMarimbaPop(stepIdx);
-        } else {
-          playUpbeatChiptune(stepIdx);
-        }
-        return;
-      }
+      const isUpbeat = state.mood === 'upbeat';
+      const barIdx = Math.min(4, Math.max(0, state.sceneIdx || 0));
+      const melodies = isUpbeat ? UPBEAT_MELODIES : CALM_MELODIES;
+      const mIdx = (state.melodyIdx || 0) % melodies.length;
+      const bar = melodies[mIdx][barIdx];
+      const noteIdx = bar[stepIdx % bar.length];
+      const scale = isUpbeat ? MAJOR_SCALE : PENTATONIC;
+      const freq = scale[noteIdx % scale.length];
 
       if (sc.calmVoice === 'flute') {
-        playFlute(stepIdx + 1);
+        playFluteByFreq(freq, isUpbeat);
       } else if (sc.calmVoice === 'drum') {
-        playTradDrum(stepIdx);
+        playTradDrum(stepIdx, isUpbeat);
+        playGuzhengByFreq(freq, isUpbeat);
       } else {
-        playGuzhengKS(stepIdx + (state.sceneIdx % 3));
+        playGuzhengByFreq(freq, isUpbeat);
       }
     }
 
@@ -2842,11 +2700,11 @@
       if (!ctx) return;
       if (success) {
         if (state.mood === 'upbeat') {
-          playUpbeatMarimbaPop(2);
-          setTimeout(() => playUpbeatMarimbaPop(4), 110);
+          playGuzhengByFreq(MAJOR_SCALE[4], true);
+          setTimeout(() => playGuzhengByFreq(MAJOR_SCALE[7], true), 110);
         } else {
-          playGuzhengKS(4);
-          setTimeout(() => playGuzhengKS(5), 110);
+          playGuzhengByFreq(PENTATONIC[4], false);
+          setTimeout(() => playGuzhengByFreq(PENTATONIC[5], false), 110);
         }
       } else {
         const now = ctx.currentTime;
@@ -3026,7 +2884,7 @@
 
     const FEEDBACK_ENDPOINT = 'https://nncx-fb.lynn15021990.workers.dev';
 
-    const WORD_ICONS = {"anchor": "<path d=\"M12 5a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z\"/><path d=\"M12 9v12\"/><path d=\"M5 13H3a9 9 0 0 0 18 0h-2\"/><path d=\"M8 10h8\"/>", "bell": "<path d=\"M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9\"/><path d=\"M13.73 21a2 2 0 0 1-3.46 0\"/>", "bloom": "<path d=\"M12 22v-7\"/><path d=\"M12 15c-3.5 0-6-2.5-6-6 3 0 5.5 2 6 6Z\"/><path d=\"M12 15c3.5 0 6-2.5 6-6-3 0-5.5 2-6 6Z\"/><circle cx=\"12\" cy=\"7\" r=\"2.5\"/>", "book": "<path d=\"M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20\"/>", "bridge": "<path d=\"M3 16h18\"/><path d=\"M4 16a8 8 0 0 1 16 0\"/><path d=\"M7 16v3\"/><path d=\"M17 16v3\"/>", "candle": "<path d=\"M12 3c1.5 2 1.5 3.5 0 5-1.5-1.5-1.5-3 0-5Z\"/><rect x=\"9\" y=\"10\" width=\"6\" height=\"11\" rx=\"1.5\"/><path d=\"M7 21h10\"/>", "chart": "<path d=\"M3 3v18h18\"/><path d=\"m7 14 4-4 4 3 5-6\"/>", "chat": "<path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/><path d=\"M8 10h8\"/>", "clock": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/>", "cloud": "<path d=\"M17.5 19H7a4 4 0 0 1-.5-7.97A5.5 5.5 0 0 1 17 10a3.5 3.5 0 0 1 .5 9Z\"/>", "compass": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><polygon points=\"16 8 14 14 8 16 10 10 16 8\"/>", "crown": "<path d=\"m3 17 2-9 5 4 2-6 2 6 5-4 2 9H3Z\"/><path d=\"M4 20h16\"/>", "cup": "<path d=\"M5 9h11v6a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5V9Z\"/><path d=\"M16 11h2a2.5 2.5 0 0 1 0 5h-2\"/><path d=\"M9 4v2\"/><path d=\"M13 4v2\"/>", "dream": "<path d=\"M17.5 19H8a4 4 0 0 1-.4-7.98A5 5 0 0 1 17 10.5a3.5 3.5 0 0 1 .5 8.5Z\"/><circle cx=\"7\" cy=\"21\" r=\"1\"/><circle cx=\"4\" cy=\"22\" r=\"0.7\"/>", "eye": "<path d=\"M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z\"/><circle cx=\"12\" cy=\"12\" r=\"2.5\"/>", "feather": "<path d=\"M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z\"/><path d=\"M16 8 2 22\"/>", "fire": "<path d=\"M12 2c2 3 5 5.5 5 9.5a5 5 0 0 1-10 0c0-2.5 1.5-4.5 2.5-5.5.5 1.5 1.5 2 2.5 2 0-2 0-4 0-6Z\"/>", "footprints": "<ellipse cx=\"8\" cy=\"10\" rx=\"2.2\" ry=\"3.8\"/><ellipse cx=\"16\" cy=\"14\" rx=\"2.2\" ry=\"3.8\"/><circle cx=\"8\" cy=\"16\" r=\"1.2\"/><circle cx=\"16\" cy=\"20\" r=\"1.2\"/>", "full": "<rect x=\"5\" y=\"4\" width=\"14\" height=\"16\" rx=\"3\"/><path d=\"M6 10h12v7a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-7Z\" fill=\"currentColor\" fill-opacity=\"0.28\"/><path d=\"M6 10c2-1 4 1 6 0s4-1 6 0\"/>", "gear": "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3M4.93 19.07l2.12-2.12M16.95 7.05l2.12-2.12\"/>", "gift": "<rect x=\"3\" y=\"8\" width=\"18\" height=\"4\" rx=\"1\"/><rect x=\"5\" y=\"12\" width=\"14\" height=\"9\" rx=\"1\"/><path d=\"M12 8v13\"/><path d=\"M12 8c-2.5 0-4-1.5-4-3s1.5-2 2.5-1.5C11.5 4 12 6 12 8Z\"/><path d=\"M12 8c2.5 0 4-1.5 4-3s-1.5-2-2.5-1.5C12.5 4 12 6 12 8Z\"/>", "grace": "<path d=\"M12 3c2.5 3.5 2.5 7 0 10.5C9.5 10 9.5 6.5 12 3Z\"/><path d=\"M6 17c3-2 9-2 12 0\"/><circle cx=\"12\" cy=\"19\" r=\"1.5\"/>", "heart": "<path d=\"M19 14c1.5-1.5 2-3.5 2-5.5A5.5 5.5 0 0 0 16 3c-1.8 0-3.4.9-4 2.3C11.4 3.9 9.8 3 8 3a5.5 5.5 0 0 0-5 5.5c0 2 .5 4 2 5.5l7 7Z\"/>", "home": "<path d=\"m3 10 9-7 9 7\"/><path d=\"M5 9v11h14V9\"/><path d=\"M10 20v-6h4v6\"/>", "horizon": "<path d=\"M3 16h18\"/><path d=\"M7 16a5 5 0 0 1 10 0\"/><path d=\"M12 4v3\"/><path d=\"m6.5 7.5 1.8 1.8\"/><path d=\"m17.5 7.5-1.8 1.8\"/>", "hourglass": "<path d=\"M6 3h12\"/><path d=\"M6 21h12\"/><path d=\"M7 3v4l5 5 5-5V3\"/><path d=\"M7 21v-4l5-5 5 5v4\"/>", "infinity": "<path d=\"M18.178 8c5.096 0 5.096 8 0 8-5.095 0-7.133-8-12.739-8-4.585 0-4.585 8 0 8 5.606 0 7.644-8 12.74-8z\"/>", "key": "<circle cx=\"7.5\" cy=\"15.5\" r=\"4.5\"/><path d=\"m11 12 9-9\"/><path d=\"m17 6 3 3\"/><path d=\"m14 9 2 2\"/>", "knot": "<rect x=\"5\" y=\"5\" width=\"7\" height=\"7\" rx=\"3.5\"/><rect x=\"12\" y=\"12\" width=\"7\" height=\"7\" rx=\"3.5\"/><path d=\"m9 15 6-6\"/>", "layers": "<polygon points=\"12 3 21 8 12 13 3 8 12 3\"/><path d=\"m3 12 9 5 9-5\"/><path d=\"m3 16 9 5 9-5\"/>", "leaf": "<path d=\"M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z\"/><path d=\"M2 21c0-3 1.9-5.5 5.1-6\"/>", "link": "<path d=\"M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71\"/><path d=\"M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71\"/>", "lock": "<rect x=\"4\" y=\"11\" width=\"16\" height=\"10\" rx=\"2\"/><path d=\"M7 11V7a5 5 0 0 1 10 0v4\"/>", "mirror": "<ellipse cx=\"12\" cy=\"10\" rx=\"6\" ry=\"7\"/><path d=\"M12 17v4\"/><path d=\"M8 21h8\"/><path d=\"m9 8 4-3\"/>", "moon": "<path d=\"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z\"/>", "mountain": "<path d=\"m3 19 6-11 4 6 3-4 5 9H3Z\"/>", "music": "<path d=\"M9 18V5l10-2v13\"/><circle cx=\"6.5\" cy=\"18\" r=\"2.5\"/><circle cx=\"16.5\" cy=\"16\" r=\"2.5\"/>", "palette": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"8.5\" cy=\"10\" r=\"1.2\" fill=\"currentColor\"/><circle cx=\"12\" cy=\"7.5\" r=\"1.2\" fill=\"currentColor\"/><circle cx=\"15.5\" cy=\"10\" r=\"1.2\" fill=\"currentColor\"/>", "peace": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 3v18\"/><path d=\"m12 12-5.5 5.5\"/><path d=\"m12 12 5.5 5.5\"/>", "pen": "<path d=\"M17 3a2.85 2.85 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z\"/>", "proud": "<path d=\"M12 3v3\"/><path d=\"m5 6 2 2\"/><path d=\"m19 6-2 2\"/><polygon points=\"12 8 14.2 12.5 19 13.2 15.5 16.6 16.3 21.4 12 19 7.7 21.4 8.5 16.6 5 13.2 9.8 12.5 12 8\"/>", "puzzle": "<path d=\"M7 5h4a2 2 0 0 1 4 0h4v4a2 2 0 0 1 0 4v4h-4a2 2 0 0 0-4 0H7v-4a2 2 0 0 0 0-4V5Z\"/>", "rain": "<path d=\"M17.5 15H7a4 4 0 0 1-.5-7.97A5.5 5.5 0 0 1 17 6a3.5 3.5 0 0 1 .5 9Z\"/><path d=\"m9 18-1 3\"/><path d=\"m13 18-1 3\"/><path d=\"m17 18-1 3\"/>", "ribbon": "<circle cx=\"12\" cy=\"9\" r=\"5\"/><path d=\"m9.5 13.5-1.5 7.5 4-2.5 4 2.5-1.5-7.5\"/>", "scale": "<path d=\"M12 3v18\"/><path d=\"M5 7h14\"/><path d=\"m5 7-3 7h6l-3-7Z\"/><path d=\"m19 7-3 7h6l-3-7Z\"/>", "seed": "<path d=\"M12 21c-4-3-6-7-6-11a6 6 0 0 1 12 0c0 4-2 8-6 11Z\"/><path d=\"M12 10v11\"/>", "shield": "<path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z\"/>", "snow": "<path d=\"M12 2v20\"/><path d=\"m4.93 7 14.14 10\"/><path d=\"m19.07 7-14.14 10\"/>", "spark": "<path d=\"m12 3 2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3Z\"/>", "spiral": "<path d=\"M12 12a2 2 0 1 0 2 2 4 4 0 1 0-4-4 6 6 0 1 0 6 6\"/>", "star": "<polygon points=\"12 3 14.8 8.8 21 9.7 16.5 14 17.6 20.2 12 17.2 6.4 20.2 7.5 14 3 9.7 9.2 8.8 12 3\"/>", "sun": "<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41\"/>", "target": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"1.5\" fill=\"currentColor\"/>", "unlock": "<rect x=\"4\" y=\"11\" width=\"16\" height=\"10\" rx=\"2\"/><path d=\"M7 11V7a5 5 0 0 1 9.5-2\"/>", "wand": "<path d=\"m15 4-1 3-3 1 3 1 1 3 1-3 3-1-3-1-1-3Z\"/><path d=\"m3 21 10-10\"/>", "wave": "<path d=\"M2 10c2.5-2.5 5-2.5 7.5 0s5 2.5 7.5 0 3.5-2 5-1\"/><path d=\"M2 15c2.5-2.5 5-2.5 7.5 0s5 2.5 7.5 0 3.5-2 5-1\"/>", "wind": "<path d=\"M17.7 7.7a2.5 2.5 0 1 1 1.8 4.3H2\"/><path d=\"M9.6 4.6A2 2 0 1 1 11 8H2\"/><path d=\"M12.6 19.4A2 2 0 1 0 14 16H2\"/>", "wing": "<path d=\"M20 4C11 4 5 10 4 19c4-1 7-3 9-6 2 0 5-2 7-9Z\"/>"};
+    const WORD_ICONS = {"anchor": "<circle cx=\"12\" cy=\"12\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><circle cx=\"12\" cy=\"5.5\" r=\"2.2\" fill=\"currentColor\" fill-opacity=\"0.28\"/><path d=\"M12 8v13M5 13H3a9 9 0 0 0 18 0h-2M8 10.5h8\"/>", "bell": "<circle cx=\"12\" cy=\"12\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9\" fill=\"currentColor\" fill-opacity=\"0.22\"/><path d=\"M13.73 21a2 2 0 0 1-3.46 0\"/>", "bloom": "<circle cx=\"12\" cy=\"11\" r=\"7\" fill=\"currentColor\" fill-opacity=\"0.16\" stroke=\"none\"/><path d=\"M12 22v-7\"/><path d=\"M12 15c-3.5 0-6-2.5-6-6 3 0 5.5 2 6 6Z\" fill=\"currentColor\" fill-opacity=\"0.24\"/><path d=\"M12 15c3.5 0 6-2.5 6-6-3 0-5.5 2-6 6Z\" fill=\"currentColor\" fill-opacity=\"0.24\"/><circle cx=\"12\" cy=\"7\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/>", "book": "<circle cx=\"12.5\" cy=\"12\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20\" fill=\"currentColor\" fill-opacity=\"0.16\"/>", "bridge": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"M3 16h18\"/><path d=\"M4 16a8 8 0 0 1 16 0\"/><path d=\"M7 16v3\"/><path d=\"M17 16v3\"/>", "candle": "<circle cx=\"12\" cy=\"12\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"M12 2.5c1.5 2 1.5 3.5 0 5-1.5-1.5-1.5-3 0-5Z\" fill=\"currentColor\" fill-opacity=\"0.5\"/><rect x=\"8.5\" y=\"9.5\" width=\"7\" height=\"11.5\" rx=\"1.5\" fill=\"currentColor\" fill-opacity=\"0.2\"/><path d=\"M6.5 21h11\"/>", "chart": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"M3 3v18h18\"/><path d=\"m7 14 4-4 4 3 5-6\"/>", "chat": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/><path d=\"M8 10h8\"/>", "clock": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/>", "cloud": "<circle cx=\"12.5\" cy=\"12\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"M17.5 18.5H7a4 4 0 0 1-.5-7.97A5.5 5.5 0 0 1 17 9.5a3.5 3.5 0 0 1 .5 9Z\" fill=\"currentColor\" fill-opacity=\"0.22\"/>", "compass": "<circle cx=\"12\" cy=\"12\" r=\"9.5\" fill=\"currentColor\" fill-opacity=\"0.14\"/><polygon points=\"16.2 7.8 14 14 7.8 16.2 10 10 16.2 7.8\" fill=\"currentColor\" fill-opacity=\"0.32\"/>", "crown": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"m3 17 2-9 5 4 2-6 2 6 5-4 2 9H3Z\"/><path d=\"M4 20h16\"/>", "cup": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"M5 9h11v6a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5V9Z\"/><path d=\"M16 11h2a2.5 2.5 0 0 1 0 5h-2\"/><path d=\"M9 4v2\"/><path d=\"M13 4v2\"/>", "dream": "<circle cx=\"12.5\" cy=\"12\" r=\"7.5\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"none\"/><path d=\"M17.5 17.5H8a4 4 0 0 1-.4-7.98A5 5 0 0 1 17 9a3.5 3.5 0 0 1 .5 8.5Z\" fill=\"currentColor\" fill-opacity=\"0.22\"/><circle cx=\"7.5\" cy=\"20.2\" r=\"1.35\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"4.5\" cy=\"22\" r=\"0.9\" fill=\"currentColor\" stroke=\"none\"/>", "eye": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z\"/><circle cx=\"12\" cy=\"12\" r=\"2.5\"/>", "feather": "<circle cx=\"12\" cy=\"12\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z\" fill=\"currentColor\" fill-opacity=\"0.22\"/><path d=\"M16 8 2 22\"/>", "fire": "<path d=\"M12 2c2 3 5 5.5 5 9.5a5 5 0 0 1-10 0c0-2.5 1.5-4.5 2.5-5.5.5 1.5 1.5 2 2.5 2 0-2 0-4 0-6Z\" fill=\"currentColor\" fill-opacity=\"0.24\"/><path d=\"M12 11c1.2 1.5 2.2 2.6 2.2 4.2a2.2 2.2 0 0 1-4.4 0c0-1.2.8-2.3 2.2-4.2Z\" fill=\"currentColor\" stroke=\"none\"/>", "footprints": "<circle cx=\"12\" cy=\"12\" r=\"7.5\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"M8.2 4.5c1.7 0 2.7 1.6 2.5 3.8-.2 1.8-.9 3-2.2 3-1.4 0-2.1-1.2-2.2-3-.1-2.2.7-3.8 1.9-3.8Z\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"8.4\" cy=\"13.5\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M15.8 9.5c1.7 0 2.7 1.6 2.5 3.8-.2 1.8-.9 3-2.2 3-1.4 0-2.1-1.2-2.2-3-.1-2.2.7-3.8 1.9-3.8Z\" fill=\"currentColor\" fill-opacity=\"0.45\"/><circle cx=\"16\" cy=\"18.5\" r=\"1.4\" fill=\"currentColor\" fill-opacity=\"0.45\"/>", "full": "<rect x=\"5\" y=\"4\" width=\"14\" height=\"16\" rx=\"3\"/><path d=\"M6 10h12v7a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-7Z\" fill=\"currentColor\" fill-opacity=\"0.75\" stroke=\"none\"/><path d=\"M6 10c2-1 4 1 6 0s4-1 6 0\"/>", "gear": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3M4.93 19.07l2.12-2.12M16.95 7.05l2.12-2.12\"/>", "gift": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><rect x=\"3\" y=\"8\" width=\"18\" height=\"4\" rx=\"1\"/><rect x=\"5\" y=\"12\" width=\"14\" height=\"9\" rx=\"1\"/><path d=\"M12 8v13\"/><path d=\"M12 8c-2.5 0-4-1.5-4-3s1.5-2 2.5-1.5C11.5 4 12 6 12 8Z\"/><path d=\"M12 8c2.5 0 4-1.5 4-3s-1.5-2-2.5-1.5C12.5 4 12 6 12 8Z\"/>", "grace": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"M12 3c2.5 3.5 2.5 7 0 10.5C9.5 10 9.5 6.5 12 3Z\"/><path d=\"M6 17c3-2 9-2 12 0\"/><circle cx=\"12\" cy=\"19\" r=\"1.5\"/>", "heart": "<circle cx=\"13\" cy=\"12\" r=\"7\" fill=\"currentColor\" fill-opacity=\"0.14\" stroke=\"none\"/><path d=\"M19 14c1.5-1.5 2-3.5 2-5.5A5.5 5.5 0 0 0 16 3c-1.8 0-3.4.9-4 2.3C11.4 3.9 9.8 3 8 3a5.5 5.5 0 0 0-5 5.5c0 2 .5 4 2 5.5l7 7Z\" fill=\"currentColor\" fill-opacity=\"0.24\"/>", "home": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"m3 10 9-7 9 7\"/><path d=\"M5 9v11h14V9\"/><path d=\"M10 20v-6h4v6\"/>", "horizon": "<circle cx=\"12\" cy=\"12\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.14\" stroke=\"none\"/><path d=\"M6.5 17a5.5 5.5 0 0 1 11 0Z\" fill=\"currentColor\" fill-opacity=\"0.32\"/><path d=\"M3 17h18\"/><path d=\"M12 3.5v3.5M6.2 7.2l2.2 2.2M17.8 7.2l-2.2 2.2\"/>", "hourglass": "<circle cx=\"12\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><path d=\"M6 3h12M6 21h12M7 3v4l5 5 5-5V3M7 21v-4l5-5 5 5v4\"/><path d=\"M8.5 20.5 12 16.5l3.5 4H8.5Z\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"none\"/>", "infinity": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"M18.178 8c5.096 0 5.096 8 0 8-5.095 0-7.133-8-12.739-8-4.585 0-4.585 8 0 8 5.606 0 7.644-8 12.74-8z\"/>", "key": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><circle cx=\"7.5\" cy=\"15.5\" r=\"4.5\"/><path d=\"m11 12 9-9\"/><path d=\"m17 6 3 3\"/><path d=\"m14 9 2 2\"/>", "knot": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><rect x=\"5\" y=\"5\" width=\"7\" height=\"7\" rx=\"3.5\"/><rect x=\"12\" y=\"12\" width=\"7\" height=\"7\" rx=\"3.5\"/><path d=\"m9 15 6-6\"/>", "layers": "<circle cx=\"12\" cy=\"12\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><polygon points=\"12 3 21 8 12 13 3 8 12 3\" fill=\"currentColor\" fill-opacity=\"0.25\"/><path d=\"m3 12 9 5 9-5\"/><path d=\"m3 16.5 9 4.5 9-4.5\"/>", "leaf": "<circle cx=\"12\" cy=\"12\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z\" fill=\"currentColor\" fill-opacity=\"0.24\"/><path d=\"M2 21c0-3 1.9-5.5 5.1-6\"/>", "link": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71\"/><path d=\"M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71\"/>", "lock": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><rect x=\"4\" y=\"11\" width=\"16\" height=\"10\" rx=\"2\"/><path d=\"M7 11V7a5 5 0 0 1 10 0v4\"/>", "mirror": "<circle cx=\"12\" cy=\"11\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><ellipse cx=\"12\" cy=\"10\" rx=\"6\" ry=\"7.2\" fill=\"currentColor\" fill-opacity=\"0.2\"/><path d=\"M12 17.2v4.3M8 21.5h8M9 8l4-3\"/>", "moon": "<circle cx=\"13.5\" cy=\"11.5\" r=\"7\" fill=\"currentColor\" fill-opacity=\"0.14\" stroke=\"none\"/><path d=\"M12 3.2a6 6 0 0 0 8.8 8.8 8.8 8.8 0 1 1-8.8-8.8Z\" fill=\"currentColor\" fill-opacity=\"0.22\"/><circle cx=\"17.5\" cy=\"6.5\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\"/>", "mountain": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"m3 19 6-11 4 6 3-4 5 9H3Z\"/>", "music": "<circle cx=\"12\" cy=\"12\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"M9 18V4.5l10-2v13\"/><circle cx=\"6.5\" cy=\"18\" r=\"2.6\" fill=\"currentColor\" fill-opacity=\"0.3\"/><circle cx=\"16.5\" cy=\"16\" r=\"2.6\" fill=\"currentColor\" fill-opacity=\"0.3\"/>", "palette": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"8.5\" cy=\"10\" r=\"1.2\" fill=\"currentColor\"/><circle cx=\"12\" cy=\"7.5\" r=\"1.2\" fill=\"currentColor\"/><circle cx=\"15.5\" cy=\"10\" r=\"1.2\" fill=\"currentColor\"/>", "peace": "<circle cx=\"12\" cy=\"12\" r=\"7.5\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"none\"/><path d=\"M3 14c3 0 5-2 7-5 1.5-2.2 4-3 6.5-2-1 1.5-1 3 0 4.5 1.5 2 3.5 2.5 4.5 2.5-2.5 2-5.5 3-8.5 3-2.5 0-5-.8-7-2.5 1.5-.3 2.5-.8 3.5-1.5-2 .5-4 .8-6 1Z\" fill=\"currentColor\" fill-opacity=\"0.28\"/><path d=\"M16.5 7c1.5-.8 3-1.5 4.5-1.5\"/><circle cx=\"15.2\" cy=\"8.2\" r=\"0.8\" fill=\"currentColor\" stroke=\"none\"/>", "pen": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"M17 3a2.85 2.85 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z\"/>", "proud": "<path d=\"M12 2.5v2.5M5 5.5l1.8 1.8M19 5.5l-1.8 1.8\"/><polygon points=\"12 7.5 14.2 12.2 19.2 12.9 15.6 16.4 16.5 21.4 12 19 7.5 21.4 8.4 16.4 4.8 12.9 9.8 12.2 12 7.5\" fill=\"currentColor\" fill-opacity=\"0.28\"/><polygon points=\"12 10.5 13.1 12.8 15.6 13.2 13.8 14.9 14.2 17.4 12 16.2 9.8 17.4 10.2 14.9 8.4 12.9 10.9 12.8 12 10.5\" fill=\"currentColor\" stroke=\"none\"/>", "puzzle": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"M7 5h4a2 2 0 0 1 4 0h4v4a2 2 0 0 1 0 4v4h-4a2 2 0 0 0-4 0H7v-4a2 2 0 0 0 0-4V5Z\"/>", "rain": "<path d=\"M17.5 15H7a4 4 0 0 1-.5-7.97A5.5 5.5 0 0 1 17 6a3.5 3.5 0 0 1 .5 9Z\" fill=\"currentColor\" fill-opacity=\"0.2\"/><path d=\"m9 18-1 3\"/><path d=\"m13 18-1 3\"/><path d=\"m17 18-1 3\"/>", "ribbon": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><circle cx=\"12\" cy=\"9\" r=\"5\"/><path d=\"m9.5 13.5-1.5 7.5 4-2.5 4 2.5-1.5-7.5\"/>", "scale": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"M12 3v18\"/><path d=\"M5 7h14\"/><path d=\"m5 7-3 7h6l-3-7Z\"/><path d=\"m19 7-3 7h6l-3-7Z\"/>", "seed": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"M12 21c-4-3-6-7-6-11a6 6 0 0 1 12 0c0 4-2 8-6 11Z\"/><path d=\"M12 10v11\"/>", "shield": "<circle cx=\"12\" cy=\"12\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z\" fill=\"currentColor\" fill-opacity=\"0.22\"/>", "snow": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"M12 2v20\"/><path d=\"m4.93 7 14.14 10\"/><path d=\"m19.07 7-14.14 10\"/>", "spark": "<circle cx=\"12\" cy=\"12\" r=\"7\" fill=\"currentColor\" fill-opacity=\"0.16\" stroke=\"none\"/><path d=\"m12 3 2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3Z\" fill=\"currentColor\" fill-opacity=\"0.26\"/><circle cx=\"18.5\" cy=\"5.5\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/>", "spiral": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"M12 12a2 2 0 1 0 2 2 4 4 0 1 0-4-4 6 6 0 1 0 6 6\"/>", "star": "<circle cx=\"12\" cy=\"12\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><polygon points=\"12 2.5 14.9 8.6 21.5 9.6 16.7 14.2 17.9 20.8 12 17.7 6.1 20.8 7.3 14.2 2.5 9.6 9.1 8.6 12 2.5\" fill=\"currentColor\" fill-opacity=\"0.24\"/>", "sun": "<circle cx=\"12\" cy=\"12\" r=\"7.5\" fill=\"currentColor\" fill-opacity=\"0.14\" stroke=\"none\"/><circle cx=\"12\" cy=\"12\" r=\"4.2\" fill=\"currentColor\" fill-opacity=\"0.32\"/><path d=\"M12 2v2.5M12 19.5V22M4.93 4.93l1.77 1.77M17.3 17.3l1.77 1.77M2 12h2.5M19.5 12H22M4.93 19.07l1.77-1.77M17.3 6.7l1.77-1.77\"/>", "target": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"5\" fill=\"currentColor\" fill-opacity=\"0.2\"/><circle cx=\"12\" cy=\"12\" r=\"2.2\" fill=\"currentColor\" stroke=\"none\"/>", "unlock": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><rect x=\"4\" y=\"11\" width=\"16\" height=\"10\" rx=\"2\"/><path d=\"M7 11V7a5 5 0 0 1 9.5-2\"/>", "wand": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"m15 4-1 3-3 1 3 1 1 3 1-3 3-1-3-1-1-3Z\"/><path d=\"m3 21 10-10\"/>", "wave": "<circle cx=\"12\" cy=\"12\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"M2 10c2.5-3 5-3 7.5 0s5 3 7.5 0 3.5-2.5 5-1v10H2v-9Z\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"none\"/><path d=\"M2 10c2.5-3 5-3 7.5 0s5 3 7.5 0 3.5-2.5 5-1\"/><path d=\"M2 15.5c2.5-2.5 5-2.5 7.5 0s5 2.5 7.5 0 3.5-2 5-1\"/>", "wind": "<circle cx=\"11.5\" cy=\"12\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.14\" stroke=\"none\"/><path d=\"M17.7 7.2a2.5 2.5 0 1 1 1.8 4.3H2.5\"/><path d=\"M9.6 4.2A2 2 0 1 1 11 7.6H2.5\"/><path d=\"M12.6 19.8A2.2 2.2 0 1 0 14 16H2.5\"/>", "wing": "<circle cx=\"12.5\" cy=\"12\" r=\"7.8\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"none\"/><path d=\"M20 4C11 4 5 10 4 19c4-1 7-3 9-6 2 0 5-2 7-9Z\"/>", "fade": "<circle cx=\"12.5\" cy=\"12\" r=\"9.8\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><path d=\"M12.5 2.2 A9.8 9.8 0 1 0 12.5 21.8 Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M14.1 2.4 L15.9 3 L15.9 21 L14.1 21.6 Z\" fill=\"currentColor\" fill-opacity=\"0.68\" stroke=\"none\"/><path d=\"M17.3 3.7 L18.6 4.7 L18.6 19.3 L17.3 20.3 Z\" fill=\"currentColor\" fill-opacity=\"0.38\" stroke=\"none\"/><path d=\"M20.1 6.4 A9.8 9.8 0 0 1 20.1 17.6 Z\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"none\"/>", "quiet": "<circle cx=\"13.5\" cy=\"11.5\" r=\"7\" fill=\"currentColor\" fill-opacity=\"0.14\" stroke=\"none\"/><path d=\"M12 3.2a6 6 0 0 0 8.8 8.8 8.8 8.8 0 1 1-8.8-8.8Z\" fill=\"currentColor\" fill-opacity=\"0.22\"/><circle cx=\"17.5\" cy=\"6.5\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\"/>", "fine": "<circle cx=\"13.2\" cy=\"13\" r=\"7.4\" fill=\"currentColor\" fill-opacity=\"0.16\" stroke=\"none\"/><path d=\"M11.5 3 13.9 9.6 20.5 12 13.9 14.4 11.5 21 9.1 14.4 2.5 12 9.1 9.6Z\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"18.8\" cy=\"5.2\" r=\"1.35\" fill=\"currentColor\" stroke=\"none\"/>"};
 
     const POS_META = {"n": {"tag": "(n)", "title": "Danh từ · Noun", "desc": "Chỉ sự vật, khái niệm hoặc trạng thái. Thường đứng sau mạo từ (a, the) hoặc tính từ (my, calm)."}, "v": {"tag": "(v)", "title": "Động từ · Verb", "desc": "Diễn tả hành động hoặc trạng thái. Đứng sau chủ ngữ và chia thì theo thời gian câu."}, "adj": {"tag": "(adj)", "title": "Tính từ · Adjective", "desc": "Mô tả tính chất, cảm xúc. Đứng trước danh từ hoặc sau động từ nối (be, feel, seem)."}, "adv": {"tag": "(adv)", "title": "Trạng từ · Adverb", "desc": "Bổ nghĩa cho động từ, tính từ hoặc cả câu (thường kết thúc bằng -ly, trả lời câu hỏi như thế nào)."}, "phr": {"tag": "(phr)", "title": "Cụm từ / Thành ngữ · Phrase", "desc": "Cụm từ cố định đi liền với nhau để diễn đạt trọn một ý tự nhiên trong giao tiếp."}};
 
@@ -3041,7 +2899,7 @@
       const iconEl = document.getElementById('wordConceptIcon');
       if (iconEl) {
         const iconPaths = WORD_ICONS[sc.icon] || WORD_ICONS.spark;
-        iconEl.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${iconPaths}</svg>`;
+        iconEl.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${iconPaths}</svg>`;
       }
 
       const posBtn = document.getElementById('wordPosBadge');
@@ -3288,10 +3146,18 @@
       setEqActive(true, sc.enParts.length);
       const stepDelay = state.mood === 'calm' ? 380 : 210;
 
+      const iconEl = document.getElementById('wordConceptIcon');
+      if (iconEl) iconEl.classList.remove('icon-rhythm-beat');
+      const beatDur = Math.max(130, stepDelay - 50);
+
       chunks.forEach((chunk, idx) => {
         const t = setTimeout(() => {
           chunk.classList.remove('hidden-chunk');
           chunk.classList.add('active-chunk');
+          if (iconEl) {
+            iconEl.classList.add('icon-rhythm-beat');
+            setTimeout(() => iconEl.classList.remove('icon-rhythm-beat'), beatDur);
+          }
           playSoundForStep(sc, idx);
           setTimeout(() => chunk.classList.remove('active-chunk'), 320);
         }, 80 + idx * stepDelay);
