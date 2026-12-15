@@ -112,7 +112,23 @@
         "display": "t e n d a r",
         "isTargetFlaw": true,
         "reason": "Nhầm \"er\" thành \"ar\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "gentle",
+          "note": "dịu dàng trong cử chỉ và thái độ"
+        },
+        {
+          "word": "soft",
+          "note": "mềm mại khi chạm vào hoặc trong giọng nói"
+        },
+        {
+          "word": "affectionate",
+          "note": "chan chứa tình cảm ấm áp, âu yếm"
+        }
+      ]
     },
     {
       "id": "linger",
@@ -229,7 +245,23 @@
         "display": "l e n g e r",
         "isTargetFlaw": true,
         "reason": "Nhầm \"i\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "hourglass",
+      "synonyms": [
+        {
+          "word": "remain",
+          "note": "ở lại hoặc tiếp tục tồn tại (trung tính)"
+        },
+        {
+          "word": "stay",
+          "note": "nán lại một nơi nào đó"
+        },
+        {
+          "word": "drift",
+          "note": "trôi chậm, không vội rời đi"
+        }
+      ]
     },
     {
       "id": "cherish",
@@ -342,7 +374,23 @@
         "display": "s h e r i s h",
         "isTargetFlaw": true,
         "reason": "Nhầm \"ch\" thành \"sh\"."
-      }
+      },
+      "pos": "v",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "treasure",
+          "note": "coi trọng như báu vật quý giá"
+        },
+        {
+          "word": "adore",
+          "note": "yêu mến tha thiết, say đắm"
+        },
+        {
+          "word": "preserve",
+          "note": "gìn giữ cẩn thận để không mai một"
+        }
+      ]
     },
     {
       "id": "soothe",
@@ -463,7 +511,23 @@
         "display": "s u t h e",
         "isTargetFlaw": true,
         "reason": "Nhầm \"oo\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "wave",
+      "synonyms": [
+        {
+          "word": "comfort",
+          "note": "an ủi để người khác vơi nỗi buồn"
+        },
+        {
+          "word": "ease",
+          "note": "làm dịu bớt cơn đau hoặc áp lực"
+        },
+        {
+          "word": "calm",
+          "note": "giúp lắng xuống khi đang căng thẳng"
+        }
+      ]
     },
     {
       "id": "anchor",
@@ -584,7 +648,23 @@
         "display": "a n c h e r",
         "isTargetFlaw": true,
         "reason": "Nhầm \"or\" thành \"er\"."
-      }
+      },
+      "pos": "n",
+      "icon": "anchor",
+      "synonyms": [
+        {
+          "word": "pillar",
+          "note": "chỗ dựa tinh thần vững chắc"
+        },
+        {
+          "word": "foundation",
+          "note": "nền tảng cốt lõi giúp mọi thứ ổn định"
+        },
+        {
+          "word": "haven",
+          "note": "nơi trú ẩn an toàn để quay về"
+        }
+      ]
     },
     {
       "id": "breeze",
@@ -706,7 +786,23 @@
         "display": "b r e e s e",
         "isTargetFlaw": true,
         "reason": "Nhầm \"ze\" thành \"se\"."
-      }
+      },
+      "pos": "n",
+      "icon": "wind",
+      "synonyms": [
+        {
+          "word": "zephyr",
+          "note": "làn gió nhẹ dịu êm (mang sắc thái thơ)"
+        },
+        {
+          "word": "draft",
+          "note": "luồng gió lùa qua khe cửa hoặc phòng"
+        },
+        {
+          "word": "gust",
+          "note": "cơn gió thổi mạnh bất chợt"
+        }
+      ]
     },
     {
       "id": "haven",
@@ -827,7 +923,23 @@
         "display": "h a v i n",
         "isTargetFlaw": true,
         "reason": "Nhầm \"en\" thành \"in\"."
-      }
+      },
+      "pos": "n",
+      "icon": "home",
+      "synonyms": [
+        {
+          "word": "sanctuary",
+          "note": "chốn bình yên thiêng liêng tách khỏi ồn ào"
+        },
+        {
+          "word": "shelter",
+          "note": "nơi che chở khỏi mưa gió hoặc nguy hiểm"
+        },
+        {
+          "word": "refuge",
+          "note": "nơi lánh nạn tạm thời khi cần an toàn"
+        }
+      ]
     },
     {
       "id": "sparkle",
@@ -940,7 +1052,23 @@
         "display": "s p a c k l e",
         "isTargetFlaw": true,
         "reason": "Thiếu chữ \"r\"."
-      }
+      },
+      "pos": "v",
+      "icon": "star",
+      "synonyms": [
+        {
+          "word": "glisten",
+          "note": "óng ánh nhẹ trên bề mặt ướt (như sương, nước mắt)"
+        },
+        {
+          "word": "twinkle",
+          "note": "nhấp nháy dịu dàng như ánh sao đêm"
+        },
+        {
+          "word": "shimmer",
+          "note": "lung linh phản chiếu trên mặt nước"
+        }
+      ]
     },
     {
       "id": "mellow",
@@ -1061,7 +1189,23 @@
         "display": "m e l l o",
         "isTargetFlaw": true,
         "reason": "Thiếu chữ \"w\" ở cuối."
-      }
+      },
+      "pos": "adj",
+      "icon": "candle",
+      "synonyms": [
+        {
+          "word": "smooth",
+          "note": "êm ái, mượt mà, không gắt"
+        },
+        {
+          "word": "ripe",
+          "note": "chín muồi, đằm thắm theo thời gian"
+        },
+        {
+          "word": "relaxed",
+          "note": "thư thái, không còn căng cứng"
+        }
+      ]
     },
     {
       "id": "thrive",
@@ -1179,7 +1323,23 @@
         "display": "t h r i v",
         "isTargetFlaw": true,
         "reason": "Thiếu chữ \"e\" cuối."
-      }
+      },
+      "pos": "v",
+      "icon": "seed",
+      "synonyms": [
+        {
+          "word": "flourish",
+          "note": "phát triển rực rỡ và tràn đầy sức sống"
+        },
+        {
+          "word": "prosper",
+          "note": "thịnh vượng, thành công về mặt vật chất/sự nghiệp"
+        },
+        {
+          "word": "bloom",
+          "note": "nở rộ đúng độ đẹp nhất"
+        }
+      ]
     },
     {
       "id": "align",
@@ -1296,7 +1456,23 @@
         "display": "a l l i g n",
         "isTargetFlaw": true,
         "reason": "Thừa 1 chữ \"l\"."
-      }
+      },
+      "pos": "v",
+      "icon": "compass",
+      "synonyms": [
+        {
+          "word": "sync",
+          "note": "đồng bộ nhịp độ và thông tin với nhau (công sở)"
+        },
+        {
+          "word": "match",
+          "note": "khớp nhau về tiêu chí hoặc mục tiêu"
+        },
+        {
+          "word": "harmonize",
+          "note": "hòa hợp các phần khác biệt thành một thể"
+        }
+      ]
     },
     {
       "id": "bright",
@@ -1417,7 +1593,23 @@
         "display": "b r i g t h",
         "isTargetFlaw": true,
         "reason": "Đảo \"ht\" thành \"th\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "sun",
+      "synonyms": [
+        {
+          "word": "radiant",
+          "note": "rạng ngời ánh sáng và niềm vui"
+        },
+        {
+          "word": "vivid",
+          "note": "sống động, tươi tắn rõ nét"
+        },
+        {
+          "word": "luminous",
+          "note": "tỏa sáng dịu nhẹ trong bóng tối"
+        }
+      ]
     },
     {
       "id": "at_peace",
@@ -1535,7 +1727,23 @@
         "display": "a t   p e a s e",
         "isTargetFlaw": true,
         "reason": "Nhầm \"ce\" thành \"se\"."
-      }
+      },
+      "pos": "phr",
+      "icon": "peace",
+      "synonyms": [
+        {
+          "word": "serene",
+          "note": "thanh thản, không gợn lo âu"
+        },
+        {
+          "word": "contented",
+          "note": "bằng lòng với những gì đang có"
+        },
+        {
+          "word": "untroubled",
+          "note": "không bị vướng bận bởi phiền muộn"
+        }
+      ]
     },
     {
       "id": "on_board",
@@ -1653,7 +1861,23 @@
         "display": "o n   b a o r d",
         "isTargetFlaw": true,
         "reason": "Đảo \"oa\" thành \"ao\"."
-      }
+      },
+      "pos": "phr",
+      "icon": "link",
+      "synonyms": [
+        {
+          "word": "aligned",
+          "note": "đã thống nhất cùng hướng đi"
+        },
+        {
+          "word": "ready",
+          "note": "sẵn sàng tham gia ngay"
+        },
+        {
+          "word": "committed",
+          "note": "cam kết đồng hành trọn vẹn"
+        }
+      ]
     },
     {
       "id": "follow_up",
@@ -1771,7 +1995,23 @@
         "display": "f o l l o w   o p",
         "isTargetFlaw": true,
         "reason": "Nhầm \"up\" thành \"op\"."
-      }
+      },
+      "pos": "phr",
+      "icon": "chat",
+      "synonyms": [
+        {
+          "word": "check in",
+          "note": "hỏi thăm nhẹ nhàng xem tiến độ ra sao"
+        },
+        {
+          "word": "revisit",
+          "note": "xem lại một vấn đề đã bàn trước đó"
+        },
+        {
+          "word": "pursue",
+          "note": "theo đuổi sát sao đến khi có kết quả"
+        }
+      ]
     },
     {
       "id": "wrap_up",
@@ -1889,7 +2129,23 @@
         "display": "w r a p p   u p",
         "isTargetFlaw": true,
         "reason": "Gấp đôi nhầm chữ \"p\"."
-      }
+      },
+      "pos": "phr",
+      "icon": "ribbon",
+      "synonyms": [
+        {
+          "word": "finalize",
+          "note": "chốt lại các chi tiết cuối cùng"
+        },
+        {
+          "word": "conclude",
+          "note": "kết luận một buổi họp hoặc bài nói (trang trọng)"
+        },
+        {
+          "word": "wind down",
+          "note": "thả lỏng dần khi kết thúc ngày làm việc"
+        }
+      ]
     },
     {
       "id": "break_down",
@@ -2007,7 +2263,23 @@
         "display": "b r e e k   d o w n",
         "isTargetFlaw": true,
         "reason": "Nhầm \"ea\" thành \"ee\"."
-      }
+      },
+      "pos": "phr",
+      "icon": "puzzle",
+      "synonyms": [
+        {
+          "word": "analyze",
+          "note": "phân tích sâu từng khía cạnh"
+        },
+        {
+          "word": "simplify",
+          "note": "đơn giản hóa cho dễ hiểu"
+        },
+        {
+          "word": "unpack",
+          "note": "bóc tách từng lớp ý nghĩa trong cuộc trò chuyện"
+        }
+      ]
     },
     {
       "id": "check_in",
@@ -2129,7 +2401,23 @@
         "display": "s h e c k   i n",
         "isTargetFlaw": true,
         "reason": "Nhầm \"ch\" thành \"sh\"."
-      }
+      },
+      "pos": "phr",
+      "icon": "bell",
+      "synonyms": [
+        {
+          "word": "touch base",
+          "note": "liên lạc nhanh để cập nhật tình hình (công sở)"
+        },
+        {
+          "word": "reach out",
+          "note": "chủ động kết nối với ai đó"
+        },
+        {
+          "word": "catch up",
+          "note": "trò chuyện hỏi thăm sau thời gian ít gặp"
+        }
+      ]
     },
     {
       "id": "look_forward",
@@ -2247,7 +2535,23 @@
         "display": "l o k   f o r w a r d",
         "isTargetFlaw": true,
         "reason": "Thiếu 1 chữ \"o\" trong \"look\"."
-      }
+      },
+      "pos": "phr",
+      "icon": "horizon",
+      "synonyms": [
+        {
+          "word": "anticipate",
+          "note": "dự liệu và mong chờ một sự kiện sắp tới"
+        },
+        {
+          "word": "yearn for",
+          "note": "mong mỏi da diết trong lòng"
+        },
+        {
+          "word": "await",
+          "note": "chờ đợi một cách trang trọng"
+        }
+      ]
     },
     {
       "id": "balanced",
@@ -2365,7 +2669,23 @@
         "display": "b a l a n s e d",
         "isTargetFlaw": true,
         "reason": "Nhầm \"ce\" thành \"se\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "scale",
+      "synonyms": [
+        {
+          "word": "steady",
+          "note": "ổn định, đều nhịp"
+        },
+        {
+          "word": "harmonious",
+          "note": "hài hòa giữa các yếu tố đối lập"
+        },
+        {
+          "word": "poised",
+          "note": "điềm đạm, giữ thăng bằng tốt"
+        }
+      ]
     },
     {
       "id": "thoughtful",
@@ -2487,7 +2807,23 @@
         "display": "t h o u g t f u l",
         "isTargetFlaw": true,
         "reason": "Thiếu chữ \"h\" trong \"gh\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "gift",
+      "synonyms": [
+        {
+          "word": "considerate",
+          "note": "chu đáo, biết nghĩ cho cảm nhận người khác"
+        },
+        {
+          "word": "attentive",
+          "note": "chú tâm quan sát những điều nhỏ nhặt"
+        },
+        {
+          "word": "reflective",
+          "note": "sâu sắc, hay suy ngẫm nội tâm"
+        }
+      ]
     },
     {
       "id": "confident",
@@ -2605,7 +2941,23 @@
         "display": "c o m f i d e n t",
         "isTargetFlaw": true,
         "reason": "Nhầm \"con\" thành \"com\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "proud",
+      "synonyms": [
+        {
+          "word": "assured",
+          "note": "chắc chắn, tự tin vào năng lực bản thân"
+        },
+        {
+          "word": "poised",
+          "note": "tự tin kèm phong thái đĩnh đạc"
+        },
+        {
+          "word": "bold",
+          "note": "mạnh dạn, dám thể hiện rõ ràng"
+        }
+      ]
     },
     {
       "id": "refreshing",
@@ -2731,7 +3083,23 @@
         "display": "r e f r e c h i n g",
         "isTargetFlaw": true,
         "reason": "Nhầm \"sh\" thành \"ch\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "wave",
+      "synonyms": [
+        {
+          "word": "revitalizing",
+          "note": "tiếp thêm sinh lực mới mẻ"
+        },
+        {
+          "word": "crisp",
+          "note": "trong lành, mát mẻ và tỉnh táo"
+        },
+        {
+          "word": "invigorating",
+          "note": "làm sảng khoái tinh thần tức thì"
+        }
+      ]
     },
     {
       "id": "comfort",
@@ -2852,7 +3220,23 @@
         "display": "c o m f e r t",
         "isTargetFlaw": true,
         "reason": "Nhầm \"or\" thành \"er\"."
-      }
+      },
+      "pos": "n",
+      "icon": "home",
+      "synonyms": [
+        {
+          "word": "solace",
+          "note": "nguồn an ủi lớn giữa lúc đau buồn"
+        },
+        {
+          "word": "relief",
+          "note": "cảm giác nhẹ nhõm sau khi qua cơn lo"
+        },
+        {
+          "word": "warmth",
+          "note": "hơi ấm tình cảm xua tan lạnh lẽo"
+        }
+      ]
     },
     {
       "id": "dedicated",
@@ -2975,7 +3359,23 @@
         "display": "d e d e c a t e d",
         "isTargetFlaw": true,
         "reason": "Nhầm \"i\" thành \"e\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "shield",
+      "synonyms": [
+        {
+          "word": "devoted",
+          "note": "tận tụy hết lòng vì tình cảm hoặc lý tưởng"
+        },
+        {
+          "word": "committed",
+          "note": "cam kết gắn bó lâu dài"
+        },
+        {
+          "word": "diligent",
+          "note": "chăm chỉ, bền bỉ từng ngày"
+        }
+      ]
     },
     {
       "id": "serene",
@@ -3096,7 +3496,23 @@
         "display": "s a r e n e",
         "isTargetFlaw": true,
         "reason": "Nhầm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "moon",
+      "synonyms": [
+        {
+          "word": "tranquil",
+          "note": "yên tĩnh tuyệt đối, không tiếng ồn"
+        },
+        {
+          "word": "peaceful",
+          "note": "bình yên, dễ chịu (dùng phổ biến nhất)"
+        },
+        {
+          "word": "placid",
+          "note": "lặng lẽ, hiền hòa"
+        }
+      ]
     },
     {
       "id": "cherished",
@@ -3218,7 +3634,23 @@
         "display": "c h e r r i s h e d",
         "isTargetFlaw": true,
         "reason": "Thừa 1 chữ \"r\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "treasured",
+          "note": "được cất giữ như kỷ vật quý"
+        },
+        {
+          "word": "beloved",
+          "note": "được yêu thương sâu sắc"
+        },
+        {
+          "word": "precious",
+          "note": "quý giá, hiếm có"
+        }
+      ]
     },
     {
       "id": "mindful",
@@ -3331,7 +3763,23 @@
         "display": "m i n f u l",
         "isTargetFlaw": true,
         "reason": "Thiếu chữ \"d\" ở \"mind\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "eye",
+      "synonyms": [
+        {
+          "word": "aware",
+          "note": "nhận thức rõ điều đang diễn ra"
+        },
+        {
+          "word": "attentive",
+          "note": "tập trung lắng nghe hoặc quan sát"
+        },
+        {
+          "word": "present",
+          "note": "sống trọn vẹn trong khoảnh khắc hiện tại"
+        }
+      ]
     },
     {
       "id": "patiently",
@@ -3453,7 +3901,23 @@
         "display": "p a t i e n s l y",
         "isTargetFlaw": true,
         "reason": "Nhầm chữ \"t\" thành \"s\"."
-      }
+      },
+      "pos": "adv",
+      "icon": "hourglass",
+      "synonyms": [
+        {
+          "word": "calmly",
+          "note": "một cách bình tĩnh, không nóng vội"
+        },
+        {
+          "word": "steadily",
+          "note": "đều đặn, bền bỉ qua thời gian"
+        },
+        {
+          "word": "gently",
+          "note": "nhẹ nhàng, không thúc ép"
+        }
+      ]
     },
     {
       "id": "simplify",
@@ -3575,7 +4039,23 @@
         "display": "s i m p l e f y",
         "isTargetFlaw": true,
         "reason": "Nhầm \"i\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "feather",
+      "synonyms": [
+        {
+          "word": "streamline",
+          "note": "tinh gọn quy trình cho trơn tru hơn (công sở)"
+        },
+        {
+          "word": "clarify",
+          "note": "làm rõ ý để không còn hiểu nhầm"
+        },
+        {
+          "word": "condense",
+          "note": "cô đọng nội dung dài thành ngắn gọn"
+        }
+      ]
     },
     {
       "id": "prioritize",
@@ -3698,7 +4178,23 @@
         "display": "p r i o t i z e",
         "isTargetFlaw": true,
         "reason": "Rơi mất chữ \"r\" thứ hai."
-      }
+      },
+      "pos": "v",
+      "icon": "target",
+      "synonyms": [
+        {
+          "word": "rank",
+          "note": "xếp hạng theo thứ tự quan trọng"
+        },
+        {
+          "word": "focus on",
+          "note": "dồn sự chú ý vào việc chính"
+        },
+        {
+          "word": "spotlight",
+          "note": "đưa lên làm tâm điểm trước tiên"
+        }
+      ]
     },
     {
       "id": "reliable",
@@ -3816,7 +4312,23 @@
         "display": "r e l i b l e",
         "isTargetFlaw": true,
         "reason": "Thiếu chữ \"a\" trong \"-able\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "anchor",
+      "synonyms": [
+        {
+          "word": "dependable",
+          "note": "đáng tin cậy để giao phó việc quan trọng"
+        },
+        {
+          "word": "trustworthy",
+          "note": "chân thật, giữ chữ tín về mặt đạo đức"
+        },
+        {
+          "word": "consistent",
+          "note": "ổn định, trước sau như một"
+        }
+      ]
     },
     {
       "id": "smoothly",
@@ -3942,7 +4454,23 @@
         "display": "s m o o t l y",
         "isTargetFlaw": true,
         "reason": "Thiếu chữ \"h\" trong \"th\"."
-      }
+      },
+      "pos": "adv",
+      "icon": "wave",
+      "synonyms": [
+        {
+          "word": "seamlessly",
+          "note": "liền mạch không một vết gợn"
+        },
+        {
+          "word": "effortlessly",
+          "note": "nhẹ nhàng như không tốn sức"
+        },
+        {
+          "word": "fluidly",
+          "note": "linh hoạt, trôi chảy tự nhiên"
+        }
+      ]
     },
     {
       "id": "clarity_of_mind",
@@ -4068,7 +4596,23 @@
         "display": "c l e a r   m i n",
         "isTargetFlaw": true,
         "reason": "Thiếu chữ \"d\" ở cuối."
-      }
+      },
+      "pos": "phr",
+      "icon": "eye",
+      "synonyms": [
+        {
+          "word": "lucidity",
+          "note": "sự sáng suốt, mạch lạc trong tư duy"
+        },
+        {
+          "word": "focus",
+          "note": "sự tập trung sắc nét vào một điểm"
+        },
+        {
+          "word": "composure",
+          "note": "sự điềm tĩnh giữ đầu óc tỉnh táo"
+        }
+      ]
     },
     {
       "id": "at_heart",
@@ -4194,7 +4738,23 @@
         "display": "a t   h e r t",
         "isTargetFlaw": true,
         "reason": "Thiếu chữ \"a\" trong \"heart\"."
-      }
+      },
+      "pos": "phr",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "deep down",
+          "note": "tận sâu thẳm bên trong lòng"
+        },
+        {
+          "word": "essentially",
+          "note": "về bản chất cốt lõi"
+        },
+        {
+          "word": "inwardly",
+          "note": "trong nội tâm kín đáo"
+        }
+      ]
     },
     {
       "id": "in_detail",
@@ -4320,7 +4880,23 @@
         "display": "i n   d i t a i l",
         "isTargetFlaw": true,
         "reason": "Nhầm \"de\" thành \"di\"."
-      }
+      },
+      "pos": "phr",
+      "icon": "book",
+      "synonyms": [
+        {
+          "word": "thoroughly",
+          "note": "kỹ lưỡng từ đầu đến cuối"
+        },
+        {
+          "word": "specifically",
+          "note": "cụ thể từng điểm một"
+        },
+        {
+          "word": "extensively",
+          "note": "sâu rộng, bao quát nhiều khía cạnh"
+        }
+      ]
     },
     {
       "id": "by_heart",
@@ -4446,7 +5022,23 @@
         "display": "b i   h e a r t",
         "isTargetFlaw": true,
         "reason": "Nhầm \"by\" thành \"bi\"."
-      }
+      },
+      "pos": "phr",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "from memory",
+          "note": "nhớ hoàn toàn không cần nhìn tài liệu"
+        },
+        {
+          "word": "effortlessly",
+          "note": "thuộc nằm lòng đến mức bật ra tự nhiên"
+        },
+        {
+          "word": "verbatim",
+          "note": "nhớ chính xác từng chữ một"
+        }
+      ]
     },
     {
       "id": "on_purpose",
@@ -4572,7 +5164,23 @@
         "display": "o n   p u r p u s e",
         "isTargetFlaw": true,
         "reason": "Nhầm \"pose\" thành \"puse\"."
-      }
+      },
+      "pos": "phr",
+      "icon": "target",
+      "synonyms": [
+        {
+          "word": "intentionally",
+          "note": "có chủ ý từ trước (trang trọng)"
+        },
+        {
+          "word": "deliberately",
+          "note": "cân nhắc kỹ rồi mới cố ý làm"
+        },
+        {
+          "word": "mindfully",
+          "note": "làm trong sự tỉnh thức, không vô tình"
+        }
+      ]
     },
     {
       "id": "in_advance",
@@ -4698,7 +5306,23 @@
         "display": "i n   a v a n c e",
         "isTargetFlaw": true,
         "reason": "Thiếu chữ \"d\" sau \"a\"."
-      }
+      },
+      "pos": "phr",
+      "icon": "clock",
+      "synonyms": [
+        {
+          "word": "ahead of time",
+          "note": "sớm hơn thời hạn dự kiến"
+        },
+        {
+          "word": "beforehand",
+          "note": "chuẩn bị trước khi sự việc diễn ra"
+        },
+        {
+          "word": "proactively",
+          "note": "chủ động đi trước một bước"
+        }
+      ]
     },
     {
       "id": "keep_up",
@@ -4726,10 +5350,6 @@
         }
       ],
       "enSentence": [
-        {
-          "text": "Keep",
-          "type": "fast"
-        },
         {
           "text": "KEEP UP",
           "type": "stress"
@@ -4816,7 +5436,23 @@
         "display": "k e p   u p",
         "isTargetFlaw": true,
         "reason": "Thiếu 1 chữ \"e\"."
-      }
+      },
+      "pos": "phr",
+      "icon": "footprints",
+      "synonyms": [
+        {
+          "word": "sustain",
+          "note": "duy trì bền bỉ qua thời gian dài"
+        },
+        {
+          "word": "maintain",
+          "note": "giữ vững phong độ hiện tại"
+        },
+        {
+          "word": "persevere",
+          "note": "kiên trì không bỏ cuộc dù khó"
+        }
+      ]
     },
     {
       "id": "settle_down",
@@ -4938,7 +5574,23 @@
         "display": "s e t t e l   d o w n",
         "isTargetFlaw": true,
         "reason": "Đảo \"le\" thành \"el\"."
-      }
+      },
+      "pos": "phr",
+      "icon": "home",
+      "synonyms": [
+        {
+          "word": "calm down",
+          "note": "lắng dịu cảm xúc xuống"
+        },
+        {
+          "word": "root",
+          "note": "an cư, ổn định cuộc sống lâu dài"
+        },
+        {
+          "word": "unwind",
+          "note": "thư giãn sau một ngày bận rộn"
+        }
+      ]
     },
     {
       "id": "carry_on",
@@ -5060,7 +5712,23 @@
         "display": "k a r r y   o n",
         "isTargetFlaw": true,
         "reason": "Nhầm \"c\" thành \"k\"."
-      }
+      },
+      "pos": "phr",
+      "icon": "footprints",
+      "synonyms": [
+        {
+          "word": "continue",
+          "note": "tiếp tục làm tiếp (trung tính)"
+        },
+        {
+          "word": "proceed",
+          "note": "tiến hành bước kế tiếp (trang trọng)"
+        },
+        {
+          "word": "persist",
+          "note": "bền gan tiếp tục dù có trở ngại"
+        }
+      ]
     },
     {
       "id": "calm_down",
@@ -5182,7 +5850,23 @@
         "display": "c a l m   d o n w",
         "isTargetFlaw": true,
         "reason": "Đảo \"wn\" thành \"nw\"."
-      }
+      },
+      "pos": "phr",
+      "icon": "wave",
+      "synonyms": [
+        {
+          "word": "simmer down",
+          "note": "hạ nhiệt cơn giận hoặc kích động"
+        },
+        {
+          "word": "relax",
+          "note": "thả lỏng cơ thể và tâm trí"
+        },
+        {
+          "word": "compose oneself",
+          "note": "lấy lại bình tĩnh một cách đĩnh đạc"
+        }
+      ]
     },
     {
       "id": "cheer_up",
@@ -5308,7 +5992,23 @@
         "display": "c h e r   u p",
         "isTargetFlaw": true,
         "reason": "Thiếu 1 chữ \"e\"."
-      }
+      },
+      "pos": "phr",
+      "icon": "sun",
+      "synonyms": [
+        {
+          "word": "brighten up",
+          "note": "tươi tỉnh, rạng rỡ hẳn lên"
+        },
+        {
+          "word": "perk up",
+          "note": "lấy lại tinh thần nhanh chóng"
+        },
+        {
+          "word": "uplift",
+          "note": "nâng đỡ tinh thần người khác"
+        }
+      ]
     },
     {
       "id": "warm_up",
@@ -5434,7 +6134,23 @@
         "display": "w a m   u p",
         "isTargetFlaw": true,
         "reason": "Thiếu chữ \"r\"."
-      }
+      },
+      "pos": "phr",
+      "icon": "fire",
+      "synonyms": [
+        {
+          "word": "thaw",
+          "note": "tan băng, bớt ngại ngùng lúc mới gặp"
+        },
+        {
+          "word": "prepare",
+          "note": "khởi động nhẹ trước khi vào việc chính"
+        },
+        {
+          "word": "bond",
+          "note": "gắn kết thân tình dần dần"
+        }
+      ]
     },
     {
       "id": "slow_down",
@@ -5552,7 +6268,23 @@
         "display": "s l o w   d o n w",
         "isTargetFlaw": true,
         "reason": "Đảo \"wn\" thành \"nw\"."
-      }
+      },
+      "pos": "phr",
+      "icon": "hourglass",
+      "synonyms": [
+        {
+          "word": "ease off",
+          "note": "giảm bớt áp lực và tốc độ"
+        },
+        {
+          "word": "decelerate",
+          "note": "giảm tốc (thường dùng trong kỹ thuật/công việc)"
+        },
+        {
+          "word": "take a breather",
+          "note": "tạm nghỉ lấy hơi một chút"
+        }
+      ]
     },
     {
       "id": "look_after",
@@ -5670,7 +6402,23 @@
         "display": "l o k   a f t e r",
         "isTargetFlaw": true,
         "reason": "Thiếu 1 chữ \"o\"."
-      }
+      },
+      "pos": "phr",
+      "icon": "shield",
+      "synonyms": [
+        {
+          "word": "care for",
+          "note": "chăm sóc bằng tình thương"
+        },
+        {
+          "word": "tend to",
+          "note": "chăm chút từng việc nhỏ chu đáo"
+        },
+        {
+          "word": "watch over",
+          "note": "trông nom, bảo vệ từ xa"
+        }
+      ]
     },
     {
       "id": "bring_up",
@@ -5792,7 +6540,23 @@
         "display": "b i n g   u p",
         "isTargetFlaw": true,
         "reason": "Thiếu chữ \"r\"."
-      }
+      },
+      "pos": "phr",
+      "icon": "chat",
+      "synonyms": [
+        {
+          "word": "mention",
+          "note": "nhắc thoáng qua trong câu chuyện"
+        },
+        {
+          "word": "raise",
+          "note": "nêu một vấn đề lên để cùng bàn (công sở)"
+        },
+        {
+          "word": "nurture",
+          "note": "nuôi dưỡng, dạy dỗ lớn lên"
+        }
+      ]
     },
     {
       "id": "sort_out",
@@ -5914,7 +6678,23 @@
         "display": "s o t   o u t",
         "isTargetFlaw": true,
         "reason": "Thiếu chữ \"r\"."
-      }
+      },
+      "pos": "phr",
+      "icon": "layers",
+      "synonyms": [
+        {
+          "word": "organize",
+          "note": "sắp xếp lại cho ngăn nắp"
+        },
+        {
+          "word": "resolve",
+          "note": "giải quyết dứt điểm một rắc rối"
+        },
+        {
+          "word": "untangle",
+          "note": "gỡ rối từng nút thắt vấn đề"
+        }
+      ]
     },
     {
       "id": "open_minded",
@@ -6037,7 +6817,23 @@
         "display": "o p p e n - m i n d e d",
         "isTargetFlaw": true,
         "reason": "Thừa 1 chữ \"p\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "wing",
+      "synonyms": [
+        {
+          "word": "receptive",
+          "note": "sẵn sàng lắng nghe và tiếp thu cái mới"
+        },
+        {
+          "word": "tolerant",
+          "note": "bao dung với sự khác biệt"
+        },
+        {
+          "word": "flexible",
+          "note": "linh hoạt, không cứng nhắc"
+        }
+      ]
     }
   ]
 }

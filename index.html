@@ -395,6 +395,113 @@
       will-change: transform, opacity;
     }
 
+    /* Concept Icon, POS Popover, Synonyms, Poem Box & Floating Feedback */
+    .word-concept-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 10px;
+      background: var(--theme-accent-bg, rgba(255, 255, 255, 0.08));
+      border: 1px solid var(--theme-accent-border, rgba(255, 255, 255, 0.18));
+      color: var(--theme-accent-text, #fcd34d);
+      flex-shrink: 0;
+    }
+    .word-concept-icon svg {
+      width: 17px;
+      height: 17px;
+    }
+    .pos-badge-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      padding: 2px 9px;
+      border-radius: 9999px;
+      font-size: 11px;
+      font-weight: 700;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      background: var(--theme-accent-bg, rgba(56, 189, 248, 0.12));
+      border: 1px solid var(--theme-accent-border, rgba(56, 189, 248, 0.3));
+      color: var(--theme-accent-text, #7dd3fc);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .pos-badge-btn:hover, .pos-badge-btn[aria-expanded="true"] {
+      filter: brightness(1.08);
+      box-shadow: 0 0 0 2px var(--theme-accent-bg, rgba(56, 189, 248, 0.2));
+    }
+    .pos-popover {
+      position: absolute;
+      left: 0;
+      top: calc(100% + 8px);
+      z-index: 45;
+      width: min(260px, 78vw);
+      padding: 10px 12px;
+      border-radius: 14px;
+      background: rgba(15, 23, 42, 0.96);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45);
+      backdrop-filter: blur(12px);
+    }
+    .poem-char-hl {
+      display: inline-block;
+      padding: 0 3px;
+      margin: 0 1px;
+      border-radius: 5px;
+      background: var(--theme-accent-bg, rgba(251, 191, 36, 0.26));
+      color: var(--theme-accent-text, #fde68a);
+      border: 1px solid var(--theme-accent-border, rgba(251, 191, 36, 0.48));
+      font-weight: 700;
+    }
+    .poem-hv-line {
+      color: var(--theme-accent-text, #fde68a);
+      font-size: 12px;
+      font-style: italic;
+      line-height: 1.5;
+    }
+    .theme-accent-pill {
+      background: var(--theme-accent-bg, rgba(251, 191, 36, 0.15));
+      color: var(--theme-accent-text, #fde68a);
+      border: 1px solid var(--theme-accent-border, rgba(251, 191, 36, 0.3));
+    }
+    .theme-accent-label {
+      color: var(--theme-accent-text, #fcd34d);
+    }
+    .poem-vi-col {
+      border-color: var(--theme-card-border, rgba(255, 255, 255, 0.12));
+    }
+    #btnOpenFeedback {
+      position: fixed;
+      right: 1.25rem;
+      bottom: 1.25rem;
+      z-index: 40;
+      transition: bottom 0.25s ease, transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+    }
+    #btnOpenFeedback.above-scroll {
+      bottom: 4.5rem;
+    }
+    body.theme-light .pos-popover {
+      background: rgba(252, 249, 242, 0.98);
+      border-color: rgba(15, 23, 42, 0.16);
+      box-shadow: 0 14px 30px rgba(15, 23, 42, 0.16);
+    }
+    body.theme-light .theme-surface-card .text-sky-300 {
+      color: var(--theme-accent-text, #0369a1) !important;
+    }
+    body.theme-light #btnOpenFeedback {
+      background-color: rgba(255, 252, 245, 0.92) !important;
+      color: #0f172a !important;
+      border-color: rgba(15, 23, 42, 0.18) !important;
+      box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.18);
+    }
+    body.theme-rain .pos-popover {
+      background: rgba(235, 242, 247, 0.98);
+    }
+    body.theme-rain #btnOpenFeedback {
+      background-color: rgba(235, 240, 246, 0.92) !important;
+    }
+
     /* High-contrast Light Theme (+30% stronger grey/slate text) */
     body.theme-light {
       color: #0f172a;
@@ -1022,8 +1129,16 @@
               <div class="flex-1 min-w-0">
               <!-- Context Badges -->
               <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
-                <div class="flex flex-wrap items-center gap-3">
+                <div class="flex flex-wrap items-center gap-2.5 sm:gap-3">
+                  <span id="wordConceptIcon" class="word-concept-icon" aria-hidden="true"></span>
                   <span id="sceneEmotionTag" class="text-xs font-medium text-amber-300/90 italic"></span>
+                  <div class="relative inline-flex items-center">
+                    <button id="wordPosBadge" type="button" aria-expanded="false" aria-controls="posPopover" class="pos-badge-btn" title="Chạm để xem giải thích từ loại"></button>
+                    <div id="posPopover" class="pos-popover hidden" role="dialog" aria-label="Giải thích từ loại">
+                      <p id="posPopoverTitle" class="text-xs font-bold text-sky-300 mb-1"></p>
+                      <p id="posPopoverDesc" class="text-[11px] text-slate-300 leading-relaxed"></p>
+                    </div>
+                  </div>
                   <span id="wordDifficultyTag" class="inline-flex items-center gap-1.5 text-[11px] font-medium text-slate-300 border-l-2 border-emerald-400/70 pl-2"></span>
                 </div>
               </div>
@@ -1058,6 +1173,10 @@
                     <button id="btnPlayEnglishSentence" type="button" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-semibold border border-white/15 transition-all active:scale-95">
                       <span>▶</span> Nghe Cả Câu Tiếng Anh
                     </button>
+                  </div>
+                  <div id="enSynonymsBox" class="hidden pt-3 mt-1 border-t border-white/10">
+                    <p class="text-[11px] uppercase tracking-wider text-slate-400 mb-2">Từ Đồng Nghĩa &amp; Hoàn Cảnh Dùng</p>
+                    <div id="enSynonymsList" class="space-y-1.5"></div>
                   </div>
                 </div>
               </div>
@@ -1107,8 +1226,6 @@
                       </button>
                     </div>
                   </div>
-
-                  <p id="zhStory" class="text-sm sm:text-base text-slate-200 leading-relaxed"></p>
 
                   <div class="rounded-xl bg-white/[0.03] border border-white/10 px-3.5 py-2.5 flex flex-wrap items-center justify-between gap-2">
                     <div>
@@ -1163,6 +1280,24 @@
                   </div>
                 </div>
               </div>
+          <div id="zhPoemBox" class="hidden px-4 sm:px-8 pb-5 sm:pb-7 pt-0">
+            <div class="rounded-2xl bg-white/[0.03] border border-white/10 p-4 sm:p-5">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3.5">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="text-[11px] uppercase tracking-widest font-semibold theme-accent-label">Góc Thi Ca</span>
+                  <span id="zhPoemScriptBadge" class="px-2 py-0.5 rounded-full text-[10px] font-semibold theme-accent-pill"></span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span id="zhPoemMeta" class="text-xs font-semibold text-slate-300"></span>
+                  <button id="btnNextPoem" type="button" class="hidden px-2 py-0.5 rounded-full text-[10px] font-medium bg-white/10 hover:bg-white/15 text-slate-300 border border-white/15 transition-colors cursor-pointer">Bài khác ↻</button>
+                </div>
+              </div>
+              <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 lg:gap-7 items-start">
+                <div id="zhPoemLines" class="space-y-2.5"></div>
+                <div id="zhPoemTranslation" class="poem-vi-col space-y-2.5 border-t lg:border-t-0 lg:border-l pt-3.5 lg:pt-0 lg:pl-7"></div>
+              </div>
+            </div>
+          </div>
             </section>
 
       <!-- TYPO TRAP VIEW -->
@@ -1210,6 +1345,65 @@
     </svg>
     <span class="hidden sm:inline">Lên Tiếng Anh</span>
   </button>
+
+  <!-- FLOATING FEEDBACK BUTTON -->
+  <button id="btnOpenFeedback" type="button" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-white/20 bg-slate-900/85 backdrop-blur-md text-slate-100 hover:border-sky-400/60 shadow-xl cursor-pointer" title="Gửi góp ý hoặc báo lỗi" aria-label="Gửi góp ý hoặc báo lỗi">
+    <svg class="w-4 h-4 theme-accent-label" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+      <path d="M8 9h8"></path>
+      <path d="M8 13h5"></path>
+    </svg>
+  </button>
+
+  <!-- FEEDBACK MODAL -->
+  <div id="feedbackModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+    <div class="w-full max-w-md rounded-3xl border border-white/15 bg-slate-900 p-5 sm:p-6 shadow-2xl max-h-[92dvh] overflow-y-auto">
+      <div class="flex items-center justify-between pb-3 border-b border-white/10">
+        <div>
+          <h3 class="text-base font-bold text-white">Góp Ý &amp; Báo Lỗi</h3>
+          <p class="text-[11px] text-slate-400 mt-0.5">Tin nhắn và ảnh được gửi thẳng tới tác giả (không lưu tên/email cá nhân).</p>
+        </div>
+        <button id="btnCloseFeedback" type="button" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-slate-300 flex items-center justify-center text-sm" aria-label="Đóng">✕</button>
+      </div>
+      <form id="feedbackForm" class="mt-4 space-y-3.5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex gap-2">
+            <label class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/5 border border-white/15 text-xs text-slate-200 cursor-pointer">
+              <input type="radio" name="fbType" value="Báo lỗi từ vựng" checked class="accent-amber-400" />
+              <span>Báo lỗi từ đang học</span>
+            </label>
+            <label class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/5 border border-white/15 text-xs text-slate-200 cursor-pointer">
+              <input type="radio" name="fbType" value="Góp ý tính năng" class="accent-sky-400" />
+              <span>Góp ý chung</span>
+            </label>
+          </div>
+        </div>
+        <div id="fbCurrentWordBadge" class="text-[11px] text-amber-300/90 bg-amber-500/10 border border-amber-400/25 rounded-xl px-3 py-1.5"></div>
+        <div>
+          <label for="fbMessage" class="block text-xs font-medium text-slate-300 mb-1">Nội dung mô tả <span class="text-rose-400">*</span></label>
+          <textarea id="fbMessage" rows="3" maxlength="800" required placeholder="Ví dụ: Câu ví dụ của từ này bị thiếu chữ, hoặc góp ý thêm tính năng..." class="w-full rounded-xl bg-slate-950/70 border border-white/15 px-3 py-2 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-sky-400/70"></textarea>
+          <p class="text-[10px] text-slate-400 mt-1">Lưu ý: Vui lòng không chèn đường link web vào nội dung.</p>
+        </div>
+        <div>
+          <label class="block text-xs font-medium text-slate-300 mb-1">Ảnh chụp màn hình (không bắt buộc)</label>
+          <div class="flex items-center gap-2">
+            <label class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-xs text-slate-200 cursor-pointer transition-colors">
+              <span>Chọn ảnh</span>
+              <input id="fbImageInput" type="file" accept="image/png,image/jpeg,image/webp" class="hidden" />
+            </label>
+            <span id="fbImageName" class="text-[11px] text-slate-400 truncate">Hoặc dán trực tiếp (Ctrl+V) ảnh vào đây</span>
+            <button id="btnClearFbImage" type="button" class="hidden text-[11px] text-rose-400 hover:underline shrink-0">Xóa ảnh</button>
+          </div>
+          <img id="fbImagePreview" alt="Xem trước ảnh góp ý" class="hidden mt-2 max-h-36 rounded-xl border border-white/15 object-contain" />
+        </div>
+        <p id="fbStatusMsg" class="hidden text-xs rounded-xl px-3 py-2"></p>
+        <div class="flex justify-end gap-2 pt-1">
+          <button id="btnCancelFeedback" type="button" class="px-4 py-2 rounded-xl bg-white/5 hover:bg-white/10 text-xs text-slate-300 border border-white/10">Hủy</button>
+          <button id="btnSubmitFeedback" type="submit" class="px-4 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 text-xs font-bold transition-colors">Gửi Góp Ý</button>
+        </div>
+      </form>
+    </div>
+  </div>
 
   <!-- NOTEBOOK & SYNC MODAL -->
   <div id="notebookModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
@@ -1331,6 +1525,8 @@
         calmVoice: 'guzheng',
         upbeatVoice: 'edm_pluck',
         emotion: 'Hụt hẫng · Trống trải',
+        pos: 'v', icon: 'rain',
+        synonyms: [{"word": "longed for", "note": "khao khát nhớ nhung sâu sắc, mang tính văn chương"}, {"word": "regretted", "note": "tiếc nuối vì một việc đã lỡ hoặc không làm"}, {"word": "skipped", "note": "bỏ lỡ một dịp hay một bước cụ thể một cách chủ ý"}],
         enWord: 'missed',
         enParts: [
           { text: 'mi', color: '#fb7185', note: '1. đầu từ' },
@@ -1371,6 +1567,8 @@
         calmVoice: 'flute',
         upbeatVoice: 'marimba_pop',
         emotion: 'Lắng xuống · Một mình',
+        pos: 'adj', icon: 'moon',
+        synonyms: [{"word": "calm", "note": "tĩnh lặng bên trong tâm trí, ít xao động"}, {"word": "serene", "note": "thanh bình, trong trẻo và trang nhã"}, {"word": "hushed", "note": "khẽ khàng, hạ giọng để giữ sự yên ắng"}],
         enWord: 'quiet',
         enParts: [
           { text: 'qu', color: '#fb7185', note: '1. cụm qu đi đôi' },
@@ -1409,6 +1607,8 @@
         calmVoice: 'drum',
         upbeatVoice: 'funk_bass',
         emotion: 'Kiên nhẫn · Chậm lại',
+        pos: 'v', icon: 'hourglass',
+        synonyms: [{"word": "linger", "note": "nấn ná ở lại thêm chút vì lưu luyến"}, {"word": "pause", "note": "tạm dừng một nhịp ngắn trước khi tiếp tục"}, {"word": "await", "note": "chờ đợi một điều quan trọng (trang trọng hơn wait)"}],
         enWord: 'wait',
         enParts: [
           { text: 'w', color: '#fb7185', note: '1. mở rộng' },
@@ -1449,6 +1649,8 @@
         calmVoice: 'flute',
         upbeatVoice: 'chiptune',
         emotion: 'Mơ hồ · Bay bổng',
+        pos: 'n', icon: 'dream',
+        synonyms: [{"word": "reverie", "note": "giấc mơ màng giữa ban ngày, thả hồn trôi nhẹ"}, {"word": "vision", "note": "hình dung rõ nét về tương lai hoặc lý tưởng"}, {"word": "aspiration", "note": "hoài bão, khát vọng vươn tới điều lớn lao"}],
         enWord: 'dream',
         enParts: [
           { text: 'dr', color: '#fb7185', note: '1. âm trượt' },
@@ -1488,6 +1690,8 @@
         calmVoice: 'guzheng',
         upbeatVoice: 'marimba_pop',
         emotion: 'Nhẹ nhõm · An ủi',
+        pos: 'adj', icon: 'peace',
+        synonyms: [{"word": "alright", "note": "ổn thỏa ở mức chấp nhận được, thân mật"}, {"word": "steady", "note": "vững vàng, đều đặn, không chao đảo"}, {"word": "composed", "note": "điềm tĩnh, giữ được sự cân bằng nội tâm"}],
         enWord: 'fine',
         enParts: [
           { text: 'f', color: '#fb7185', note: '1. chạm răng' },
@@ -1527,6 +1731,8 @@
         calmVoice: 'flute',
         upbeatVoice: 'edm_pluck',
         emotion: 'Nhạt dần · Nuối tiếc',
+        pos: 'v', icon: 'cloud',
+        synonyms: [{"word": "dim", "note": "mờ dần về ánh sáng hoặc độ rõ nét"}, {"word": "dissolve", "note": "tan biến dần vào không gian một cách êm ái"}, {"word": "wane", "note": "suy giảm từ từ theo thời gian (như trăng khuyết)"}],
         enWord: 'fade',
         enParts: [
           { text: 'fa', color: '#fb7185', note: '1. âm mở' },
@@ -1566,6 +1772,8 @@
         calmVoice: 'guzheng',
         upbeatVoice: 'funk_bass',
         emotion: 'Vững vàng · Thở sâu',
+        pos: 'adj', icon: 'wave',
+        synonyms: [{"word": "tranquil", "note": "yên ả tuyệt đối, thường dùng cho cảnh vật hoặc tâm hồn"}, {"word": "placid", "note": "hiền hòa, phẳng lặng như mặt hồ không gợn sóng"}, {"word": "grounded", "note": "vững tâm, không bị cuốn theo xáo trộn bên ngoài"}],
         enWord: 'calm',
         enParts: [
           { text: 'ca', color: '#fb7185', note: '1. âm trầm' },
@@ -1605,6 +1813,8 @@
         calmVoice: 'guzheng',
         upbeatVoice: 'chiptune',
         emotion: 'Ấm áp · Ánh đèn',
+        pos: 'v', icon: 'sun',
+        synonyms: [{"word": "shine", "note": "chiếu sáng rõ rệt, rực rỡ hơn glow"}, {"word": "gleam", "note": "lóe lên ánh sáng nhẹ và tinh tế"}, {"word": "radiate", "note": "tỏa ra năng lượng hoặc niềm vui từ bên trong"}],
         enWord: 'glow',
         enParts: [
           { text: 'gl', color: '#fb7185', note: '1. cụm gl lướt' },
@@ -1643,6 +1853,8 @@
         calmVoice: 'guzheng',
         upbeatVoice: 'edm_pluck',
         emotion: 'Hoài niệm · Bất chợt',
+        pos: 'v', icon: 'heart',
+        synonyms: [{"word": "recall", "note": "gợi nhớ lại một ký ức cụ thể (trang trọng hơn)"}, {"word": "recollect", "note": "nhớ lại từng chi tiết sau một hồi suy nghĩ"}, {"word": "cherish", "note": "ghi nhớ kèm theo sự trân trọng, nâng niu"}],
         enWord: 'remember',
         enParts: [
           { text: 're', color: '#fb7185', note: '1. quay lại' },
@@ -1682,6 +1894,8 @@
         calmVoice: 'flute',
         upbeatVoice: 'marimba_pop',
         emotion: 'Bao trùm · Không gian',
+        pos: 'n', icon: 'wind',
+        synonyms: [{"word": "ambiance", "note": "không khí, sắc thái dễ chịu của một không gian (quán, phòng)"}, {"word": "mood", "note": "tâm trạng chung bao trùm một khoảnh khắc"}, {"word": "aura", "note": "khí chất hoặc cảm giác vô hình tỏa ra quanh người/vật"}],
         enWord: 'atmosphere',
         enParts: [
           { text: 'atmo', color: '#fb7185', note: '1. hơi thở' },
@@ -1721,6 +1935,8 @@
         calmVoice: 'drum',
         upbeatVoice: 'funk_bass',
         emotion: 'Nặng nề · Quá tải',
+        pos: 'adj', icon: 'layers',
+        synonyms: [{"word": "swamped", "note": "ngập đầu trong công việc (thân mật, hay dùng ở công sở)"}, {"word": "exhausted", "note": "kiệt sức hoàn toàn cả thể chất lẫn tinh thần"}, {"word": "flooded", "note": "bị cảm xúc hoặc thông tin tràn ngập dồn dập"}],
         enWord: 'overwhelmed',
         enParts: [
           { text: 'over', color: '#fb7185', note: '1. tràn qua' },
@@ -1761,6 +1977,8 @@
         calmVoice: 'guzheng',
         upbeatVoice: 'chiptune',
         emotion: 'Bất ngờ · Duyên',
+        pos: 'n', icon: 'spark',
+        synonyms: [{"word": "coincidence", "note": "sự trùng hợp ngẫu nhiên (trung tính, không nhất thiết vui)"}, {"word": "fortune", "note": "vận may bất ngờ mang lại điều tốt lành"}, {"word": "fate", "note": "duyên số, cảm giác mọi thứ được sắp đặt sẵn"}],
         enWord: 'serendipity',
         enParts: [
           { text: 'seren', color: '#fb7185', note: '1. êm ả' },
@@ -2749,9 +2967,36 @@
     }
     window.addEventListener('resize', fitEnFocalWord);
 
+    const FEEDBACK_ENDPOINT = 'https://nncx-fb.lynn15021990.workers.dev';
+
+    const WORD_ICONS = {"anchor": "<path d=\"M12 5a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z\"/><path d=\"M12 9v12\"/><path d=\"M5 13H3a9 9 0 0 0 18 0h-2\"/><path d=\"M8 10h8\"/>", "bell": "<path d=\"M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9\"/><path d=\"M13.73 21a2 2 0 0 1-3.46 0\"/>", "bloom": "<path d=\"M12 22v-7\"/><path d=\"M12 15c-3.5 0-6-2.5-6-6 3 0 5.5 2 6 6Z\"/><path d=\"M12 15c3.5 0 6-2.5 6-6-3 0-5.5 2-6 6Z\"/><circle cx=\"12\" cy=\"7\" r=\"2.5\"/>", "book": "<path d=\"M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20\"/>", "bridge": "<path d=\"M3 16h18\"/><path d=\"M4 16a8 8 0 0 1 16 0\"/><path d=\"M7 16v3\"/><path d=\"M17 16v3\"/>", "candle": "<path d=\"M12 3c1.5 2 1.5 3.5 0 5-1.5-1.5-1.5-3 0-5Z\"/><rect x=\"9\" y=\"10\" width=\"6\" height=\"11\" rx=\"1.5\"/><path d=\"M7 21h10\"/>", "chart": "<path d=\"M3 3v18h18\"/><path d=\"m7 14 4-4 4 3 5-6\"/>", "chat": "<path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/><path d=\"M8 10h8\"/>", "clock": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/>", "cloud": "<path d=\"M17.5 19H7a4 4 0 0 1-.5-7.97A5.5 5.5 0 0 1 17 10a3.5 3.5 0 0 1 .5 9Z\"/>", "compass": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><polygon points=\"16 8 14 14 8 16 10 10 16 8\"/>", "crown": "<path d=\"m3 17 2-9 5 4 2-6 2 6 5-4 2 9H3Z\"/><path d=\"M4 20h16\"/>", "cup": "<path d=\"M5 9h11v6a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5V9Z\"/><path d=\"M16 11h2a2.5 2.5 0 0 1 0 5h-2\"/><path d=\"M9 4v2\"/><path d=\"M13 4v2\"/>", "dream": "<path d=\"M17.5 19H8a4 4 0 0 1-.4-7.98A5 5 0 0 1 17 10.5a3.5 3.5 0 0 1 .5 8.5Z\"/><circle cx=\"7\" cy=\"21\" r=\"1\"/><circle cx=\"4\" cy=\"22\" r=\"0.7\"/>", "eye": "<path d=\"M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z\"/><circle cx=\"12\" cy=\"12\" r=\"2.5\"/>", "feather": "<path d=\"M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z\"/><path d=\"M16 8 2 22\"/>", "fire": "<path d=\"M12 2c2 3 5 5.5 5 9.5a5 5 0 0 1-10 0c0-2.5 1.5-4.5 2.5-5.5.5 1.5 1.5 2 2.5 2 0-2 0-4 0-6Z\"/>", "footprints": "<ellipse cx=\"8\" cy=\"10\" rx=\"2.2\" ry=\"3.8\"/><ellipse cx=\"16\" cy=\"14\" rx=\"2.2\" ry=\"3.8\"/><circle cx=\"8\" cy=\"16\" r=\"1.2\"/><circle cx=\"16\" cy=\"20\" r=\"1.2\"/>", "full": "<rect x=\"5\" y=\"4\" width=\"14\" height=\"16\" rx=\"3\"/><path d=\"M6 10h12v7a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-7Z\" fill=\"currentColor\" fill-opacity=\"0.28\"/><path d=\"M6 10c2-1 4 1 6 0s4-1 6 0\"/>", "gear": "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3M4.93 19.07l2.12-2.12M16.95 7.05l2.12-2.12\"/>", "gift": "<rect x=\"3\" y=\"8\" width=\"18\" height=\"4\" rx=\"1\"/><rect x=\"5\" y=\"12\" width=\"14\" height=\"9\" rx=\"1\"/><path d=\"M12 8v13\"/><path d=\"M12 8c-2.5 0-4-1.5-4-3s1.5-2 2.5-1.5C11.5 4 12 6 12 8Z\"/><path d=\"M12 8c2.5 0 4-1.5 4-3s-1.5-2-2.5-1.5C12.5 4 12 6 12 8Z\"/>", "grace": "<path d=\"M12 3c2.5 3.5 2.5 7 0 10.5C9.5 10 9.5 6.5 12 3Z\"/><path d=\"M6 17c3-2 9-2 12 0\"/><circle cx=\"12\" cy=\"19\" r=\"1.5\"/>", "heart": "<path d=\"M19 14c1.5-1.5 2-3.5 2-5.5A5.5 5.5 0 0 0 16 3c-1.8 0-3.4.9-4 2.3C11.4 3.9 9.8 3 8 3a5.5 5.5 0 0 0-5 5.5c0 2 .5 4 2 5.5l7 7Z\"/>", "home": "<path d=\"m3 10 9-7 9 7\"/><path d=\"M5 9v11h14V9\"/><path d=\"M10 20v-6h4v6\"/>", "horizon": "<path d=\"M3 16h18\"/><path d=\"M7 16a5 5 0 0 1 10 0\"/><path d=\"M12 4v3\"/><path d=\"m6.5 7.5 1.8 1.8\"/><path d=\"m17.5 7.5-1.8 1.8\"/>", "hourglass": "<path d=\"M6 3h12\"/><path d=\"M6 21h12\"/><path d=\"M7 3v4l5 5 5-5V3\"/><path d=\"M7 21v-4l5-5 5 5v4\"/>", "infinity": "<path d=\"M18.178 8c5.096 0 5.096 8 0 8-5.095 0-7.133-8-12.739-8-4.585 0-4.585 8 0 8 5.606 0 7.644-8 12.74-8z\"/>", "key": "<circle cx=\"7.5\" cy=\"15.5\" r=\"4.5\"/><path d=\"m11 12 9-9\"/><path d=\"m17 6 3 3\"/><path d=\"m14 9 2 2\"/>", "knot": "<rect x=\"5\" y=\"5\" width=\"7\" height=\"7\" rx=\"3.5\"/><rect x=\"12\" y=\"12\" width=\"7\" height=\"7\" rx=\"3.5\"/><path d=\"m9 15 6-6\"/>", "layers": "<polygon points=\"12 3 21 8 12 13 3 8 12 3\"/><path d=\"m3 12 9 5 9-5\"/><path d=\"m3 16 9 5 9-5\"/>", "leaf": "<path d=\"M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z\"/><path d=\"M2 21c0-3 1.9-5.5 5.1-6\"/>", "link": "<path d=\"M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71\"/><path d=\"M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71\"/>", "lock": "<rect x=\"4\" y=\"11\" width=\"16\" height=\"10\" rx=\"2\"/><path d=\"M7 11V7a5 5 0 0 1 10 0v4\"/>", "mirror": "<ellipse cx=\"12\" cy=\"10\" rx=\"6\" ry=\"7\"/><path d=\"M12 17v4\"/><path d=\"M8 21h8\"/><path d=\"m9 8 4-3\"/>", "moon": "<path d=\"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z\"/>", "mountain": "<path d=\"m3 19 6-11 4 6 3-4 5 9H3Z\"/>", "music": "<path d=\"M9 18V5l10-2v13\"/><circle cx=\"6.5\" cy=\"18\" r=\"2.5\"/><circle cx=\"16.5\" cy=\"16\" r=\"2.5\"/>", "palette": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"8.5\" cy=\"10\" r=\"1.2\" fill=\"currentColor\"/><circle cx=\"12\" cy=\"7.5\" r=\"1.2\" fill=\"currentColor\"/><circle cx=\"15.5\" cy=\"10\" r=\"1.2\" fill=\"currentColor\"/>", "peace": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 3v18\"/><path d=\"m12 12-5.5 5.5\"/><path d=\"m12 12 5.5 5.5\"/>", "pen": "<path d=\"M17 3a2.85 2.85 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z\"/>", "proud": "<path d=\"M12 3v3\"/><path d=\"m5 6 2 2\"/><path d=\"m19 6-2 2\"/><polygon points=\"12 8 14.2 12.5 19 13.2 15.5 16.6 16.3 21.4 12 19 7.7 21.4 8.5 16.6 5 13.2 9.8 12.5 12 8\"/>", "puzzle": "<path d=\"M7 5h4a2 2 0 0 1 4 0h4v4a2 2 0 0 1 0 4v4h-4a2 2 0 0 0-4 0H7v-4a2 2 0 0 0 0-4V5Z\"/>", "rain": "<path d=\"M17.5 15H7a4 4 0 0 1-.5-7.97A5.5 5.5 0 0 1 17 6a3.5 3.5 0 0 1 .5 9Z\"/><path d=\"m9 18-1 3\"/><path d=\"m13 18-1 3\"/><path d=\"m17 18-1 3\"/>", "ribbon": "<circle cx=\"12\" cy=\"9\" r=\"5\"/><path d=\"m9.5 13.5-1.5 7.5 4-2.5 4 2.5-1.5-7.5\"/>", "scale": "<path d=\"M12 3v18\"/><path d=\"M5 7h14\"/><path d=\"m5 7-3 7h6l-3-7Z\"/><path d=\"m19 7-3 7h6l-3-7Z\"/>", "seed": "<path d=\"M12 21c-4-3-6-7-6-11a6 6 0 0 1 12 0c0 4-2 8-6 11Z\"/><path d=\"M12 10v11\"/>", "shield": "<path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z\"/>", "snow": "<path d=\"M12 2v20\"/><path d=\"m4.93 7 14.14 10\"/><path d=\"m19.07 7-14.14 10\"/>", "spark": "<path d=\"m12 3 2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3Z\"/>", "spiral": "<path d=\"M12 12a2 2 0 1 0 2 2 4 4 0 1 0-4-4 6 6 0 1 0 6 6\"/>", "star": "<polygon points=\"12 3 14.8 8.8 21 9.7 16.5 14 17.6 20.2 12 17.2 6.4 20.2 7.5 14 3 9.7 9.2 8.8 12 3\"/>", "sun": "<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41\"/>", "target": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"1.5\" fill=\"currentColor\"/>", "unlock": "<rect x=\"4\" y=\"11\" width=\"16\" height=\"10\" rx=\"2\"/><path d=\"M7 11V7a5 5 0 0 1 9.5-2\"/>", "wand": "<path d=\"m15 4-1 3-3 1 3 1 1 3 1-3 3-1-3-1-1-3Z\"/><path d=\"m3 21 10-10\"/>", "wave": "<path d=\"M2 10c2.5-2.5 5-2.5 7.5 0s5 2.5 7.5 0 3.5-2 5-1\"/><path d=\"M2 15c2.5-2.5 5-2.5 7.5 0s5 2.5 7.5 0 3.5-2 5-1\"/>", "wind": "<path d=\"M17.7 7.7a2.5 2.5 0 1 1 1.8 4.3H2\"/><path d=\"M9.6 4.6A2 2 0 1 1 11 8H2\"/><path d=\"M12.6 19.4A2 2 0 1 0 14 16H2\"/>", "wing": "<path d=\"M20 4C11 4 5 10 4 19c4-1 7-3 9-6 2 0 5-2 7-9Z\"/>"};
+
+    const POS_META = {"n": {"tag": "(n)", "title": "Danh từ · Noun", "desc": "Chỉ sự vật, khái niệm hoặc trạng thái. Thường đứng sau mạo từ (a, the) hoặc tính từ (my, calm)."}, "v": {"tag": "(v)", "title": "Động từ · Verb", "desc": "Diễn tả hành động hoặc trạng thái. Đứng sau chủ ngữ và chia thì theo thời gian câu."}, "adj": {"tag": "(adj)", "title": "Tính từ · Adjective", "desc": "Mô tả tính chất, cảm xúc. Đứng trước danh từ hoặc sau động từ nối (be, feel, seem)."}, "adv": {"tag": "(adv)", "title": "Trạng từ · Adverb", "desc": "Bổ nghĩa cho động từ, tính từ hoặc cả câu (thường kết thúc bằng -ly, trả lời câu hỏi như thế nào)."}, "phr": {"tag": "(phr)", "title": "Cụm từ / Thành ngữ · Phrase", "desc": "Cụm từ cố định đi liền với nhau để diễn đạt trọn một ý tự nhiên trong giao tiếp."}};
+
+    const SIMP_TO_TRAD = {"静": "靜", "满": "滿", "问": "問", "镜": "鏡", "乡": "鄉", "开": "開", "来": "來", "声": "聲", "尽": "盡", "边": "邊", "凉": "涼", "苏": "蘇", "间": "間", "书": "書", "见": "見", "语": "語", "响": "響", "复": "復", "觉": "覺", "适": "適", "国": "國", "乐": "樂", "欢": "歡", "梦": "夢", "爱": "愛", "怀": "懷", "宁": "寧", "温": "溫", "灯": "燈", "听": "聽", "风": "風", "云": "雲", "飞": "飛", "鸟": "鳥", "远": "遠", "长": "長", "门": "門", "闭": "閉", "画": "畫", "诗": "詩", "词": "詞", "归": "歸", "顾": "顧", "独": "獨", "绝": "絕", "万": "萬", "处": "處", "回": "回", "识": "識", "改": "改", "无": "無", "双": "雙", "烟": "煙"};
+
+    const POEM_BANK = [{"id": "vn_kinh", "title": "Kính (鏡)", "author": "Nguyễn Khuyến", "script": "Thơ Việt Nam · Chữ Nho", "lines": [{"han": "世間眉目總非真，", "hv": "Thế gian my mục tổng phi chân,"}, {"han": "一柱金銅百萬身。", "hv": "Nhất trụ kim đồng bách vạn thân."}, {"han": "借問塵埃誰似我，", "hv": "Tá vấn trần ai thuỳ tự ngã,"}, {"han": "看來惟有鏡中人。", "hv": "Khán lai duy hữu kính trung nhân."}], "vi": "Mày mắt trên đời thảy đều không thật; một trụ đồng vàng hóa trăm vạn thân. Thử hỏi trong bụi trần ai giống ta? Nhìn lại chỉ có người trong gương mà thôi.", "viLines": ["Mày mắt trên đời thảy chẳng chân,", "Một trụ đồng vàng trăm vạn thân.", "Thử hỏi bụi trần ai giống ngã?", "Nhìn lại riêng có người trong gương."]}, {"id": "vn_moxuan", "title": "Mộ xuân tức sự (暮春即事)", "author": "Nguyễn Trãi", "script": "Thơ Việt Nam · Chữ Nho", "lines": [{"han": "閑中盡日閉書齋，", "hv": "Nhàn trung tận nhật bế thư trai,"}, {"han": "門外全無俗客來。", "hv": "Môn ngoại toàn vô tục khách lai."}, {"han": "杜宇聲中春向老，", "hv": "Đỗ vũ thanh trung xuân hướng lão,"}, {"han": "一庭疏雨楝花開。", "hv": "Nhất đình sơ vũ luyện hoa khai."}], "vi": "Trong lúc nhàn rỗi suốt ngày đóng cửa phòng sách, ngoài cổng tuyệt nhiên không có khách tục đến. Trong tiếng chim cuốc, mùa xuân đang dần về cuối; một sân mưa thưa, hoa xoan nở.", "viLines": ["Nhàn rỗi suốt ngày khép phòng thư,", "Ngoài cổng vắng bóng khách phàm tục.", "Tiếng cuốc kêu đưa xuân dần tàn,", "Một sân mưa bụi hoa xoan nở."]}, {"id": "vn_traidau", "title": "Trại đầu xuân độ (寨頭春渡)", "author": "Nguyễn Trãi", "script": "Thơ Việt Nam · Chữ Nho", "lines": [{"han": "渡頭春草綠如煙，", "hv": "Độ đầu xuân thảo lục như yên,"}, {"han": "春雨添來水拍天。", "hv": "Xuân vũ thiêm lai thuỷ phách thiên."}, {"han": "野徑荒涼行客少，", "hv": "Dã kính hoang lương hành khách thiểu,"}, {"han": "孤舟鎮日擱沙眠。", "hv": "Cô chu trấn nhật các sa miên."}], "vi": "Đầu bến đò cỏ xuân xanh như khói; mưa xuân đổ thêm nước vỗ tận trời. Đường quê vắng vẻ ít người qua lại; con thuyền lẻ loi suốt ngày gác bãi cát ngủ yên.", "viLines": ["Đầu bến cỏ xuân xanh tựa khói,", "Mưa xuân thêm nước vỗ ngang trời.", "Đường quê vắng vẻ ít người bước,", "Thuyền lẻ suốt ngày gác bãi ngủ."]}, {"id": "vn_thientruong", "title": "Thiên Trường vãn vọng (天長晚望)", "author": "Trần Nhân Tông", "script": "Thơ Việt Nam · Chữ Nho", "lines": [{"han": "村後村前淡似煙，", "hv": "Thôn hậu, thôn tiền đạm tự yên,"}, {"han": "半無半有夕陽邊。", "hv": "Bán vô, bán hữu tịch dương biên."}, {"han": "牧童笛裡歸牛盡，", "hv": "Mục đồng địch lý quy ngưu tận,"}, {"han": "白鷺雙雙飛下田。", "hv": "Bạch lộ song song phi hạ điền."}], "vi": "Trước xóm sau thôn mờ nhạt như khói, nửa như không nửa như có bên ánh chiều tà. Trong tiếng sáo mục đồng, trâu đã về hết; từng đôi cò trắng bay xuống đồng.", "viLines": ["Trước xóm sau thôn nhạt tựa khói,", "Nửa như có, nửa không bên chiều.", "Sáo mục đồng dứt, trâu về hết,", "Cò trắng từng đôi đáp xuống đồng."]}, {"id": "vn_namquoc", "title": "Nam quốc sơn hà (南國山河)", "author": "Lý Thường Kiệt", "script": "Thơ Việt Nam · Chữ Nho", "lines": [{"han": "南國山河南帝居，", "hv": "Nam quốc sơn hà Nam đế cư,"}, {"han": "截然定分在天書。", "hv": "Tiệt nhiên định phận tại thiên thư."}, {"han": "如何逆虜來侵犯，", "hv": "Như hà nghịch lỗ lai xâm phạm,"}, {"han": "汝等行看取敗虛。", "hv": "Nhữ đẳng hành khan thủ bại hư."}], "vi": "Sông núi nước Nam vua Nam ở, rành rành định phận tại sách trời. Cớ sao lũ giặc sang xâm phạm? Chúng bay sẽ bị đánh tơi bời.", "viLines": ["Sông núi nước Nam vua Nam ở,", "Vằng vặc sách trời chia rành rành.", "Cớ sao lũ giặc sang xâm phạm?", "Chúng bay sẽ nhận lấy bại vong."]}, {"id": "tang_tinhdatu", "title": "Tĩnh dạ tứ (靜夜思)", "author": "Lý Bạch", "script": "Thơ Đường · Chữ Hán", "lines": [{"han": "床前明月光，", "hv": "Sàng tiền minh nguyệt quang,"}, {"han": "疑是地上霜。", "hv": "Nghi thị địa thượng sương."}, {"han": "舉頭望明月，", "hv": "Cử đầu vọng minh nguyệt,"}, {"han": "低頭思故鄉。", "hv": "Đê đầu tư cố hương."}], "vi": "Đầu giường ánh trăng rọi, ngỡ mặt đất phủ sương. Ngẩng đầu nhìn trăng sáng, cúi đầu nhớ cố hương.", "viLines": ["Đầu giường ánh trăng rọi sáng ngời,", "Ngỡ đâu mặt đất phủ sương rơi.", "Ngẩng đầu ngắm mảnh trăng vằng vặc,", "Cúi đầu nhớ mãi chốn quê xưa."]}, {"id": "tang_xuanhieu", "title": "Xuân hiểu (春曉)", "author": "Mạnh Hạo Nhiên", "script": "Thơ Đường · Chữ Hán", "lines": [{"han": "春眠不覺曉，", "hv": "Xuân miên bất giác hiểu,"}, {"han": "處處聞啼鳥。", "hv": "Xứ xứ văn đề điểu."}, {"han": "夜來風雨聲，", "hv": "Dạ lai phong vũ thanh,"}, {"han": "花落知多少。", "hv": "Hoa lạc tri đa thiểu."}], "vi": "Giấc xuân ngủ quên trời sáng, khắp nơi nghe tiếng chim hót. Đêm qua tiếng gió mưa, biết hoa rụng bao nhiêu.", "viLines": ["Giấc xuân ngủ say quên trời sáng,", "Khắp nơi rộn rã tiếng chim ca.", "Đêm qua gió thoảng kèm mưa đổ,", "Biết bao cánh hoa đã rụng rồi."]}, {"id": "tang_locsai", "title": "Lộc sài (鹿柴)", "author": "Vương Duy", "script": "Thơ Đường · Chữ Hán", "lines": [{"han": "空山不見人，", "hv": "Không sơn bất kiến nhân,"}, {"han": "但聞人語響。", "hv": "Đãn văn nhân ngữ hưởng."}, {"han": "返景入深林，", "hv": "Phản cảnh nhập thâm lâm,"}, {"han": "復照青苔上。", "hv": "Phục chiếu thanh đài thượng."}], "vi": "Núi vắng chẳng thấy người, chỉ nghe tiếng người vang vọng. Nắng chiều rọi vào rừng sâu, lại chiếu lên rêu xanh.", "viLines": ["Núi vắng lặng lẽ chẳng thấy người,", "Chỉ nghe văng vẳng tiếng người trao.", "Nắng chiều rọi sâu vào rừng thẳm,", "Lại chiếu lung linh trên rêu xanh."]}, {"id": "tang_kinhdinh", "title": "Độc tọa Kính Đình sơn (獨坐敬亭山)", "author": "Lý Bạch", "script": "Thơ Đường · Chữ Hán", "lines": [{"han": "眾鳥高飛盡，", "hv": "Chúng điểu cao phi tận,"}, {"han": "孤雲獨去閒。", "hv": "Cô vân độc khứ nhàn."}, {"han": "相看兩不厭，", "hv": "Tương khan lưỡng bất yếm,"}, {"han": "只有敬亭山。", "hv": "Chỉ hữu Kính Đình sơn."}], "vi": "Bầy chim bay cao hết, đám mây lẻ trôi nhàn. Nhìn nhau mãi chẳng chán, chỉ có núi Kính Đình.", "viLines": ["Bầy chim bay cao rồi khuất hết,", "Áng mây lẻ trôi dạt thảnh thơi.", "Nhìn nhau mãi chẳng hề biết chán,", "Chỉ có ta cùng núi Kính Đình."]}, {"id": "tang_giangtuyet", "title": "Giang tuyết (江雪)", "author": "Liễu Tông Nguyên", "script": "Thơ Đường · Chữ Hán", "lines": [{"han": "千山鳥飛絕，", "hv": "Thiên sơn điểu phi tuyệt,"}, {"han": "萬徑人蹤滅。", "hv": "Vạn kính nhân tung diệt."}, {"han": "孤舟蓑笠翁，", "hv": "Cô chu thoa lạp ông,"}, {"han": "獨釣寒江雪。", "hv": "Độc điếu hàn giang tuyết."}], "vi": "Ngàn núi chim bay bặt, muôn lối dấu người tan. Thuyền lẻ ông áo tơi, một mình câu sông tuyết.", "viLines": ["Ngàn non chim muông bay bặt tích,", "Muôn lối dấu chân người tiêu tan.", "Thuyền đơn ông lão mang tơi nón,", "Một mình buông câu giữa sông tuyết."]}, {"id": "tang_phongkieu", "title": "Phong Kiều dạ bạc (楓橋夜泊)", "author": "Trương Kế", "script": "Thơ Đường · Chữ Hán", "lines": [{"han": "月落烏啼霜滿天，", "hv": "Nguyệt lạc ô đề sương mãn thiên,"}, {"han": "江楓漁火對愁眠。", "hv": "Giang phong ngư hỏa đối sầu miên."}, {"han": "姑蘇城外寒山寺，", "hv": "Cô Tô thành ngoại Hàn Sơn tự,"}, {"han": "夜半鐘聲到客船。", "hv": "Dạ bán chung thanh đáo khách thuyền."}], "vi": "Trăng tà quạ kêu sương đầy trời, cây phong bờ sông và đèn chài đối diện giấc ngủ sầu. Ngoài thành Cô Tô chùa Hàn Sơn, nửa đêm tiếng chuông ngân tới thuyền khách.", "viLines": ["Trăng tà quạ kêu sương đầy trời,", "Cây phong, đèn chài đối giấc sầu.", "Ngoài thành Cô Tô chùa Hàn Sơn,", "Nửa đêm chuông ngân tới thuyền khách."]}, {"id": "tang_quantuoc", "title": "Đăng Quán Tước lâu (登鸛雀樓)", "author": "Vương Chi Hoán", "script": "Thơ Đường · Chữ Hán", "lines": [{"han": "白日依山盡，", "hv": "Bạch nhật y sơn tận,"}, {"han": "黃河入海流。", "hv": "Hoàng Hà nhập hải lưu."}, {"han": "欲窮千里目，", "hv": "Dục cùng thiên lý mục,"}, {"han": "更上一層樓。", "hv": "Cánh thượng nhất tằng lâu."}], "vi": "Mặt trời lặn khuất sau núi, sông Hoàng Hà chảy ra biển. Muốn nhìn xa ngàn dặm, hãy bước thêm một tầng lầu.", "viLines": ["Mặt trời khuất bóng sau rặng núi,", "Sông Hoàng Hà cuộn chảy ra khơi.", "Muốn thu tầm mắt ngàn dặm xa,", "Hãy bước lên thêm một tầng lầu."]}, {"id": "tang_thanhminh", "title": "Thanh minh (清明)", "author": "Đỗ Mục", "script": "Thơ Đường · Chữ Hán", "lines": [{"han": "清明時節雨紛紛，", "hv": "Thanh minh thời tiết vũ phân phân,"}, {"han": "路上行人欲斷魂。", "hv": "Lộ thượng hành nhân dục đoạn hồn."}, {"han": "借問酒家何處有，", "hv": "Tá vấn tửu gia hà xứ hữu,"}, {"han": "牧童遙指杏花村。", "hv": "Mục đồng dao chỉ Hạnh Hoa thôn."}], "vi": "Tiết Thanh minh mưa bay lất phất, người đi đường lòng buồn nao nao. Hỏi thăm quán rượu ở đâu, cậu bé chăn trâu chỉ xa về xóm Hạnh Hoa.", "viLines": ["Tiết Thanh minh mưa bay lất phất,", "Khách đi đường lòng dạ nao nao.", "Hỏi thăm quán rượu nằm đâu tá?", "Mục đồng chỉ xa xóm Hạnh Hoa."]}, {"id": "tang_truclyquan", "title": "Trúc lý quán (竹里館)", "author": "Vương Duy", "script": "Thơ Đường · Chữ Hán", "lines": [{"han": "獨坐幽篁裡，", "hv": "Độc tọa u hoàng lý,"}, {"han": "彈琴復長嘯。", "hv": "Đàn cầm phục trường khiếu."}, {"han": "深林人不知，", "hv": "Thâm lâm nhân bất tri,"}, {"han": "明月來相照。", "hv": "Minh nguyệt lai tương chiếu."}], "vi": "Ngồi một mình trong rặng trúc sâu, gảy đàn rồi ngâm dài. Rừng sâu không ai biết, chỉ có trăng sáng đến soi cùng.", "viLines": ["Ngồi một mình trong rặng trúc sâu,", "Gảy đàn rồi lại cất tiếng ngâm.", "Rừng thẳm chẳng có ai hay biết,", "Trăng sáng soi cùng ta đêm nay."]}, {"id": "tang_tamangia", "title": "Tầm ẩn giả bất ngộ (尋隱者不遇)", "author": "Giả Đảo", "script": "Thơ Đường · Chữ Hán", "lines": [{"han": "松下問童子，", "hv": "Tùng hạ vấn đồng tử,"}, {"han": "言師採藥去。", "hv": "Ngôn sư thái dược khứ."}, {"han": "只在此山中，", "hv": "Chỉ tại thử sơn trung,"}, {"han": "雲深不知處。", "hv": "Vân thâm bất tri xứ."}], "vi": "Dưới gốc tùng hỏi chú tiểu, nói thầy đi hái thuốc rồi. Chỉ ở trong núi này thôi, mây dày chẳng biết chỗ nào.", "viLines": ["Dưới gốc tùng hỏi chú tiểu đồng,", "Nói thầy đi hái thuốc phương xa.", "Chỉ ở đâu đây trong núi này,", "Mây phủ dày đặc chẳng rõ nơi."]}, {"id": "tang_hoihuong", "title": "Hồi hương ngẫu thư (回鄉偶書)", "author": "Hạ Tri Chương", "script": "Thơ Đường · Chữ Hán", "lines": [{"han": "少小離家老大回，", "hv": "Thiếu tiểu ly gia lão đại hồi,"}, {"han": "鄉音無改鬢毛衰。", "hv": "Hương âm vô cải mấn mao suy."}, {"han": "兒童相見不相識，", "hv": "Nhi đồng tương kiến bất tương thức,"}, {"han": "笑問客從何處來。", "hv": "Tiếu vấn khách tòng hà xứ lai."}], "vi": "Trẻ rời quê hương già mới về, giọng quê không đổi tóc mai bạc. Trẻ nhỏ gặp nhau chẳng nhận ra, cười hỏi khách từ đâu tới vậy.", "viLines": ["Trẻ rời quê cũ, già mới về,", "Giọng quê không đổi, tóc mai phai.", "Trẻ thơ gặp mặt chẳng quen biết,", "Cười hỏi: khách từ đâu tới chơi?"]}, {"id": "tang_bachde", "title": "Tảo phát Bạch Đế thành (早發白帝城)", "author": "Lý Bạch", "script": "Thơ Đường · Chữ Hán", "lines": [{"han": "朝辭白帝彩雲間，", "hv": "Triêu từ Bạch Đế thải vân gian,"}, {"han": "千里江陵一日還。", "hv": "Thiên lý Giang Lăng nhất nhật hoàn."}, {"han": "兩岸猿聲啼不住，", "hv": "Lưỡng ngạn viên thanh đề bất trụ,"}, {"han": "輕舟已過萬重山。", "hv": "Khinh chu dĩ quá vạn trùng sơn."}], "vi": "Sáng rời Bạch Đế giữa mây rực rỡ, ngàn dặm Giang Lăng một ngày về tới. Hai bờ tiếng vượn kêu chưa dứt, thuyền nhẹ đã lướt qua muôn trùng núi.", "viLines": ["Sáng rời Bạch Đế giữa mây màu,", "Ngàn dặm Giang Lăng một ngày về.", "Hai bờ tiếng vượn kêu chưa dứt,", "Thuyền nhẹ lướt qua muôn trùng non."]}, {"id": "tang_lacdu", "title": "Đăng Lạc Du nguyên (登樂遊原)", "author": "Lý Thương Ẩn", "script": "Thơ Đường · Chữ Hán", "lines": [{"han": "向晚意不適，", "hv": "Hướng vãn ý bất thích,"}, {"han": "驅車登古原。", "hv": "Khu xa đăng cổ nguyên."}, {"han": "夕陽無限好，", "hv": "Tịch dương vô hạn hảo,"}, {"han": "只是近黃昏。", "hv": "Chỉ thị cận hoàng hôn."}], "vi": "Chiều muộn lòng không vui, đánh xe lên gò xưa. Ánh tà dương đẹp vô ngần, chỉ tiếc đã gần hoàng hôn.", "viLines": ["Chiều muộn lòng mang nỗi ưu tư,", "Đánh xe dạo bước lên gò xưa.", "Ánh tà dương đẹp sao vô hạn,", "Chỉ tiếc trời đã gần hoàng hôn."]}];
+
     function renderPoster() {
       const sc = state.sessionWords[state.sceneIdx];
       if (!sc) return;
+
+      const iconEl = document.getElementById('wordConceptIcon');
+      if (iconEl) {
+        const iconPaths = WORD_ICONS[sc.icon] || WORD_ICONS.spark;
+        iconEl.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${iconPaths}</svg>`;
+      }
+
+      const posBtn = document.getElementById('wordPosBadge');
+      const posPop = document.getElementById('posPopover');
+      if (posBtn && posPop) {
+        const pInfo = POS_META[sc.pos] || POS_META.n;
+        posBtn.textContent = pInfo.tag;
+        document.getElementById('posPopoverTitle').textContent = pInfo.title;
+        document.getElementById('posPopoverDesc').textContent = pInfo.desc;
+        posPop.classList.add('hidden');
+        posBtn.setAttribute('aria-expanded', 'false');
+      }
 
       document.getElementById('sceneEmotionTag').textContent = sc.emotion;
       const diffTagEl = document.getElementById('wordDifficultyTag');
@@ -2836,6 +3081,38 @@
 
       document.getElementById('enMeaningVi').textContent = activeMeaning;
 
+      const synBox = document.getElementById('enSynonymsBox');
+      const synList = document.getElementById('enSynonymsList');
+      if (synBox && synList) {
+        const syns = Array.isArray(sc.synonyms) ? sc.synonyms : [];
+        if (syns.length) {
+          const learnedSet = new Set(
+            Object.keys((state.notebook && state.notebook.learned) || {})
+              .map(id => {
+                const found = WORD_BANK.find(w => w.id === id);
+                return found ? found.enWord.toLowerCase() : id.replace(/_/g, ' ').toLowerCase();
+              })
+          );
+          synList.innerHTML = syns.map(s => {
+            const isLearned = learnedSet.has(s.word.toLowerCase());
+            const badge = isLearned
+              ? '<span class="px-1.5 py-0.5 rounded-full text-[10px] font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 shrink-0">✓ Đã học</span>'
+              : '';
+            return `<div class="flex flex-wrap items-baseline gap-x-2 gap-y-0.5 text-xs">
+              <button type="button" class="js-speak-syn font-semibold text-sky-300 hover:text-amber-300 underline decoration-sky-400/40 underline-offset-2 cursor-pointer" data-word="${s.word}" title="Chạm để nghe">${s.word}</button>
+              ${badge}
+              <span class="text-slate-400 text-[11px]">— ${s.note}</span>
+            </div>`;
+          }).join('');
+          synList.querySelectorAll('.js-speak-syn').forEach(btn => {
+            btn.addEventListener('click', () => speakText(btn.dataset.word, 'en-US'));
+          });
+          synBox.classList.remove('hidden');
+        } else {
+          synBox.classList.add('hidden');
+        }
+      }
+
       const stage = document.getElementById('hanziStage');
       stage.innerHTML = '';
 
@@ -2858,7 +3135,6 @@
 
       document.getElementById('zhPinyin').textContent = sc.zhPinyin;
       document.getElementById('zhHanViet').textContent = sc.zhHanViet;
-      document.getElementById('zhStory').textContent = sc.zhStory;
       document.getElementById('zhSentenceText').textContent = isOffice ? OFFICE_SENTENCES[sc.id].zhSentence : sc.zhSentence;
       document.getElementById('zhSentencePinyin').textContent = isOffice ? OFFICE_SENTENCES[sc.id].zhSentencePinyin : sc.zhSentencePinyin;
       document.getElementById('zhSentenceEn').textContent = (isOffice ? OFFICE_SENTENCES[sc.id].speakText : sc.enSpeakText).replace(/\.\.\./g, ' ').replace(/\s+/g, ' ').trim();
@@ -2872,6 +3148,64 @@
           </div>`
         )
         .join('');
+
+      renderPoemForWord(sc);
+    }
+
+    let currentMatchedPoems = [];
+    let currentPoemIdx = 0;
+
+    function getPoemMatches(zhChar) {
+      if (!zhChar) return [];
+      const variants = new Set([zhChar]);
+      if (SIMP_TO_TRAD[zhChar]) variants.add(SIMP_TO_TRAD[zhChar]);
+      return POEM_BANK.filter(poem =>
+        poem.lines.some(line => Array.from(variants).some(ch => line.han.includes(ch)))
+      );
+    }
+
+    function renderActivePoem(zhChar) {
+      const box = document.getElementById('zhPoemBox');
+      if (!box) return;
+      if (!currentMatchedPoems.length) {
+        box.classList.add('hidden');
+        return;
+      }
+      const poem = currentMatchedPoems[currentPoemIdx % currentMatchedPoems.length];
+      const variants = [zhChar];
+      if (SIMP_TO_TRAD[zhChar]) variants.push(SIMP_TO_TRAD[zhChar]);
+
+      document.getElementById('zhPoemScriptBadge').textContent = poem.script;
+      document.getElementById('zhPoemMeta').textContent = `${poem.title} · ${poem.author}`;
+
+      const btnNext = document.getElementById('btnNextPoem');
+      if (btnNext) {
+        btnNext.classList.toggle('hidden', currentMatchedPoems.length <= 1);
+      }
+
+      document.getElementById('zhPoemLines').innerHTML = poem.lines.map(l => {
+        let hanHtml = l.han;
+        variants.forEach(ch => {
+          hanHtml = hanHtml.split(ch).join(`<span class="poem-char-hl">${ch}</span>`);
+        });
+        return `<div class="space-y-0.5">
+          <p class="text-base sm:text-lg text-white tracking-wider" style="font-family: 'Noto Serif SC', 'Songti SC', serif;">${hanHtml}</p>
+          <p class="poem-hv-line">${l.hv}</p>
+        </div>`;
+      }).join('');
+
+      const viLines = Array.isArray(poem.viLines) ? poem.viLines : [poem.vi];
+      document.getElementById('zhPoemTranslation').innerHTML = viLines
+        .map(line => `<p class="text-xs sm:text-[13px] text-slate-300 leading-relaxed">${line}</p>`)
+        .join('');
+
+      box.classList.remove('hidden');
+    }
+
+    function renderPoemForWord(sc) {
+      currentMatchedPoems = getPoemMatches(sc.zhChar);
+      currentPoemIdx = 0;
+      renderActivePoem(sc.zhChar);
     }
 
     let revealTimers = [];
@@ -3918,6 +4252,8 @@
       const zhRect = zhBox.getBoundingClientRect();
       const scrolledToZh = window.scrollY > 140 && zhRect.top < window.innerHeight * 0.85;
       btnScrollToEn.classList.toggle('visible', scrolledToZh);
+      const btnFbFloat = document.getElementById('btnOpenFeedback');
+      if (btnFbFloat) btnFbFloat.classList.toggle('above-scroll', scrolledToZh);
     }
     window.addEventListener('scroll', updateScrollToEnBtn, { passive: true });
     window.addEventListener('resize', updateScrollToEnBtn, { passive: true });
@@ -3932,6 +4268,172 @@
         }
       });
     }
+
+    // POS Popover (mobile tap + desktop click)
+    const wordPosBtn = document.getElementById('wordPosBadge');
+    const posPopoverEl = document.getElementById('posPopover');
+    if (wordPosBtn && posPopoverEl) {
+      wordPosBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isOpen = !posPopoverEl.classList.contains('hidden');
+        posPopoverEl.classList.toggle('hidden', isOpen);
+        wordPosBtn.setAttribute('aria-expanded', String(!isOpen));
+      });
+      document.addEventListener('click', (e) => {
+        if (!posPopoverEl.classList.contains('hidden') && !posPopoverEl.contains(e.target) && e.target !== wordPosBtn) {
+          posPopoverEl.classList.add('hidden');
+          wordPosBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+
+    const btnNextPoemEl = document.getElementById('btnNextPoem');
+    if (btnNextPoemEl) {
+      btnNextPoemEl.addEventListener('click', () => {
+        const sc = state.sessionWords[state.sceneIdx];
+        if (!sc || currentMatchedPoems.length <= 1) return;
+        currentPoemIdx = (currentPoemIdx + 1) % currentMatchedPoems.length;
+        renderActivePoem(sc.zhChar);
+      });
+    }
+
+    // Floating Feedback Modal & Image Compression + Anti-Link Check
+    (function initFeedbackModal() {
+      const btnOpen = document.getElementById('btnOpenFeedback');
+      const modal = document.getElementById('feedbackModal');
+      const btnClose = document.getElementById('btnCloseFeedback');
+      const btnCancel = document.getElementById('btnCancelFeedback');
+      const form = document.getElementById('feedbackForm');
+      const wordBadge = document.getElementById('fbCurrentWordBadge');
+      const msgEl = document.getElementById('fbMessage');
+      const imgInput = document.getElementById('fbImageInput');
+      const imgName = document.getElementById('fbImageName');
+      const imgPreview = document.getElementById('fbImagePreview');
+      const btnClearImg = document.getElementById('btnClearFbImage');
+      const statusEl = document.getElementById('fbStatusMsg');
+      const submitBtn = document.getElementById('btnSubmitFeedback');
+      if (!btnOpen || !modal || !form) return;
+
+      let compressedBlob = null;
+
+      function setStatus(text, isError) {
+        statusEl.textContent = text;
+        statusEl.className = isError
+          ? 'text-xs rounded-xl px-3 py-2 bg-rose-500/15 text-rose-300 border border-rose-500/30'
+          : 'text-xs rounded-xl px-3 py-2 bg-emerald-500/15 text-emerald-300 border border-emerald-500/30';
+        statusEl.classList.remove('hidden');
+      }
+
+      function clearImage() {
+        compressedBlob = null;
+        imgInput.value = '';
+        imgPreview.src = '';
+        imgPreview.classList.add('hidden');
+        btnClearImg.classList.add('hidden');
+        imgName.textContent = 'Hoặc dán trực tiếp (Ctrl+V) ảnh vào đây';
+      }
+
+      async function handleImageFile(file) {
+        if (!file || !/^image\/(png|jpeg|webp)$/i.test(file.type)) {
+          setStatus('Chỉ hỗ trợ ảnh PNG, JPG hoặc WEBP.', true);
+          return;
+        }
+        try {
+          const bmp = await createImageBitmap(file);
+          const maxDim = 1200;
+          const scale = Math.min(1, maxDim / Math.max(bmp.width, bmp.height));
+          const canvas = document.createElement('canvas');
+          canvas.width = Math.round(bmp.width * scale);
+          canvas.height = Math.round(bmp.height * scale);
+          const ctx = canvas.getContext('2d');
+          ctx.drawImage(bmp, 0, 0, canvas.width, canvas.height);
+          compressedBlob = await new Promise(res => canvas.toBlob(res, 'image/jpeg', 0.82));
+          imgPreview.src = URL.createObjectURL(compressedBlob);
+          imgPreview.classList.remove('hidden');
+          btnClearImg.classList.remove('hidden');
+          imgName.textContent = file.name || 'screenshot.jpg';
+          statusEl.classList.add('hidden');
+        } catch (_) {
+          setStatus('Không đọc được ảnh này, vui lòng thử ảnh khác.', true);
+        }
+      }
+
+      function openModal() {
+        const sc = state.sessionWords && state.sessionWords[state.sceneIdx];
+        wordBadge.textContent = sc
+          ? `Từ đang xem: ${sc.enWord} (${sc.zhChar || ''}) · ${sc.label || ''}`
+          : 'Đang góp ý chung';
+        statusEl.classList.add('hidden');
+        modal.classList.remove('hidden');
+      }
+
+      function closeModal() {
+        modal.classList.add('hidden');
+      }
+
+      btnOpen.addEventListener('click', openModal);
+      btnClose.addEventListener('click', closeModal);
+      btnCancel.addEventListener('click', closeModal);
+      btnClearImg.addEventListener('click', clearImage);
+      imgInput.addEventListener('change', (e) => {
+        if (e.target.files && e.target.files[0]) handleImageFile(e.target.files[0]);
+      });
+      modal.addEventListener('paste', (e) => {
+        const items = e.clipboardData && e.clipboardData.items;
+        if (!items) return;
+        for (const item of items) {
+          if (item.type.startsWith('image/')) {
+            handleImageFile(item.getAsFile());
+            break;
+          }
+        }
+      });
+
+      const LINK_RE = /(https?:\/\/|www\.|t\.me\/|[a-z0-9-]+\.(com|net|org|io|vn|dev|app|xyz|info|biz|me|co)(\/|\b))/i;
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const text = (msgEl.value || '').trim();
+        if (!text) return;
+        if (LINK_RE.test(text)) {
+          setStatus('Vui lòng không chèn đường link web vào nội dung góp ý.', true);
+          return;
+        }
+        if (!FEEDBACK_ENDPOINT) {
+          setStatus('Chức năng gửi đang chờ cấu hình link Cloudflare Worker (FEEDBACK_ENDPOINT).', true);
+          return;
+        }
+
+        const fbType = (form.querySelector('input[name="fbType"]:checked') || {}).value || 'Góp ý';
+        const sc = state.sessionWords && state.sessionWords[state.sceneIdx];
+        const wordInfo = sc ? `${sc.enWord} (${sc.id})` : 'N/A';
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Đang gửi...';
+        try {
+          const fd = new FormData();
+          fd.append('type', fbType);
+          fd.append('word', wordInfo);
+          fd.append('message', text);
+          if (compressedBlob) fd.append('photo', compressedBlob, 'feedback.jpg');
+
+          const res = await fetch(FEEDBACK_ENDPOINT, { method: 'POST', body: fd });
+          const data = await res.json().catch(() => ({}));
+          if (!res.ok || !data.ok) {
+            throw new Error(data.error || 'Gửi thất bại');
+          }
+          setStatus('Đã gửi góp ý thành công! Cảm ơn bạn nhiều.', false);
+          msgEl.value = '';
+          clearImage();
+          setTimeout(closeModal, 1400);
+        } catch (err) {
+          setStatus(err.message || 'Không gửi được lúc này, bạn thử lại sau nhé.', true);
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Gửi Góp Ý';
+        }
+      });
+    })();
 
     applyTheme();
     renderAll();

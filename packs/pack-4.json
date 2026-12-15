@@ -122,7 +122,23 @@
         "display": "e b s t r a c t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "spiral",
+      "synonyms": [
+        {
+          "word": "conceptual",
+          "note": "mang tính khái niệm lý thuyết"
+        },
+        {
+          "word": "theoretical",
+          "note": "thuộc về học thuyết, chưa thực hành"
+        },
+        {
+          "word": "intangible",
+          "note": "vô hình, khó nắm bắt bằng giác quan"
+        }
+      ]
     },
     {
       "id": "accent",
@@ -240,7 +256,23 @@
         "display": "e c c e n t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "palette",
+      "synonyms": [
+        {
+          "word": "emphasize",
+          "note": "nhấn mạnh để gây chú ý"
+        },
+        {
+          "word": "highlight",
+          "note": "làm nổi bật một chi tiết đẹp"
+        },
+        {
+          "word": "underscore",
+          "note": "nhấn mạnh tầm quan trọng (trang trọng)"
+        }
+      ]
     },
     {
       "id": "adapt",
@@ -358,7 +390,23 @@
         "display": "e d a p t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "leaf",
+      "synonyms": [
+        {
+          "word": "adjust",
+          "note": "điều chỉnh nhỏ cho vừa vặn"
+        },
+        {
+          "word": "pivot",
+          "note": "xoay chuyển hướng đi nhanh"
+        },
+        {
+          "word": "evolve",
+          "note": "tiến hóa, thay đổi dần qua thời gian"
+        }
+      ]
     },
     {
       "id": "adept",
@@ -476,7 +524,23 @@
         "display": "e d e p t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "key",
+      "synonyms": [
+        {
+          "word": "skilled",
+          "note": "có kỹ năng vững vàng"
+        },
+        {
+          "word": "proficient",
+          "note": "thành thạo, sử dụng trôi chảy"
+        },
+        {
+          "word": "masterful",
+          "note": "điêu luyện bậc thầy"
+        }
+      ]
     },
     {
       "id": "adorn",
@@ -594,7 +658,23 @@
         "display": "e d o r n",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "bloom",
+      "synonyms": [
+        {
+          "word": "decorate",
+          "note": "trang trí thông thường"
+        },
+        {
+          "word": "embellish",
+          "note": "tô điểm thêm chi tiết cầu kỳ"
+        },
+        {
+          "word": "grace",
+          "note": "làm tăng vẻ thanh tao"
+        }
+      ]
     },
     {
       "id": "agile",
@@ -712,7 +792,23 @@
         "display": "e g i l e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "wing",
+      "synonyms": [
+        {
+          "word": "nimble",
+          "note": "nhanh nhẹn, khéo léo"
+        },
+        {
+          "word": "flexible",
+          "note": "linh hoạt thay đổi kế hoạch"
+        },
+        {
+          "word": "swift",
+          "note": "nhanh chóng, gọn gàng"
+        }
+      ]
     },
     {
       "id": "amplify",
@@ -830,7 +926,23 @@
         "display": "e m p l i f y",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "bell",
+      "synonyms": [
+        {
+          "word": "boost",
+          "note": "tăng cường lực đẩy mạnh hơn"
+        },
+        {
+          "word": "magnify",
+          "note": "phóng đại quy mô lên nhiều lần"
+        },
+        {
+          "word": "elevate",
+          "note": "nâng tầm giá trị"
+        }
+      ]
     },
     {
       "id": "angle",
@@ -948,7 +1060,23 @@
         "display": "e n g l e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "compass",
+      "synonyms": [
+        {
+          "word": "perspective",
+          "note": "góc nhìn sâu sắc về một vấn đề"
+        },
+        {
+          "word": "viewpoint",
+          "note": "quan điểm cá nhân"
+        },
+        {
+          "word": "facet",
+          "note": "một khía cạnh cụ thể"
+        }
+      ]
     },
     {
       "id": "apt",
@@ -1061,7 +1189,23 @@
         "display": "e p t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "target",
+      "synonyms": [
+        {
+          "word": "fitting",
+          "note": "vừa vặn đúng lúc đúng chỗ"
+        },
+        {
+          "word": "appropriate",
+          "note": "phù hợp chuẩn mực (trang trọng)"
+        },
+        {
+          "word": "spot-on",
+          "note": "chính xác tuyệt đối (thân mật)"
+        }
+      ]
     },
     {
       "id": "arcane",
@@ -1179,7 +1323,23 @@
         "display": "e r c a n e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "key",
+      "synonyms": [
+        {
+          "word": "mysterious",
+          "note": "bí ẩn, gợi tò mò"
+        },
+        {
+          "word": "esoteric",
+          "note": "kén người hiểu, chuyên sâu hiếm gặp"
+        },
+        {
+          "word": "cryptic",
+          "note": "khó giải mã, ẩn ý sâu"
+        }
+      ]
     },
     {
       "id": "ardor",
@@ -1297,7 +1457,23 @@
         "display": "e r d o r",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "fire",
+      "synonyms": [
+        {
+          "word": "passion",
+          "note": "đam mê mãnh liệt"
+        },
+        {
+          "word": "zeal",
+          "note": "sự hăng hái nhiệt thành"
+        },
+        {
+          "word": "fervor",
+          "note": "cảm xúc sục sôi chân thành"
+        }
+      ]
     },
     {
       "id": "aspect",
@@ -1415,7 +1591,23 @@
         "display": "e s p e c t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "layers",
+      "synonyms": [
+        {
+          "word": "facet",
+          "note": "một mặt cắt tinh tế của vấn đề"
+        },
+        {
+          "word": "dimension",
+          "note": "chiều kích sâu rộng"
+        },
+        {
+          "word": "element",
+          "note": "yếu tố cấu thành"
+        }
+      ]
     },
     {
       "id": "aspire",
@@ -1533,7 +1725,23 @@
         "display": "e s p i r e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "mountain",
+      "synonyms": [
+        {
+          "word": "strive",
+          "note": "nỗ lực phấn đấu không ngừng"
+        },
+        {
+          "word": "aim",
+          "note": "nhắm tới mục tiêu rõ ràng"
+        },
+        {
+          "word": "yearn",
+          "note": "khát khao vươn lên"
+        }
+      ]
     },
     {
       "id": "attune",
@@ -1651,7 +1859,23 @@
         "display": "e t t u n e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "music",
+      "synonyms": [
+        {
+          "word": "align",
+          "note": "căn chỉnh cho đồng bộ"
+        },
+        {
+          "word": "harmonize",
+          "note": "hòa điệu nhịp nhàng"
+        },
+        {
+          "word": "sync",
+          "note": "bắt nhịp ăn ý tức thì"
+        }
+      ]
     },
     {
       "id": "aura",
@@ -1764,7 +1988,23 @@
         "display": "e u r a",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "candle",
+      "synonyms": [
+        {
+          "word": "ambiance",
+          "note": "không khí bao quanh một địa điểm"
+        },
+        {
+          "word": "presence",
+          "note": "thần thái hiện diện cuốn hút"
+        },
+        {
+          "word": "glow",
+          "note": "vẻ rạng rỡ tỏa ra từ bên trong"
+        }
+      ]
     },
     {
       "id": "beacon",
@@ -1882,7 +2122,23 @@
         "display": "b a a c o n",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "n",
+      "icon": "sun",
+      "synonyms": [
+        {
+          "word": "lighthouse",
+          "note": "ngọn hải đăng soi đường cụ thể"
+        },
+        {
+          "word": "guide",
+          "note": "kim chỉ nam dẫn lối"
+        },
+        {
+          "word": "signal",
+          "note": "tín hiệu định hướng rõ ràng"
+        }
+      ]
     },
     {
       "id": "blend",
@@ -2000,7 +2256,23 @@
         "display": "b l a n d",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "palette",
+      "synonyms": [
+        {
+          "word": "merge",
+          "note": "gộp lại thành một"
+        },
+        {
+          "word": "fuse",
+          "note": "kết hợp chặt chẽ tạo chất mới"
+        },
+        {
+          "word": "harmonize",
+          "note": "hòa quyện tự nhiên không gượng"
+        }
+      ]
     },
     {
       "id": "bridge",
@@ -2118,7 +2390,23 @@
         "display": "b r y d g e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "v",
+      "icon": "bridge",
+      "synonyms": [
+        {
+          "word": "connect",
+          "note": "nối kết hai điểm với nhau"
+        },
+        {
+          "word": "link",
+          "note": "liên kết thông tin"
+        },
+        {
+          "word": "span",
+          "note": "vươn qua khoảng cách rộng"
+        }
+      ]
     },
     {
       "id": "candor",
@@ -2236,7 +2524,23 @@
         "display": "c e n d o r",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "eye",
+      "synonyms": [
+        {
+          "word": "honesty",
+          "note": "sự trung thực nói chung"
+        },
+        {
+          "word": "frankness",
+          "note": "sự thẳng thắn không vòng vo"
+        },
+        {
+          "word": "openness",
+          "note": "sự cởi mở sẵn sàng chia sẻ"
+        }
+      ]
     },
     {
       "id": "canvas",
@@ -2354,7 +2658,23 @@
         "display": "c e n v a s",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "palette",
+      "synonyms": [
+        {
+          "word": "backdrop",
+          "note": "phông nền cho câu chuyện"
+        },
+        {
+          "word": "slate",
+          "note": "tấm bảng trống để bắt đầu lại"
+        },
+        {
+          "word": "foundation",
+          "note": "nền tảng để sáng tạo"
+        }
+      ]
     },
     {
       "id": "catalyst",
@@ -2477,7 +2797,23 @@
         "display": "c e t a l y s t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "spark",
+      "synonyms": [
+        {
+          "word": "spark",
+          "note": "tia lửa châm ngòi thay đổi"
+        },
+        {
+          "word": "trigger",
+          "note": "tác nhân kích hoạt phản ứng"
+        },
+        {
+          "word": "driver",
+          "note": "động lực thúc đẩy chính"
+        }
+      ]
     },
     {
       "id": "channel",
@@ -2595,7 +2931,23 @@
         "display": "c h e n n e l",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "wave",
+      "synonyms": [
+        {
+          "word": "direct",
+          "note": "hướng năng lượng vào đúng mục tiêu"
+        },
+        {
+          "word": "focus",
+          "note": "tập trung vào một điểm"
+        },
+        {
+          "word": "funnel",
+          "note": "gom luồng về một đầu mối"
+        }
+      ]
     },
     {
       "id": "chord",
@@ -2713,7 +3065,23 @@
         "display": "c h u r d",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "n",
+      "icon": "music",
+      "synonyms": [
+        {
+          "word": "harmony",
+          "note": "sự hòa âm êm tai"
+        },
+        {
+          "word": "resonance",
+          "note": "sự đồng cảm sâu sắc"
+        },
+        {
+          "word": "tone",
+          "note": "sắc thái âm thanh/cảm xúc"
+        }
+      ]
     },
     {
       "id": "cite",
@@ -2826,7 +3194,23 @@
         "display": "c y t e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "v",
+      "icon": "book",
+      "synonyms": [
+        {
+          "word": "quote",
+          "note": "trích nguyên văn lời nói"
+        },
+        {
+          "word": "reference",
+          "note": "dẫn nguồn tài liệu đối chứng"
+        },
+        {
+          "word": "mention",
+          "note": "nhắc tới làm ví dụ"
+        }
+      ]
     },
     {
       "id": "clever",
@@ -2944,7 +3328,23 @@
         "display": "c l a v e r",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "key",
+      "synonyms": [
+        {
+          "word": "smart",
+          "note": "thông minh tổng quát"
+        },
+        {
+          "word": "ingenious",
+          "note": "sáng tạo tài tình, độc đáo"
+        },
+        {
+          "word": "witty",
+          "note": "dí dỏm, ứng biến nhanh"
+        }
+      ]
     },
     {
       "id": "coherent",
@@ -3067,7 +3467,23 @@
         "display": "c u h e r e n t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "link",
+      "synonyms": [
+        {
+          "word": "logical",
+          "note": "hợp lý, chặt chẽ về lập luận"
+        },
+        {
+          "word": "lucid",
+          "note": "sáng rõ, dễ nắm bắt"
+        },
+        {
+          "word": "unified",
+          "note": "thống nhất một mạch xuyên suốt"
+        }
+      ]
     },
     {
       "id": "compass",
@@ -3185,7 +3601,23 @@
         "display": "c u m p a s s",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "n",
+      "icon": "compass",
+      "synonyms": [
+        {
+          "word": "guide",
+          "note": "người/vật dẫn đường"
+        },
+        {
+          "word": "north star",
+          "note": "kim chỉ nam định hướng dài hạn"
+        },
+        {
+          "word": "navigation",
+          "note": "định hướng đường đi"
+        }
+      ]
     },
     {
       "id": "compose",
@@ -3303,7 +3735,23 @@
         "display": "c u m p o s e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "music",
+      "synonyms": [
+        {
+          "word": "craft",
+          "note": "chế tác trau chuốt"
+        },
+        {
+          "word": "write",
+          "note": "viết (thông dụng)"
+        },
+        {
+          "word": "calm",
+          "note": "trấn tĩnh lại cảm xúc (compose oneself)"
+        }
+      ]
     },
     {
       "id": "concept",
@@ -3421,7 +3869,23 @@
         "display": "c u n c e p t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "n",
+      "icon": "spark",
+      "synonyms": [
+        {
+          "word": "notion",
+          "note": "ý niệm thoáng qua còn sơ khai"
+        },
+        {
+          "word": "idea",
+          "note": "ý tưởng cụ thể (phổ biến)"
+        },
+        {
+          "word": "framework",
+          "note": "khung tư duy có hệ thống"
+        }
+      ]
     },
     {
       "id": "concise",
@@ -3539,7 +4003,23 @@
         "display": "c u n c i s e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "feather",
+      "synonyms": [
+        {
+          "word": "brief",
+          "note": "ngắn về thời lượng"
+        },
+        {
+          "word": "succinct",
+          "note": "gọn ghẽ, sắc sảo"
+        },
+        {
+          "word": "crisp",
+          "note": "rõ ràng, không thừa chữ"
+        }
+      ]
     },
     {
       "id": "context",
@@ -3657,7 +4137,23 @@
         "display": "c u n t e x t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "n",
+      "icon": "layers",
+      "synonyms": [
+        {
+          "word": "backdrop",
+          "note": "bối cảnh nền phía sau"
+        },
+        {
+          "word": "setting",
+          "note": "khung cảnh thời gian/địa điểm"
+        },
+        {
+          "word": "circumstance",
+          "note": "hoàn cảnh thực tế xung quanh"
+        }
+      ]
     },
     {
       "id": "contrast",
@@ -3780,7 +4276,23 @@
         "display": "c u n t r a s t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "scale",
+      "synonyms": [
+        {
+          "word": "compare",
+          "note": "so sánh cả điểm giống và khác"
+        },
+        {
+          "word": "juxtapose",
+          "note": "đặt cạnh nhau để làm bật sự khác biệt"
+        },
+        {
+          "word": "differentiate",
+          "note": "phân biệt rạch ròi"
+        }
+      ]
     },
     {
       "id": "convey",
@@ -3898,7 +4410,23 @@
         "display": "c u n v e y",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "chat",
+      "synonyms": [
+        {
+          "word": "express",
+          "note": "bày tỏ cảm xúc ra ngoài"
+        },
+        {
+          "word": "communicate",
+          "note": "truyền đạt thông tin hai chiều"
+        },
+        {
+          "word": "impart",
+          "note": "trao gửi thông điệp sâu sắc"
+        }
+      ]
     },
     {
       "id": "craft",
@@ -4016,7 +4544,23 @@
         "display": "c r e f t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "pen",
+      "synonyms": [
+        {
+          "word": "shape",
+          "note": "uốn nắn tạo hình"
+        },
+        {
+          "word": "fashion",
+          "note": "tạo tác khéo léo"
+        },
+        {
+          "word": "design",
+          "note": "thiết kế có chủ đích"
+        }
+      ]
     },
     {
       "id": "curate",
@@ -4134,7 +4678,23 @@
         "display": "c o r a t e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"u\" thành \"o\"."
-      }
+      },
+      "pos": "v",
+      "icon": "palette",
+      "synonyms": [
+        {
+          "word": "select",
+          "note": "chọn lọc có tiêu chí"
+        },
+        {
+          "word": "assemble",
+          "note": "tập hợp lại thành bộ"
+        },
+        {
+          "word": "compile",
+          "note": "biên soạn tổng hợp"
+        }
+      ]
     },
     {
       "id": "curious",
@@ -4252,7 +4812,23 @@
         "display": "c o r i o u s",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"u\" thành \"o\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "eye",
+      "synonyms": [
+        {
+          "word": "inquisitive",
+          "note": "ham học hỏi, hay đặt câu hỏi"
+        },
+        {
+          "word": "intrigued",
+          "note": "bị kích thích trí tò mò"
+        },
+        {
+          "word": "eager",
+          "note": "háo hức khám phá"
+        }
+      ]
     },
     {
       "id": "decode",
@@ -4370,7 +4946,23 @@
         "display": "d a c o d e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "unlock",
+      "synonyms": [
+        {
+          "word": "decipher",
+          "note": "giải mã điều khó đọc/bí ẩn"
+        },
+        {
+          "word": "interpret",
+          "note": "diễn giải ý nghĩa ẩn sau"
+        },
+        {
+          "word": "unpack",
+          "note": "bóc tách từng lớp ý"
+        }
+      ]
     },
     {
       "id": "deepen",
@@ -4488,7 +5080,23 @@
         "display": "d a e p e n",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "wave",
+      "synonyms": [
+        {
+          "word": "enrich",
+          "note": "làm phong phú thêm chiều sâu"
+        },
+        {
+          "word": "intensify",
+          "note": "làm tăng cường độ cảm xúc"
+        },
+        {
+          "word": "strengthen",
+          "note": "củng cố thêm vững chắc"
+        }
+      ]
     },
     {
       "id": "depict",
@@ -4606,7 +5214,23 @@
         "display": "d a p i c t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "palette",
+      "synonyms": [
+        {
+          "word": "portray",
+          "note": "khắc họa chân dung/tâm lý sâu sắc"
+        },
+        {
+          "word": "illustrate",
+          "note": "minh họa bằng hình ảnh/ví dụ"
+        },
+        {
+          "word": "describe",
+          "note": "miêu tả bằng lời (trung tính)"
+        }
+      ]
     },
     {
       "id": "derive",
@@ -4724,7 +5348,23 @@
         "display": "d a r i v e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "seed",
+      "synonyms": [
+        {
+          "word": "originate",
+          "note": "bắt nguồn từ gốc rễ"
+        },
+        {
+          "word": "stem",
+          "note": "nảy sinh từ một nguyên nhân"
+        },
+        {
+          "word": "draw",
+          "note": "rút ra bài học/cảm hứng"
+        }
+      ]
     },
     {
       "id": "detail",
@@ -4842,7 +5482,23 @@
         "display": "d a t a i l",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "n",
+      "icon": "eye",
+      "synonyms": [
+        {
+          "word": "nuance",
+          "note": "sắc thái tinh tế rất nhỏ"
+        },
+        {
+          "word": "specific",
+          "note": "điểm cụ thể rõ ràng"
+        },
+        {
+          "word": "particular",
+          "note": "chi tiết riêng biệt"
+        }
+      ]
     },
     {
       "id": "devise",
@@ -4960,7 +5616,23 @@
         "display": "d a v i s e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "gear",
+      "synonyms": [
+        {
+          "word": "invent",
+          "note": "phát minh cái hoàn toàn mới"
+        },
+        {
+          "word": "formulate",
+          "note": "xây dựng công thức/kế hoạch bài bản"
+        },
+        {
+          "word": "design",
+          "note": "thiết kế giải pháp"
+        }
+      ]
     },
     {
       "id": "discern",
@@ -5078,7 +5750,23 @@
         "display": "d y s c e r n",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "v",
+      "icon": "eye",
+      "synonyms": [
+        {
+          "word": "distinguish",
+          "note": "phân biệt rõ hai thứ gần giống"
+        },
+        {
+          "word": "perceive",
+          "note": "cảm nhận tinh tế bằng trực giác"
+        },
+        {
+          "word": "detect",
+          "note": "phát hiện dấu hiệu nhỏ"
+        }
+      ]
     },
     {
       "id": "distinct",
@@ -5201,7 +5889,23 @@
         "display": "d y s t i n c t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "star",
+      "synonyms": [
+        {
+          "word": "unique",
+          "note": "độc nhất vô nhị"
+        },
+        {
+          "word": "clear",
+          "note": "rõ rệt không nhầm lẫn"
+        },
+        {
+          "word": "separate",
+          "note": "tách biệt hoàn toàn"
+        }
+      ]
     },
     {
       "id": "diverse",
@@ -5319,7 +6023,23 @@
         "display": "d y v e r s e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "palette",
+      "synonyms": [
+        {
+          "word": "varied",
+          "note": "nhiều dạng khác nhau"
+        },
+        {
+          "word": "multifaceted",
+          "note": "đa chiều, nhiều khía cạnh"
+        },
+        {
+          "word": "rich",
+          "note": "phong phú về nội dung"
+        }
+      ]
     },
     {
       "id": "eloquent",
@@ -5442,7 +6162,23 @@
         "display": "a l o q u e n t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "chat",
+      "synonyms": [
+        {
+          "word": "articulate",
+          "note": "diễn đạt rõ ràng, mạch lạc"
+        },
+        {
+          "word": "fluent",
+          "note": "trôi chảy, không vấp"
+        },
+        {
+          "word": "expressive",
+          "note": "giàu sức biểu cảm lay động"
+        }
+      ]
     },
     {
       "id": "emerge",
@@ -5560,7 +6296,23 @@
         "display": "a m e r g e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "horizon",
+      "synonyms": [
+        {
+          "word": "surface",
+          "note": "nổi lên sau thời gian ẩn"
+        },
+        {
+          "word": "arise",
+          "note": "nảy sinh bất ngờ"
+        },
+        {
+          "word": "appear",
+          "note": "xuất hiện rõ trước mắt"
+        }
+      ]
     },
     {
       "id": "enrich",
@@ -5678,7 +6430,23 @@
         "display": "a n r i c h",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "seed",
+      "synonyms": [
+        {
+          "word": "enhance",
+          "note": "nâng cao chất lượng sẵn có"
+        },
+        {
+          "word": "nourish",
+          "note": "bồi đắp nuôi dưỡng tâm hồn"
+        },
+        {
+          "word": "deepen",
+          "note": "tăng thêm chiều sâu"
+        }
+      ]
     },
     {
       "id": "envision",
@@ -5801,7 +6569,23 @@
         "display": "a n v i s i o n",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "horizon",
+      "synonyms": [
+        {
+          "word": "imagine",
+          "note": "tưởng tượng tự do"
+        },
+        {
+          "word": "visualize",
+          "note": "hình dung rõ thành bức tranh trong đầu"
+        },
+        {
+          "word": "picture",
+          "note": "vẽ ra viễn cảnh tương lai"
+        }
+      ]
     },
     {
       "id": "essence",
@@ -5830,7 +6614,7 @@
       ],
       "enSentence": [
         {
-          "text": "Slow living captures",
+          "text": "Slow living captures the",
           "type": "fast"
         },
         {
@@ -5842,11 +6626,11 @@
           "type": "pause"
         },
         {
-          "text": "the",
+          "text": "of peace.",
           "type": "fast"
         }
       ],
-      "enSpeakText": "Slow living captures essence the",
+      "enSpeakText": "Slow living captures the essence... of peace.",
       "enMeaning": "Sống chậm chạm vào phần tinh túy nhất của bình yên.",
       "zhChar": "髓",
       "zhPinyin": "suǐ",
@@ -5919,7 +6703,23 @@
         "display": "a s s e n c e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "n",
+      "icon": "candle",
+      "synonyms": [
+        {
+          "word": "core",
+          "note": "phần lõi trung tâm"
+        },
+        {
+          "word": "heart",
+          "note": "trái tim/linh hồn của vấn đề"
+        },
+        {
+          "word": "spirit",
+          "note": "tinh thần cốt lõi"
+        }
+      ]
     },
     {
       "id": "evoke",
@@ -6037,7 +6837,23 @@
         "display": "a v o k e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "bell",
+      "synonyms": [
+        {
+          "word": "awaken",
+          "note": "đánh thức ký ức ngủ quên"
+        },
+        {
+          "word": "stir",
+          "note": "khuấy động cảm xúc nhẹ nhàng"
+        },
+        {
+          "word": "recall",
+          "note": "gợi nhớ lại hình ảnh xưa"
+        }
+      ]
     },
     {
       "id": "evolve",
@@ -6155,7 +6971,23 @@
         "display": "a v o l v e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "seed",
+      "synonyms": [
+        {
+          "word": "develop",
+          "note": "phát triển từng bước"
+        },
+        {
+          "word": "mature",
+          "note": "trưởng thành chín chắn hơn"
+        },
+        {
+          "word": "transform",
+          "note": "biến đổi sang hình thái mới"
+        }
+      ]
     },
     {
       "id": "explore",
@@ -6273,7 +7105,23 @@
         "display": "a x p l o r e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "compass",
+      "synonyms": [
+        {
+          "word": "discover",
+          "note": "tìm thấy điều mới lần đầu"
+        },
+        {
+          "word": "investigate",
+          "note": "tìm hiểu kỹ lưỡng"
+        },
+        {
+          "word": "delve",
+          "note": "đào sâu vào bên trong"
+        }
+      ]
     },
     {
       "id": "express",
@@ -6391,7 +7239,23 @@
         "display": "a x p r e s s",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "chat",
+      "synonyms": [
+        {
+          "word": "convey",
+          "note": "truyền tải trọn vẹn ý tứ"
+        },
+        {
+          "word": "voice",
+          "note": "cất tiếng nói lên suy nghĩ"
+        },
+        {
+          "word": "articulate",
+          "note": "diễn đạt thành lời mạch lạc"
+        }
+      ]
     },
     {
       "id": "facet",
@@ -6509,7 +7373,23 @@
         "display": "f e c e t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "layers",
+      "synonyms": [
+        {
+          "word": "aspect",
+          "note": "khía cạnh chung"
+        },
+        {
+          "word": "angle",
+          "note": "góc tiếp cận"
+        },
+        {
+          "word": "side",
+          "note": "một mặt của vấn đề"
+        }
+      ]
     },
     {
       "id": "fluent",
@@ -6627,7 +7507,23 @@
         "display": "f l o e n t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"u\" thành \"o\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "wave",
+      "synonyms": [
+        {
+          "word": "effortless",
+          "note": "trôi chảy tự nhiên không gượng"
+        },
+        {
+          "word": "smooth",
+          "note": "mượt mà, liền mạch"
+        },
+        {
+          "word": "eloquent",
+          "note": "hùng hồn, giàu cảm xúc"
+        }
+      ]
     },
     {
       "id": "foster",
@@ -6745,7 +7641,23 @@
         "display": "f u s t e r",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "seed",
+      "synonyms": [
+        {
+          "word": "nurture",
+          "note": "nuôi dưỡng ân cần"
+        },
+        {
+          "word": "encourage",
+          "note": "khích lệ tinh thần"
+        },
+        {
+          "word": "cultivate",
+          "note": "vun đắp thói quen tốt"
+        }
+      ]
     },
     {
       "id": "frame",
@@ -6863,7 +7775,23 @@
         "display": "f r e m e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "layers",
+      "synonyms": [
+        {
+          "word": "phrase",
+          "note": "diễn đạt khéo léo bằng ngôn từ"
+        },
+        {
+          "word": "structure",
+          "note": "dựng khung bố cục"
+        },
+        {
+          "word": "position",
+          "note": "định vị góc nhìn"
+        }
+      ]
     },
     {
       "id": "fusion",
@@ -6981,7 +7909,23 @@
         "display": "f o s i o n",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"u\" thành \"o\"."
-      }
+      },
+      "pos": "n",
+      "icon": "link",
+      "synonyms": [
+        {
+          "word": "blend",
+          "note": "sự hòa trộn êm dịu"
+        },
+        {
+          "word": "synthesis",
+          "note": "sự tổng hợp thành cái mới"
+        },
+        {
+          "word": "union",
+          "note": "sự kết hợp gắn bó"
+        }
+      ]
     },
     {
       "id": "glance",
@@ -7099,7 +8043,23 @@
         "display": "g l e n c e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "eye",
+      "synonyms": [
+        {
+          "word": "peek",
+          "note": "nhìn trộm nhanh"
+        },
+        {
+          "word": "skim",
+          "note": "đọc lướt nắm ý chính"
+        },
+        {
+          "word": "glimpse",
+          "note": "thoáng thấy trong tích tắc"
+        }
+      ]
     },
     {
       "id": "glimpse",
@@ -7217,7 +8177,23 @@
         "display": "g l y m p s e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "n",
+      "icon": "eye",
+      "synonyms": [
+        {
+          "word": "peek",
+          "note": "cái nhìn lén nhanh"
+        },
+        {
+          "word": "flash",
+          "note": "tia lóe thoáng qua"
+        },
+        {
+          "word": "hint",
+          "note": "gợi ý hé lộ một phần"
+        }
+      ]
     },
     {
       "id": "harbor",
@@ -7335,7 +8311,23 @@
         "display": "h e r b o r",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "home",
+      "synonyms": [
+        {
+          "word": "hold",
+          "note": "giữ kín trong lòng"
+        },
+        {
+          "word": "nurture",
+          "note": "ấp ủ nuôi dưỡng âm thầm"
+        },
+        {
+          "word": "shelter",
+          "note": "che chở bảo vệ"
+        }
+      ]
     },
     {
       "id": "hue",
@@ -7448,7 +8440,23 @@
         "display": "h o e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"u\" thành \"o\"."
-      }
+      },
+      "pos": "n",
+      "icon": "palette",
+      "synonyms": [
+        {
+          "word": "shade",
+          "note": "sắc độ đậm nhạt của màu"
+        },
+        {
+          "word": "tint",
+          "note": "ánh màu pha nhẹ"
+        },
+        {
+          "word": "tone",
+          "note": "tông màu tổng thể"
+        }
+      ]
     },
     {
       "id": "ignite",
@@ -7566,7 +8574,23 @@
         "display": "y g n i t e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "v",
+      "icon": "fire",
+      "synonyms": [
+        {
+          "word": "spark",
+          "note": "châm ngòi tia sáng đầu tiên"
+        },
+        {
+          "word": "kindle",
+          "note": "nhóm lửa ấm từ từ"
+        },
+        {
+          "word": "inspire",
+          "note": "truyền cảm hứng bùng nổ"
+        }
+      ]
     },
     {
       "id": "imagine",
@@ -7684,7 +8708,23 @@
         "display": "y m a g i n e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "v",
+      "icon": "dream",
+      "synonyms": [
+        {
+          "word": "envision",
+          "note": "hình dung có định hướng tương lai"
+        },
+        {
+          "word": "picture",
+          "note": "vẽ ra trong tâm trí"
+        },
+        {
+          "word": "conceive",
+          "note": "thai nghén một ý tưởng mới"
+        }
+      ]
     },
     {
       "id": "immerse",
@@ -7802,7 +8842,23 @@
         "display": "y m m e r s e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "v",
+      "icon": "wave",
+      "synonyms": [
+        {
+          "word": "absorb",
+          "note": "bị cuốn hút quên thời gian"
+        },
+        {
+          "word": "steep",
+          "note": "đắm mình sâu vào văn hóa/kiến thức"
+        },
+        {
+          "word": "engage",
+          "note": "tham gia hết mình"
+        }
+      ]
     },
     {
       "id": "impart",
@@ -7920,7 +8976,23 @@
         "display": "y m p a r t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "v",
+      "icon": "gift",
+      "synonyms": [
+        {
+          "word": "share",
+          "note": "chia sẻ rộng rãi"
+        },
+        {
+          "word": "bestow",
+          "note": "trao tặng giá trị quý (trang trọng)"
+        },
+        {
+          "word": "pass on",
+          "note": "truyền lại cho thế hệ sau"
+        }
+      ]
     },
     {
       "id": "imply",
@@ -8038,7 +9110,23 @@
         "display": "y m p l y",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "v",
+      "icon": "chat",
+      "synonyms": [
+        {
+          "word": "suggest",
+          "note": "gợi ý khéo léo"
+        },
+        {
+          "word": "hint",
+          "note": "bóng gió ra hiệu"
+        },
+        {
+          "word": "insinuate",
+          "note": "ám chỉ kín đáo"
+        }
+      ]
     },
     {
       "id": "inspire",
@@ -8156,7 +9244,23 @@
         "display": "y n s p i r e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "v",
+      "icon": "spark",
+      "synonyms": [
+        {
+          "word": "motivate",
+          "note": "tạo động lực hành động"
+        },
+        {
+          "word": "uplift",
+          "note": "nâng đỡ tinh thần bay lên"
+        },
+        {
+          "word": "ignite",
+          "note": "thổi bùng ngọn lửa đam mê"
+        }
+      ]
     },
     {
       "id": "insight",
@@ -8274,7 +9378,23 @@
         "display": "y n s i g h t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "n",
+      "icon": "eye",
+      "synonyms": [
+        {
+          "word": "wisdom",
+          "note": "sự thông tuệ đúc kết lâu năm"
+        },
+        {
+          "word": "epiphany",
+          "note": "khoảnh khắc giác ngộ bất ngờ"
+        },
+        {
+          "word": "understanding",
+          "note": "sự thấu hiểu sâu sắc"
+        }
+      ]
     },
     {
       "id": "intent",
@@ -8392,7 +9512,23 @@
         "display": "y n t e n t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "n",
+      "icon": "target",
+      "synonyms": [
+        {
+          "word": "purpose",
+          "note": "mục đích cốt lõi lâu dài"
+        },
+        {
+          "word": "aim",
+          "note": "mục tiêu nhắm tới"
+        },
+        {
+          "word": "motive",
+          "note": "động cơ thúc đẩy bên trong"
+        }
+      ]
     },
     {
       "id": "invoke",
@@ -8510,7 +9646,23 @@
         "display": "y n v o k e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "v",
+      "icon": "bell",
+      "synonyms": [
+        {
+          "word": "evoke",
+          "note": "gợi lên cảm xúc tự nhiên"
+        },
+        {
+          "word": "summon",
+          "note": "triệu hồi sức mạnh nội tâm"
+        },
+        {
+          "word": "appeal to",
+          "note": "viện dẫn tới giá trị chung"
+        }
+      ]
     },
     {
       "id": "logic",
@@ -8628,7 +9780,23 @@
         "display": "l u g i c",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "n",
+      "icon": "key",
+      "synonyms": [
+        {
+          "word": "reason",
+          "note": "lý trí sáng suốt"
+        },
+        {
+          "word": "coherence",
+          "note": "tính mạch lạc nhất quán"
+        },
+        {
+          "word": "rationale",
+          "note": "cơ sở lý lẽ phía sau"
+        }
+      ]
     },
     {
       "id": "lyric",
@@ -8746,7 +9914,23 @@
         "display": "l y r y c",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "music",
+      "synonyms": [
+        {
+          "word": "poetic",
+          "note": "giàu chất thơ"
+        },
+        {
+          "word": "melodic",
+          "note": "du dương như giai điệu"
+        },
+        {
+          "word": "expressive",
+          "note": "chan chứa cảm xúc"
+        }
+      ]
     },
     {
       "id": "mindset",
@@ -8864,7 +10048,23 @@
         "display": "m y n d s e t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "n",
+      "icon": "compass",
+      "synonyms": [
+        {
+          "word": "attitude",
+          "note": "thái độ ứng xử trước sự việc"
+        },
+        {
+          "word": "outlook",
+          "note": "cách nhìn nhận cuộc đời"
+        },
+        {
+          "word": "mentality",
+          "note": "nếp nghĩ cố hữu"
+        }
+      ]
     },
     {
       "id": "motif",
@@ -8982,7 +10182,23 @@
         "display": "m u t i f",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "n",
+      "icon": "ribbon",
+      "synonyms": [
+        {
+          "word": "pattern",
+          "note": "họa tiết lặp lại có quy luật"
+        },
+        {
+          "word": "theme",
+          "note": "chủ đề xuyên suốt tác phẩm"
+        },
+        {
+          "word": "emblem",
+          "note": "biểu tượng đặc trưng"
+        }
+      ]
     },
     {
       "id": "notion",
@@ -9100,7 +10316,23 @@
         "display": "n u t i o n",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "n",
+      "icon": "cloud",
+      "synonyms": [
+        {
+          "word": "idea",
+          "note": "ý tưởng rõ ràng"
+        },
+        {
+          "word": "impression",
+          "note": "cảm nhận ban đầu"
+        },
+        {
+          "word": "belief",
+          "note": "niềm tin cá nhân"
+        }
+      ]
     },
     {
       "id": "nuance",
@@ -9218,7 +10450,23 @@
         "display": "n o a n c e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"u\" thành \"o\"."
-      }
+      },
+      "pos": "n",
+      "icon": "feather",
+      "synonyms": [
+        {
+          "word": "subtlety",
+          "note": "nét tinh tế khó nhận ra ngay"
+        },
+        {
+          "word": "shade",
+          "note": "sắc thái chuyển tiếp nhẹ"
+        },
+        {
+          "word": "undertone",
+          "note": "âm hưởng ngầm bên dưới"
+        }
+      ]
     },
     {
       "id": "origin",
@@ -9336,7 +10584,23 @@
         "display": "u r i g i n",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "n",
+      "icon": "seed",
+      "synonyms": [
+        {
+          "word": "root",
+          "note": "cội nguồn sâu xa"
+        },
+        {
+          "word": "source",
+          "note": "nguồn phát sinh"
+        },
+        {
+          "word": "dawn",
+          "note": "buổi bình minh khởi đầu"
+        }
+      ]
     },
     {
       "id": "palette",
@@ -9454,7 +10718,23 @@
         "display": "p e l e t t e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "palette",
+      "synonyms": [
+        {
+          "word": "spectrum",
+          "note": "dải màu/cảm xúc rộng lớn"
+        },
+        {
+          "word": "range",
+          "note": "tập hợp đa dạng"
+        },
+        {
+          "word": "assortment",
+          "note": "sự phối hợp hài hòa"
+        }
+      ]
     },
     {
       "id": "paradox",
@@ -9572,7 +10852,23 @@
         "display": "p e r a d o x",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "infinity",
+      "synonyms": [
+        {
+          "word": "irony",
+          "note": "sự trớ trêu của hoàn cảnh"
+        },
+        {
+          "word": "contradiction",
+          "note": "sự mâu thuẫn trực diện"
+        },
+        {
+          "word": "enigma",
+          "note": "ẩn số khó lý giải"
+        }
+      ]
     },
     {
       "id": "pattern",
@@ -9690,7 +10986,23 @@
         "display": "p e t t e r n",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "layers",
+      "synonyms": [
+        {
+          "word": "rhythm",
+          "note": "nhịp điệu lặp lại tự nhiên"
+        },
+        {
+          "word": "motif",
+          "note": "mô-típ nghệ thuật"
+        },
+        {
+          "word": "trend",
+          "note": "xu hướng lặp lại theo thời gian"
+        }
+      ]
     },
     {
       "id": "perceive",
@@ -9813,7 +11125,23 @@
         "display": "p a r c e i v e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "eye",
+      "synonyms": [
+        {
+          "word": "sense",
+          "note": "cảm nhận bằng trực giác"
+        },
+        {
+          "word": "notice",
+          "note": "nhận thấy bằng mắt/tai"
+        },
+        {
+          "word": "discern",
+          "note": "nhìn thấu sự khác biệt"
+        }
+      ]
     },
     {
       "id": "persist",
@@ -9931,7 +11259,23 @@
         "display": "p a r s i s t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "mountain",
+      "synonyms": [
+        {
+          "word": "persevere",
+          "note": "kiên trì vượt qua gian khó"
+        },
+        {
+          "word": "endure",
+          "note": "bền bỉ chịu đựng lâu dài"
+        },
+        {
+          "word": "continue",
+          "note": "tiếp tục làm đều đặn"
+        }
+      ]
     },
     {
       "id": "phrase",
@@ -10049,7 +11393,23 @@
         "display": "p h r e s e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "pen",
+      "synonyms": [
+        {
+          "word": "word",
+          "note": "chọn từ ngữ diễn đạt"
+        },
+        {
+          "word": "frame",
+          "note": "đặt vào khung ngữ cảnh khéo léo"
+        },
+        {
+          "word": "articulate",
+          "note": "phát biểu rõ ràng"
+        }
+      ]
     },
     {
       "id": "pioneer",
@@ -10167,7 +11527,23 @@
         "display": "p y o n e e r",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "v",
+      "icon": "compass",
+      "synonyms": [
+        {
+          "word": "trailblaze",
+          "note": "mở đường nơi chưa ai đi"
+        },
+        {
+          "word": "initiate",
+          "note": "khởi xướng bước đầu"
+        },
+        {
+          "word": "lead",
+          "note": "dẫn dắt nhóm đi trước"
+        }
+      ]
     },
     {
       "id": "ponder",
@@ -10285,7 +11661,23 @@
         "display": "p u n d e r",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "spiral",
+      "synonyms": [
+        {
+          "word": "contemplate",
+          "note": "chiêm nghiệm sâu lắng không vội"
+        },
+        {
+          "word": "muse",
+          "note": "suy tư mơ màng"
+        },
+        {
+          "word": "reflect",
+          "note": "nhìn lại và suy ngẫm"
+        }
+      ]
     },
     {
       "id": "portray",
@@ -10403,7 +11795,23 @@
         "display": "p u r t r a y",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "palette",
+      "synonyms": [
+        {
+          "word": "depict",
+          "note": "miêu tả sống động"
+        },
+        {
+          "word": "illustrate",
+          "note": "minh họa rõ nét"
+        },
+        {
+          "word": "represent",
+          "note": "đại diện thể hiện"
+        }
+      ]
     },
     {
       "id": "precise",
@@ -10521,7 +11929,23 @@
         "display": "p r a c i s e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "target",
+      "synonyms": [
+        {
+          "word": "exact",
+          "note": "chính xác tuyệt đối về số liệu"
+        },
+        {
+          "word": "accurate",
+          "note": "đúng chuẩn thực tế"
+        },
+        {
+          "word": "meticulous",
+          "note": "tỉ mỉ từng milimet"
+        }
+      ]
     },
     {
       "id": "predict",
@@ -10639,7 +12063,23 @@
         "display": "p r a d i c t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "horizon",
+      "synonyms": [
+        {
+          "word": "forecast",
+          "note": "dự báo dựa trên số liệu"
+        },
+        {
+          "word": "foresee",
+          "note": "nhìn thấy trước bằng kinh nghiệm"
+        },
+        {
+          "word": "anticipate",
+          "note": "lường trước để đón đầu"
+        }
+      ]
     },
     {
       "id": "prompt",
@@ -10757,7 +12197,23 @@
         "display": "p r u m p t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "bell",
+      "synonyms": [
+        {
+          "word": "spark",
+          "note": "khơi gợi ý tưởng bất chợt"
+        },
+        {
+          "word": "nudge",
+          "note": "nhắc khéo đúng lúc"
+        },
+        {
+          "word": "encourage",
+          "note": "khích lệ bước tiếp"
+        }
+      ]
     },
     {
       "id": "propose",
@@ -10875,7 +12331,23 @@
         "display": "p r u p o s e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "chat",
+      "synonyms": [
+        {
+          "word": "suggest",
+          "note": "gợi ý nhẹ nhàng thân thiện"
+        },
+        {
+          "word": "pitch",
+          "note": "trình bày thuyết phục ý tưởng mới"
+        },
+        {
+          "word": "recommend",
+          "note": "khuyên nên làm theo"
+        }
+      ]
     },
     {
       "id": "pursue",
@@ -10993,7 +12465,23 @@
         "display": "p o r s u e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"u\" thành \"o\"."
-      }
+      },
+      "pos": "v",
+      "icon": "footprints",
+      "synonyms": [
+        {
+          "word": "chase",
+          "note": "đuổi theo nhanh chóng"
+        },
+        {
+          "word": "seek",
+          "note": "tìm kiếm âm thầm"
+        },
+        {
+          "word": "strive for",
+          "note": "nỗ lực hết sức để đạt được"
+        }
+      ]
     },
     {
       "id": "recall",
@@ -11111,7 +12599,23 @@
         "display": "r a c a l l",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "clock",
+      "synonyms": [
+        {
+          "word": "remember",
+          "note": "nhớ nói chung"
+        },
+        {
+          "word": "reminisce",
+          "note": "ôn lại kỷ niệm xưa đầy cảm xúc"
+        },
+        {
+          "word": "retrieve",
+          "note": "truy xuất lại ký ức/dữ liệu"
+        }
+      ]
     },
     {
       "id": "reflect",
@@ -11229,7 +12733,23 @@
         "display": "r a f l e c t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "mirror",
+      "synonyms": [
+        {
+          "word": "mirror",
+          "note": "phản chiếu nguyên vẹn"
+        },
+        {
+          "word": "ponder",
+          "note": "suy ngẫm sâu về bản thân"
+        },
+        {
+          "word": "echo",
+          "note": "vang lại đồng điệu"
+        }
+      ]
     },
     {
       "id": "reframe",
@@ -11347,7 +12867,23 @@
         "display": "r a f r a m e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "mirror",
+      "synonyms": [
+        {
+          "word": "rethink",
+          "note": "nghĩ lại từ đầu"
+        },
+        {
+          "word": "reshape",
+          "note": "định hình lại cách nhìn"
+        },
+        {
+          "word": "reinterpret",
+          "note": "diễn giải theo góc nhìn mới tích cực hơn"
+        }
+      ]
     },
     {
       "id": "refresh",
@@ -11465,7 +13001,23 @@
         "display": "r a f r e s h",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "wave",
+      "synonyms": [
+        {
+          "word": "renew",
+          "note": "làm mới toàn diện"
+        },
+        {
+          "word": "revive",
+          "note": "hồi phục sức sống"
+        },
+        {
+          "word": "invigorate",
+          "note": "tiếp thêm sự tỉnh táo"
+        }
+      ]
     },
     {
       "id": "rhythm",
@@ -11583,7 +13135,23 @@
         "display": "r h y t h m e",
         "isTargetFlaw": true,
         "reason": "Thừa ký tự ở cuối từ."
-      }
+      },
+      "pos": "n",
+      "icon": "music",
+      "synonyms": [
+        {
+          "word": "cadence",
+          "note": "nhịp điệu lên xuống trong giọng nói/thơ"
+        },
+        {
+          "word": "pulse",
+          "note": "nhịp đập đều đặn"
+        },
+        {
+          "word": "flow",
+          "note": "dòng chảy tự nhiên"
+        }
+      ]
     },
     {
       "id": "ripple",
@@ -11701,7 +13269,23 @@
         "display": "r y p p l e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "n",
+      "icon": "wave",
+      "synonyms": [
+        {
+          "word": "wave",
+          "note": "làn sóng lớn hơn"
+        },
+        {
+          "word": "echo",
+          "note": "tiếng vang lan tỏa"
+        },
+        {
+          "word": "cascade",
+          "note": "chuỗi hiệu ứng nối tiếp nhau"
+        }
+      ]
     },
     {
       "id": "robust",
@@ -11819,7 +13403,23 @@
         "display": "r u b u s t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "shield",
+      "synonyms": [
+        {
+          "word": "resilient",
+          "note": "kiên cường bật dậy sau biến cố"
+        },
+        {
+          "word": "sturdy",
+          "note": "chắc chắn, bền bỉ"
+        },
+        {
+          "word": "vigorous",
+          "note": "mạnh mẽ, tràn đầy sinh lực"
+        }
+      ]
     }
   ]
 }

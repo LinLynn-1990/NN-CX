@@ -117,7 +117,23 @@
         "display": "e g e n d a",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "book",
+      "synonyms": [
+        {
+          "word": "schedule",
+          "note": "lịch trình theo giờ cụ thể"
+        },
+        {
+          "word": "itinerary",
+          "note": "lịch trình chi tiết cho chuyến đi"
+        },
+        {
+          "word": "plan",
+          "note": "kế hoạch tổng thể"
+        }
+      ]
     },
     {
       "id": "assign",
@@ -235,7 +251,23 @@
         "display": "e s s i g n",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "target",
+      "synonyms": [
+        {
+          "word": "delegate",
+          "note": "giao phó quyền và việc cho cấp dưới"
+        },
+        {
+          "word": "allocate",
+          "note": "phân bổ nguồn lực/ngân sách"
+        },
+        {
+          "word": "appoint",
+          "note": "bổ nhiệm chính thức vào vị trí"
+        }
+      ]
     },
     {
       "id": "audit",
@@ -353,7 +385,23 @@
         "display": "e u d i t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "eye",
+      "synonyms": [
+        {
+          "word": "inspect",
+          "note": "kiểm tra thực tế chi tiết"
+        },
+        {
+          "word": "review",
+          "note": "rà soát lại tổng thể"
+        },
+        {
+          "word": "verify",
+          "note": "xác minh tính chính xác"
+        }
+      ]
     },
     {
       "id": "backup",
@@ -471,7 +519,23 @@
         "display": "b e c k u p",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "shield",
+      "synonyms": [
+        {
+          "word": "reserve",
+          "note": "phương án dự phòng sẵn sàng"
+        },
+        {
+          "word": "copy",
+          "note": "bản sao lưu dữ liệu"
+        },
+        {
+          "word": "support",
+          "note": "sự hỗ trợ kịp thời khi cần"
+        }
+      ]
     },
     {
       "id": "bench",
@@ -589,7 +653,23 @@
         "display": "b a n c h",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "layers",
+      "synonyms": [
+        {
+          "word": "benchmark",
+          "note": "đặt chuẩn so sánh với mức tốt nhất"
+        },
+        {
+          "word": "measure",
+          "note": "đo lường hiệu quả cụ thể"
+        },
+        {
+          "word": "evaluate",
+          "note": "đánh giá tổng quan"
+        }
+      ]
     },
     {
       "id": "brief",
@@ -707,7 +787,23 @@
         "display": "b r y e f",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "feather",
+      "synonyms": [
+        {
+          "word": "concise",
+          "note": "súc tích, đủ ý trong ít từ nhất"
+        },
+        {
+          "word": "short",
+          "note": "ngắn về độ dài hoặc thời gian"
+        },
+        {
+          "word": "succinct",
+          "note": "cô đọng, sắc bén (trang trọng)"
+        }
+      ]
     },
     {
       "id": "budget",
@@ -825,7 +921,23 @@
         "display": "b o d g e t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"u\" thành \"o\"."
-      }
+      },
+      "pos": "n",
+      "icon": "scale",
+      "synonyms": [
+        {
+          "word": "allowance",
+          "note": "khoản chi tiêu được cấp cố định"
+        },
+        {
+          "word": "estimate",
+          "note": "dự toán chi phí ban đầu"
+        },
+        {
+          "word": "fund",
+          "note": "nguồn quỹ dành riêng cho mục tiêu"
+        }
+      ]
     },
     {
       "id": "bundle",
@@ -943,7 +1055,23 @@
         "display": "b o n d l e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"u\" thành \"o\"."
-      }
+      },
+      "pos": "v",
+      "icon": "layers",
+      "synonyms": [
+        {
+          "word": "package",
+          "note": "đóng gói nhiều phần thành một bộ"
+        },
+        {
+          "word": "group",
+          "note": "nhóm các mục liên quan lại"
+        },
+        {
+          "word": "combine",
+          "note": "kết hợp để tăng giá trị"
+        }
+      ]
     },
     {
       "id": "cancel",
@@ -1061,7 +1189,23 @@
         "display": "c e n c e l",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "lock",
+      "synonyms": [
+        {
+          "word": "call off",
+          "note": "hủy bỏ một sự kiện đã lên lịch (thân mật)"
+        },
+        {
+          "word": "revoke",
+          "note": "thu hồi quyết định/quyền (trang trọng)"
+        },
+        {
+          "word": "abort",
+          "note": "dừng khẩn cấp giữa chừng"
+        }
+      ]
     },
     {
       "id": "chain",
@@ -1179,7 +1323,23 @@
         "display": "c h e i n",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "link",
+      "synonyms": [
+        {
+          "word": "sequence",
+          "note": "chuỗi các bước nối tiếp nhau"
+        },
+        {
+          "word": "network",
+          "note": "mạng lưới liên kết rộng"
+        },
+        {
+          "word": "series",
+          "note": "loạt sự việc liên quan"
+        }
+      ]
     },
     {
       "id": "chart",
@@ -1297,7 +1457,23 @@
         "display": "c h e r t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "chart",
+      "synonyms": [
+        {
+          "word": "graph",
+          "note": "đồ thị biểu diễn số liệu"
+        },
+        {
+          "word": "diagram",
+          "note": "sơ đồ minh họa quy trình"
+        },
+        {
+          "word": "plot",
+          "note": "biểu đồ điểm thể hiện xu hướng"
+        }
+      ]
     },
     {
       "id": "claim",
@@ -1415,7 +1591,23 @@
         "display": "c l e i m",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "chat",
+      "synonyms": [
+        {
+          "word": "assert",
+          "note": "khẳng định dứt khoát quan điểm"
+        },
+        {
+          "word": "state",
+          "note": "trình bày chính thức"
+        },
+        {
+          "word": "maintain",
+          "note": "bảo lưu ý kiến trước sau như một"
+        }
+      ]
     },
     {
       "id": "coach",
@@ -1533,7 +1725,23 @@
         "display": "c u a c h",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "compass",
+      "synonyms": [
+        {
+          "word": "mentor",
+          "note": "dẫn dắt lâu dài về định hướng nghề nghiệp"
+        },
+        {
+          "word": "guide",
+          "note": "chỉ dẫn từng bước"
+        },
+        {
+          "word": "train",
+          "note": "huấn luyện kỹ năng thực hành"
+        }
+      ]
     },
     {
       "id": "commit",
@@ -1651,7 +1859,23 @@
         "display": "c u m m i t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "shield",
+      "synonyms": [
+        {
+          "word": "pledge",
+          "note": "hứa danh dự một cách trang trọng"
+        },
+        {
+          "word": "dedicate",
+          "note": "dành trọn tâm huyết"
+        },
+        {
+          "word": "promise",
+          "note": "lời hứa thông thường"
+        }
+      ]
     },
     {
       "id": "comply",
@@ -1769,7 +1993,23 @@
         "display": "c u m p l y",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "scale",
+      "synonyms": [
+        {
+          "word": "adhere",
+          "note": "tuân thủ chặt chẽ nguyên tắc"
+        },
+        {
+          "word": "obey",
+          "note": "làm theo mệnh lệnh/luật lệ"
+        },
+        {
+          "word": "conform",
+          "note": "làm theo chuẩn mực chung"
+        }
+      ]
     },
     {
       "id": "confirm",
@@ -1887,7 +2127,23 @@
         "display": "c u n f i r m",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "key",
+      "synonyms": [
+        {
+          "word": "verify",
+          "note": "kiểm chứng lại bằng dữ liệu"
+        },
+        {
+          "word": "validate",
+          "note": "xác nhận tính hợp lệ"
+        },
+        {
+          "word": "acknowledge",
+          "note": "báo đã nhận được thông tin"
+        }
+      ]
     },
     {
       "id": "consult",
@@ -2005,7 +2261,23 @@
         "display": "c u n s u l t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "chat",
+      "synonyms": [
+        {
+          "word": "advise",
+          "note": "đưa ra lời khuyên chuyên môn"
+        },
+        {
+          "word": "confer",
+          "note": "trao đổi bàn bạc ngang hàng"
+        },
+        {
+          "word": "seek input",
+          "note": "hỏi thêm ý kiến trước khi chốt"
+        }
+      ]
     },
     {
       "id": "credit",
@@ -2123,7 +2395,23 @@
         "display": "c r a d i t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "n",
+      "icon": "star",
+      "synonyms": [
+        {
+          "word": "recognition",
+          "note": "sự ghi nhận công lao"
+        },
+        {
+          "word": "praise",
+          "note": "lời khen ngợi công khai"
+        },
+        {
+          "word": "attribution",
+          "note": "việc ghi rõ tên tác giả/người đóng góp"
+        }
+      ]
     },
     {
       "id": "cutoff",
@@ -2241,7 +2529,23 @@
         "display": "c o t o f f",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"u\" thành \"o\"."
-      }
+      },
+      "pos": "n",
+      "icon": "clock",
+      "synonyms": [
+        {
+          "word": "deadline",
+          "note": "hạn chót hoàn thành công việc"
+        },
+        {
+          "word": "limit",
+          "note": "giới hạn tối đa cho phép"
+        },
+        {
+          "word": "threshold",
+          "note": "ngưỡng chuyển sang trạng thái khác"
+        }
+      ]
     },
     {
       "id": "debate",
@@ -2359,7 +2663,23 @@
         "display": "d a b a t e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "chat",
+      "synonyms": [
+        {
+          "word": "discuss",
+          "note": "thảo luận cởi mở tìm giải pháp"
+        },
+        {
+          "word": "argue",
+          "note": "tranh luận bảo vệ lập trường"
+        },
+        {
+          "word": "deliberate",
+          "note": "cân nhắc kỹ mọi mặt trước khi quyết"
+        }
+      ]
     },
     {
       "id": "decide",
@@ -2477,7 +2797,23 @@
         "display": "d a c i d e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "compass",
+      "synonyms": [
+        {
+          "word": "determine",
+          "note": "xác định dứt khoát hướng đi"
+        },
+        {
+          "word": "resolve",
+          "note": "quyết tâm giải quyết triệt để"
+        },
+        {
+          "word": "choose",
+          "note": "lựa chọn giữa các phương án"
+        }
+      ]
     },
     {
       "id": "defer",
@@ -2595,7 +2931,23 @@
         "display": "d a f e r",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "hourglass",
+      "synonyms": [
+        {
+          "word": "postpone",
+          "note": "dời lịch sang thời điểm khác"
+        },
+        {
+          "word": "delay",
+          "note": "trì hoãn so với dự kiến"
+        },
+        {
+          "word": "put off",
+          "note": "tạm gác lại (thông dụng)"
+        }
+      ]
     },
     {
       "id": "define",
@@ -2713,7 +3065,23 @@
         "display": "d a f i n e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "pen",
+      "synonyms": [
+        {
+          "word": "specify",
+          "note": "nêu rõ từng thông số cụ thể"
+        },
+        {
+          "word": "clarify",
+          "note": "làm sáng tỏ khái niệm"
+        },
+        {
+          "word": "outline",
+          "note": "phác thảo khung sườn chính"
+        }
+      ]
     },
     {
       "id": "delay",
@@ -2831,7 +3199,23 @@
         "display": "d a l a y",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "clock",
+      "synonyms": [
+        {
+          "word": "postpone",
+          "note": "chủ động dời sang ngày khác"
+        },
+        {
+          "word": "stall",
+          "note": "câu giờ, làm chậm tiến độ"
+        },
+        {
+          "word": "hold up",
+          "note": "làm kẹt lại giữa chừng"
+        }
+      ]
     },
     {
       "id": "deliver",
@@ -2949,7 +3333,23 @@
         "display": "d a l i v e r",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "gift",
+      "synonyms": [
+        {
+          "word": "fulfill",
+          "note": "hoàn thành trọn vẹn cam kết"
+        },
+        {
+          "word": "hand over",
+          "note": "bàn giao trực tiếp sản phẩm"
+        },
+        {
+          "word": "ship",
+          "note": "xuất xưởng/đưa sản phẩm tới tay người dùng"
+        }
+      ]
     },
     {
       "id": "deploy",
@@ -3067,7 +3467,23 @@
         "display": "d a p l o y",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "wing",
+      "synonyms": [
+        {
+          "word": "launch",
+          "note": "ra mắt chính thức tới người dùng"
+        },
+        {
+          "word": "roll out",
+          "note": "triển khai từng giai đoạn"
+        },
+        {
+          "word": "implement",
+          "note": "đưa kế hoạch vào thực thi"
+        }
+      ]
     },
     {
       "id": "design",
@@ -3185,7 +3601,23 @@
         "display": "d a s i g n",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "palette",
+      "synonyms": [
+        {
+          "word": "craft",
+          "note": "chế tác tỉ mỉ đầy tính nghệ thuật"
+        },
+        {
+          "word": "architect",
+          "note": "thiết kế cấu trúc hệ thống lớn"
+        },
+        {
+          "word": "plan",
+          "note": "lên bản vẽ và bố cục"
+        }
+      ]
     },
     {
       "id": "digest",
@@ -3303,7 +3735,23 @@
         "display": "d y g e s t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "v",
+      "icon": "book",
+      "synonyms": [
+        {
+          "word": "absorb",
+          "note": "tiếp thu và ngấm kiến thức"
+        },
+        {
+          "word": "process",
+          "note": "xử lý thông tin từng bước"
+        },
+        {
+          "word": "summarize",
+          "note": "tóm gọn lại ý chính"
+        }
+      ]
     },
     {
       "id": "draft",
@@ -3421,7 +3869,23 @@
         "display": "d r e f t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "pen",
+      "synonyms": [
+        {
+          "word": "sketch",
+          "note": "phác thảo nhanh ý tưởng ban đầu"
+        },
+        {
+          "word": "compose",
+          "note": "soạn thảo văn bản chỉn chu"
+        },
+        {
+          "word": "outline",
+          "note": "lên dàn ý khung"
+        }
+      ]
     },
     {
       "id": "edit",
@@ -3534,7 +3998,23 @@
         "display": "a d i t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "pen",
+      "synonyms": [
+        {
+          "word": "revise",
+          "note": "sửa lại nội dung cho hoàn chỉnh"
+        },
+        {
+          "word": "polish",
+          "note": "trau chuốt câu chữ cho mượt"
+        },
+        {
+          "word": "proofread",
+          "note": "rà soát lỗi chính tả và dấu câu"
+        }
+      ]
     },
     {
       "id": "ensure",
@@ -3652,7 +4132,23 @@
         "display": "a n s u r e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "shield",
+      "synonyms": [
+        {
+          "word": "guarantee",
+          "note": "cam đoan chắc chắn 100%"
+        },
+        {
+          "word": "verify",
+          "note": "kiểm tra để chắc chắn đúng"
+        },
+        {
+          "word": "safeguard",
+          "note": "bảo vệ để tránh rủi ro"
+        }
+      ]
     },
     {
       "id": "equip",
@@ -3770,7 +4266,23 @@
         "display": "a q u i p",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "gear",
+      "synonyms": [
+        {
+          "word": "provide",
+          "note": "cung cấp vật tư/công cụ cần thiết"
+        },
+        {
+          "word": "prepare",
+          "note": "chuẩn bị sẵn sàng trước"
+        },
+        {
+          "word": "empower",
+          "note": "trao công cụ và quyền tự chủ"
+        }
+      ]
     },
     {
       "id": "escalate",
@@ -3893,7 +4405,23 @@
         "display": "a s c a l a t e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "bell",
+      "synonyms": [
+        {
+          "word": "elevate",
+          "note": "đưa vấn đề lên cấp cao hơn giải quyết"
+        },
+        {
+          "word": "amplify",
+          "note": "khuếch đại mức độ chú ý"
+        },
+        {
+          "word": "intensify",
+          "note": "làm tình hình trở nên khẩn trương hơn"
+        }
+      ]
     },
     {
       "id": "estimate",
@@ -4016,7 +4544,23 @@
         "display": "a s t i m a t e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "scale",
+      "synonyms": [
+        {
+          "word": "gauge",
+          "note": "ước lượng nhanh bằng cảm nhận/chỉ số"
+        },
+        {
+          "word": "forecast",
+          "note": "dự báo xu hướng tương lai"
+        },
+        {
+          "word": "calculate",
+          "note": "tính toán con số chính xác"
+        }
+      ]
     },
     {
       "id": "evaluate",
@@ -4139,7 +4683,23 @@
         "display": "a v a l u a t e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "scale",
+      "synonyms": [
+        {
+          "word": "assess",
+          "note": "đánh giá năng lực hoặc rủi ro"
+        },
+        {
+          "word": "appraise",
+          "note": "định giá hoặc đánh giá hiệu suất"
+        },
+        {
+          "word": "review",
+          "note": "xem xét lại kết quả đã qua"
+        }
+      ]
     },
     {
       "id": "execute",
@@ -4257,7 +4817,23 @@
         "display": "a x e c u t e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "target",
+      "synonyms": [
+        {
+          "word": "implement",
+          "note": "triển khai kế hoạch vào thực tế"
+        },
+        {
+          "word": "carry out",
+          "note": "thực hiện theo đúng quy trình"
+        },
+        {
+          "word": "perform",
+          "note": "trình diễn hoặc thực thi nhiệm vụ"
+        }
+      ]
     },
     {
       "id": "expand",
@@ -4375,7 +4951,23 @@
         "display": "a x p a n d",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "horizon",
+      "synonyms": [
+        {
+          "word": "scale",
+          "note": "mở rộng quy mô mà vẫn giữ hiệu suất"
+        },
+        {
+          "word": "broaden",
+          "note": "mở rộng phạm vi/tầm nhìn"
+        },
+        {
+          "word": "extend",
+          "note": "kéo dài thêm thời gian hoặc giới hạn"
+        }
+      ]
     },
     {
       "id": "export",
@@ -4493,7 +5085,23 @@
         "display": "a x p o r t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "wing",
+      "synonyms": [
+        {
+          "word": "extract",
+          "note": "trích xuất dữ liệu cần thiết"
+        },
+        {
+          "word": "transfer",
+          "note": "chuyển sang hệ thống khác"
+        },
+        {
+          "word": "output",
+          "note": "xuất ra thành phẩm cuối"
+        }
+      ]
     },
     {
       "id": "feedback",
@@ -4616,7 +5224,23 @@
         "display": "f a e d b a c k",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "n",
+      "icon": "chat",
+      "synonyms": [
+        {
+          "word": "input",
+          "note": "ý kiến đóng góp ngay từ đầu"
+        },
+        {
+          "word": "critique",
+          "note": "nhận xét phân tích ưu/nhược điểm"
+        },
+        {
+          "word": "review",
+          "note": "đánh giá tổng hợp sau khi dùng"
+        }
+      ]
     },
     {
       "id": "finalize",
@@ -4739,7 +5363,23 @@
         "display": "f y n a l i z e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "v",
+      "icon": "key",
+      "synonyms": [
+        {
+          "word": "conclude",
+          "note": "kết thúc quá trình thảo luận"
+        },
+        {
+          "word": "lock in",
+          "note": "chốt cứng phương án không đổi nữa"
+        },
+        {
+          "word": "complete",
+          "note": "hoàn thành phần còn thiếu"
+        }
+      ]
     },
     {
       "id": "flag",
@@ -4852,7 +5492,23 @@
         "display": "f l e g",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "bell",
+      "synonyms": [
+        {
+          "word": "highlight",
+          "note": "làm nổi bật điểm cần chú ý"
+        },
+        {
+          "word": "mark",
+          "note": "đánh dấu lại để xem sau"
+        },
+        {
+          "word": "alert",
+          "note": "cảnh báo sớm rủi ro"
+        }
+      ]
     },
     {
       "id": "forecast",
@@ -4975,7 +5631,23 @@
         "display": "f u r e c a s t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "horizon",
+      "synonyms": [
+        {
+          "word": "predict",
+          "note": "dự đoán một sự kiện cụ thể"
+        },
+        {
+          "word": "project",
+          "note": "ước tính số liệu tương lai dựa trên dữ liệu"
+        },
+        {
+          "word": "anticipate",
+          "note": "lường trước để chuẩn bị sẵn"
+        }
+      ]
     },
     {
       "id": "format",
@@ -5093,7 +5765,23 @@
         "display": "f u r m a t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "layers",
+      "synonyms": [
+        {
+          "word": "structure",
+          "note": "tổ chức bố cục rõ ràng"
+        },
+        {
+          "word": "arrange",
+          "note": "sắp xếp lại trật tự hợp lý"
+        },
+        {
+          "word": "style",
+          "note": "trình bày thẩm mỹ cho dễ đọc"
+        }
+      ]
     },
     {
       "id": "forward",
@@ -5211,7 +5899,23 @@
         "display": "f u r w a r d",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "wing",
+      "synonyms": [
+        {
+          "word": "relay",
+          "note": "chuyển tiếp thông tin qua người trung gian"
+        },
+        {
+          "word": "route",
+          "note": "điều hướng tới đúng bộ phận"
+        },
+        {
+          "word": "pass on",
+          "note": "chuyển lại cho người tiếp theo"
+        }
+      ]
     },
     {
       "id": "fund",
@@ -5324,7 +6028,23 @@
         "display": "f o n d",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"u\" thành \"o\"."
-      }
+      },
+      "pos": "v",
+      "icon": "gift",
+      "synonyms": [
+        {
+          "word": "finance",
+          "note": "cấp vốn quy mô lớn"
+        },
+        {
+          "word": "sponsor",
+          "note": "tài trợ đổi lấy quyền lợi/thương hiệu"
+        },
+        {
+          "word": "back",
+          "note": "hậu thuẫn tài chính phía sau"
+        }
+      ]
     },
     {
       "id": "gauge",
@@ -5442,7 +6162,23 @@
         "display": "g e u g e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "compass",
+      "synonyms": [
+        {
+          "word": "measure",
+          "note": "đo đạc bằng công cụ chuẩn"
+        },
+        {
+          "word": "assess",
+          "note": "đánh giá mức độ phản ứng"
+        },
+        {
+          "word": "estimate",
+          "note": "ước lượng sơ bộ"
+        }
+      ]
     },
     {
       "id": "grant",
@@ -5560,7 +6296,23 @@
         "display": "g r e n t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "unlock",
+      "synonyms": [
+        {
+          "word": "approve",
+          "note": "phê duyệt yêu cầu chính thức"
+        },
+        {
+          "word": "bestow",
+          "note": "trao tặng danh hiệu/quyền lợi (trang trọng)"
+        },
+        {
+          "word": "allow",
+          "note": "cho phép thực hiện"
+        }
+      ]
     },
     {
       "id": "guide",
@@ -5678,7 +6430,23 @@
         "display": "g o i d e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"u\" thành \"o\"."
-      }
+      },
+      "pos": "v",
+      "icon": "compass",
+      "synonyms": [
+        {
+          "word": "mentor",
+          "note": "dẫn dắt phát triển lâu dài"
+        },
+        {
+          "word": "direct",
+          "note": "chỉ hướng đi cụ thể"
+        },
+        {
+          "word": "steer",
+          "note": "lái câu chuyện/dự án đi đúng hướng"
+        }
+      ]
     },
     {
       "id": "handle",
@@ -5796,7 +6564,23 @@
         "display": "h e n d l e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "gear",
+      "synonyms": [
+        {
+          "word": "manage",
+          "note": "quản lý, điều phối tổng thể"
+        },
+        {
+          "word": "tackle",
+          "note": "bắt tay xử lý vấn đề khó"
+        },
+        {
+          "word": "resolve",
+          "note": "giải quyết êm đẹp"
+        }
+      ]
     },
     {
       "id": "handoff",
@@ -5914,7 +6698,23 @@
         "display": "h e n d o f f",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "link",
+      "synonyms": [
+        {
+          "word": "transfer",
+          "note": "chuyển giao quyền sở hữu/dữ liệu"
+        },
+        {
+          "word": "transition",
+          "note": "giai đoạn chuyển tiếp giữa hai nhóm"
+        },
+        {
+          "word": "delivery",
+          "note": "bàn giao thành phẩm"
+        }
+      ]
     },
     {
       "id": "impact",
@@ -6032,7 +6832,23 @@
         "display": "y m p a c t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "n",
+      "icon": "spark",
+      "synonyms": [
+        {
+          "word": "effect",
+          "note": "kết quả trực tiếp xảy ra sau đó"
+        },
+        {
+          "word": "influence",
+          "note": "sức ảnh hưởng nhẹ nhàng lâu dài"
+        },
+        {
+          "word": "outcome",
+          "note": "kết cục cuối cùng"
+        }
+      ]
     },
     {
       "id": "import",
@@ -6150,7 +6966,23 @@
         "display": "y m p o r t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "v",
+      "icon": "layers",
+      "synonyms": [
+        {
+          "word": "load",
+          "note": "nạp dữ liệu vào hệ thống"
+        },
+        {
+          "word": "bring in",
+          "note": "đưa từ bên ngoài vào"
+        },
+        {
+          "word": "integrate",
+          "note": "tích hợp hòa vào hệ thống sẵn có"
+        }
+      ]
     },
     {
       "id": "index",
@@ -6268,7 +7100,23 @@
         "display": "y n d e x",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "n",
+      "icon": "book",
+      "synonyms": [
+        {
+          "word": "catalog",
+          "note": "danh mục phân loại đầy đủ"
+        },
+        {
+          "word": "directory",
+          "note": "sổ tra cứu địa chỉ/tài nguyên"
+        },
+        {
+          "word": "register",
+          "note": "bảng ghi chép chính thức"
+        }
+      ]
     },
     {
       "id": "input",
@@ -6386,7 +7234,23 @@
         "display": "y n p u t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "n",
+      "icon": "chat",
+      "synonyms": [
+        {
+          "word": "contribution",
+          "note": "đóng góp cụ thể vào thành quả chung"
+        },
+        {
+          "word": "feedback",
+          "note": "phản hồi sau khi xem bản nháp"
+        },
+        {
+          "word": "perspective",
+          "note": "góc nhìn bổ sung"
+        }
+      ]
     },
     {
       "id": "issue",
@@ -6504,7 +7368,23 @@
         "display": "y s s u e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "n",
+      "icon": "puzzle",
+      "synonyms": [
+        {
+          "word": "concern",
+          "note": "mối bận tâm cần lưu ý"
+        },
+        {
+          "word": "hurdle",
+          "note": "trở ngại tạm thời trên đường đi"
+        },
+        {
+          "word": "matter",
+          "note": "vấn đề cần bàn bạc"
+        }
+      ]
     },
     {
       "id": "launch",
@@ -6622,7 +7502,23 @@
         "display": "l e u n c h",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "star",
+      "synonyms": [
+        {
+          "word": "debut",
+          "note": "trình làng lần đầu tiên"
+        },
+        {
+          "word": "release",
+          "note": "phát hành phiên bản mới"
+        },
+        {
+          "word": "initiate",
+          "note": "khởi động dự án từ bước đầu"
+        }
+      ]
     },
     {
       "id": "layout",
@@ -6740,7 +7636,23 @@
         "display": "l e y o u t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "layers",
+      "synonyms": [
+        {
+          "word": "structure",
+          "note": "cấu trúc khung xương tổng thể"
+        },
+        {
+          "word": "blueprint",
+          "note": "bản thiết kế chi tiết kỹ thuật"
+        },
+        {
+          "word": "design",
+          "note": "thiết kế thẩm mỹ bề mặt"
+        }
+      ]
     },
     {
       "id": "lead",
@@ -6853,7 +7765,23 @@
         "display": "l a a d",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "compass",
+      "synonyms": [
+        {
+          "word": "guide",
+          "note": "hướng dẫn đồng đội đi đúng hướng"
+        },
+        {
+          "word": "spearhead",
+          "note": "tiên phong dẫn đầu một sáng kiến mới"
+        },
+        {
+          "word": "steer",
+          "note": "điều hướng dự án vượt qua thay đổi"
+        }
+      ]
     },
     {
       "id": "log",
@@ -6966,7 +7894,23 @@
         "display": "l u g",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "book",
+      "synonyms": [
+        {
+          "word": "record",
+          "note": "ghi lại thông tin chính thức"
+        },
+        {
+          "word": "document",
+          "note": "lập thành tài liệu lưu trữ"
+        },
+        {
+          "word": "track",
+          "note": "theo dõi liên tục theo thời gian"
+        }
+      ]
     },
     {
       "id": "manage",
@@ -7084,7 +8028,23 @@
         "display": "m e n a g e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "gear",
+      "synonyms": [
+        {
+          "word": "oversee",
+          "note": "giám sát tổng thể từ trên cao"
+        },
+        {
+          "word": "coordinate",
+          "note": "điều phối nhịp nhàng giữa các bên"
+        },
+        {
+          "word": "handle",
+          "note": "trực tiếp xử lý tình huống"
+        }
+      ]
     },
     {
       "id": "margin",
@@ -7202,7 +8162,23 @@
         "display": "m e r g i n",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "scale",
+      "synonyms": [
+        {
+          "word": "buffer",
+          "note": "khoảng đệm an toàn về thời gian/chi phí"
+        },
+        {
+          "word": "gap",
+          "note": "khoảng cách chênh lệch"
+        },
+        {
+          "word": "space",
+          "note": "khoảng trống lề trang"
+        }
+      ]
     },
     {
       "id": "mentor",
@@ -7320,7 +8296,23 @@
         "display": "m a n t o r",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "n",
+      "icon": "compass",
+      "synonyms": [
+        {
+          "word": "advisor",
+          "note": "cố vấn chuyên môn theo vụ việc"
+        },
+        {
+          "word": "coach",
+          "note": "người rèn luyện kỹ năng cụ thể"
+        },
+        {
+          "word": "guide",
+          "note": "người dẫn đường đáng tin"
+        }
+      ]
     },
     {
       "id": "merge",
@@ -7438,7 +8430,23 @@
         "display": "m a r g e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "link",
+      "synonyms": [
+        {
+          "word": "combine",
+          "note": "gộp chung lại đơn giản"
+        },
+        {
+          "word": "unify",
+          "note": "thống nhất thành một thể đồng nhất"
+        },
+        {
+          "word": "blend",
+          "note": "hòa quyện mềm mại với nhau"
+        }
+      ]
     },
     {
       "id": "metric",
@@ -7556,7 +8564,23 @@
         "display": "m a t r i c",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "n",
+      "icon": "chart",
+      "synonyms": [
+        {
+          "word": "indicator",
+          "note": "chỉ báo phản ánh xu hướng"
+        },
+        {
+          "word": "benchmark",
+          "note": "mốc chuẩn để đối chiếu"
+        },
+        {
+          "word": "measure",
+          "note": "thước đo định lượng"
+        }
+      ]
     },
     {
       "id": "milestone",
@@ -7679,7 +8703,23 @@
         "display": "m y l e s t o n e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "n",
+      "icon": "mountain",
+      "synonyms": [
+        {
+          "word": "landmark",
+          "note": "dấu ấn lớn mang tính bước ngoặt"
+        },
+        {
+          "word": "checkpoint",
+          "note": "điểm kiểm tra tiến độ giữa kỳ"
+        },
+        {
+          "word": "goal",
+          "note": "mục tiêu cần đạt tới"
+        }
+      ]
     },
     {
       "id": "mirror",
@@ -7797,7 +8837,23 @@
         "display": "m y r r o r",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "v",
+      "icon": "mirror",
+      "synonyms": [
+        {
+          "word": "reflect",
+          "note": "phản chiếu chân thực trạng thái"
+        },
+        {
+          "word": "echo",
+          "note": "lặp lại đồng điệu"
+        },
+        {
+          "word": "match",
+          "note": "khớp tương ứng với nhau"
+        }
+      ]
     },
     {
       "id": "notify",
@@ -7915,7 +8971,23 @@
         "display": "n u t i f y",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "bell",
+      "synonyms": [
+        {
+          "word": "inform",
+          "note": "thông báo đầy đủ thông tin"
+        },
+        {
+          "word": "alert",
+          "note": "báo động khi có việc gấp"
+        },
+        {
+          "word": "update",
+          "note": "cập nhật tin mới nhất"
+        }
+      ]
     },
     {
       "id": "offset",
@@ -8033,7 +9105,23 @@
         "display": "u f f s e t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "scale",
+      "synonyms": [
+        {
+          "word": "balance",
+          "note": "cân bằng lại hai phía"
+        },
+        {
+          "word": "compensate",
+          "note": "bù đắp cho phần thiếu hụt"
+        },
+        {
+          "word": "counteract",
+          "note": "triệt tiêu tác động ngược"
+        }
+      ]
     },
     {
       "id": "outline",
@@ -8151,7 +9239,23 @@
         "display": "u u t l i n e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "pen",
+      "synonyms": [
+        {
+          "word": "sketch",
+          "note": "phác họa nhanh ý chính"
+        },
+        {
+          "word": "summarize",
+          "note": "tóm tắt gọn lại"
+        },
+        {
+          "word": "frame",
+          "note": "đóng khung phạm vi vấn đề"
+        }
+      ]
     },
     {
       "id": "output",
@@ -8269,7 +9373,23 @@
         "display": "u u t p u t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "n",
+      "icon": "chart",
+      "synonyms": [
+        {
+          "word": "result",
+          "note": "kết quả đạt được cuối cùng"
+        },
+        {
+          "word": "deliverable",
+          "note": "sản phẩm bàn giao cụ thể"
+        },
+        {
+          "word": "yield",
+          "note": "sản lượng thu về"
+        }
+      ]
     },
     {
       "id": "partner",
@@ -8387,7 +9507,23 @@
         "display": "p e r t n e r",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "link",
+      "synonyms": [
+        {
+          "word": "collaborator",
+          "note": "người cùng hợp tác làm chung"
+        },
+        {
+          "word": "ally",
+          "note": "đồng minh cùng chung mục tiêu"
+        },
+        {
+          "word": "associate",
+          "note": "cộng sự trong công việc"
+        }
+      ]
     },
     {
       "id": "patch",
@@ -8505,7 +9641,23 @@
         "display": "p e t c h",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "puzzle",
+      "synonyms": [
+        {
+          "word": "fix",
+          "note": "sửa chữa thông thường"
+        },
+        {
+          "word": "mend",
+          "note": "vá lại chỗ sứt mẻ (vải vóc/mối quan hệ)"
+        },
+        {
+          "word": "resolve",
+          "note": "xử lý dứt điểm lỗi"
+        }
+      ]
     },
     {
       "id": "pilot",
@@ -8623,7 +9775,23 @@
         "display": "p y l o t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "v",
+      "icon": "compass",
+      "synonyms": [
+        {
+          "word": "test",
+          "note": "kiểm thử kỹ thuật"
+        },
+        {
+          "word": "trial",
+          "note": "thử nghiệm trên nhóm nhỏ trước khi nhân rộng"
+        },
+        {
+          "word": "pioneer",
+          "note": "đi tiên phong mở đường"
+        }
+      ]
     },
     {
       "id": "pitch",
@@ -8741,7 +9909,23 @@
         "display": "p y t c h",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "v",
+      "icon": "chat",
+      "synonyms": [
+        {
+          "word": "propose",
+          "note": "đề xuất phương án trang trọng"
+        },
+        {
+          "word": "present",
+          "note": "trình bày ý tưởng trước nhóm"
+        },
+        {
+          "word": "promote",
+          "note": "quảng bá thuyết phục người nghe"
+        }
+      ]
     },
     {
       "id": "pivot",
@@ -8859,7 +10043,23 @@
         "display": "p y v o t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "v",
+      "icon": "compass",
+      "synonyms": [
+        {
+          "word": "shift",
+          "note": "chuyển dịch nhẹ hướng đi"
+        },
+        {
+          "word": "adapt",
+          "note": "thích nghi linh hoạt theo hoàn cảnh"
+        },
+        {
+          "word": "redirect",
+          "note": "đổi hẳn hướng sang mục tiêu mới"
+        }
+      ]
     },
     {
       "id": "plan",
@@ -8972,7 +10172,23 @@
         "display": "p l e n",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "book",
+      "synonyms": [
+        {
+          "word": "map out",
+          "note": "vẽ lộ trình từng bước chi tiết"
+        },
+        {
+          "word": "design",
+          "note": "thiết kế cấu trúc giải pháp"
+        },
+        {
+          "word": "schedule",
+          "note": "xếp lịch theo thời gian cụ thể"
+        }
+      ]
     },
     {
       "id": "polish",
@@ -9090,7 +10306,23 @@
         "display": "p u l i s h",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "spark",
+      "synonyms": [
+        {
+          "word": "refine",
+          "note": "tinh chỉnh cho sắc sảo hơn"
+        },
+        {
+          "word": "perfect",
+          "note": "hoàn thiện tới mức tối đa"
+        },
+        {
+          "word": "hone",
+          "note": "mài giũa kỹ năng/câu chữ"
+        }
+      ]
     },
     {
       "id": "probe",
@@ -9208,7 +10440,23 @@
         "display": "p r u b e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "eye",
+      "synonyms": [
+        {
+          "word": "investigate",
+          "note": "điều tra sâu tìm nguyên nhân"
+        },
+        {
+          "word": "explore",
+          "note": "khám phá các khả năng mới"
+        },
+        {
+          "word": "examine",
+          "note": "soi xét kỹ lưỡng"
+        }
+      ]
     },
     {
       "id": "proof",
@@ -9326,7 +10574,23 @@
         "display": "p r u o f",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "n",
+      "icon": "key",
+      "synonyms": [
+        {
+          "word": "evidence",
+          "note": "bằng chứng thực tế để đối chiếu"
+        },
+        {
+          "word": "verification",
+          "note": "xác nhận tính đúng đắn"
+        },
+        {
+          "word": "validation",
+          "note": "sự công nhận hợp lệ"
+        }
+      ]
     },
     {
       "id": "query",
@@ -9444,7 +10708,23 @@
         "display": "q o e r y",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"u\" thành \"o\"."
-      }
+      },
+      "pos": "n",
+      "icon": "chat",
+      "synonyms": [
+        {
+          "word": "inquiry",
+          "note": "câu hỏi chính thức cần giải đáp"
+        },
+        {
+          "word": "question",
+          "note": "câu hỏi thông thường"
+        },
+        {
+          "word": "request",
+          "note": "yêu cầu tra cứu thông tin"
+        }
+      ]
     },
     {
       "id": "queue",
@@ -9562,7 +10842,23 @@
         "display": "q o e u e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"u\" thành \"o\"."
-      }
+      },
+      "pos": "n",
+      "icon": "layers",
+      "synonyms": [
+        {
+          "word": "lineup",
+          "note": "danh sách xếp thứ tự sẵn sàng"
+        },
+        {
+          "word": "backlog",
+          "note": "tồn đọng việc chờ xử lý"
+        },
+        {
+          "word": "sequence",
+          "note": "trình tự trước sau"
+        }
+      ]
     },
     {
       "id": "quote",
@@ -9680,7 +10976,23 @@
         "display": "q o o t e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"u\" thành \"o\"."
-      }
+      },
+      "pos": "v",
+      "icon": "chat",
+      "synonyms": [
+        {
+          "word": "cite",
+          "note": "trích dẫn nguồn chính xác (học thuật/báo cáo)"
+        },
+        {
+          "word": "reference",
+          "note": "tham chiếu lại tài liệu gốc"
+        },
+        {
+          "word": "echo",
+          "note": "nhắc lại đồng tình"
+        }
+      ]
     },
     {
       "id": "rank",
@@ -9793,7 +11105,23 @@
         "display": "r e n k",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "chart",
+      "synonyms": [
+        {
+          "word": "prioritize",
+          "note": "xếp theo độ ưu tiên quan trọng"
+        },
+        {
+          "word": "order",
+          "note": "sắp xếp theo thứ tự"
+        },
+        {
+          "word": "classify",
+          "note": "phân loại vào từng nhóm"
+        }
+      ]
     },
     {
       "id": "react",
@@ -9911,7 +11239,23 @@
         "display": "r a a c t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "spark",
+      "synonyms": [
+        {
+          "word": "respond",
+          "note": "phản hồi có suy nghĩ và chủ động hơn"
+        },
+        {
+          "word": "reply",
+          "note": "trả lời tin nhắn/câu hỏi"
+        },
+        {
+          "word": "adapt",
+          "note": "điều chỉnh theo thay đổi"
+        }
+      ]
     },
     {
       "id": "refine",
@@ -10029,7 +11373,23 @@
         "display": "r a f i n e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "feather",
+      "synonyms": [
+        {
+          "word": "polish",
+          "note": "trau chuốt bề mặt cho mượt"
+        },
+        {
+          "word": "improve",
+          "note": "cải thiện chung"
+        },
+        {
+          "word": "hone",
+          "note": "rèn giũa cho sắc nét"
+        }
+      ]
     },
     {
       "id": "relay",
@@ -10147,7 +11507,23 @@
         "display": "r a l a y",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "link",
+      "synonyms": [
+        {
+          "word": "forward",
+          "note": "chuyển tiếp nguyên văn email/tin nhắn"
+        },
+        {
+          "word": "pass on",
+          "note": "truyền lại cho người khác"
+        },
+        {
+          "word": "convey",
+          "note": "truyền đạt trọn vẹn ý nghĩa"
+        }
+      ]
     },
     {
       "id": "remind",
@@ -10265,7 +11641,23 @@
         "display": "r a m i n d",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "bell",
+      "synonyms": [
+        {
+          "word": "prompt",
+          "note": "nhắc nhẹ đúng lúc để kích hoạt hành động"
+        },
+        {
+          "word": "nudge",
+          "note": "thúc nhẹ thân thiện khi sắp tới hạn"
+        },
+        {
+          "word": "notify",
+          "note": "thông báo chính thức"
+        }
+      ]
     },
     {
       "id": "renew",
@@ -10383,7 +11775,23 @@
         "display": "r a n e w",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "seed",
+      "synonyms": [
+        {
+          "word": "refresh",
+          "note": "làm mới lại cảm giác/giao diện"
+        },
+        {
+          "word": "extend",
+          "note": "gia hạn thêm thời gian hiệu lực"
+        },
+        {
+          "word": "revive",
+          "note": "hồi sinh lại sức sống"
+        }
+      ]
     },
     {
       "id": "repair",
@@ -10501,7 +11909,23 @@
         "display": "r a p a i r",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "gear",
+      "synonyms": [
+        {
+          "word": "fix",
+          "note": "sửa chữa nhanh (thông dụng)"
+        },
+        {
+          "word": "restore",
+          "note": "phục hồi về trạng thái ban đầu"
+        },
+        {
+          "word": "mend",
+          "note": "hàn gắn lại chỗ rạn nứt"
+        }
+      ]
     },
     {
       "id": "report",
@@ -10619,7 +12043,23 @@
         "display": "r a p o r t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "book",
+      "synonyms": [
+        {
+          "word": "brief",
+          "note": "báo cáo ngắn gọn các ý cốt lõi"
+        },
+        {
+          "word": "update",
+          "note": "cập nhật tiến độ hiện tại"
+        },
+        {
+          "word": "present",
+          "note": "trình bày chính thức"
+        }
+      ]
     },
     {
       "id": "resolve",
@@ -10737,7 +12177,23 @@
         "display": "r a s o l v e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "key",
+      "synonyms": [
+        {
+          "word": "settle",
+          "note": "giải quyết êm đẹp tranh chấp"
+        },
+        {
+          "word": "solve",
+          "note": "tìm ra đáp án cho bài toán/lỗi"
+        },
+        {
+          "word": "untangle",
+          "note": "gỡ bỏ sự chồng chéo"
+        }
+      ]
     },
     {
       "id": "resume",
@@ -10855,7 +12311,23 @@
         "display": "r a s u m e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "footprints",
+      "synonyms": [
+        {
+          "word": "continue",
+          "note": "tiếp tục làm liền mạch"
+        },
+        {
+          "word": "restart",
+          "note": "khởi động lại từ đầu"
+        },
+        {
+          "word": "pick up",
+          "note": "nối lại đúng chỗ đã dừng"
+        }
+      ]
     },
     {
       "id": "retain",
@@ -10973,7 +12445,23 @@
         "display": "r a t a i n",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "anchor",
+      "synonyms": [
+        {
+          "word": "keep",
+          "note": "giữ lại (dùng tự nhiên hàng ngày)"
+        },
+        {
+          "word": "preserve",
+          "note": "bảo tồn nguyên vẹn giá trị lâu dài"
+        },
+        {
+          "word": "hold onto",
+          "note": "nắm giữ không buông"
+        }
+      ]
     },
     {
       "id": "review",
@@ -11091,7 +12579,23 @@
         "display": "r a v i e w",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "eye",
+      "synonyms": [
+        {
+          "word": "assess",
+          "note": "đánh giá chất lượng"
+        },
+        {
+          "word": "examine",
+          "note": "kiểm tra kỹ từng chi tiết"
+        },
+        {
+          "word": "revisit",
+          "note": "xem lại vấn đề cũ với góc nhìn mới"
+        }
+      ]
     },
     {
       "id": "revise",
@@ -11209,7 +12713,23 @@
         "display": "r a v i s e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "pen",
+      "synonyms": [
+        {
+          "word": "amend",
+          "note": "sửa đổi điều khoản chính thức"
+        },
+        {
+          "word": "edit",
+          "note": "chỉnh sửa câu chữ/bố cục"
+        },
+        {
+          "word": "update",
+          "note": "cập nhật thông tin mới"
+        }
+      ]
     },
     {
       "id": "route",
@@ -11327,7 +12847,23 @@
         "display": "r u u t e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "compass",
+      "synonyms": [
+        {
+          "word": "direct",
+          "note": "chỉ dẫn đúng hướng"
+        },
+        {
+          "word": "channel",
+          "note": "dẫn luồng thông tin vào đúng kênh"
+        },
+        {
+          "word": "guide",
+          "note": "dẫn dắt từng bước"
+        }
+      ]
     },
     {
       "id": "scale",
@@ -11445,7 +12981,23 @@
         "display": "s c e l e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "mountain",
+      "synonyms": [
+        {
+          "word": "grow",
+          "note": "tăng trưởng tự nhiên"
+        },
+        {
+          "word": "expand",
+          "note": "mở rộng phạm vi"
+        },
+        {
+          "word": "multiply",
+          "note": "nhân rộng nhanh chóng"
+        }
+      ]
     },
     {
       "id": "scope",
@@ -11563,7 +13115,23 @@
         "display": "s c u p e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "n",
+      "icon": "horizon",
+      "synonyms": [
+        {
+          "word": "range",
+          "note": "khoảng dao động cho phép"
+        },
+        {
+          "word": "reach",
+          "note": "tầm vươn tới của dự án"
+        },
+        {
+          "word": "boundary",
+          "note": "ranh giới giới hạn công việc"
+        }
+      ]
     },
     {
       "id": "screen",
@@ -11681,7 +13249,23 @@
         "display": "s c r a e n",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "eye",
+      "synonyms": [
+        {
+          "word": "filter",
+          "note": "lọc tự động theo tiêu chí"
+        },
+        {
+          "word": "vet",
+          "note": "thẩm định kỹ hồ sơ/ứng viên"
+        },
+        {
+          "word": "sort",
+          "note": "phân loại theo nhóm"
+        }
+      ]
     },
     {
       "id": "share",
@@ -11799,7 +13383,23 @@
         "display": "s h e r e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "gift",
+      "synonyms": [
+        {
+          "word": "distribute",
+          "note": "phân phát đồng đều cho mọi người"
+        },
+        {
+          "word": "impart",
+          "note": "truyền đạt kinh nghiệm quý"
+        },
+        {
+          "word": "exchange",
+          "note": "trao đổi qua lại hai chiều"
+        }
+      ]
     }
   ]
 }

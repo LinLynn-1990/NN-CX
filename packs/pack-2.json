@@ -117,7 +117,23 @@
         "display": "e d o r e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "cherish",
+          "note": "nâng niu, trân trọng sâu sắc"
+        },
+        {
+          "word": "worship",
+          "note": "ngưỡng mộ hết mực"
+        },
+        {
+          "word": "treasure",
+          "note": "quý trọng như báu vật"
+        }
+      ]
     },
     {
       "id": "amaze",
@@ -235,7 +251,23 @@
         "display": "e m a z e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "star",
+      "synonyms": [
+        {
+          "word": "astonish",
+          "note": "làm kinh ngạc đến sững sờ"
+        },
+        {
+          "word": "fascinate",
+          "note": "cuốn hút khiến người ta tò mò mãi"
+        },
+        {
+          "word": "awe",
+          "note": "gợi lên sự ngưỡng mộ choáng ngợp"
+        }
+      ]
     },
     {
       "id": "amuse",
@@ -353,7 +385,23 @@
         "display": "e m u s e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "spark",
+      "synonyms": [
+        {
+          "word": "entertain",
+          "note": "làm vui lòng, giải trí nhẹ nhàng"
+        },
+        {
+          "word": "delight",
+          "note": "mang lại niềm vui thích dễ chịu"
+        },
+        {
+          "word": "tickle",
+          "note": "làm bật cười thích thú"
+        }
+      ]
     },
     {
       "id": "awake",
@@ -471,7 +519,23 @@
         "display": "e w a k e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "sun",
+      "synonyms": [
+        {
+          "word": "alert",
+          "note": "tỉnh táo, nhạy bén sẵn sàng phản ứng"
+        },
+        {
+          "word": "conscious",
+          "note": "nhận thức rõ ràng mọi thứ xung quanh"
+        },
+        {
+          "word": "vigilant",
+          "note": "cảnh giác, giữ tâm trí không lơ là"
+        }
+      ]
     },
     {
       "id": "bliss",
@@ -589,7 +653,23 @@
         "display": "b l y s s",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "n",
+      "icon": "full",
+      "synonyms": [
+        {
+          "word": "euphoria",
+          "note": "niềm hạnh phúc dâng trào mãnh liệt"
+        },
+        {
+          "word": "serenity",
+          "note": "niềm an vui tĩnh lặng sâu thẳm"
+        },
+        {
+          "word": "joy",
+          "note": "niềm vui trong sáng thường ngày"
+        }
+      ]
     },
     {
       "id": "blush",
@@ -707,7 +787,23 @@
         "display": "b l o s h",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"u\" thành \"o\"."
-      }
+      },
+      "pos": "v",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "flush",
+          "note": "đỏ mặt vì ngại hoặc xúc động mạnh"
+        },
+        {
+          "word": "glow",
+          "note": "ửng hồng rạng rỡ trên gương mặt"
+        },
+        {
+          "word": "redden",
+          "note": "ửng đỏ lên (miêu tả trung tính)"
+        }
+      ]
     },
     {
       "id": "bound",
@@ -825,7 +921,23 @@
         "display": "b u u n d",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "knot",
+      "synonyms": [
+        {
+          "word": "tied",
+          "note": "gắn chặt với nhau (nghĩa cụ thể hoặc trách nhiệm)"
+        },
+        {
+          "word": "connected",
+          "note": "kết nối với nhau về tình cảm/ý tưởng"
+        },
+        {
+          "word": "linked",
+          "note": "liên kết chặt chẽ theo hệ thống"
+        }
+      ]
     },
     {
       "id": "brisk",
@@ -943,7 +1055,23 @@
         "display": "b r y s k",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "wind",
+      "synonyms": [
+        {
+          "word": "crisp",
+          "note": "mát lạnh, sảng khoái (thời tiết)"
+        },
+        {
+          "word": "lively",
+          "note": "nhanh nhẹn, đầy sức sống"
+        },
+        {
+          "word": "energetic",
+          "note": "tràn đầy năng lượng hành động"
+        }
+      ]
     },
     {
       "id": "charm",
@@ -1061,7 +1189,23 @@
         "display": "c h e r m",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "wand",
+      "synonyms": [
+        {
+          "word": "allure",
+          "note": "sức hấp dẫn bí ẩn khó cưỡng"
+        },
+        {
+          "word": "grace",
+          "note": "nét duyên dáng thanh tao tự nhiên"
+        },
+        {
+          "word": "appeal",
+          "note": "sức hút dễ mến với số đông"
+        }
+      ]
     },
     {
       "id": "chill",
@@ -1179,7 +1323,23 @@
         "display": "c h y l l",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "v",
+      "icon": "snow",
+      "synonyms": [
+        {
+          "word": "unwind",
+          "note": "thả lỏng sau giờ làm việc căng thẳng"
+        },
+        {
+          "word": "cool down",
+          "note": "hạ nhiệt cảm xúc hoặc không khí"
+        },
+        {
+          "word": "relax",
+          "note": "nghỉ ngơi thoải mái (thông dụng)"
+        }
+      ]
     },
     {
       "id": "crave",
@@ -1297,7 +1457,23 @@
         "display": "c r e v e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "fire",
+      "synonyms": [
+        {
+          "word": "yearn for",
+          "note": "khao khát âm ỉ trong lòng"
+        },
+        {
+          "word": "long for",
+          "note": "mong nhớ tha thiết một điều xa xôi"
+        },
+        {
+          "word": "desire",
+          "note": "mong muốn mạnh mẽ (trang trọng hơn)"
+        }
+      ]
     },
     {
       "id": "daze",
@@ -1410,7 +1586,23 @@
         "display": "d e z e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "spiral",
+      "synonyms": [
+        {
+          "word": "trance",
+          "note": "trạng thái mơ màng như bị thôi miên"
+        },
+        {
+          "word": "stupor",
+          "note": "choáng váng mất phương hướng tạm thời"
+        },
+        {
+          "word": "haze",
+          "note": "màn sương mờ trong tâm trí"
+        }
+      ]
     },
     {
       "id": "eager",
@@ -1528,7 +1720,23 @@
         "display": "a a g e r",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "spark",
+      "synonyms": [
+        {
+          "word": "keen",
+          "note": "hăng hái, nhạy bén muốn bắt tay ngay"
+        },
+        {
+          "word": "enthusiastic",
+          "note": "nhiệt tình, sôi nổi thể hiện ra ngoài"
+        },
+        {
+          "word": "ardent",
+          "note": "nồng nhiệt, cháy bỏng đam mê"
+        }
+      ]
     },
     {
       "id": "ease",
@@ -1641,7 +1849,23 @@
         "display": "a a s e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "n",
+      "icon": "feather",
+      "synonyms": [
+        {
+          "word": "comfort",
+          "note": "sự thoải mái dễ chịu"
+        },
+        {
+          "word": "relief",
+          "note": "cảm giác trút bỏ được gánh nặng"
+        },
+        {
+          "word": "simplicity",
+          "note": "sự nhẹ nhàng, không phức tạp"
+        }
+      ]
     },
     {
       "id": "echo",
@@ -1754,7 +1978,23 @@
         "display": "a c h o",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "bell",
+      "synonyms": [
+        {
+          "word": "resonate",
+          "note": "vang vọng và chạm đến cảm xúc người nghe"
+        },
+        {
+          "word": "mirror",
+          "note": "phản chiếu lại ý kiến hoặc cảm giác tương đồng"
+        },
+        {
+          "word": "repeat",
+          "note": "lặp lại nguyên văn (trung tính)"
+        }
+      ]
     },
     {
       "id": "envy",
@@ -1867,7 +2107,23 @@
         "display": "a n v y",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "eye",
+      "synonyms": [
+        {
+          "word": "admire",
+          "note": "ngưỡng mộ tích cực điều người khác có"
+        },
+        {
+          "word": "covet",
+          "note": "thèm muốn chiếm đoạt (sắc thái nặng hơn)"
+        },
+        {
+          "word": "begrudge",
+          "note": "ghen tị kèm cảm giác không vui"
+        }
+      ]
     },
     {
       "id": "faith",
@@ -1985,7 +2241,23 @@
         "display": "f e i t h",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "shield",
+      "synonyms": [
+        {
+          "word": "trust",
+          "note": "sự tin tưởng dựa trên trải nghiệm thực tế"
+        },
+        {
+          "word": "conviction",
+          "note": "niềm tin sắt đá vào chân lý/giá trị"
+        },
+        {
+          "word": "confidence",
+          "note": "sự tự tin vào kết quả sắp tới"
+        }
+      ]
     },
     {
       "id": "fancy",
@@ -2103,7 +2375,23 @@
         "display": "f e n c y",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "star",
+      "synonyms": [
+        {
+          "word": "adore",
+          "note": "rất thích, yêu mến"
+        },
+        {
+          "word": "imagine",
+          "note": "hình dung ra một ý tưởng thú vị"
+        },
+        {
+          "word": "crave",
+          "note": "thèm một món hoặc trải nghiệm nào đó (Anh-Anh)"
+        }
+      ]
     },
     {
       "id": "feast",
@@ -2221,7 +2509,23 @@
         "display": "f a a s t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "n",
+      "icon": "full",
+      "synonyms": [
+        {
+          "word": "banquet",
+          "note": "đại tiệc trang trọng có nhiều khách"
+        },
+        {
+          "word": "celebration",
+          "note": "buổi liên hoan ăn mừng"
+        },
+        {
+          "word": "spread",
+          "note": "bàn tiệc thịnh soạn thân mật"
+        }
+      ]
     },
     {
       "id": "flair",
@@ -2339,7 +2643,23 @@
         "display": "f l e i r",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "palette",
+      "synonyms": [
+        {
+          "word": "talent",
+          "note": "năng khiếu bẩm sinh"
+        },
+        {
+          "word": "panache",
+          "note": "phong thái riêng đầy tự tin và nghệ sĩ"
+        },
+        {
+          "word": "style",
+          "note": "gu thẩm mỹ, phong cách cá nhân"
+        }
+      ]
     },
     {
       "id": "fleet",
@@ -2457,7 +2777,23 @@
         "display": "f l a e t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "wing",
+      "synonyms": [
+        {
+          "word": "swift",
+          "note": "nhanh thoăn thoắt, mượt mà"
+        },
+        {
+          "word": "nimble",
+          "note": "nhanh nhẹn, linh hoạt chuyển hướng"
+        },
+        {
+          "word": "agile",
+          "note": "lanh lợi cả thể chất lẫn tư duy"
+        }
+      ]
     },
     {
       "id": "float",
@@ -2575,7 +2911,23 @@
         "display": "f l u a t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "cloud",
+      "synonyms": [
+        {
+          "word": "drift",
+          "note": "trôi lững lờ theo dòng nước/gió"
+        },
+        {
+          "word": "glide",
+          "note": "lướt êm nhẹ không tiếng động"
+        },
+        {
+          "word": "hover",
+          "note": "lơ lửng tại một vị trí trên không"
+        }
+      ]
     },
     {
       "id": "fond",
@@ -2688,7 +3040,23 @@
         "display": "f u n d",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "affectionate",
+          "note": "trìu mến, giàu tình cảm"
+        },
+        {
+          "word": "attached",
+          "note": "gắn bó thân thiết lâu ngày"
+        },
+        {
+          "word": "tender",
+          "note": "dịu dàng, nâng niu"
+        }
+      ]
     },
     {
       "id": "fresh",
@@ -2806,7 +3174,23 @@
         "display": "f r a s h",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "leaf",
+      "synonyms": [
+        {
+          "word": "crisp",
+          "note": "tươi mới, mát lành"
+        },
+        {
+          "word": "novel",
+          "note": "mới lạ, chưa từng thấy trước đây"
+        },
+        {
+          "word": "refreshing",
+          "note": "mang lại cảm giác tỉnh táo dễ chịu"
+        }
+      ]
     },
     {
       "id": "gaze",
@@ -2919,7 +3303,23 @@
         "display": "g e z e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "eye",
+      "synonyms": [
+        {
+          "word": "stare",
+          "note": "nhìn chằm chằm (có thể hơi vô ý tứ)"
+        },
+        {
+          "word": "behold",
+          "note": "chiêm ngưỡng vẻ đẹp đầy trang trọng"
+        },
+        {
+          "word": "watch",
+          "note": "quan sát chăm chú một chuyển động"
+        }
+      ]
     },
     {
       "id": "glad",
@@ -3032,7 +3432,23 @@
         "display": "g l e d",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "sun",
+      "synonyms": [
+        {
+          "word": "pleased",
+          "note": "hài lòng, vui vẻ (lịch sự)"
+        },
+        {
+          "word": "delighted",
+          "note": "rất vui mừng, hào hứng"
+        },
+        {
+          "word": "grateful",
+          "note": "vui kèm lòng biết ơn"
+        }
+      ]
     },
     {
       "id": "gleam",
@@ -3150,7 +3566,23 @@
         "display": "g l a a m",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "star",
+      "synonyms": [
+        {
+          "word": "glint",
+          "note": "lóe sáng nhanh một tia nhỏ"
+        },
+        {
+          "word": "shimmer",
+          "note": "lấp lánh dịu dàng"
+        },
+        {
+          "word": "glow",
+          "note": "tỏa sáng ấm áp liên tục"
+        }
+      ]
     },
     {
       "id": "glide",
@@ -3268,7 +3700,23 @@
         "display": "g l y d e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "v",
+      "icon": "feather",
+      "synonyms": [
+        {
+          "word": "slide",
+          "note": "trượt đi nhẹ nhàng trên bề mặt"
+        },
+        {
+          "word": "soar",
+          "note": "bay lượn vút lên cao"
+        },
+        {
+          "word": "skim",
+          "note": "lướt sát mặt nước/bề mặt"
+        }
+      ]
     },
     {
       "id": "gloom",
@@ -3386,7 +3834,23 @@
         "display": "g l u o m",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "n",
+      "icon": "cloud",
+      "synonyms": [
+        {
+          "word": "melancholy",
+          "note": "nỗi buồn man mác mang chất thơ"
+        },
+        {
+          "word": "shadow",
+          "note": "bóng tối bao phủ tâm trạng"
+        },
+        {
+          "word": "dreary",
+          "note": "ảm đạm, thiếu sức sống"
+        }
+      ]
     },
     {
       "id": "grasp",
@@ -3504,7 +3968,23 @@
         "display": "g r e s p",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "key",
+      "synonyms": [
+        {
+          "word": "comprehend",
+          "note": "hiểu thấu đáo bản chất vấn đề"
+        },
+        {
+          "word": "seize",
+          "note": "nắm bắt nhanh một cơ hội"
+        },
+        {
+          "word": "absorb",
+          "note": "tiếp thu trọn vẹn kiến thức"
+        }
+      ]
     },
     {
       "id": "grief",
@@ -3622,7 +4102,23 @@
         "display": "g r y e f",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "n",
+      "icon": "rain",
+      "synonyms": [
+        {
+          "word": "sorrow",
+          "note": "nỗi buồn sâu lắng, kéo dài"
+        },
+        {
+          "word": "heartache",
+          "note": "nỗi đau thắt trong lòng vì mất mát"
+        },
+        {
+          "word": "mourning",
+          "note": "sự thương tiếc trang nghiêm"
+        }
+      ]
     },
     {
       "id": "haze",
@@ -3735,7 +4231,23 @@
         "display": "h e z e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "cloud",
+      "synonyms": [
+        {
+          "word": "mist",
+          "note": "làn sương mỏng nhẹ buổi sáng"
+        },
+        {
+          "word": "fog",
+          "note": "sương mù dày đặc khó nhìn"
+        },
+        {
+          "word": "blur",
+          "note": "vết nhòe mờ ảo trong tầm nhìn"
+        }
+      ]
     },
     {
       "id": "heartfelt",
@@ -3858,7 +4370,23 @@
         "display": "h a a r t f e l t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "sincere",
+          "note": "chân thành, thật lòng"
+        },
+        {
+          "word": "genuine",
+          "note": "thật thà, không giả tạo"
+        },
+        {
+          "word": "earnest",
+          "note": "tha thiết, nghiêm túc từ đáy lòng"
+        }
+      ]
     },
     {
       "id": "humble",
@@ -3976,7 +4504,23 @@
         "display": "h o m b l e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"u\" thành \"o\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "leaf",
+      "synonyms": [
+        {
+          "word": "modest",
+          "note": "khiêm tốn, không khoe khoang thành tích"
+        },
+        {
+          "word": "unassuming",
+          "note": "giản dị, không phô trương"
+        },
+        {
+          "word": "grounded",
+          "note": "thực tế, biết mình là ai"
+        }
+      ]
     },
     {
       "id": "joyful",
@@ -4094,7 +4638,23 @@
         "display": "j u y f u l",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "sun",
+      "synonyms": [
+        {
+          "word": "cheerful",
+          "note": "vui tươi, lạc quan hàng ngày"
+        },
+        {
+          "word": "jubilant",
+          "note": "hân hoan ăn mừng chiến thắng"
+        },
+        {
+          "word": "merry",
+          "note": "rộn ràng niềm vui lễ hội"
+        }
+      ]
     },
     {
       "id": "keen",
@@ -4207,7 +4767,23 @@
         "display": "k a e n",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "compass",
+      "synonyms": [
+        {
+          "word": "eager",
+          "note": "háo hức, sẵn sàng tham gia"
+        },
+        {
+          "word": "sharp",
+          "note": "sắc bén trong quan sát"
+        },
+        {
+          "word": "perceptive",
+          "note": "tinh ý nhận ra điều người khác bỏ qua"
+        }
+      ]
     },
     {
       "id": "lively",
@@ -4325,7 +4901,23 @@
         "display": "l y v e l y",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "music",
+      "synonyms": [
+        {
+          "word": "vibrant",
+          "note": "sôi động, tràn đầy màu sắc"
+        },
+        {
+          "word": "energetic",
+          "note": "nhiều năng lượng tích cực"
+        },
+        {
+          "word": "spirited",
+          "note": "hăng hái, giàu khí thế"
+        }
+      ]
     },
     {
       "id": "lonely",
@@ -4443,7 +5035,23 @@
         "display": "l u n e l y",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "moon",
+      "synonyms": [
+        {
+          "word": "solitary",
+          "note": "một mình một cách bình thản (tự chọn)"
+        },
+        {
+          "word": "isolated",
+          "note": "bị tách biệt khỏi xung quanh"
+        },
+        {
+          "word": "lonesome",
+          "note": "cô đơn kèm cảm giác nhớ nhung"
+        }
+      ]
     },
     {
       "id": "loyal",
@@ -4561,7 +5169,23 @@
         "display": "l u y a l",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "shield",
+      "synonyms": [
+        {
+          "word": "faithful",
+          "note": "chung thủy, giữ trọn lời hứa"
+        },
+        {
+          "word": "devoted",
+          "note": "hết lòng gắn bó"
+        },
+        {
+          "word": "steadfast",
+          "note": "kiên định không thay lòng"
+        }
+      ]
     },
     {
       "id": "lucid",
@@ -4679,7 +5303,23 @@
         "display": "l o c i d",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"u\" thành \"o\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "eye",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng, dễ hiểu"
+        },
+        {
+          "word": "coherent",
+          "note": "mạch lạc, các ý nối kết chặt chẽ"
+        },
+        {
+          "word": "transparent",
+          "note": "trong suốt, minh bạch"
+        }
+      ]
     },
     {
       "id": "merry",
@@ -4797,7 +5437,23 @@
         "display": "m a r r y",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "bell",
+      "synonyms": [
+        {
+          "word": "jolly",
+          "note": "vui tính, hay cười đùa"
+        },
+        {
+          "word": "festive",
+          "note": "rộn ràng không khí lễ hội"
+        },
+        {
+          "word": "gleeful",
+          "note": "vui sướng hồn nhiên"
+        }
+      ]
     },
     {
       "id": "mild",
@@ -4910,7 +5566,23 @@
         "display": "m y l d",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "wind",
+      "synonyms": [
+        {
+          "word": "gentle",
+          "note": "dịu nhẹ, không gay gắt"
+        },
+        {
+          "word": "moderate",
+          "note": "vừa phải, ôn hòa"
+        },
+        {
+          "word": "temperate",
+          "note": "mát mẻ, dễ chịu (khí hậu)"
+        }
+      ]
     },
     {
       "id": "mourn",
@@ -5028,7 +5700,23 @@
         "display": "m u u r n",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "rain",
+      "synonyms": [
+        {
+          "word": "grieve",
+          "note": "đau buồn sâu sắc trước mất mát"
+        },
+        {
+          "word": "lament",
+          "note": "than tiếc cho điều đã qua"
+        },
+        {
+          "word": "miss",
+          "note": "nhớ nhung lặng lẽ"
+        }
+      ]
     },
     {
       "id": "muse",
@@ -5141,7 +5829,23 @@
         "display": "m o s e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"u\" thành \"o\"."
-      }
+      },
+      "pos": "v",
+      "icon": "spiral",
+      "synonyms": [
+        {
+          "word": "ponder",
+          "note": "suy ngẫm kỹ lưỡng trước khi quyết"
+        },
+        {
+          "word": "reflect",
+          "note": "chiêm nghiệm lại chuyện đã qua"
+        },
+        {
+          "word": "daydream",
+          "note": "thả hồn mơ mộng nhẹ nhàng"
+        }
+      ]
     },
     {
       "id": "neat",
@@ -5254,7 +5958,23 @@
         "display": "n a a t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "layers",
+      "synonyms": [
+        {
+          "word": "tidy",
+          "note": "gọn gàng, ngăn nắp"
+        },
+        {
+          "word": "orderly",
+          "note": "có trật tự, quy củ"
+        },
+        {
+          "word": "sleek",
+          "note": "tinh gọn, sắc nét về thiết kế"
+        }
+      ]
     },
     {
       "id": "noble",
@@ -5372,7 +6092,23 @@
         "display": "n u b l e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "crown",
+      "synonyms": [
+        {
+          "word": "honorable",
+          "note": "đáng kính trọng vì phẩm giá cao đẹp"
+        },
+        {
+          "word": "dignified",
+          "note": "đĩnh đạc, trang nghiêm"
+        },
+        {
+          "word": "generous",
+          "note": "rộng lượng, cao thượng"
+        }
+      ]
     },
     {
       "id": "nurture",
@@ -5490,7 +6226,23 @@
         "display": "n o r t u r e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"u\" thành \"o\"."
-      }
+      },
+      "pos": "v",
+      "icon": "seed",
+      "synonyms": [
+        {
+          "word": "foster",
+          "note": "khuyến khích, tạo điều kiện phát triển"
+        },
+        {
+          "word": "cultivate",
+          "note": "vun trồng, rèn giũa dần qua thời gian"
+        },
+        {
+          "word": "care for",
+          "note": "chăm sóc ân cần từng ngày"
+        }
+      ]
     },
     {
       "id": "placid",
@@ -5608,7 +6360,23 @@
         "display": "p l e c i d",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "wave",
+      "synonyms": [
+        {
+          "word": "tranquil",
+          "note": "yên ả, tĩnh lặng"
+        },
+        {
+          "word": "serene",
+          "note": "thanh bình sâu lắng"
+        },
+        {
+          "word": "unruffled",
+          "note": "không hề xao động trước sóng gió"
+        }
+      ]
     },
     {
       "id": "poise",
@@ -5726,7 +6494,23 @@
         "display": "p u i s e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "n",
+      "icon": "grace",
+      "synonyms": [
+        {
+          "word": "composure",
+          "note": "sự điềm tĩnh trong tình huống áp lực"
+        },
+        {
+          "word": "grace",
+          "note": "phong thái thanh lịch tự nhiên"
+        },
+        {
+          "word": "balance",
+          "note": "sự cân bằng vững chãi"
+        }
+      ]
     },
     {
       "id": "pure",
@@ -5839,7 +6623,23 @@
         "display": "p o r e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"u\" thành \"o\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "snow",
+      "synonyms": [
+        {
+          "word": "innocent",
+          "note": "ngây thơ, trong sáng"
+        },
+        {
+          "word": "untainted",
+          "note": "nguyên vẹn, chưa bị vẩn đục"
+        },
+        {
+          "word": "genuine",
+          "note": "thuần khiết, thật lòng"
+        }
+      ]
     },
     {
       "id": "quaint",
@@ -5957,7 +6757,23 @@
         "display": "q o a i n t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"u\" thành \"o\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "home",
+      "synonyms": [
+        {
+          "word": "charming",
+          "note": "duyên dáng, dễ mến"
+        },
+        {
+          "word": "vintage",
+          "note": "mang nét cổ điển hoài niệm"
+        },
+        {
+          "word": "picturesque",
+          "note": "đẹp như tranh vẽ (cảnh làng quê, phố cổ)"
+        }
+      ]
     },
     {
       "id": "radiant",
@@ -6075,7 +6891,23 @@
         "display": "r e d i a n t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "sun",
+      "synonyms": [
+        {
+          "word": "beaming",
+          "note": "cười rạng rỡ ngập tràn hạnh phúc"
+        },
+        {
+          "word": "glowing",
+          "note": "tỏa sáng ấm áp"
+        },
+        {
+          "word": "luminous",
+          "note": "sáng trong, thu hút ánh nhìn"
+        }
+      ]
     },
     {
       "id": "rejoice",
@@ -6193,7 +7025,23 @@
         "display": "r a j o i c e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "star",
+      "synonyms": [
+        {
+          "word": "celebrate",
+          "note": "ăn mừng một sự kiện vui"
+        },
+        {
+          "word": "delight",
+          "note": "vui mừng khôn xiết"
+        },
+        {
+          "word": "exult",
+          "note": "hân hoan tột độ"
+        }
+      ]
     },
     {
       "id": "relish",
@@ -6311,7 +7159,23 @@
         "display": "r a l i s h",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "cup",
+      "synonyms": [
+        {
+          "word": "savor",
+          "note": "thưởng thức chậm rãi từng chút một"
+        },
+        {
+          "word": "enjoy",
+          "note": "tận hưởng (dùng phổ biến)"
+        },
+        {
+          "word": "appreciate",
+          "note": "trân trọng giá trị của khoảnh khắc"
+        }
+      ]
     },
     {
       "id": "repose",
@@ -6429,7 +7293,23 @@
         "display": "r a p o s e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "n",
+      "icon": "moon",
+      "synonyms": [
+        {
+          "word": "rest",
+          "note": "nghỉ ngơi thông thường"
+        },
+        {
+          "word": "tranquility",
+          "note": "sự tĩnh tại sâu lắng"
+        },
+        {
+          "word": "slumber",
+          "note": "giấc ngủ êm đềm"
+        }
+      ]
     },
     {
       "id": "reverie",
@@ -6547,7 +7427,23 @@
         "display": "r a v e r i e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "n",
+      "icon": "dream",
+      "synonyms": [
+        {
+          "word": "daydream",
+          "note": "mơ mộng giữa ban ngày"
+        },
+        {
+          "word": "fantasy",
+          "note": "trí tưởng tượng bay bổng"
+        },
+        {
+          "word": "trance",
+          "note": "trạng thái đắm chìm trong suy nghĩ"
+        }
+      ]
     },
     {
       "id": "revive",
@@ -6665,7 +7561,23 @@
         "display": "r a v i v e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "seed",
+      "synonyms": [
+        {
+          "word": "restore",
+          "note": "khôi phục lại trạng thái ban đầu"
+        },
+        {
+          "word": "rekindle",
+          "note": "nhóm lại ngọn lửa cảm xúc/đam mê"
+        },
+        {
+          "word": "refresh",
+          "note": "làm tươi mới lại tinh thần"
+        }
+      ]
     },
     {
       "id": "roam",
@@ -6778,7 +7690,23 @@
         "display": "r u a m",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "footprints",
+      "synonyms": [
+        {
+          "word": "wander",
+          "note": "đi lang thang không định trước"
+        },
+        {
+          "word": "stroll",
+          "note": "đi dạo thong thả ngắm cảnh"
+        },
+        {
+          "word": "drift",
+          "note": "trôi dạt tự do"
+        }
+      ]
     },
     {
       "id": "savor",
@@ -6896,7 +7824,23 @@
         "display": "s e v o r",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "cup",
+      "synonyms": [
+        {
+          "word": "relish",
+          "note": "tận hưởng say mê hương vị hoặc khoảnh khắc"
+        },
+        {
+          "word": "taste",
+          "note": "nếm thử (trung tính)"
+        },
+        {
+          "word": "cherish",
+          "note": "nâng niu giữ mãi cảm giác đẹp"
+        }
+      ]
     },
     {
       "id": "scenic",
@@ -7014,7 +7958,23 @@
         "display": "s c a n i c",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "mountain",
+      "synonyms": [
+        {
+          "word": "picturesque",
+          "note": "đẹp như tranh vẽ"
+        },
+        {
+          "word": "panoramic",
+          "note": "tầm nhìn rộng mở bao quát"
+        },
+        {
+          "word": "breathtaking",
+          "note": "đẹp đến nín thở"
+        }
+      ]
     },
     {
       "id": "sigh",
@@ -7127,7 +8087,23 @@
         "display": "s y g h",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "v",
+      "icon": "wind",
+      "synonyms": [
+        {
+          "word": "exhale",
+          "note": "thở ra nhẹ nhõm"
+        },
+        {
+          "word": "breathe",
+          "note": "hít thở điều hòa"
+        },
+        {
+          "word": "murmur",
+          "note": "thì thầm khẽ như gió thoảng"
+        }
+      ]
     },
     {
       "id": "soften",
@@ -7245,7 +8221,23 @@
         "display": "s u f t e n",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "feather",
+      "synonyms": [
+        {
+          "word": "mellow",
+          "note": "làm dịu bớt, chín chắn hơn"
+        },
+        {
+          "word": "ease",
+          "note": "làm nhẹ đi sự căng thẳng"
+        },
+        {
+          "word": "gentler",
+          "note": "trở nên mềm mại, bớt gay gắt"
+        }
+      ]
     },
     {
       "id": "soaring",
@@ -7363,7 +8355,23 @@
         "display": "s u a r i n g",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "wing",
+      "synonyms": [
+        {
+          "word": "ascending",
+          "note": "đang bay vút lên cao"
+        },
+        {
+          "word": "lofty",
+          "note": "cao vời vợi (lý tưởng, khát vọng)"
+        },
+        {
+          "word": "uplifting",
+          "note": "nâng bổng tinh thần"
+        }
+      ]
     },
     {
       "id": "solace",
@@ -7481,7 +8489,23 @@
         "display": "s u l a c e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "n",
+      "icon": "candle",
+      "synonyms": [
+        {
+          "word": "comfort",
+          "note": "sự an ủi nhẹ nhàng"
+        },
+        {
+          "word": "consolation",
+          "note": "lời động viên khi gặp chuyện buồn"
+        },
+        {
+          "word": "relief",
+          "note": "cảm giác khuây khỏa"
+        }
+      ]
     },
     {
       "id": "tranquil",
@@ -7604,7 +8628,23 @@
         "display": "t r e n q u i l",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "moon",
+      "synonyms": [
+        {
+          "word": "serene",
+          "note": "thanh bình, trang nhã"
+        },
+        {
+          "word": "peaceful",
+          "note": "bình yên, êm ả"
+        },
+        {
+          "word": "calm",
+          "note": "tĩnh lặng, không xáo động"
+        }
+      ]
     },
     {
       "id": "upbeat",
@@ -7722,7 +8762,23 @@
         "display": "o p b e a t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"u\" thành \"o\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "music",
+      "synonyms": [
+        {
+          "word": "optimistic",
+          "note": "lạc quan vào tương lai"
+        },
+        {
+          "word": "cheerful",
+          "note": "vui vẻ, tươi tắn"
+        },
+        {
+          "word": "buoyant",
+          "note": "nhẹ nhõm, phấn chấn"
+        }
+      ]
     },
     {
       "id": "vivid",
@@ -7840,7 +8896,23 @@
         "display": "v y v i d",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "palette",
+      "synonyms": [
+        {
+          "word": "vibrant",
+          "note": "rực rỡ, giàu sức sống"
+        },
+        {
+          "word": "graphic",
+          "note": "sống động rõ mồn một như thật"
+        },
+        {
+          "word": "striking",
+          "note": "nổi bật, gây ấn tượng mạnh"
+        }
+      ]
     },
     {
       "id": "wander",
@@ -7958,7 +9030,23 @@
         "display": "w e n d e r",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "footprints",
+      "synonyms": [
+        {
+          "word": "roam",
+          "note": "lang thang qua nhiều nơi rộng lớn"
+        },
+        {
+          "word": "ramble",
+          "note": "đi bộ tản mạn không vội"
+        },
+        {
+          "word": "meander",
+          "note": "uốn lượn quanh co (dòng sông, suy nghĩ)"
+        }
+      ]
     },
     {
       "id": "yearn",
@@ -8076,7 +9164,23 @@
         "display": "y a a r n",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "v",
+      "icon": "horizon",
+      "synonyms": [
+        {
+          "word": "long",
+          "note": "mong nhớ kéo dài"
+        },
+        {
+          "word": "crave",
+          "note": "khao khát mãnh liệt"
+        },
+        {
+          "word": "pine",
+          "note": "nhớ nhung đến hao mòn"
+        }
+      ]
     },
     {
       "id": "zest",
@@ -8189,7 +9293,23 @@
         "display": "z a s t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "n",
+      "icon": "spark",
+      "synonyms": [
+        {
+          "word": "enthusiasm",
+          "note": "sự hào hứng nhiệt thành"
+        },
+        {
+          "word": "passion",
+          "note": "đam mê cháy bỏng"
+        },
+        {
+          "word": "vigor",
+          "note": "sinh lực tràn trề"
+        }
+      ]
     },
     {
       "id": "affection",
@@ -8312,7 +9432,23 @@
         "display": "e f f e c t i o n",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "tenderness",
+          "note": "sự dịu dàng, âu yếm"
+        },
+        {
+          "word": "warmth",
+          "note": "hơi ấm tình thân"
+        },
+        {
+          "word": "devotion",
+          "note": "tình cảm gắn bó son sắt"
+        }
+      ]
     },
     {
       "id": "blossom",
@@ -8430,7 +9566,23 @@
         "display": "b l u s s o m",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "bloom",
+      "synonyms": [
+        {
+          "word": "bloom",
+          "note": "nở hoa rực rỡ (dùng phổ biến)"
+        },
+        {
+          "word": "flourish",
+          "note": "phát triển thịnh vượng"
+        },
+        {
+          "word": "unfold",
+          "note": "hé mở dần theo thời gian"
+        }
+      ]
     },
     {
       "id": "breathless",
@@ -8553,7 +9705,23 @@
         "display": "b r a a t h l e s s",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "wind",
+      "synonyms": [
+        {
+          "word": "speechless",
+          "note": "lặng người không nói nên lời"
+        },
+        {
+          "word": "awed",
+          "note": "choáng ngợp trước vẻ đẹp"
+        },
+        {
+          "word": "thrilled",
+          "note": "hồi hộp, phấn khích tột độ"
+        }
+      ]
     },
     {
       "id": "cheerful",
@@ -8676,7 +9844,23 @@
         "display": "c h a e r f u l",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "sun",
+      "synonyms": [
+        {
+          "word": "upbeat",
+          "note": "tươi vui, nhiều năng lượng"
+        },
+        {
+          "word": "sunny",
+          "note": "rạng rỡ, dễ lan tỏa niềm vui"
+        },
+        {
+          "word": "joyous",
+          "note": "hân hoan, ngập tràn tiếng cười"
+        }
+      ]
     },
     {
       "id": "companion",
@@ -8799,7 +9983,23 @@
         "display": "c u m p a n i o n",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "n",
+      "icon": "link",
+      "synonyms": [
+        {
+          "word": "partner",
+          "note": "người bạn đồng hành/cộng sự"
+        },
+        {
+          "word": "confidant",
+          "note": "người tri kỷ để tâm sự"
+        },
+        {
+          "word": "ally",
+          "note": "người đồng minh luôn đứng về phía bạn"
+        }
+      ]
     },
     {
       "id": "contented",
@@ -8922,7 +10122,23 @@
         "display": "c u n t e n t e d",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "full",
+      "synonyms": [
+        {
+          "word": "satisfied",
+          "note": "hài lòng với kết quả đạt được"
+        },
+        {
+          "word": "fulfilled",
+          "note": "viên mãn, đủ đầy trong tâm hồn"
+        },
+        {
+          "word": "at ease",
+          "note": "thảnh thơi, không lo âu"
+        }
+      ]
     },
     {
       "id": "daydream",
@@ -9045,7 +10261,23 @@
         "display": "d e y d r e a m",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "cloud",
+      "synonyms": [
+        {
+          "word": "fantasize",
+          "note": "tưởng tượng những điều bay bổng"
+        },
+        {
+          "word": "muse",
+          "note": "suy tư thả hồn nhẹ nhàng"
+        },
+        {
+          "word": "drift",
+          "note": "trôi theo dòng suy nghĩ miên man"
+        }
+      ]
     },
     {
       "id": "delightful",
@@ -9168,7 +10400,23 @@
         "display": "d a l i g h t f u l",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "spark",
+      "synonyms": [
+        {
+          "word": "charming",
+          "note": "duyên dáng, đáng yêu"
+        },
+        {
+          "word": "enchanting",
+          "note": "mê hoặc lòng người"
+        },
+        {
+          "word": "pleasant",
+          "note": "dễ chịu, hài lòng"
+        }
+      ]
     },
     {
       "id": "devotion",
@@ -9291,7 +10539,23 @@
         "display": "d a v o t i o n",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "n",
+      "icon": "shield",
+      "synonyms": [
+        {
+          "word": "dedication",
+          "note": "sự cống hiến hết mình cho công việc/mục tiêu"
+        },
+        {
+          "word": "loyalty",
+          "note": "lòng trung thành bền bỉ"
+        },
+        {
+          "word": "ardor",
+          "note": "tình cảm nồng nàn sâu sắc"
+        }
+      ]
     },
     {
       "id": "enchanted",
@@ -9414,7 +10678,23 @@
         "display": "a n c h a n t e d",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "wand",
+      "synonyms": [
+        {
+          "word": "captivated",
+          "note": "bị cuốn hút hoàn toàn"
+        },
+        {
+          "word": "charmed",
+          "note": "say mê bởi nét duyên dáng"
+        },
+        {
+          "word": "spellbound",
+          "note": "mê mẩn như bị bỏ bùa"
+        }
+      ]
     },
     {
       "id": "endearing",
@@ -9537,7 +10817,23 @@
         "display": "a n d e a r i n g",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "lovable",
+          "note": "đáng yêu, dễ mến"
+        },
+        {
+          "word": "charming",
+          "note": "có nét duyên riêng khiến người ta quý"
+        },
+        {
+          "word": "sweet",
+          "note": "ngọt ngào, dễ thương"
+        }
+      ]
     },
     {
       "id": "euphoria",
@@ -9660,7 +10956,23 @@
         "display": "a u p h o r i a",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "n",
+      "icon": "star",
+      "synonyms": [
+        {
+          "word": "elation",
+          "note": "niềm hân hoan dâng trào"
+        },
+        {
+          "word": "bliss",
+          "note": "hạnh phúc trọn vẹn, êm đềm hơn euphoria"
+        },
+        {
+          "word": "ecstasy",
+          "note": "cảm giác sung sướng tột đỉnh"
+        }
+      ]
     },
     {
       "id": "fascinate",
@@ -9783,7 +11095,23 @@
         "display": "f e s c i n a t e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "v",
+      "icon": "eye",
+      "synonyms": [
+        {
+          "word": "captivate",
+          "note": "chiếm trọn sự chú ý"
+        },
+        {
+          "word": "intrigue",
+          "note": "gợi sự tò mò muốn khám phá"
+        },
+        {
+          "word": "enchant",
+          "note": "làm say mê lòng người"
+        }
+      ]
     },
     {
       "id": "flicker",
@@ -9901,7 +11229,23 @@
         "display": "f l y c k e r",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "v",
+      "icon": "candle",
+      "synonyms": [
+        {
+          "word": "twinkle",
+          "note": "nhấp nháy như ánh sao"
+        },
+        {
+          "word": "glimmer",
+          "note": "lóe sáng yếu ớt trong đêm"
+        },
+        {
+          "word": "flutter",
+          "note": "rung nhẹ như cánh bướm hoặc ngọn nến"
+        }
+      ]
     },
     {
       "id": "flourish",
@@ -10024,7 +11368,23 @@
         "display": "f l u u r i s h",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "seed",
+      "synonyms": [
+        {
+          "word": "thrive",
+          "note": "phát triển mạnh mẽ dù gặp thử thách"
+        },
+        {
+          "word": "prosper",
+          "note": "thành công rực rỡ"
+        },
+        {
+          "word": "blossom",
+          "note": "nở rộ đúng độ chín"
+        }
+      ]
     },
     {
       "id": "forgive",
@@ -10142,7 +11502,23 @@
         "display": "f u r g i v e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "v",
+      "icon": "peace",
+      "synonyms": [
+        {
+          "word": "pardon",
+          "note": "tha thứ một lỗi nhỏ (lịch sự)"
+        },
+        {
+          "word": "absolve",
+          "note": "xóa bỏ hoàn toàn lỗi lầm (trang trọng)"
+        },
+        {
+          "word": "let go",
+          "note": "buông bỏ giận hờn để lòng nhẹ"
+        }
+      ]
     },
     {
       "id": "fragrance",
@@ -10265,7 +11641,23 @@
         "display": "f r e g r a n c e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "bloom",
+      "synonyms": [
+        {
+          "word": "scent",
+          "note": "mùi hương tự nhiên (trung tính)"
+        },
+        {
+          "word": "aroma",
+          "note": "hương thơm ấm áp (cà phê, bánh, trà)"
+        },
+        {
+          "word": "perfume",
+          "note": "hương thơm nồng nàn, quyến rũ"
+        }
+      ]
     },
     {
       "id": "fulfilled",
@@ -10388,7 +11780,23 @@
         "display": "f o l f i l l e d",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"u\" thành \"o\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "full",
+      "synonyms": [
+        {
+          "word": "content",
+          "note": "bằng lòng, đủ đầy"
+        },
+        {
+          "word": "accomplished",
+          "note": "tự hào vì đã hoàn thành mục tiêu"
+        },
+        {
+          "word": "satisfied",
+          "note": "thỏa mãn kỳ vọng"
+        }
+      ]
     },
     {
       "id": "generous",
@@ -10511,7 +11919,23 @@
         "display": "g a n e r o u s",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "gift",
+      "synonyms": [
+        {
+          "word": "charitable",
+          "note": "rộng lòng giúp đỡ người khó khăn"
+        },
+        {
+          "word": "lavish",
+          "note": "hào phóng vượt mức thông thường"
+        },
+        {
+          "word": "big-hearted",
+          "note": "rộng lượng, bao dung"
+        }
+      ]
     },
     {
       "id": "glisten",
@@ -10629,7 +12053,23 @@
         "display": "g l y s t e n",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "v",
+      "icon": "rain",
+      "synonyms": [
+        {
+          "word": "sparkle",
+          "note": "lấp lánh rực rỡ hơn"
+        },
+        {
+          "word": "shimmer",
+          "note": "lung linh phản chiếu ánh sáng"
+        },
+        {
+          "word": "shine",
+          "note": "tỏa sáng rõ rệt"
+        }
+      ]
     },
     {
       "id": "graceful",
@@ -10752,7 +12192,23 @@
         "display": "g r e c e f u l",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "feather",
+      "synonyms": [
+        {
+          "word": "elegant",
+          "note": "thanh lịch, tinh tế (trang phục, phong thái)"
+        },
+        {
+          "word": "poised",
+          "note": "đĩnh đạc, tự tin"
+        },
+        {
+          "word": "fluid",
+          "note": "uyển chuyển, mượt mà trong chuyển động"
+        }
+      ]
     },
     {
       "id": "gratitude",
@@ -10875,7 +12331,23 @@
         "display": "g r e t i t u d e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "thankfulness",
+          "note": "lòng biết ơn giản dị, ấm áp"
+        },
+        {
+          "word": "appreciation",
+          "note": "sự trân trọng giá trị nhận được"
+        },
+        {
+          "word": "indebtedness",
+          "note": "cảm giác mang ơn sâu nặng"
+        }
+      ]
     },
     {
       "id": "heartbeat",
@@ -10998,7 +12470,23 @@
         "display": "h a a r t b e a t",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"e\" thành \"a\"."
-      }
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "pulse",
+          "note": "nhịp đập đều đặn của sự sống"
+        },
+        {
+          "word": "rhythm",
+          "note": "nhịp điệu tuần hoàn tự nhiên"
+        },
+        {
+          "word": "throb",
+          "note": "nhịp đập mạnh khi hồi hộp"
+        }
+      ]
     },
     {
       "id": "homesick",
@@ -11121,7 +12609,23 @@
         "display": "h u m e s i c k",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "home",
+      "synonyms": [
+        {
+          "word": "nostalgic",
+          "note": "hoài niệm về quá khứ và kỷ niệm xưa"
+        },
+        {
+          "word": "longing",
+          "note": "nhớ nhung da diết"
+        },
+        {
+          "word": "wistful",
+          "note": "bâng khuâng pha chút buồn nhẹ"
+        }
+      ]
     },
     {
       "id": "hopeful",
@@ -11239,7 +12743,23 @@
         "display": "h u p e f u l",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "horizon",
+      "synonyms": [
+        {
+          "word": "optimistic",
+          "note": "lạc quan nhìn vào mặt tích cực"
+        },
+        {
+          "word": "encouraged",
+          "note": "được tiếp thêm niềm tin"
+        },
+        {
+          "word": "expectant",
+          "note": "đang mong chờ điều tốt đẹp"
+        }
+      ]
     },
     {
       "id": "inspired",
@@ -11362,7 +12882,23 @@
         "display": "y n s p i r e d",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "spark",
+      "synonyms": [
+        {
+          "word": "motivated",
+          "note": "có động lực hành động rõ ràng"
+        },
+        {
+          "word": "uplifted",
+          "note": "được nâng đỡ tinh thần"
+        },
+        {
+          "word": "creative",
+          "note": "giàu ý tưởng sáng tạo"
+        }
+      ]
     },
     {
       "id": "intimate",
@@ -11485,7 +13021,23 @@
         "display": "y n t i m a t e",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "close",
+          "note": "gần gũi, thân thiết"
+        },
+        {
+          "word": "personal",
+          "note": "riêng tư, sâu sắc"
+        },
+        {
+          "word": "cozy",
+          "note": "ấm cúng, thân mật (không gian)"
+        }
+      ]
     },
     {
       "id": "kindness",
@@ -11608,7 +13160,23 @@
         "display": "k y n d n e s s",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"i\" thành \"y\"."
-      }
+      },
+      "pos": "n",
+      "icon": "gift",
+      "synonyms": [
+        {
+          "word": "compassion",
+          "note": "lòng trắc ẩn, thấu cảm nỗi đau người khác"
+        },
+        {
+          "word": "warmth",
+          "note": "sự ấm áp chân thành"
+        },
+        {
+          "word": "goodwill",
+          "note": "thiện chí tốt đẹp"
+        }
+      ]
     },
     {
       "id": "laughter",
@@ -11731,7 +13299,23 @@
         "display": "l e u g h t e r",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"a\" thành \"e\"."
-      }
+      },
+      "pos": "n",
+      "icon": "sun",
+      "synonyms": [
+        {
+          "word": "giggle",
+          "note": "tiếng cười khúc khích hồn nhiên"
+        },
+        {
+          "word": "chuckle",
+          "note": "tiếng cười khẽ thích thú"
+        },
+        {
+          "word": "mirth",
+          "note": "niềm vui rộn ràng kèm tiếng cười"
+        }
+      ]
     },
     {
       "id": "longing",
@@ -11849,7 +13433,23 @@
         "display": "l u n g i n g",
         "isTargetFlaw": true,
         "reason": "Nhầm nguyên âm \"o\" thành \"u\"."
-      }
+      },
+      "pos": "n",
+      "icon": "horizon",
+      "synonyms": [
+        {
+          "word": "yearning",
+          "note": "nỗi khát khao âm ỉ sâu thẳm"
+        },
+        {
+          "word": "desire",
+          "note": "mong muốn (trung tính/mạnh mẽ)"
+        },
+        {
+          "word": "nostalgia",
+          "note": "nỗi nhớ thương chuyện cũ"
+        }
+      ]
     }
   ]
 }
