@@ -806,6 +806,63 @@
       color: #1e293b;
     }
 
+    /* Feedback Modal adapts to Light, Rain, and Dark themes */
+    body.theme-light #feedbackModal > div {
+      background-color: rgba(255, 252, 246, 0.98) !important;
+      border-color: rgba(15, 23, 42, 0.16) !important;
+      color: #0f172a !important;
+    }
+    body.theme-rain #feedbackModal > div {
+      background-color: rgba(235, 240, 246, 0.98) !important;
+      border-color: rgba(51, 65, 85, 0.22) !important;
+      color: #0f172a !important;
+    }
+    body.theme-light #feedbackModal .border-white\/10,
+    body.theme-rain #feedbackModal .border-white\/10 {
+      border-color: rgba(15, 23, 42, 0.14) !important;
+    }
+    body.theme-light #feedbackModal textarea,
+    body.theme-rain #feedbackModal textarea {
+      background-color: rgba(15, 23, 42, 0.05) !important;
+      border-color: rgba(15, 23, 42, 0.18) !important;
+      color: #0f172a !important;
+    }
+    body.theme-light #feedbackModal textarea::placeholder,
+    body.theme-rain #feedbackModal textarea::placeholder {
+      color: #64748b !important;
+    }
+    body.theme-light #feedbackModal label.inline-flex,
+    body.theme-rain #feedbackModal label.inline-flex {
+      background-color: rgba(15, 23, 42, 0.06) !important;
+      border-color: rgba(15, 23, 42, 0.16) !important;
+      color: #0f172a !important;
+    }
+    body.theme-light #feedbackModal #btnCloseFeedback,
+    body.theme-rain #feedbackModal #btnCloseFeedback,
+    body.theme-light #feedbackModal #btnCancelFeedback,
+    body.theme-rain #feedbackModal #btnCancelFeedback {
+      background-color: rgba(15, 23, 42, 0.08) !important;
+      border-color: rgba(15, 23, 42, 0.14) !important;
+      color: #1e293b !important;
+    }
+    #feedbackModal #fbCurrentWordBadge {
+      background: var(--theme-accent-bg, rgba(245, 158, 11, 0.12));
+      border-color: var(--theme-accent-border, rgba(251, 191, 36, 0.3));
+      color: var(--theme-accent-text, #fcd34d);
+    }
+    #feedbackModal #btnSubmitFeedback {
+      background-color: var(--theme-accent-solid, #0ea5e9) !important;
+      color: var(--theme-accent-solid-text, #ffffff) !important;
+    }
+    body.theme-light #feedbackModal #fbStatusMsg.text-rose-300,
+    body.theme-rain #feedbackModal #fbStatusMsg.text-rose-300 {
+      color: #9f1239 !important;
+    }
+    body.theme-light #feedbackModal #fbStatusMsg.text-emerald-300,
+    body.theme-rain #feedbackModal #fbStatusMsg.text-emerald-300 {
+      color: #065f46 !important;
+    }
+
     /* Notebook Modal adapts to Light, Rain, and Dark themes */
     body.theme-light #notebookModal > div,
     body.theme-light #resetNotebookConfirmModal > div {
