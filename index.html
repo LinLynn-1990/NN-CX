@@ -2008,7 +2008,7 @@
         <span id="congratsBadge" class="inline-block px-3 py-1 rounded-full text-[11px] font-extrabold tracking-wide shrink-0" style="background-color: var(--theme-accent-bg); color: var(--theme-accent-text); border: 1px solid var(--theme-accent-border);">✨ ĐÃ ĐẠT MỨC 1</span>
       </div>
       <h2 id="congratsTitle" class="text-lg sm:text-xl md:text-[22px] font-bold mb-3" style="color: var(--theme-accent-text, #fcd34d);">Chúc mừng bạn đã đạt Mức 1!</h2>
-      <p id="congratsQuote" class="congrats-quote font-encourage text-[23px] sm:text-[25px] md:text-[27px] italic text-slate-200 leading-snug mb-6"></p>
+      <p id="congratsQuote" class="congrats-quote font-encourage text-[36px] sm:text-[40px] md:text-[43px] italic text-slate-200 leading-[1.35] mb-6"></p>
       <div class="flex items-center justify-center gap-2.5">
         <button id="btnMoreEncourage" type="button" class="px-4 py-2 rounded-xl text-xs md:text-[13px] font-semibold bg-white/10 hover:bg-white/15 text-slate-200 border border-white/15 transition-all cursor-pointer">Thêm khích lệ</button>
         <button id="btnCloseCongrats" type="button" class="theme-solid-btn px-4 py-2 rounded-xl text-xs md:text-[13px] font-bold transition-all cursor-pointer">Tiếp tục học</button>
@@ -2965,10 +2965,14 @@
 
     let lastQuoteIdx = -1;
     function formatEncourageQuote(text) {
-      // Nếu sau dấu phẩy có từ đơn lẻ thì gắn 2 từ đầu sau dấu phẩy với nhau để tự xuống hàng gọn cả cụm
-      return String(text || '')
-        .replace(/,\s+(\S+)\s+(\S+)/g, ', $1\u00A0$2')
-        .replace(/\s+(\S+[.!?])$/g, '\u00A0$1');
+      // Dùng span whitespace-nowrap với khoảng trắng thường (tránh \u00A0 bị rộng gấp đôi trong font SVN-Pentastic)
+      const escaped = String(text || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+      return escaped
+        .replace(/,\s+([^\s<]+)\s+([^\s<]+)/g, ', <span class="whitespace-nowrap">$1 $2</span>')
+        .replace(/\s+([^\s<]+)\s+([^\s<]+[.!?])$/, ' <span class="whitespace-nowrap">$1 $2</span>');
     }
 
     function pickEncourageQuote() {
@@ -3017,7 +3021,7 @@
         title.textContent = `Đang hoàn thành Mức ${info.currentLevel} (${info.inLevel}/${info.span} từ)`;
       }
       if (!keepQuote || !quote.textContent.trim()) {
-        quote.textContent = pickEncourageQuote();
+        quote.innerHTML = pickEncourageQuote();
       }
     }
 
@@ -3113,7 +3117,7 @@
     });
     document.getElementById('btnMoreEncourage')?.addEventListener('click', () => {
       const q = document.getElementById('congratsQuote');
-      if (q) q.textContent = pickEncourageQuote();
+      if (q) q.innerHTML = pickEncourageQuote();
     });
     document.getElementById('btnCloseCongrats')?.addEventListener('click', () => {
       document.getElementById('levelCongratsModal')?.classList.add('hidden');
