@@ -1,0 +1,421 @@
+{
+  "poems": [
+    {
+      "id": "cn_nhantamsinhnhatniem",
+      "title": "Nhân tâm sinh nhất niệm (人心生一念)",
+      "author": "Tăng Quảng Hiền Văn",
+      "script": "Cổ ngữ · Đính chính",
+      "lines": [
+        {
+          "han": "人心生一念，天地盡皆知。",
+          "hv": "Nhân tâm sinh nhất niệm, thiên địa tận giai tri."
+        },
+        {
+          "han": "善惡若無報，乾坤必有私。",
+          "hv": "Thiện ác nhược vô báo, càn khôn tất hữu tư."
+        }
+      ],
+      "vi": "Lòng người vừa khởi lên một ý niệm (tốt hay xấu), trời đất thảy đều biết hết. Nếu việc thiện hay việc ác mà không có báo ứng, thì trời đất ắt hẳn có sự thiên vị rồi.",
+      "viLines": [
+        "Lòng người vừa khởi lên một ý niệm (tốt hay xấu), trời đất thảy đều biết hết.",
+        "Nếu việc thiện hay việc ác mà không có báo ứng, thì trời đất ắt hẳn có sự thiên vị rồi."
+      ],
+      "note": "Đính chính ý gốc: Đời sau thường cắt bỏ 2 câu đầu và lược mất chữ \"nhược\" (若 – nếu như), biến thành \"Thiện ác vô báo, thiên địa bất công\" để than trách. Thực chất cổ nhân dùng câu phản vấn (nếu... thì ắt hẳn...) để khẳng định sự công minh tuyệt đối của trời đất, nhắc nhở giữ tâm ngay thẳng từ trong ý niệm."
+    },
+    {
+      "id": "cn_nhanbatviky",
+      "title": "Nhân bất vi kỷ (人不為己)",
+      "author": "Tăng Quảng Hiền Văn",
+      "script": "Cổ ngữ · Đính chính",
+      "lines": [
+        {
+          "han": "人不為己，天誅地滅。",
+          "hv": "Nhân bất vi kỷ, thiên tru địa diệt."
+        }
+      ],
+      "vi": "Con người nếu không tự tu dưỡng, sửa sang bản thân mình cho tốt lên, thì sớm muộn cũng bị quy luật tự nhiên và xã hội đào thải.",
+      "viLines": [
+        "Con người nếu không tự tu dưỡng, sửa sang bản thân mình cho tốt lên, thì sớm muộn cũng bị quy luật tự nhiên và xã hội đào thải."
+      ],
+      "note": "Đính chính ý gốc: Chữ 為 ở đây đọc là \"vi\" (thanh 2 – động từ tu sửa, rèn giũa, như trong \"hành vi\"), hoàn toàn không đọc là \"vị\" (thanh 4 – vì lợi ích riêng). Đời sau cố tình đọc trại thanh điệu sang \"nhân bất vị kỷ\" để biện minh cho lối sống ích kỷ."
+    },
+    {
+      "id": "cn_nutuvotaibienthiduc",
+      "title": "Nữ tử vô tài biện thị đức (女子無才辨是德)",
+      "author": "Tùy Viên Thi Thoại · Viên Mai",
+      "script": "Cổ ngữ · Đính chính",
+      "lines": [
+        {
+          "han": "男子有德便是才，",
+          "hv": "Nam tử hữu đức tiện thị tài,"
+        },
+        {
+          "han": "女子無才辨是德。",
+          "hv": "Nữ tử vô tài biện thị đức."
+        }
+      ],
+      "vi": "Đàn ông lấy đạo đức làm gốc thì mới là người có tài thực sự (có đức trước, có tài sau); phụ nữ dù xưa kia không có tài học khoa cử nhưng biết phân biệt rạch ròi điều hay lẽ phải mới là có đức.",
+      "viLines": [
+        "Đàn ông lấy đạo đức làm gốc thì mới là người có tài thực sự (có đức trước, có tài sau),",
+        "Phụ nữ dù không có tài học khoa cử nhưng biết phân biệt rạch ròi điều hay lẽ phải mới là có đức."
+      ],
+      "note": "Đính chính ý gốc: Bản gốc thời Minh đề cao đạo đức của cả hai giới. Đời sau cắt mất vế trên và đọc trại chữ \"biện\" (辨 – phân biệt phải trái) thành chữ \"tiện\" (便 – mới là), biến lời khen trí tuệ và đức hạnh thành định kiến \"con gái không có tài mới có đức\"."
+    },
+    {
+      "id": "cn_ditrucbaoan",
+      "title": "Dĩ trực báo oán (以直報怨)",
+      "author": "Khổng Tử · Luận Ngữ (Hiến Vấn)",
+      "script": "Kinh điển · Nho gia",
+      "lines": [
+        {
+          "han": "以直報怨，以德報德。",
+          "hv": "Dĩ trực báo oán, dĩ đức báo đức."
+        }
+      ],
+      "vi": "Lấy sự công bằng, ngay thẳng mà đáp lại oán thù; lấy ân đức mà báo đáp ân đức.",
+      "viLines": [
+        "Lấy sự công bằng, ngay thẳng mà đáp lại oán thù; lấy ân đức mà báo đáp ân đức."
+      ],
+      "note": "Đính chính ý gốc: Khi học trò hỏi có nên \"dĩ đức báo oán\" (lấy ân trả oán) không, Khổng Tử đã bác bỏ ngay và dạy câu này. Người đời sau hay trích nhầm câu hỏi của học trò làm lời dạy của Khổng Tử."
+    },
+    {
+      "id": "cn_phumautai",
+      "title": "Phụ mẫu tại, bất viễn du (父母在，不遠遊)",
+      "author": "Khổng Tử · Luận Ngữ (Lý Nhân)",
+      "script": "Kinh điển · Nho gia",
+      "lines": [
+        {
+          "han": "父母在，不遠遊，遊必有方。",
+          "hv": "Phụ mẫu tại, bất viễn du, du tất hữu phương."
+        }
+      ],
+      "vi": "Cha mẹ còn sống thì không nên đi xa; nếu có đi xa thì nhất định phải báo rõ phương hướng, nơi chốn.",
+      "viLines": [
+        "Cha mẹ còn sống thì không nên đi xa; nếu có đi xa thì nhất định phải báo rõ phương hướng, nơi chốn."
+      ],
+      "note": "Đính chính ý gốc: Thường bị cắt mất vế sau (\"du tất hữu phương\"), khiến nhiều người hiểu lầm là cổ nhân cấm đoán con cái ra ngoài lập nghiệp. Thực chất lời dạy khuyên người con luôn giữ liên lạc, báo rõ địa chỉ để cha mẹ yên lòng."
+    },
+    {
+      "id": "cn_duynutudutieunhan",
+      "title": "Duy nữ tử dữ tiểu nhân vi nan dưỡng (唯女子與小人為難養也)",
+      "author": "Khổng Tử · Luận Ngữ (Dương Hóa)",
+      "script": "Kinh điển · Nho gia",
+      "lines": [
+        {
+          "han": "唯女子與小人為難養也，",
+          "hv": "Duy nữ tử dữ tiểu nhân vi nan dưỡng dã,"
+        },
+        {
+          "han": "近之則不遜，遠之則怨。",
+          "hv": "Cận chi tắc bất tốn, viễn chi tắc oán."
+        }
+      ],
+      "vi": "Chỉ có cung tần trong nội cung và kẻ hầu cận là khó giữ chừng mực trong cách đối đãi: gần gũi quá thì họ sinh nhờn, xa cách quá thì họ oán trách.",
+      "viLines": [
+        "Chỉ có cung tần trong nội cung và kẻ hầu cận là khó giữ chừng mực trong cách đối đãi:",
+        "Gần gũi quá thì họ sinh nhờn, xa cách quá thì họ oán trách."
+      ],
+      "note": "Đính chính ý gốc: Trong ngữ cảnh trị quốc thời xưa, \"nữ tử\" chỉ phi tần hậu cung và \"tiểu nhân\" (đối lập với tầng lớp cai trị quân tử) chỉ hoạn quan, nô tì. Khổng Tử khuyên bậc vua chúa giữ chừng mực với người hầu cận, không hề miệt thị phụ nữ nói chung."
+    },
+    {
+      "id": "cn_bathieuhuutam",
+      "title": "Bất hiếu hữu tam, vô hậu vi đại (不孝有三，無後為大)",
+      "author": "Mạnh Tử · Ly Lâu Thượng",
+      "script": "Kinh điển · Nho gia",
+      "lines": [
+        {
+          "han": "不孝有三，無後為大。",
+          "hv": "Bất hiếu hữu tam, vô hậu vi đại."
+        }
+      ],
+      "vi": "Có ba điều bất hiếu, trong đó không làm tròn bổn phận của người làm con (hậu bối) là tội lớn nhất.",
+      "viLines": [
+        "Có ba điều bất hiếu, trong đó không làm tròn bổn phận của người làm con (hậu bối) là tội lớn nhất."
+      ],
+      "note": "Đính chính ý gốc: Theo chú giải kinh điển của Triệu Kỳ thời Hán, \"vô hậu\" nghĩa là không làm tròn trách nhiệm của bậc hậu bối (thấy cha mẹ làm điều sai trái mà không can ngăn, để cha mẹ rơi vào bất nghĩa), không phải ép buộc sinh con trai nối dõi."
+    },
+    {
+      "id": "cn_toidocphunhantam",
+      "title": "Tối độc phụ nhân tâm (最毒負人心)",
+      "author": "Phong Thần Diễn Nghĩa · Dân gian cổ",
+      "script": "Điển tích · Văn học",
+      "lines": [
+        {
+          "han": "青竹蛇兒口，黃蜂尾後針。",
+          "hv": "Thanh trúc xà nhi khẩu, hoàng phong vĩ hậu châm."
+        },
+        {
+          "han": "兩般皆不毒，最毒負人心。",
+          "hv": "Lưỡng ban giai bất độc, tối độc phụ nhân tâm."
+        }
+      ],
+      "vi": "Miệng rắn lục xanh, nọc đuôi ong vàng. Cả hai thứ đó đều chưa độc, độc nhất là lòng kẻ phụ bạc.",
+      "viLines": [
+        "Miệng rắn lục xanh, nọc đuôi ong vàng.",
+        "Cả hai thứ đó đều chưa độc, độc nhất là lòng kẻ phụ bạc."
+      ],
+      "note": "Đính chính ý gốc: Đây vốn là lời than trách của Khương Tử Nha dành cho người vợ tham phú phụ bần Mã thị. Chữ gốc là \"phụ\" (負 – phụ bạc, phản bội), về sau bị đọc trại đồng âm thành \"phụ\" (婦 – đàn bà) để quy chụp phụ nữ."
+    },
+    {
+      "id": "cn_thiendaovothan",
+      "title": "Thiên đạo vô thân (天道無親)",
+      "author": "Lão Tử · Đạo Đức Kinh (Chương 79)",
+      "script": "Kinh điển · Đạo gia",
+      "lines": [
+        {
+          "han": "天道無親，常與善人。",
+          "hv": "Thiên đạo vô thân, thường dữ thiện nhân."
+        }
+      ],
+      "vi": "Đạo trời không thiên vị thân quen với riêng ai, nhưng luôn đứng về phía người lương thiện.",
+      "viLines": [
+        "Đạo trời không thiên vị thân quen với riêng ai, nhưng luôn đứng về phía người lương thiện."
+      ],
+      "note": "Đính chính ý gốc: Chữ \"vô thân\" (無親) nghĩa là không có sự thiên vị riêng tư, công bằng với vạn vật, thường bị hiểu nhầm thành trời đất vô tình, lạnh lùng."
+    },
+    {
+      "id": "cn_tuunhucxuyentrang",
+      "title": "Tửu nhục xuyên tràng quá (酒肉穿腸過)",
+      "author": "Tế Công Hòa Thượng",
+      "script": "Thiền ngữ · Tu hành",
+      "lines": [
+        {
+          "han": "酒肉穿腸過，佛祖心中留。",
+          "hv": "Tửu nhục xuyên tràng quá, Phật tổ tâm trung lưu."
+        },
+        {
+          "han": "世人若學我，如同進魔道。",
+          "hv": "Thế nhân nhược học ngã, như đồng tiến ma đạo."
+        }
+      ],
+      "vi": "Rượu thịt đi qua ruột, Phật tổ ở trong tâm. Người đời nếu bắt chước ta, thì chẳng khác nào bước vào ma đạo.",
+      "viLines": [
+        "Rượu thịt đi qua ruột, Phật tổ ở trong tâm.",
+        "Người đời nếu bắt chước ta, thì chẳng khác nào bước vào ma đạo."
+      ],
+      "note": "Đính chính ý gốc: Người đời thường cắt bỏ hai câu sau để tự biện minh cho việc ăn uống buông thả mà vẫn nhận mình tu tâm. Bậc chân tu đạt cảnh giới cao mới không chấp hình thức, người thường bắt chước sẽ đánh mất giới luật."
+    },
+    {
+      "id": "cn_ngosinhdahuunhai",
+      "title": "Ngô sinh dã hữu nhai (吾生也有涯)",
+      "author": "Trang Tử · Nam Hoa Kinh (Dưỡng Sinh Chủ)",
+      "script": "Kinh điển · Đạo gia",
+      "lines": [
+        {
+          "han": "吾生也有涯，而知也無涯。",
+          "hv": "Ngô sinh dã hữu nhai, nhi tri dã vô nhai."
+        },
+        {
+          "han": "以有涯隨無涯，殆已！",
+          "hv": "Dĩ hữu nhai tùy vô nhai, đãi dĩ!"
+        }
+      ],
+      "vi": "Đời người thì có giới hạn, mà tri thức thì vô hạn. Lấy cái hữu hạn để chạy theo cái vô hạn, thì nguy hiểm và mệt mỏi lắm!",
+      "viLines": [
+        "Đời người thì có giới hạn, mà tri thức thì vô hạn.",
+        "Lấy cái hữu hạn để chạy theo cái vô hạn, thì nguy hiểm và mệt mỏi lắm!"
+      ],
+      "note": "Đính chính ý gốc: Thường bị cắt mất câu cuối, biến lời khuyên biết chọn lọc tinh hoa để dưỡng sinh và học tập của Trang Tử thành lời cổ súy chạy theo kiến thức mù quáng, quá sức."
+    },
+    {
+      "id": "cn_nannhannangnhan",
+      "title": "Nan nhẫn năng nhẫn, nan hành năng hành (難忍能忍，難行能行)",
+      "author": "Đại sư Lý Hồng Chí · Chuyển Pháp Luân",
+      "script": "Tu luyện · Châm ngôn",
+      "lines": [
+        {
+          "han": "難忍能忍，難行能行。",
+          "hv": "Nan nhẫn năng nhẫn, nan hành năng hành."
+        }
+      ],
+      "vi": "Điều khó nhẫn nhịn mà vẫn có thể nhẫn nhịn được, việc khó làm được mà vẫn có thể làm được.",
+      "viLines": [
+        "Điều khó nhẫn nhịn mà vẫn có thể nhẫn nhịn được, việc khó làm được mà vẫn có thể làm được."
+      ],
+      "note": "Ngữ cảnh: Cái \"nhẫn\" trong tu luyện không phải sự cam chịu yếu đuối bên ngoài, mà là khả năng giữ tâm bất động, buông bỏ chấp trước trước những khảo nghiệm tâm tính khó vượt qua. (Chữ 行 đọc là \"hành\" – thực hành)."
+    },
+    {
+      "id": "cn_kysobatduc",
+      "title": "Kỷ sở bất dục, vật thi ư nhân (己所不欲，勿施於人)",
+      "author": "Khổng Tử · Luận Ngữ (Vệ Linh Công)",
+      "script": "Kinh điển · Nho gia",
+      "lines": [
+        {
+          "han": "己所不欲，勿施於人。",
+          "hv": "Kỷ sở bất dục, vật thi ư nhân."
+        }
+      ],
+      "vi": "Điều gì chính bản thân mình không muốn, thì đừng làm (áp đặt) cho người khác.",
+      "viLines": [
+        "Điều gì chính bản thân mình không muốn, thì đừng làm (áp đặt) cho người khác."
+      ],
+      "note": "Ngữ cảnh: Khi học trò Tử Cống hỏi một chữ có thể thực hành suốt đời, Khổng Tử đáp là chữ \"Thứ\" (恕 – lòng bao dung, đặt mình vào vị trí người khác) và giải thích bằng quy tắc vàng này."
+    },
+    {
+      "id": "cn_thuongsivandao",
+      "title": "Thượng sĩ văn đạo (上士聞道)",
+      "author": "Lão Tử · Đạo Đức Kinh (Chương 41)",
+      "script": "Kinh điển · Đạo gia",
+      "lines": [
+        {
+          "han": "上士聞道，勤而行之；",
+          "hv": "Thượng sĩ văn đạo, cần nhi hành chi;"
+        },
+        {
+          "han": "中士聞道，若存若亡；",
+          "hv": "Trung sĩ văn đạo, nhược tồn nhược vong;"
+        },
+        {
+          "han": "下士聞道，大笑之。不笑不足以為道。",
+          "hv": "Hạ sĩ văn đạo, đại tiếu chi. Bất tiếu bất túc dĩ vi đạo."
+        }
+      ],
+      "vi": "Bậc thượng sĩ nghe được Đạo liền chuyên cần thực hành; bậc trung sĩ nghe Đạo thì nửa tin nửa ngờ, lúc nhớ lúc quên; kẻ hạ sĩ nghe Đạo thì cười nhạo ầm ĩ. Nếu kẻ hạ sĩ không cười nhạo thì đó chưa đủ để gọi là Đạo chân chính!",
+      "viLines": [
+        "Bậc thượng sĩ (người trí tuệ, căn cơ cao) nghe được Đạo liền chuyên cần thực hành;",
+        "Bậc trung sĩ nghe Đạo thì nửa tin nửa ngờ, lúc nhớ lúc quên;",
+        "Kẻ hạ sĩ nghe Đạo thì cười nhạo ầm ĩ. Nếu kẻ hạ sĩ không cười nhạo thì đó chưa đủ để gọi là Đạo chân chính!"
+      ],
+      "note": "Ngữ cảnh: Lão Tử chỉ ra 3 thái độ của con người trước chân lý cao thâm: chân lý lớn thường vượt ra ngoài cái thấy hạn hẹp của người thường nên dễ bị đám đông cười chê, nhưng người có trí tuệ lập tức thực hành ngay không do dự."
+    },
+    {
+      "id": "cn_thuongthiennhuocthuy",
+      "title": "Thượng thiện nhược thủy (上善若水)",
+      "author": "Lão Tử · Đạo Đức Kinh (Chương 8)",
+      "script": "Kinh điển · Đạo gia",
+      "lines": [
+        {
+          "han": "上善若水。",
+          "hv": "Thượng thiện nhược thủy."
+        },
+        {
+          "han": "水善利萬物而不爭，處眾人之所惡，故幾於道。",
+          "hv": "Thủy thiện lợi vạn vật nhi bất tranh, xử chúng nhân chi sở ố, cố cơ ư đạo."
+        }
+      ],
+      "vi": "Bậc thiện cao nhất thì giống như nước. Nước khéo làm lợi cho muôn vật mà không tranh giành, luôn chịu ở chỗ thấp trũng mà mọi người ghét bỏ, cho nên nước gần với Đạo nhất.",
+      "viLines": [
+        "Bậc thiện cao nhất thì giống như nước.",
+        "Nước khéo làm lợi cho muôn vật mà không tranh giành, luôn chịu ở chỗ thấp trũng mà mọi người ghét bỏ, cho nên nước gần với Đạo nhất."
+      ],
+      "note": "Ngữ cảnh: Triết lý \"bất tranh\" (không tranh giành) và khiêm hạ của Lão Tử: nước mềm mại, âm thầm nuôi dưỡng vạn vật mà không khoe công. (Lưu ý: chữ 惡 ở đây đọc là \"ố\" – ghét bỏ, không đọc là \"ác\")."
+    },
+    {
+      "id": "cn_trinhangiatri",
+      "title": "Tri nhân giả trí, tự tri giả minh (知人者智，自知者明)",
+      "author": "Lão Tử · Đạo Đức Kinh (Chương 33)",
+      "script": "Kinh điển · Đạo gia",
+      "lines": [
+        {
+          "han": "知人者智，自知者明；",
+          "hv": "Tri nhân giả trí, tự tri giả minh;"
+        },
+        {
+          "han": "勝人者有力，自勝者強。",
+          "hv": "Thắng nhân giả hữu lực, tự thắng giả cường."
+        }
+      ],
+      "vi": "Hiểu được người khác là người có trí tuệ, tự hiểu thấu chính mình mới là người sáng suốt; thắng được người khác là người có sức mạnh, chiến thắng được chính mình mới là người thực sự mạnh mẽ.",
+      "viLines": [
+        "Hiểu được người khác là người có trí tuệ, tự hiểu thấu chính mình mới là người sáng suốt;",
+        "Thắng được người khác là người có sức mạnh, chiến thắng được chính mình mới là người thực sự mạnh mẽ."
+      ],
+      "note": "Ngữ cảnh: Cổ nhân phân biệt hai tầng bậc nhận thức: hướng ra ngoài để hiểu và thắng người khác mới dừng ở mức \"trí\" và \"lực\"; quay vào bên trong để vượt qua khuyết điểm của bản thân mới đạt tới \"minh\" (sáng suốt) và \"cường\" (bản lĩnh kiên cường)."
+    },
+    {
+      "id": "cn_thienlychihanh",
+      "title": "Thiên lý chi hành, thủy ư túc hạ (千里之行，始於足下)",
+      "author": "Lão Tử · Đạo Đức Kinh (Chương 64)",
+      "script": "Kinh điển · Đạo gia",
+      "lines": [
+        {
+          "han": "合抱之木，生於毫末；",
+          "hv": "Hợp bão chi mộc, sinh ư hào mạt;"
+        },
+        {
+          "han": "九層之臺，起於累土；",
+          "hv": "Cửu tầng chi đài, khởi ư lũy thổ;"
+        },
+        {
+          "han": "千里之行，始於足下。",
+          "hv": "Thiên lý chi hành, thủy ư túc hạ."
+        }
+      ],
+      "vi": "Cây to một người ôm sinh ra từ cái mầm nhỏ xíu; đài cao chín tầng khởi đầu từ một sọt đất đắp; hành trình ngàn dặm bắt đầu từ ngay dưới bước chân mình.",
+      "viLines": [
+        "Cây to một người ôm sinh ra từ cái mầm nhỏ xíu;",
+        "Đài cao chín tầng khởi đầu từ một sọt đất đắp;",
+        "Hành trình ngàn dặm bắt đầu từ ngay dưới bước chân mình."
+      ],
+      "note": "Ngữ cảnh: Nhắc nhở về giá trị của sự tích lũy bền bỉ: mọi thành tựu vĩ đại đều bắt nguồn từ những việc nhỏ bé, thiết thực nhất ở hiện tại."
+    },
+    {
+      "id": "cn_daixaonhuocchuyet",
+      "title": "Đại xảo nhược chuyết, đại biện nhược nột (大巧若拙，大辯若訥)",
+      "author": "Lão Tử · Đạo Đức Kinh (Chương 45)",
+      "script": "Kinh điển · Đạo gia",
+      "lines": [
+        {
+          "han": "大直若屈，大巧若拙，大辯若訥。",
+          "hv": "Đại trực nhược khuất, đại xảo nhược chuyết, đại biện nhược nột."
+        }
+      ],
+      "vi": "Cái thẳng tắp tột bậc trông như cong; sự khéo léo tột bậc trông như vụng về, mộc mạc; người hùng biện bậc thầy trông như người kiệm lời, chậm nói.",
+      "viLines": [
+        "Cái thẳng tắp tột bậc trông như cong; sự khéo léo tột bậc trông như vụng về, mộc mạc; người hùng biện bậc thầy trông như người kiệm lời, chậm nói."
+      ],
+      "note": "Ngữ cảnh: Vẻ đẹp của sự phản phác quy chân (trở về với sự mộc mạc, chân thật): người đạt tới trí tuệ và tài năng chín muồi không phô trương hoa mỹ bên ngoài mà giữ vẻ điềm đạm, khiêm nhường."
+    },
+    {
+      "id": "cn_duyenkhoitactu",
+      "title": "Duyên khởi tắc tụ, duyên tận tắc tán (緣起則聚，緣盡則散)",
+      "author": "Cổ ngữ · Triết lý Phật gia",
+      "script": "Cổ ngữ · Triết lý duyên",
+      "lines": [
+        {
+          "han": "緣起則聚，緣盡則散。",
+          "hv": "Duyên khởi tắc tụ, duyên tận tắc tán."
+        }
+      ],
+      "vi": "Khi nhân duyên khởi sinh thì người ta gặp gỡ, hội tụ bên nhau; khi nhân duyên đã hết thì tự nhiên chia ly, tan rã.",
+      "viLines": [
+        "Khi nhân duyên khởi sinh thì người ta gặp gỡ, hội tụ bên nhau; khi nhân duyên đã hết thì tự nhiên chia ly, tan rã."
+      ],
+      "note": "Ngữ cảnh: Khuyên con người biết thuận theo tự nhiên trong các mối quan hệ: trân trọng khi đang có duyên gặp gỡ và giữ tâm bình thản, không cưỡng cầu hay bi lụy khi duyên đã tận."
+    },
+    {
+      "id": "cn_vosocaunhitudac",
+      "title": "Vô sở cầu nhi tự đắc (無所求而自得)",
+      "author": "Đại sư Lý Hồng Chí · Chuyển Pháp Luân",
+      "script": "Tu luyện · Châm ngôn",
+      "lines": [
+        {
+          "han": "無所求而自得。",
+          "hv": "Vô sở cầu nhi tự đắc."
+        }
+      ],
+      "vi": "Không ôm giữ tâm truy cầu (chấp trước vào danh, lợi, kết quả) thì lại tự nhiên đạt được những gì xứng đáng thuộc về mình.",
+      "viLines": [
+        "Không ôm giữ tâm truy cầu (chấp trước vào danh, lợi, kết quả) thì lại tự nhiên đạt được những gì xứng đáng thuộc về mình."
+      ],
+      "note": "Ngữ cảnh: Nguyên lý tu luyện cốt lõi về việc buông bỏ tâm hữu cầu: khi con người quá truy cầu và tính toán được mất thì tâm bất an; ngược lại, khi giữ tâm thanh tịnh, thuận theo tự nhiên làm điều thiện thì thành quả tự nhiên đến."
+    },
+    {
+      "id": "cn_oanoantuongbao",
+      "title": "Oan oan tương báo hà thời liễu (冤冤相報何時了)",
+      "author": "Tăng Quảng Hiền Văn · Phật gia",
+      "script": "Cổ ngữ · Nhân quả",
+      "lines": [
+        {
+          "han": "冤冤相報何時了。",
+          "hv": "Oan oan tương báo hà thời liễu."
+        }
+      ],
+      "vi": "Oán thù cứ lấy oán thù mà báo đáp qua lại lẫn nhau, thì biết đến bao giờ mới chấm dứt được?",
+      "viLines": [
+        "Oán thù cứ lấy oán thù mà báo đáp qua lại lẫn nhau, thì biết đến bao giờ mới chấm dứt được?"
+      ],
+      "note": "Ngữ cảnh: Nhắc nhở về vòng luẩn quẩn của luật nhân quả: nếu bị tổn thương mà dùng thù hận để trả đũa thì nợ nghiệp càng chồng chất; chỉ có lòng bao dung, thiện giải và nhẫn nhịn mới hóa giải tận gốc ân oán."
+    }
+  ]
+}
