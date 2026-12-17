@@ -1,12 +1,6 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P2WCW8K3"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ngôn Ngữ &amp; Cảm Xúc — Học Tiếng Anh &amp; Tiếng Trung qua Typography &amp; Âm Thanh</title>
@@ -1532,9 +1526,28 @@
       border-color: rgba(15, 23, 42, 0.16) !important;
       color: #0f172a !important;
     }
-    body.theme-light #levelCongratsModal .congrats-quote,
-    body.theme-rain #levelCongratsModal .congrats-quote {
-      color: #475569 !important;
+    #levelCongratsModal .congrats-quote {
+      color: var(--theme-opposite-accent-text, var(--theme-accent-text, #fcd34d)) !important;
+    }
+    #levelCongratsModal .congrats-lvl-chip {
+      background-color: rgba(255, 255, 255, 0.06);
+      color: #cbd5e1;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+    #levelCongratsModal .congrats-lvl-chip:hover:not(:disabled) {
+      background-color: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+    }
+    body.theme-light #levelCongratsModal .congrats-lvl-chip,
+    body.theme-rain #levelCongratsModal .congrats-lvl-chip {
+      background-color: rgba(15, 23, 42, 0.06);
+      color: #334155;
+      border-color: rgba(15, 23, 42, 0.16);
+    }
+    body.theme-light #levelCongratsModal .congrats-lvl-chip:hover:not(:disabled),
+    body.theme-rain #levelCongratsModal .congrats-lvl-chip:hover:not(:disabled) {
+      background-color: rgba(15, 23, 42, 0.12);
+      color: #0f172a;
     }
     body.theme-light #levelCongratsModal #btnMoreEncourage,
     body.theme-rain #levelCongratsModal #btnMoreEncourage {
@@ -2209,16 +2222,19 @@
 
   <!-- LEVEL CONGRATS MODAL -->
   <div id="levelCongratsModal" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="congratsTitle">
-    <div class="w-full max-w-md md:max-w-[540px] rounded-2xl bg-slate-900/95 border border-white/15 p-5 sm:p-6 md:p-7 shadow-2xl text-center">
+    <div class="w-full max-w-md md:max-w-[560px] rounded-2xl bg-slate-900/95 border border-white/15 p-5 sm:p-6 md:p-7 shadow-2xl text-center">
       <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
-        <div id="congratsTabsRow" class="flex flex-wrap items-center gap-1.5"></div>
-        <span id="congratsBadge" class="inline-block px-3 py-1 rounded-full text-[11px] font-extrabold tracking-wide shrink-0" style="background-color: var(--theme-accent-bg); color: var(--theme-accent-text); border: 1px solid var(--theme-accent-border);">✨ ĐÃ ĐẠT MỨC 1</span>
+        <div id="congratsTabsRow" class="flex items-center gap-1.5 text-left"></div>
+        <span id="congratsBadge" class="inline-block px-3 py-1 rounded-full text-[11px] font-extrabold tracking-wide shrink-0" style="background-color: var(--theme-accent-bg); color: var(--theme-accent-text); border: 1px solid var(--theme-accent-border);">🌱 TIẾN ĐỘ MỨC 1 · 0%</span>
       </div>
       <h2 id="congratsTitle" class="text-lg sm:text-xl md:text-[22px] font-bold mb-3" style="color: var(--theme-accent-text, #fcd34d);">Chúc mừng bạn đã đạt Mức 1!</h2>
-      <p id="congratsQuote" class="congrats-quote font-encourage text-[36px] sm:text-[40px] md:text-[43px] italic text-slate-200 leading-[1.35] mb-6"></p>
-      <div class="flex items-center justify-center gap-2.5">
-        <button id="btnMoreEncourage" type="button" class="px-4 py-2 rounded-xl text-xs md:text-[13px] font-semibold bg-white/10 hover:bg-white/15 text-slate-200 border border-white/15 transition-all cursor-pointer">Thêm khích lệ</button>
-        <button id="btnCloseCongrats" type="button" class="theme-solid-btn px-4 py-2 rounded-xl text-xs md:text-[13px] font-bold transition-all cursor-pointer">Tiếp tục học</button>
+      <p id="congratsQuote" class="congrats-quote font-encourage text-[36px] sm:text-[40px] md:text-[43px] italic leading-[1.35] mb-6"></p>
+      <div id="congratsFooterRow" class="flex flex-wrap items-center justify-center gap-2.5">
+        <div id="congratsAchievedNav" class="hidden flex-wrap items-center gap-1.5"></div>
+        <div id="congratsActionBtns" class="flex items-center gap-2.5">
+          <button id="btnMoreEncourage" type="button" class="px-4 py-2 rounded-xl text-xs md:text-[13px] font-semibold bg-white/10 hover:bg-white/15 text-slate-200 border border-white/15 transition-all cursor-pointer">Thêm khích lệ</button>
+          <button id="btnCloseCongrats" type="button" class="theme-solid-btn px-4 py-2 rounded-xl text-xs md:text-[13px] font-bold transition-all cursor-pointer">Tiếp tục học</button>
+        </div>
       </div>
     </div>
   </div>
@@ -3191,42 +3207,90 @@
       return formatEncourageQuote(ENCOURAGE_QUOTES[idx]);
     }
 
+    let congratsAchievedPage = 0;
+
     function renderCongratsModalView(focusTab, achievedLvl, info, keepQuote = false) {
       const tabsRow = document.getElementById('congratsTabsRow');
       const badge = document.getElementById('congratsBadge');
       const title = document.getElementById('congratsTitle');
       const quote = document.getElementById('congratsQuote');
+      const footerRow = document.getElementById('congratsFooterRow');
+      const achievedNav = document.getElementById('congratsAchievedNav');
       if (!tabsRow || !badge || !title || !quote) return;
 
-      const tabs = [];
+      // h1 & h2: Trên cùng bên trái chỉ hiển thị chữ thông báo bình thường (không phải nút, không kích được)
+      tabsRow.innerHTML = `<span class="text-xs sm:text-[13px] font-semibold opacity-80 select-none">Đang hoàn thành Mức ${info.currentLevel}</span>`;
+
+      // Trên cùng bên phải luôn giữ badge tiến độ của mức tiếp theo / mức hiện tại
+      badge.textContent = `🌱 TIẾN ĐỘ MỨC ${info.currentLevel} · ${info.pct}%`;
+
       if (info.achievedLevels >= 1) {
-        const showAchieved = achievedLvl || info.achievedLevels;
-        tabs.push({ id: 'achieved', label: `Đã đạt Mức ${showAchieved}`, lvl: showAchieved });
-      }
-      tabs.push({ id: 'current', label: `Đang hoàn thành Mức ${info.currentLevel}`, lvl: info.currentLevel });
+        const activeLvl = Math.min(info.achievedLevels, Math.max(1, achievedLvl || info.achievedLevels));
+        const milestone = MILESTONE_TITLES.find(m => m.words === getLevelThreshold(activeLvl));
+        title.textContent = milestone
+          ? `Chúc mừng bạn đã đạt Mức ${activeLvl} · ${milestone.title}!`
+          : `Chúc mừng bạn đã đạt Mức ${activeLvl}!`;
 
-      tabsRow.innerHTML = tabs.map(t => {
-        const active = t.id === focusTab;
-        return `<button type="button" data-congrats-tab="${t.id}" data-lvl="${t.lvl}" class="px-3 py-1 rounded-full text-[11px] font-bold border transition-all cursor-pointer ${
-          active ? 'theme-solid-btn border-transparent' : 'bg-white/5 text-slate-400 border-white/15 hover:text-white'
-        }">${t.label}</button>`;
-      }).join('');
+        // h3: Khi có >= 1 mức hoàn thành -> hiển thị ở dưới cùng bên trái (tối đa 3 mức, >3 mức có Back/Next) và đẩy cụm nút qua phải
+        if (footerRow && achievedNav) {
+          footerRow.classList.remove('justify-center');
+          footerRow.classList.add('justify-between');
+          achievedNav.classList.remove('hidden');
+          achievedNav.classList.add('flex');
 
-      tabsRow.querySelectorAll('button').forEach(btn => {
-        btn.addEventListener('click', () => {
-          renderCongratsModalView(btn.dataset.congratsTab, Number(btn.dataset.lvl), info, true);
-        });
-      });
+          const pageSize = 3;
+          const totalPages = Math.ceil(info.achievedLevels / pageSize);
+          if (congratsAchievedPage >= totalPages) congratsAchievedPage = Math.max(0, totalPages - 1);
+          if (congratsAchievedPage < 0) congratsAchievedPage = 0;
 
-      if (focusTab === 'achieved' && info.achievedLevels >= 1) {
-        const lvl = achievedLvl || info.achievedLevels;
-        const milestone = MILESTONE_TITLES.find(m => m.words === getLevelThreshold(lvl));
-        badge.textContent = milestone ? `✨ ĐÃ ĐẠT MỨC ${lvl} · ${milestone.title.toUpperCase()}` : `✨ ĐÃ ĐẠT MỨC ${lvl}`;
-        title.textContent = `Chúc mừng bạn đã đạt Mức ${lvl}!`;
+          const startLvl = congratsAchievedPage * pageSize + 1;
+          const endLvl = Math.min(info.achievedLevels, startLvl + pageSize - 1);
+          const parts = [];
+
+          if (info.achievedLevels > pageSize) {
+            const prevDisabled = congratsAchievedPage === 0;
+            parts.push(`<button type="button" data-congrats-nav="prev" ${prevDisabled ? 'disabled' : ''} class="congrats-lvl-chip px-2 py-1 rounded-lg text-[11px] font-semibold transition-all ${prevDisabled ? 'opacity-40 cursor-not-allowed' : 'cursor-pointer'}">‹ Back</button>`);
+          }
+
+          for (let lvl = startLvl; lvl <= endLvl; lvl += 1) {
+            const isSelected = lvl === activeLvl;
+            parts.push(`<button type="button" data-congrats-achieved-lvl="${lvl}" class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all cursor-pointer ${
+              isSelected ? 'theme-solid-btn border border-transparent' : 'congrats-lvl-chip'
+            }">Mức ${lvl} ✓</button>`);
+          }
+
+          if (info.achievedLevels > pageSize) {
+            const nextDisabled = congratsAchievedPage >= totalPages - 1;
+            parts.push(`<button type="button" data-congrats-nav="next" ${nextDisabled ? 'disabled' : ''} class="congrats-lvl-chip px-2 py-1 rounded-lg text-[11px] font-semibold transition-all ${nextDisabled ? 'opacity-40 cursor-not-allowed' : 'cursor-pointer'}">Next ›</button>`);
+          }
+
+          achievedNav.innerHTML = parts.join('');
+
+          achievedNav.querySelectorAll('[data-congrats-achieved-lvl]').forEach(btn => {
+            btn.addEventListener('click', () => {
+              renderCongratsModalView('achieved', Number(btn.dataset.congratsAchievedLvl), info, true);
+            });
+          });
+          achievedNav.querySelectorAll('[data-congrats-nav]').forEach(btn => {
+            btn.addEventListener('click', () => {
+              if (btn.disabled) return;
+              congratsAchievedPage += btn.dataset.congratsNav === 'next' ? 1 : -1;
+              renderCongratsModalView('achieved', activeLvl, info, true);
+            });
+          });
+        }
       } else {
-        badge.textContent = `🌱 TIẾN ĐỘ MỨC ${info.currentLevel} · ${info.pct}%`;
+        // h3: Chưa có mức nào hoàn thành -> không có nút bên trái, cụm nút giữ ở giữa như hiện tại
         title.textContent = `Đang hoàn thành Mức ${info.currentLevel} (${info.inLevel}/${info.span} từ)`;
+        if (footerRow && achievedNav) {
+          footerRow.classList.remove('justify-between');
+          footerRow.classList.add('justify-center');
+          achievedNav.classList.add('hidden');
+          achievedNav.classList.remove('flex');
+          achievedNav.innerHTML = '';
+        }
       }
+
       if (!keepQuote || !quote.textContent.trim()) {
         quote.innerHTML = pickEncourageQuote();
       }
@@ -3235,8 +3299,16 @@
     function openCongratsModal(focusTab = 'achieved', achievedLvl = null) {
       const learnedCount = Object.keys(state.notebook.learned || {}).length;
       const info = computeLevelProgress(learnedCount);
+      const targetLvl = info.achievedLevels >= 1
+        ? Math.min(info.achievedLevels, Math.max(1, achievedLvl || info.achievedLevels))
+        : null;
+      if (targetLvl) {
+        congratsAchievedPage = Math.floor((targetLvl - 1) / 3);
+      } else {
+        congratsAchievedPage = 0;
+      }
       const tab = (focusTab === 'achieved' && info.achievedLevels >= 1) ? 'achieved' : 'current';
-      renderCongratsModalView(tab, achievedLvl || info.achievedLevels, info);
+      renderCongratsModalView(tab, targetLvl, info);
       document.getElementById('levelCongratsModal').classList.remove('hidden');
     }
 
@@ -4832,12 +4904,32 @@
       msg.classList.remove('hidden');
     });
 
+    function decodeSyncPayload(inputStr) {
+      const trimmed = String(inputStr || '').trim();
+      if (!trimmed) throw new Error('Empty');
+      if (trimmed.startsWith('{')) {
+        return JSON.parse(trimmed);
+      }
+      let cleaned = trimmed.replace(/^["'`\s]+|["'`\s]+$/g, '').replace(/\s+/g, '').replace(/-/g, '+').replace(/_/g, '/');
+      const pad = cleaned.length % 4;
+      if (pad === 2) cleaned += '==';
+      else if (pad === 3) cleaned += '=';
+      const bin = atob(cleaned);
+      try {
+        return JSON.parse(decodeURIComponent(escape(bin)));
+      } catch (_) {
+        return JSON.parse(bin);
+      }
+    }
+
     document.getElementById('btnImportCode').addEventListener('click', () => {
-      const raw = document.getElementById('syncCodeInput').value.trim();
+      const raw = document.getElementById('syncCodeInput').value;
       const msg = document.getElementById('syncStatusMsg');
       try {
-        const decoded = JSON.parse(decodeURIComponent(escape(atob(raw))));
-        if (!decoded || typeof decoded !== 'object' || !decoded.learned) throw new Error('Invalid');
+        const decoded = decodeSyncPayload(raw);
+        if (!decoded || typeof decoded !== 'object' || !decoded.learned || typeof decoded.learned !== 'object') {
+          throw new Error('Invalid');
+        }
         state.notebook.learned = decoded.learned;
         state.notebook.totalSeconds = Number(decoded.totalSeconds) || 0;
         if (decoded.themeId && THEMES.some(t => t.id === decoded.themeId)) {
@@ -4856,7 +4948,7 @@
         renderNotebookModal();
         renderAll();
         msg.className = 'text-xs mt-2 text-emerald-300';
-        msg.textContent = 'Đã khôi phục Sổ học tập thành công!';
+        msg.textContent = `Đã khôi phục Sổ học tập thành công (${Object.keys(state.notebook.learned).length} từ)!`;
       } catch (_) {
         msg.className = 'text-xs mt-2 text-rose-300';
         msg.textContent = 'Mã không hợp lệ, vui lòng kiểm tra lại.';
@@ -5118,11 +5210,13 @@
     function applyThemePalette() {
       const theme = THEMES.find(t => t.id === state.themeId) || THEMES[0];
       const pal = (theme.palettes && (state.mood === 'upbeat' ? theme.palettes.upbeat : theme.palettes.calm)) || THEMES[0].palettes.calm;
+      const oppositePal = (theme.palettes && (state.mood === 'upbeat' ? theme.palettes.calm : theme.palettes.upbeat)) || THEMES[0].palettes.upbeat;
       const rootStyle = document.documentElement.style;
       rootStyle.setProperty('--theme-card-bg', pal.cardBg);
       rootStyle.setProperty('--theme-card-border', pal.cardBorder);
       rootStyle.setProperty('--theme-accent-bg', pal.accentBg);
       rootStyle.setProperty('--theme-accent-text', pal.accentText);
+      rootStyle.setProperty('--theme-opposite-accent-text', oppositePal.accentText);
       rootStyle.setProperty('--theme-accent-border', pal.accentBorder);
       rootStyle.setProperty('--theme-accent-solid', pal.solid);
       rootStyle.setProperty('--theme-accent-solid-text', pal.solidText);
