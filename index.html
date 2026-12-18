@@ -2683,14 +2683,15 @@
   </button>
 
 
-  <!-- FLOATING TÂM GIAO CHAT & CHALLENGE BUTTON (Compact round icon button) -->
-  <button id="btnYahooChat" type="button" class="inline-flex items-center justify-center w-10 h-10 rounded-full border shadow-xl cursor-pointer" title="Mở Tâm Giao · Thách đấu" aria-label="Mở Tâm Giao · Thách đấu">
+  <!-- FLOATING TÂM GIAO CHAT & CHALLENGE BUTTON (Compact round icon + live online counter badge) -->
+  <button id="btnYahooChat" type="button" class="inline-flex items-center justify-center w-10 h-10 rounded-full border shadow-xl cursor-pointer" title="Mở Tâm Giao · Thách đấu (Bấm để xem người đang online)" aria-label="Mở Tâm Giao · Thách đấu">
     <svg class="w-4 h-4 theme-accent-text shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
       <path d="M8 9h8"></path>
       <path d="M8 13h5"></path>
     </svg>
-    <span id="yahooUnreadDot" class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-emerald-400"></span>
+    <span id="floatingOnlineCountBadge" class="absolute -top-1 -right-1 min-w-[18px] h-[18px] px-1 rounded-full bg-emerald-500 text-slate-950 font-black text-[10px] inline-flex items-center justify-center shadow">0</span>
+    <span id="yahooUnreadDot" class="hidden absolute bottom-1 right-1 w-2 h-2 rounded-full bg-amber-400"></span>
   </button>
 
   <!-- TÂM GIAO CHAT & CHALLENGE WINDOW (THEME-ADAPTIVE) -->
@@ -2740,14 +2741,17 @@
       </button>
     </div>
 
-    <!-- Real-time Online Members Strip (h4: Only real active tabs/peers, no fake users or bots) -->
+    <!-- Real-time Online Members Strip + Live Sync Button -->
     <div class="yahoo-theme-subbar px-3 py-1.5 border-b border-white/10 shrink-0">
       <div class="flex items-center justify-between gap-1 mb-1">
         <span class="text-[10px] font-bold text-slate-400 flex items-center gap-1">
-          <span class="w-2 h-2 rounded-full bg-emerald-400 inline-block"></span>
+          <span id="tgServerStatusDot" class="w-2 h-2 rounded-full bg-amber-400 inline-block animate-pulse" title="Đang kết nối máy chủ"></span>
           <span>Người chơi đang online (<span id="chatOnlineCountBadge">0</span>):</span>
         </span>
-        <span id="chatOnlineHintText" class="text-[9px] text-slate-400">Chạm tên để mời đấu</span>
+        <button id="btnRefreshOnlineNow" type="button" class="theme-pill-active inline-flex items-center gap-1 px-2 py-0.5 rounded-full border text-[9.5px] font-bold cursor-pointer hover:brightness-105" title="Quét ngay người chơi đang online theo thời gian thực">
+          <span>↻</span>
+          <span id="chatOnlineHintText">Quét online</span>
+        </button>
       </div>
       <div id="chatOnlineMembersList" class="flex flex-wrap items-center gap-1"></div>
     </div>
@@ -6953,14 +6957,18 @@
     }
 
     function startBrickMatch(overrideOpts = null) {
+      brickGame.opponentId = null;
+      brickGame.matchSeed = null;
       if (overrideOpts) {
         if (overrideOpts.opponentType) brickGame.opponentType = overrideOpts.opponentType;
+        if (overrideOpts.opponentId) brickGame.opponentId = overrideOpts.opponentId;
         if (overrideOpts.opponentName) brickGame.opponentName = overrideOpts.opponentName;
         if (overrideOpts.opponentEmoji) brickGame.opponentEmoji = overrideOpts.opponentEmoji;
         if (overrideOpts.levelChoice) brickGame.levelChoice = overrideOpts.levelChoice;
         if (overrideOpts.direction) brickGame.direction = overrideOpts.direction;
         if (overrideOpts.wordCount) brickGame.wordCount = Number(overrideOpts.wordCount) || 10;
         if (overrideOpts.speed) brickGame.speed = overrideOpts.speed;
+        if (overrideOpts.matchSeed) brickGame.matchSeed = Number(overrideOpts.matchSeed);
       }
 
       stopBrickMatchLoop();
@@ -6968,9 +6976,14 @@
 
       const pool = getBrickPoolByLevelChoice(brickGame.levelChoice);
       const totalRounds = Math.max(5, Math.min(20, Number(brickGame.wordCount) || 10));
+      let rngState = brickGame.matchSeed || Math.floor(Math.random() * 999999);
+      const seededRand = () => {
+        rngState = (rngState * 1664525 + 1013904223) % 4294967296;
+        return rngState / 4294967296;
+      };
       const queue = [];
       while (queue.length < totalRounds) {
-        const batch = [...pool].sort(() => Math.random() - 0.5);
+        const batch = [...pool].sort(() => seededRand() - 0.5);
         for (const w of batch) {
           if (queue.length < totalRounds) queue.push(w);
         }
@@ -6996,7 +7009,7 @@
       document.getElementById('brickOppNameLabel').textContent = brickGame.opponentName || 'NPC';
       document.getElementById('brickNpcTag').textContent = brickGame.opponentName || 'NPC';
       document.getElementById('brickNpcFace').textContent = brickGame.opponentEmoji || '🤖';
-      document.getElementById('brickPlayerFace').textContent = '🧑';
+      document.getElementById('brickPlayerFace').textContent = chatUserProfile.avatar || '🧑';
       document.getElementById('brickTimerText').textContent = '45s';
 
       brickGame.matchTimerId = setInterval(() => {
@@ -7143,6 +7156,14 @@
           brickGame.playerScore += 1;
           brickGame.combo += 1;
           document.getElementById('brickPlayerScore').textContent = String(brickGame.playerScore);
+          if (brickGame.opponentType === 'live_pvp' && brickGame.opponentId) {
+            sendArenaPacket({
+              type: 'brick_score',
+              toId: brickGame.opponentId,
+              score: brickGame.playerScore,
+              delta: 1
+            });
+          }
           document.getElementById('brickNpcFace').textContent = '😵';
           document.getElementById('brickNpcBonkTag').classList.remove('hidden');
           const npcAv = document.getElementById('brickNpcAvatar');
@@ -7189,9 +7210,11 @@
 
         setTimeout(() => {
           if (!brickGame.active) return;
-          brickGame.npcScore += 1;
+          if (brickGame.opponentType !== 'live_pvp') {
+            brickGame.npcScore += 1;
+            document.getElementById('brickNpcScore').textContent = String(brickGame.npcScore);
+          }
           brickGame.combo = 0;
-          document.getElementById('brickNpcScore').textContent = String(brickGame.npcScore);
           document.getElementById('brickPlayerFace').textContent = '😵';
           document.getElementById('brickPlayerBonkTag').classList.remove('hidden');
 
@@ -7233,9 +7256,11 @@
       enemyProj.style.left = '14%';
       enemyProj.style.transform = 'translate(-50%, -60%) rotate(-16deg) scale(1.1)';
 
-      brickGame.npcScore += 1;
+      if (brickGame.opponentType !== 'live_pvp') {
+        brickGame.npcScore += 1;
+        document.getElementById('brickNpcScore').textContent = String(brickGame.npcScore);
+      }
       brickGame.combo = 0;
-      document.getElementById('brickNpcScore').textContent = String(brickGame.npcScore);
       document.getElementById('brickPlayerFace').textContent = '😵';
       document.getElementById('brickPlayerBonkTag').classList.remove('hidden');
 
@@ -7303,7 +7328,7 @@
         missedBox.classList.add('hidden');
       }
 
-      if (brickGame.opponentType === 'pvp') {
+      if (brickGame.opponentType === 'pvp' || brickGame.opponentType === 'live_pvp') {
         appendYahooMessage(
           'Hệ thống',
           `🏁 Kết quả kèo với ${brickGame.opponentName}: Bạn ${p} – ${n} ${brickGame.opponentName}!`,
@@ -7494,6 +7519,35 @@
         appendYahooMessage('Hệ thống', `⚡ BUZZ!!! ${senderAv} ${senderName} vừa rung chuông gọi bạn!`, 'system');
       } else if (data.type === 'challenge') {
         handleIncomingPvpChallenge(fromPeer, data.cfg);
+      } else if (data.type === 'challenge_accept') {
+        // Đối thủ đã bấm Chấp nhận kèo -> Máy của người thách đấu tự động vào trận cùng lúc!
+        const c = data.cfg || { lvl: 1, cnt: 10, dir: 'mixed', spd: 'normal', seed: Date.now() };
+        appendYahooMessage('Hệ thống', `🔥 ${senderAv} ${senderName} đã nhận kèo! Hai bên vào trận ngay!`, 'system');
+        document.getElementById('yahooChatWindow')?.classList.add('hidden');
+        state.mode = 'trap';
+        state.gameSubMode = 'brick';
+        renderAll();
+        startBrickMatch({
+          opponentType: 'live_pvp',
+          opponentId: fromPeer.id,
+          opponentName: senderName,
+          opponentEmoji: senderAv,
+          levelChoice: `lvl_${c.lvl || 1}`,
+          wordCount: c.cnt || 10,
+          direction: c.dir || 'mixed',
+          speed: c.spd || 'normal',
+          matchSeed: c.seed || 1
+        });
+      } else if (data.type === 'brick_score') {
+        // Cập nhật điểm số thực của đối thủ trên bảng tỷ số
+        if (brickGame.active && brickGame.opponentType === 'live_pvp') {
+          brickGame.npcScore = Number(data.score || 0);
+          const oppScoreEl = document.getElementById('brickNpcScore');
+          if (oppScoreEl) oppScoreEl.textContent = String(brickGame.npcScore);
+          if (data.delta > 0) {
+            setBrickToast(`⚡ ${senderName} vừa ghi điểm (${brickGame.playerScore} – ${brickGame.npcScore})!`, 'bad');
+          }
+        }
       }
     }
 
@@ -7513,7 +7567,12 @@
           })
         });
         const data = await res.json().catch(() => null);
+        const dotEl = document.getElementById('tgServerStatusDot');
         if (data && data.ok) {
+          if (dotEl) {
+            dotEl.className = 'w-2 h-2 rounded-full bg-emerald-400 inline-block';
+            dotEl.title = 'Đã kết nối máy chủ thời gian thực';
+          }
           if (typeof data.seq === 'number' && data.seq > tgLastEventSeq) {
             tgLastEventSeq = data.seq;
           }
@@ -7533,6 +7592,11 @@
           }
         }
       } catch (_) {
+        const dotEl = document.getElementById('tgServerStatusDot');
+        if (dotEl) {
+          dotEl.className = 'w-2 h-2 rounded-full bg-rose-400 inline-block';
+          dotEl.title = 'Mất kết nối máy chủ — đang thử lại';
+        }
       } finally {
         tgSyncInFlight = false;
       }
@@ -7566,7 +7630,7 @@
         win.classList.add('yahoo-buzzing');
       }
       playChimeFeedback(false);
-      const c = cfg || { lvl: 1, cnt: 10, dir: 'mixed', spd: 'normal' };
+      const c = cfg || { lvl: 1, cnt: 10, dir: 'mixed', spd: 'normal', seed: Date.now() };
       const peerName = fromPeer.displayName || fromPeer.name || 'Người chơi';
       const peerAv = fromPeer.avatar || '🧑';
       appendYahooMessage('Hệ thống', `⚡ ${peerAv} ${peerName} mời bạn đấu Ném Gạch (Mức ${c.lvl} · ${c.cnt} từ · 45s)!`, 'system');
@@ -7583,13 +7647,15 @@
           state.gameSubMode = 'brick';
           renderAll();
           startBrickMatch({
-            opponentType: 'pvp',
+            opponentType: 'live_pvp',
+            opponentId: fromPeer.id,
             opponentName: peerName,
             opponentEmoji: peerAv,
             levelChoice: `lvl_${c.lvl || 1}`,
             wordCount: c.cnt || 10,
             direction: c.dir || 'mixed',
-            speed: c.spd || 'normal'
+            speed: c.spd || 'normal',
+            matchSeed: c.seed || 1
           });
         });
         list.appendChild(acceptBtn);
@@ -7682,11 +7748,13 @@
 
       const countText = document.getElementById('chatOnlineCountText');
       const countBadge = document.getElementById('chatOnlineCountBadge');
+      const floatBadge = document.getElementById('floatingOnlineCountBadge');
       const hintText = document.getElementById('chatOnlineHintText');
       if (countText) countText.textContent = `${otherOnlineUsers.length} đang online`;
       if (countBadge) countBadge.textContent = String(otherOnlineUsers.length);
+      if (floatBadge) floatBadge.textContent = String(otherOnlineUsers.length);
       if (hintText) {
-        hintText.textContent = otherOnlineUsers.length > 0 ? 'Chạm tên để mời đấu' : 'Chưa có người khác mở trang';
+        hintText.textContent = otherOnlineUsers.length > 0 ? 'Chạm tên để mời' : 'Quét ngay';
       }
 
       const listEl = document.getElementById('chatOnlineMembersList');
@@ -7909,8 +7977,11 @@
       const codeOut = document.getElementById('yahooChallengeCodeOut');
       if (codeOut && lvlSel) {
         const payload = {
-          v: 1,
+          v: 2,
+          hostId: tgSessionId,
           host: chatUserProfile.name,
+          hostAvatar: chatUserProfile.avatar || '🧑',
+          seed: Math.floor(100000 + Math.random() * 900000),
           lvl: Number(lvlSel.value) || 1,
           cnt: Number(document.getElementById('yahooWordCount')?.value || 10),
           dir: document.getElementById('yahooDirection')?.value || 'mixed',
@@ -7962,6 +8033,13 @@
       document.getElementById(id)?.addEventListener('change', syncYahooChallengeOptions);
     });
 
+    document.getElementById('btnRefreshOnlineNow')?.addEventListener('click', async () => {
+      const hintEl = document.getElementById('chatOnlineHintText');
+      if (hintEl) hintEl.textContent = 'Đang quét...';
+      await syncTamGiaoServer(null);
+      renderChatProfileAndOnlineList();
+    });
+
     document.getElementById('btnYahooBuzz')?.addEventListener('click', () => {
       const win = document.getElementById('yahooChatWindow');
       if (win) {
@@ -7994,22 +8072,38 @@
       try {
         const b64 = raw.startsWith('TGDUEL-') ? raw.slice(7) : raw.slice(6);
         const cfg = JSON.parse(decodeURIComponent(escape(atob(b64))));
+        if (cfg.hostId && cfg.hostId === tgSessionId) {
+          appendYahooMessage('Hệ thống', '⚠️ Đây là mã kèo do chính bạn tạo — hãy gửi mã này cho bạn học của bạn dán vào nhé!', 'system');
+          return;
+        }
         const learnedCount = Object.keys(state.notebook.learned || {}).length;
         const myLvl = computeLevelProgress(learnedCount).currentLevel;
         const finalLvl = Math.min(myLvl, Number(cfg.lvl) || 1);
-        appendYahooMessage('Hệ thống', `✅ Đã nhận kèo P2P (ưu tiên mức thấp hơn: Mức ${finalLvl} · ${cfg.cnt || 10} từ)!`, 'system');
+        const mergedCfg = {
+          lvl: finalLvl,
+          cnt: cfg.cnt || 10,
+          dir: cfg.dir || 'mixed',
+          spd: cfg.spd || 'normal',
+          seed: cfg.seed || 123456
+        };
+        if (cfg.hostId) {
+          sendArenaPacket({ type: 'challenge_accept', toId: cfg.hostId, cfg: mergedCfg });
+        }
+        appendYahooMessage('Hệ thống', `✅ Đã nhận kèo với ${cfg.host || 'Bạn học'} (Mức ${finalLvl} · ${mergedCfg.cnt} từ)!`, 'system');
         document.getElementById('yahooChatWindow')?.classList.add('hidden');
         state.mode = 'trap';
         state.gameSubMode = 'brick';
         renderAll();
         startBrickMatch({
-          opponentType: 'pvp',
-          opponentName: cfg.host || 'Đối thủ P2P',
-          opponentEmoji: '🧑‍🎓',
+          opponentType: cfg.hostId ? 'live_pvp' : 'pvp',
+          opponentId: cfg.hostId || null,
+          opponentName: cfg.host || 'Đối thủ Online',
+          opponentEmoji: cfg.hostAvatar || '🧑‍🎓',
           levelChoice: `lvl_${finalLvl}`,
-          wordCount: cfg.cnt || 10,
-          direction: cfg.dir || 'mixed',
-          speed: cfg.spd || 'normal'
+          wordCount: mergedCfg.cnt,
+          direction: mergedCfg.dir,
+          speed: mergedCfg.spd,
+          matchSeed: mergedCfg.seed
         });
       } catch (_) {
         appendYahooMessage('Hệ thống', '⚠️ Không giải mã được kèo này.', 'system');
@@ -8027,13 +8121,14 @@
         syncYahooChallengeOptions();
         const me = getMyPublicPresence();
         if (tgSelectedPeer) {
+          const sharedSeed = Math.floor(100000 + Math.random() * 900000);
           sendArenaPacket({
             type: 'challenge',
             from: me,
             toId: tgSelectedPeer.id,
-            cfg: { lvl: chosenLvl, cnt: chosenCnt, dir: chosenDir, spd: chosenSpd }
+            cfg: { lvl: chosenLvl, cnt: chosenCnt, dir: chosenDir, spd: chosenSpd, seed: sharedSeed }
           });
-          appendYahooMessage('Hệ thống', `⚔️ Đã gửi lời mời thách đấu trực tiếp tới ${tgSelectedPeer.avatar} ${tgSelectedPeer.displayName} (Mức ${chosenLvl} · ${chosenCnt} từ)!`, 'system');
+          appendYahooMessage('Hệ thống', `⚔️ Đã gửi lời mời tới ${tgSelectedPeer.avatar} ${tgSelectedPeer.displayName} (Mức ${chosenLvl} · ${chosenCnt} từ). Đang chờ đối thủ bấm Chấp nhận...`, 'system');
         } else {
           appendYahooMessage('Hệ thống', `🌐 Đã tạo mã kèo Mức ${chosenLvl} (${chosenCnt} từ). Hãy bấm "Sao chép mã" hoặc chạm tên người chơi đang online để mời!`, 'system');
         }
