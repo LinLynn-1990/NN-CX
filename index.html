@@ -4216,7 +4216,7 @@
         }
         localStorage.setItem(STORAGE_KEY, JSON.stringify(state.notebook));
       } catch (_) {}
-      document.getElementById('notebookCountBadge').textContent = String(Object.keys(state.notebook.learned).length);
+      const _nbCnt = String(Object.keys(state.notebook.learned).length); document.getElementById('notebookCountBadge').textContent = _nbCnt; const _stNb = document.getElementById('stickyNotebookBadge'); if (_stNb) _stNb.textContent = _nbCnt;
       renderLevelWidget();
     }
 
@@ -6583,7 +6583,7 @@
     loadThemePrefs();
     loadNotebook();
     renderLevelWidget();
-    document.getElementById('notebookCountBadge').textContent = String(Object.keys(state.notebook.learned).length);
+    const _nbCnt = String(Object.keys(state.notebook.learned).length); document.getElementById('notebookCountBadge').textContent = _nbCnt; const _stNb = document.getElementById('stickyNotebookBadge'); if (_stNb) _stNb.textContent = _nbCnt;
       renderLevelWidget();
     generateSessionSet();
     const btnScrollToEn = document.getElementById('btnScrollToEn');
@@ -7440,16 +7440,17 @@
       bot_minh: { id: 'bot_minh', name: 'Bot Mức 2', emoji: '🤖', level: 2, words: 150, speed: 'fast', role: 'Bot Mức 2' }
     };
 
-    // Stage 2: Real-time Global WebSocket Relay (wss://nncx-arena.lynn15021990.workers.dev/ws)
+    // Stage 2: Real-time Global HTTPS Sync (https://nncx-arena.lynn15021990.workers.dev/sync)
     // with automatic local BroadcastChannel + localStorage fallback
-    const TG_ARENA_WS_URL = 'wss://nncx-arena.lynn15021990.workers.dev/ws';
+    const TG_ARENA_SYNC_URL = 'https://nncx-arena.lynn15021990.workers.dev/sync';
     const TG_PRESENCE_KEY = 'nncx_tg_live_presence_v1';
     let tgSessionId = 'tg_' + Math.random().toString(36).slice(2, 8);
     const tgGuestCode = String(Math.floor(100 + Math.random() * 900));
     let tgSelectedPeer = null;
     let tgRemoteOnlineUsers = [];
-    let tgSocket = null;
-    let tgSocketConnected = false;
+    let tgLastEventSeq = 0;
+    let tgSeenEventKeys = new Set();
+    let tgSyncInFlight = false;
     let tgChannel = null;
     try {
       if ('BroadcastChannel' in window) {
@@ -7457,87 +7458,103 @@
       }
     } catch (_) {}
 
-    function sendArenaPacket(payload) {
-      try {
-        if (tgSocket && tgSocket.readyState === WebSocket.OPEN) {
-          tgSocket.send(JSON.stringify(payload));
-          return true;
+    function processIncomingArenaEvent(data, seqTag = '') {
+      if (!data || !data.type) return;
+      const fromPeer = data.from || {};
+      if (fromPeer.id === tgSessionId) return;
+      if (data.toId && data.toId !== tgSessionId) return;
+
+      const dedupKey = seqTag ? `seq_${seqTag}` : `${data.type}_${fromPeer.id || ''}_${data.text || ''}_${data.ts || ''}`;
+      if (tgSeenEventKeys.has(dedupKey)) return;
+      tgSeenEventKeys.add(dedupKey);
+      if (tgSeenEventKeys.size > 300) {
+        const first = tgSeenEventKeys.values().next().value;
+        tgSeenEventKeys.delete(first);
+      }
+
+      const senderName = fromPeer.displayName || fromPeer.name || 'Người chơi';
+      const senderAv = fromPeer.avatar || '🧑';
+
+      if (data.type === 'chat' && data.text) {
+        const scopeTag = data.toId ? '🔒 Riêng' : '🌐 Sảnh';
+        appendYahooMessage(`${senderAv} ${senderName} [${scopeTag}]`, data.text, 'peer');
+        const win = document.getElementById('yahooChatWindow');
+        if (win && win.classList.contains('hidden')) {
+          document.getElementById('yahooUnreadDot')?.classList.remove('hidden');
         }
-      } catch (_) {}
+      } else if (data.type === 'buzz') {
+        openYahooChatWindow(false);
+        const win = document.getElementById('yahooChatWindow');
+        if (win) {
+          win.classList.remove('yahoo-buzzing');
+          void win.offsetWidth;
+          win.classList.add('yahoo-buzzing');
+        }
+        playChimeFeedback(false);
+        appendYahooMessage('Hệ thống', `⚡ BUZZ!!! ${senderAv} ${senderName} vừa rung chuông gọi bạn!`, 'system');
+      } else if (data.type === 'challenge') {
+        handleIncomingPvpChallenge(fromPeer, data.cfg);
+      }
+    }
+
+    async function syncTamGiaoServer(outgoingEvent = null) {
+      if (!TG_ARENA_SYNC_URL) return;
+      if (tgSyncInFlight && !outgoingEvent) return;
+      tgSyncInFlight = true;
+      try {
+        const me = getMyPublicPresence();
+        const res = await fetch(TG_ARENA_SYNC_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            me,
+            since: tgLastEventSeq,
+            event: outgoingEvent
+          })
+        });
+        const data = await res.json().catch(() => null);
+        if (data && data.ok) {
+          if (typeof data.seq === 'number' && data.seq > tgLastEventSeq) {
+            tgLastEventSeq = data.seq;
+          }
+          if (Array.isArray(data.users)) {
+            tgRemoteOnlineUsers = data.users.filter(u => u && u.id && u.id !== tgSessionId);
+            if (tgSelectedPeer && !tgRemoteOnlineUsers.some(u => u.id === tgSelectedPeer.id)) {
+              tgSelectedPeer = null;
+            }
+            renderChatProfileAndOnlineList();
+          }
+          if (Array.isArray(data.events)) {
+            data.events.forEach(ev => {
+              if (ev && ev.payload) {
+                processIncomingArenaEvent(ev.payload, ev.seq);
+              }
+            });
+          }
+        }
+      } catch (_) {
+      } finally {
+        tgSyncInFlight = false;
+      }
+    }
+
+    function sendArenaPacket(payload) {
+      const fullPayload = {
+        ...payload,
+        from: payload.from || getMyPublicPresence(),
+        ts: Date.now()
+      };
+      syncTamGiaoServer(fullPayload);
       try {
         if (tgChannel) {
-          tgChannel.postMessage(payload);
+          tgChannel.postMessage(fullPayload);
         }
       } catch (_) {}
-      return false;
+      return true;
     }
 
     function connectTamGiaoWebSocket() {
-      if (!TG_ARENA_WS_URL || typeof WebSocket === 'undefined') return;
-      try {
-        const ws = new WebSocket(TG_ARENA_WS_URL);
-        tgSocket = ws;
-        ws.onopen = () => {
-          tgSocketConnected = true;
-          const me = getMyPublicPresence();
-          ws.send(JSON.stringify({
-            type: 'presence',
-            name: me.displayName,
-            avatar: me.avatar,
-            level: me.level
-          }));
-        };
-        ws.onmessage = (ev) => {
-          try {
-            const data = JSON.parse(ev.data);
-            if (!data) return;
-            if (data.type === 'welcome' && data.id) {
-              tgSessionId = data.id;
-              const me = getMyPublicPresence();
-              ws.send(JSON.stringify({
-                type: 'presence',
-                name: me.displayName,
-                avatar: me.avatar,
-                level: me.level
-              }));
-            } else if (data.type === 'online_list' && Array.isArray(data.users)) {
-              tgRemoteOnlineUsers = data.users.filter(u => u && u.id !== tgSessionId);
-              if (tgSelectedPeer && !tgRemoteOnlineUsers.some(u => u.id === tgSelectedPeer.id)) {
-                tgSelectedPeer = null;
-              }
-              renderChatProfileAndOnlineList();
-            } else if (data.type === 'chat' && data.from && data.from.id !== tgSessionId) {
-              const scopeTag = data.scope === 'private' ? '🔒 Riêng' : '🌐 Sảnh';
-              appendYahooMessage(`${data.from.avatar} ${data.from.name} [${scopeTag}]`, data.text, 'peer');
-              const win = document.getElementById('yahooChatWindow');
-              if (win && win.classList.contains('hidden')) {
-                document.getElementById('yahooUnreadDot')?.classList.remove('hidden');
-              }
-            } else if (data.type === 'buzz' && data.from && data.from.id !== tgSessionId) {
-              openYahooChatWindow(false);
-              const win = document.getElementById('yahooChatWindow');
-              if (win) {
-                win.classList.remove('yahoo-buzzing');
-                void win.offsetWidth;
-                win.classList.add('yahoo-buzzing');
-              }
-              playChimeFeedback(false);
-              appendYahooMessage('Hệ thống', `⚡ BUZZ!!! ${data.from.avatar} ${data.from.name} vừa rung chuông gọi bạn!`, 'system');
-            } else if (data.type === 'challenge' && data.from && data.from.id !== tgSessionId) {
-              handleIncomingPvpChallenge(data.from, data.cfg);
-            }
-          } catch (_) {}
-        };
-        ws.onclose = () => {
-          tgSocketConnected = false;
-          tgRemoteOnlineUsers = [];
-          renderChatProfileAndOnlineList();
-          setTimeout(connectTamGiaoWebSocket, 5000);
-        };
-        ws.onerror = () => {
-          tgSocketConnected = false;
-        };
-      } catch (_) {}
+      syncTamGiaoServer(null);
     }
 
     function handleIncomingPvpChallenge(fromPeer, cfg) {
@@ -7618,16 +7635,7 @@
     function broadcastPresenceHeartbeat() {
       const me = getMyPublicPresence();
       readLiveOtherPeers();
-      if (tgSocket && tgSocket.readyState === WebSocket.OPEN) {
-        try {
-          tgSocket.send(JSON.stringify({
-            type: 'presence',
-            name: me.displayName,
-            avatar: me.avatar,
-            level: me.level
-          }));
-        } catch (_) {}
-      }
+      syncTamGiaoServer(null);
       try {
         if (tgChannel) {
           tgChannel.postMessage({ type: 'presence', peer: me });
@@ -8123,56 +8131,15 @@
         if (!data) return;
         if (data.type === 'presence' || data.type === 'leave') {
           renderChatProfileAndOnlineList();
-        } else if (data.type === 'chat' && data.from && data.from.id !== tgSessionId) {
-          appendYahooMessage(`${data.from.avatar} ${data.from.displayName}`, data.text, 'peer');
-          const win = document.getElementById('yahooChatWindow');
-          if (win && win.classList.contains('hidden')) {
-            document.getElementById('yahooUnreadDot')?.classList.remove('hidden');
-          }
-        } else if (data.type === 'challenge' && data.from && data.from.id !== tgSessionId) {
-          if (!data.toId || data.toId === tgSessionId) {
-            openYahooChatWindow(false);
-            const win = document.getElementById('yahooChatWindow');
-            if (win) {
-              win.classList.remove('yahoo-buzzing');
-              void win.offsetWidth;
-              win.classList.add('yahoo-buzzing');
-            }
-            playChimeFeedback(false);
-            const c = data.cfg || { lvl: 1, cnt: 10, dir: 'mixed', spd: 'normal' };
-            appendYahooMessage('Hệ thống', `⚡ ${data.from.avatar} ${data.from.displayName} mời bạn đấu Ném Gạch (Mức ${c.lvl} · ${c.cnt} từ · 45s)!`, 'system');
-            const list = document.getElementById('yahooMessagesList');
-            if (list) {
-              const acceptBtn = document.createElement('button');
-              acceptBtn.type = 'button';
-              acceptBtn.className = 'theme-solid-btn px-3 py-1.5 rounded-xl text-[11px] font-extrabold shadow cursor-pointer';
-              acceptBtn.textContent = `⚔️ Chấp nhận đấu với ${data.from.displayName}`;
-              acceptBtn.addEventListener('click', () => {
-                document.getElementById('yahooChatWindow')?.classList.add('hidden');
-                state.mode = 'trap';
-                state.gameSubMode = 'brick';
-                renderAll();
-                startBrickMatch({
-                  opponentType: 'pvp',
-                  opponentName: data.from.displayName,
-                  opponentEmoji: data.from.avatar || '🧑',
-                  levelChoice: `lvl_${c.lvl || 1}`,
-                  wordCount: c.cnt || 10,
-                  direction: c.dir || 'mixed',
-                  speed: c.spd || 'normal'
-                });
-              });
-              list.appendChild(acceptBtn);
-              list.scrollTop = list.scrollHeight;
-            }
-          }
+        } else {
+          processIncomingArenaEvent(data, '');
         }
       };
     }
 
     connectTamGiaoWebSocket();
     broadcastPresenceHeartbeat();
-    setInterval(broadcastPresenceHeartbeat, 4000);
+    setInterval(broadcastPresenceHeartbeat, 2200);
     applyTheme();
     renderAll();
 
