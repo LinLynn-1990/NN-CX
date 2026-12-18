@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Ngôn Ngữ &amp; Cảm Xúc — Học Tiếng Anh &amp; Tiếng Trung qua Typography &amp; Âm Thanh</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1978,11 +1978,24 @@
       flex-direction: column;
       overscroll-behavior: contain;
     }
-    @media (min-width: 640px) {
+    @media (min-width: 768px), (orientation: landscape) and (min-width: 640px) {
       #yahooChatWindow {
         right: 1.25rem !important;
         bottom: 7.75rem !important;
-        max-height: min(560px, calc(100dvh - 8.5rem)) !important;
+        width: min(504px, calc(100vw - 2.5rem)) !important;
+        max-height: min(784px, calc(100dvh - 6.5rem)) !important;
+      }
+      #yahooChatWindow.above-scroll {
+        bottom: 10.75rem !important;
+        max-height: min(784px, calc(100dvh - 11.25rem)) !important;
+      }
+      #yahooMessagesList {
+        min-height: 150px !important;
+        max-height: 310px !important;
+      }
+      #yahooFullEmoGrid:not(.hidden) {
+        grid-template-columns: repeat(8, minmax(0, 1fr)) !important;
+        max-height: 168px !important;
       }
     }
     #yahooChatWindow.hidden {
@@ -2003,6 +2016,17 @@
       display: grid !important;
       max-height: 120px !important;
       overflow-y: auto !important;
+    }
+    /* Prevent iOS Safari / mobile browser auto-zoom when tapping chat or form inputs */
+    @media (max-width: 767px) {
+      #yahooChatWindow input,
+      #yahooChatWindow select,
+      #chatProfileModal input,
+      #feedbackModal input,
+      #feedbackModal textarea,
+      #feedbackModal select {
+        font-size: 16px !important;
+      }
     }
 
   </style>
@@ -2748,9 +2772,8 @@
           <span id="tgServerStatusDot" class="w-2 h-2 rounded-full bg-amber-400 inline-block animate-pulse" title="Đang kết nối máy chủ"></span>
           <span>Người chơi đang online (<span id="chatOnlineCountBadge">0</span>):</span>
         </span>
-        <button id="btnRefreshOnlineNow" type="button" class="theme-pill-active inline-flex items-center gap-1 px-2 py-0.5 rounded-full border text-[9.5px] font-bold cursor-pointer hover:brightness-105" title="Quét ngay người chơi đang online theo thời gian thực">
-          <span>↻</span>
-          <span id="chatOnlineHintText">Quét online</span>
+        <button id="btnRefreshOnlineNow" type="button" class="theme-pill-active inline-flex items-center justify-center w-6 h-6 rounded-full border text-xs font-extrabold cursor-pointer hover:brightness-105 shrink-0" title="Làm mới danh sách người đang online" aria-label="Làm mới danh sách người đang online">
+          <span id="chatRefreshSpinIcon" class="inline-block transition-transform duration-300">↻</span>
         </button>
       </div>
       <div id="chatOnlineMembersList" class="flex flex-wrap items-center gap-1"></div>
@@ -7749,13 +7772,9 @@
       const countText = document.getElementById('chatOnlineCountText');
       const countBadge = document.getElementById('chatOnlineCountBadge');
       const floatBadge = document.getElementById('floatingOnlineCountBadge');
-      const hintText = document.getElementById('chatOnlineHintText');
       if (countText) countText.textContent = `${otherOnlineUsers.length} đang online`;
       if (countBadge) countBadge.textContent = String(otherOnlineUsers.length);
       if (floatBadge) floatBadge.textContent = String(otherOnlineUsers.length);
-      if (hintText) {
-        hintText.textContent = otherOnlineUsers.length > 0 ? 'Chạm tên để mời' : 'Quét ngay';
-      }
 
       const listEl = document.getElementById('chatOnlineMembersList');
       if (listEl) {
@@ -7782,9 +7801,15 @@
                 sel.value = 'pvp_room';
                 syncYahooChallengeOptions();
               }
+              const chatInp = document.getElementById('yahooChatInput');
+              if (chatInp) {
+                const tagPrefix = `@${u.displayName} `;
+                const withoutOldTag = chatInp.value.replace(/^@[^\s]+\s*/, '');
+                chatInp.value = tagPrefix + withoutOldTag;
+                chatInp.focus();
+                chatInp.setSelectionRange(chatInp.value.length, chatInp.value.length);
+              }
               renderChatProfileAndOnlineList();
-              document.getElementById('yahooChallengeDrawer')?.classList.remove('hidden');
-              appendYahooMessage('Hệ thống', `👋 Đã chọn mời ${u.avatar} ${u.displayName} (Mức ${u.level}). Bấm "Gửi Lời Thách Đấu" để mời trực tiếp!`, 'system');
             });
             listEl.appendChild(pill);
           });
@@ -8034,10 +8059,11 @@
     });
 
     document.getElementById('btnRefreshOnlineNow')?.addEventListener('click', async () => {
-      const hintEl = document.getElementById('chatOnlineHintText');
-      if (hintEl) hintEl.textContent = 'Đang quét...';
+      const spinEl = document.getElementById('chatRefreshSpinIcon');
+      if (spinEl) spinEl.style.transform = 'rotate(360deg)';
       await syncTamGiaoServer(null);
       renderChatProfileAndOnlineList();
+      if (spinEl) setTimeout(() => { spinEl.style.transform = ''; }, 350);
     });
 
     document.getElementById('btnYahooBuzz')?.addEventListener('click', () => {
@@ -8193,6 +8219,10 @@
         return;
       }
       inp.value = '';
+      if (window.innerWidth < 768) {
+        inp.blur();
+        if (window.scrollY > 0) window.scrollTo({ left: 0 });
+      }
       const roomScope = tgSelectedPeer ? `🔒 Riêng với ${tgSelectedPeer.displayName}` : '🌐 Sảnh chung';
       appendYahooMessage(`${chatUserProfile.name} [${roomScope}]`, msg, 'me');
       sendArenaPacket({
