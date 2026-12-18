@@ -1674,6 +1674,337 @@
         box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
       }
     }
+  
+    /* === BRICK THROW ARENA (NÉM GẠCH TỪ VỰNG) === */
+    @keyframes brickShake {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-7px) rotate(-1.5deg); }
+      40% { transform: translateX(7px) rotate(1.5deg); }
+      60% { transform: translateX(-5px); }
+      80% { transform: translateX(5px); }
+    }
+    @keyframes headBonk {
+      0% { transform: scale(1) rotate(0deg); }
+      25% { transform: scale(0.86) translateY(6px) rotate(-14deg); }
+      55% { transform: scale(1.06) translateY(-3px) rotate(8deg); }
+      100% { transform: scale(1) rotate(0deg); }
+    }
+    @keyframes clashFlash {
+      0% { transform: scale(0.4); opacity: 1; }
+      70% { transform: scale(1.45); opacity: 0.9; }
+      100% { transform: scale(1.8); opacity: 0; }
+    }
+    .arena-shake {
+      animation: brickShake 0.42s cubic-bezier(0.36, 0.07, 0.19, 0.97);
+    }
+    .fighter-bonk {
+      animation: headBonk 0.55s ease-out;
+    }
+    .clash-burst {
+      animation: clashFlash 0.5s ease-out forwards;
+    }
+    .brick-tile {
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+      transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease;
+    }
+    .brick-tile:hover:not(:disabled) {
+      transform: translateY(-2px);
+    }
+    .brick-tile:active:not(:disabled) {
+      transform: scale(0.96);
+    }
+
+    /* === YAHOO! MESSENGER RETRO-MODERN FLOATING CHAT === */
+    #btnYahooChat {
+      position: fixed;
+      left: 1.25rem;
+      bottom: 1.25rem;
+      z-index: 42;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    #yahooChatWindow {
+      position: fixed;
+      left: 1.25rem;
+      bottom: 4.5rem;
+      z-index: 45;
+      width: min(350px, calc(100vw - 2.5rem));
+      max-height: min(520px, calc(100dvh - 6rem));
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.45);
+    }
+    @keyframes yahooBuzz {
+      0%, 100% { transform: translate(0, 0) rotate(0deg); }
+      15% { transform: translate(-8px, -4px) rotate(-2deg); }
+      30% { transform: translate(8px, 3px) rotate(2deg); }
+      45% { transform: translate(-7px, 4px) rotate(-1.5deg); }
+      60% { transform: translate(7px, -3px) rotate(1.5deg); }
+      75% { transform: translate(-4px, 2px) rotate(-1deg); }
+    }
+    .yahoo-buzzing {
+      animation: yahooBuzz 0.55s ease-in-out;
+    }
+    .yahoo-header-bar {
+      background: linear-gradient(135deg, #5b189a 0%, #7b2cbf 52%, #9d4edd 100%);
+    }
+
+  
+    /* === GAME & YAHOO CHAT THEME POLISH (h1, h2, h6) === */
+    .trap-option.trap-picked-wrong {
+      border-color: #10b981 !important;
+      background-color: rgba(16, 185, 129, 0.22) !important;
+      box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.35) !important;
+      transform: none !important;
+      cursor: default !important;
+    }
+    .trap-option.trap-picked-wrong:hover {
+      transform: none !important;
+      background-color: rgba(16, 185, 129, 0.22) !important;
+    }
+    .trap-option.trap-picked-right {
+      border-color: #f43f5e !important;
+      background-color: rgba(244, 63, 94, 0.20) !important;
+      box-shadow: 0 0 0 2px rgba(244, 63, 94, 0.30) !important;
+      transform: none !important;
+      cursor: default !important;
+    }
+    .trap-option.trap-picked-right:hover {
+      transform: none !important;
+      background-color: rgba(244, 63, 94, 0.20) !important;
+    }
+    body.theme-light .trap-option.trap-picked-wrong {
+      border-color: #059669 !important;
+      background-color: rgba(16, 185, 129, 0.24) !important;
+    }
+    body.theme-light .trap-option.trap-picked-right {
+      border-color: #e11d48 !important;
+      background-color: rgba(244, 63, 94, 0.18) !important;
+    }
+
+    /* h1: Theme-matched Missed Words Review Box & Arena contrast */
+    .brick-review-card {
+      background: var(--theme-card-bg, rgba(15, 23, 42, 0.72));
+      border-color: var(--theme-accent-border, rgba(251, 191, 36, 0.35));
+    }
+    body.theme-light .brick-review-card {
+      background: rgba(255, 252, 245, 0.88) !important;
+      border-color: rgba(15, 23, 42, 0.16) !important;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    }
+    body.theme-rain .brick-review-card {
+      background: rgba(235, 242, 247, 0.90) !important;
+    }
+    body.theme-light #brickStageBox {
+      background: linear-gradient(180deg, rgba(241, 245, 249, 0.92) 0%, rgba(226, 232, 240, 0.88) 100%) !important;
+      border-color: rgba(15, 23, 42, 0.16) !important;
+    }
+    body.theme-rain #brickStageBox {
+      background: linear-gradient(180deg, rgba(226, 236, 244, 0.92) 0%, rgba(212, 225, 236, 0.90) 100%) !important;
+    }
+
+    /* h6: Theme-adaptive Yahoo! Chat Box */
+    #btnYahooChat {
+      background: var(--theme-card-bg, rgba(15, 23, 42, 0.92)) !important;
+      border-color: var(--theme-accent-border, rgba(255, 255, 255, 0.2)) !important;
+      color: #f8fafc !important;
+    }
+    body.theme-light #btnYahooChat {
+      background: rgba(255, 252, 245, 0.94) !important;
+      border-color: rgba(15, 23, 42, 0.18) !important;
+      color: #0f172a !important;
+      box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.18);
+    }
+    body.theme-rain #btnYahooChat {
+      background: rgba(235, 240, 246, 0.94) !important;
+    }
+
+    #yahooChatWindow {
+      background: var(--theme-card-bg, rgba(15, 23, 42, 0.96)) !important;
+      border-color: var(--theme-accent-border, rgba(255, 255, 255, 0.18)) !important;
+    }
+    body.theme-light #yahooChatWindow {
+      background: rgba(255, 252, 245, 0.97) !important;
+      border-color: rgba(15, 23, 42, 0.18) !important;
+      color: #0f172a !important;
+      box-shadow: 0 22px 48px rgba(15, 23, 42, 0.22) !important;
+    }
+    body.theme-rain #yahooChatWindow {
+      background: rgba(235, 242, 247, 0.97) !important;
+    }
+    .yahoo-theme-header {
+      background: var(--theme-accent-solid, #0f766e);
+      color: var(--theme-accent-solid-text, #ffffff);
+    }
+    .yahoo-theme-subbar {
+      background: rgba(255, 255, 255, 0.04);
+    }
+    body.theme-light .yahoo-theme-subbar {
+      background: rgba(15, 23, 42, 0.05) !important;
+    }
+    .yahoo-theme-feed {
+      background: rgba(0, 0, 0, 0.22);
+    }
+    body.theme-light .yahoo-theme-feed {
+      background: rgba(15, 23, 42, 0.03) !important;
+    }
+    .yahoo-theme-input {
+      background: rgba(15, 23, 42, 0.65);
+      border-color: rgba(255, 255, 255, 0.15);
+      color: #f8fafc;
+    }
+    body.theme-light .yahoo-theme-input {
+      background: rgba(255, 255, 255, 0.9) !important;
+      border-color: rgba(15, 23, 42, 0.18) !important;
+      color: #0f172a !important;
+    }
+
+  
+    /* === CHAT & ARENA POLISH (h1-h7) === */
+    body.theme-light #brickLevelSelect {
+      background-color: rgba(255, 252, 245, 0.94) !important;
+      border-color: rgba(15, 23, 42, 0.18) !important;
+      color: #0f172a !important;
+    }
+    body.theme-rain #brickLevelSelect {
+      background-color: rgba(235, 242, 247, 0.94) !important;
+      border-color: rgba(51, 65, 85, 0.24) !important;
+      color: #0f172a !important;
+    }
+    body.theme-light #brickResultPanel {
+      background-color: rgba(255, 252, 245, 0.85) !important;
+      border-color: rgba(15, 23, 42, 0.16) !important;
+    }
+    body.theme-rain #brickResultPanel {
+      background-color: rgba(235, 242, 247, 0.88) !important;
+    }
+
+    /* h1: Missed words box strictly theme-matched */
+    #brickMissedReviewBox,
+    .brick-review-card {
+      background: var(--theme-accent-bg, rgba(245, 158, 11, 0.12)) !important;
+      border-color: var(--theme-accent-border, rgba(251, 191, 36, 0.35)) !important;
+    }
+    body.theme-light #brickMissedReviewBox,
+    body.theme-light .brick-review-card {
+      background: rgba(255, 252, 245, 0.94) !important;
+      border-color: rgba(15, 23, 42, 0.18) !important;
+      color: #0f172a !important;
+    }
+    body.theme-rain #brickMissedReviewBox,
+    body.theme-rain .brick-review-card {
+      background: rgba(235, 242, 247, 0.94) !important;
+      border-color: rgba(51, 65, 85, 0.22) !important;
+      color: #0f172a !important;
+    }
+
+    /* h4: Floating feedback button also follows theme */
+    body.theme-light #btnOpenFeedback {
+      background: rgba(255, 252, 245, 0.94) !important;
+      border-color: rgba(15, 23, 42, 0.18) !important;
+      color: #0f172a !important;
+    }
+    body.theme-rain #btnOpenFeedback {
+      background: rgba(235, 240, 246, 0.94) !important;
+      border-color: rgba(51, 65, 85, 0.24) !important;
+      color: #0f172a !important;
+    }
+
+    /* BUZZ button: opposite mood palette (Lắng -> Vui, Vui -> Lắng) */
+    .btn-buzz-opposite {
+      background-color: var(--theme-opposite-solid, #e879f9) !important;
+      color: var(--theme-opposite-solid-text, #1e1b4b) !important;
+      border: 1px solid rgba(255, 255, 255, 0.35) !important;
+    }
+    .btn-buzz-opposite:hover {
+      filter: brightness(1.08);
+    }
+
+    /* h6: Chat window height & internal scrolling so input + emoji never clip */
+    #yahooChatWindow {
+      width: min(370px, calc(100vw - 2rem)) !important;
+      max-height: min(560px, calc(100dvh - 5.25rem)) !important;
+      overflow-y: auto !important;
+    }
+    #yahooMessagesList {
+      min-height: 115px !important;
+      max-height: 175px !important;
+    }
+
+  
+    /* === ROUND 13 POLISH (h1-h6) === */
+    .theme-opposite-pill {
+      background-color: var(--theme-accent-solid, #0284c7) !important;
+      color: var(--theme-accent-solid-text, #ffffff) !important;
+      border-color: var(--theme-accent-border, rgba(255, 255, 255, 0.28)) !important;
+    }
+    .trap-option.trap-revealed-right {
+      border-color: var(--theme-accent-solid, #0284c7) !important;
+      background-color: var(--theme-accent-bg, rgba(2, 132, 199, 0.18)) !important;
+      box-shadow: 0 0 0 2px var(--theme-accent-solid, #0284c7), 0 10px 26px rgba(0, 0, 0, 0.16) !important;
+      transform: none !important;
+      cursor: default !important;
+    }
+    .trap-option.trap-revealed-right:hover {
+      transform: none !important;
+    }
+    #btnModePoster.theme-mode-active,
+    #btnModeTrap.theme-mode-active {
+      background-color: var(--theme-accent-solid, #0284c7) !important;
+      color: var(--theme-accent-solid-text, #ffffff) !important;
+      border-color: var(--theme-accent-border, rgba(255, 255, 255, 0.3)) !important;
+      box-shadow: 0 3px 12px rgba(15, 23, 42, 0.18);
+    }
+    #btnModePoster.theme-mode-active *,
+    #btnModeTrap.theme-mode-active * {
+      color: var(--theme-accent-solid-text, #ffffff) !important;
+    }
+    /* h5: Tâm Giao button stacked cleanly above Feedback button on bottom-right */
+    #btnYahooChat {
+      left: auto !important;
+      right: 1.25rem !important;
+      bottom: 4.5rem !important;
+      transition: bottom 0.25s ease, transform 0.2s ease, box-shadow 0.2s ease !important;
+    }
+    #btnYahooChat.above-scroll {
+      bottom: 7.75rem !important;
+    }
+    #yahooChatWindow {
+      left: auto !important;
+      right: 0.75rem !important;
+      bottom: 7.5rem !important;
+      width: min(360px, calc(100vw - 1.5rem)) !important;
+      max-height: calc(100dvh - 8.25rem) !important;
+      overflow-y: auto !important;
+      overflow-x: hidden !important;
+      display: flex;
+      flex-direction: column;
+      overscroll-behavior: contain;
+    }
+    @media (min-width: 640px) {
+      #yahooChatWindow {
+        right: 1.25rem !important;
+        bottom: 7.75rem !important;
+        max-height: min(560px, calc(100dvh - 8.5rem)) !important;
+      }
+    }
+    #yahooChatWindow.hidden {
+      display: none !important;
+    }
+    #yahooChatWindow.above-scroll {
+      bottom: 10.75rem !important;
+      max-height: calc(100dvh - 11.5rem) !important;
+    }
+    #yahooMessagesList {
+      flex: 1 1 auto !important;
+      min-height: 84px !important;
+      max-height: 185px !important;
+      overflow-y: auto !important;
+    }
+    /* Emoji drawer scrolls cleanly inside chat window on mobile & narrow desktop */
+    #yahooFullEmoGrid:not(.hidden) {
+      display: grid !important;
+      max-height: 120px !important;
+      overflow-y: auto !important;
+    }
+
   </style>
 </head>
 <body class="mood-calm antialiased selection:bg-amber-500/30">
@@ -1832,10 +2163,11 @@
       </div>
     </header>
 
-    <!-- Difficulty Ratio, Refresh & Mode Switch -->
+    <!-- Difficulty Ratio, Refresh & Mode Switch (Bản chuẩn | Game) -->
     <div class="flex flex-col gap-2.5 pt-3.5 pb-2 lg:pb-0">
       <div class="flex flex-wrap lg:flex-col items-center lg:items-stretch justify-between gap-2">
-        <div class="order-2 sm:order-1 lg:order-2 grid grid-cols-2 sm:flex lg:grid lg:grid-cols-1 sm:flex-wrap items-center gap-2 w-full sm:w-auto lg:w-full">
+        <!-- Left Slot: Bản chuẩn controls (Đổi bộ 5 từ + Tỷ lệ) -->
+        <div id="posterSessionControls" class="order-2 sm:order-1 lg:order-2 grid grid-cols-2 sm:flex lg:grid lg:grid-cols-1 sm:flex-wrap items-center gap-2 w-full sm:w-auto lg:w-full">
           <button id="btnNewSession" type="button" class="theme-pill-active w-full sm:w-auto lg:w-full inline-flex items-center justify-center h-9 px-3 sm:px-3.5 rounded-full text-[13px] font-medium border whitespace-nowrap transition-all" title="Trộn lại 5 từ mới (70% từ sổ cũ + 30% từ mới)">
             ↻ Đổi bộ 5 từ
           </button>
@@ -1844,24 +2176,50 @@
           </button>
         </div>
 
-        <div id="modeSwitchWrap" class="order-1 sm:order-2 lg:order-1 w-full sm:w-auto lg:w-full sm:ml-auto lg:ml-0 grid grid-cols-2 sm:inline-flex lg:grid lg:grid-cols-2 items-center h-9 rounded-full bg-white/5 p-0.5 border border-white/10 shrink-0">
-          <button id="btnModePoster" type="button" class="inline-flex items-center justify-center gap-1.5 flex-1 sm:flex-none lg:flex-1 sm:min-w-[114px] lg:min-w-0 h-full px-3.5 lg:px-2 rounded-full text-[13px] font-medium bg-white/15 text-white transition-all">
-            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
-              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
-            </svg>
-            <span>Bản chuẩn</span>
-          </button>
-          <button id="btnModeTrap" type="button" class="inline-flex items-center justify-center gap-1.5 flex-1 sm:flex-none lg:flex-1 sm:min-w-[114px] lg:min-w-0 h-full px-3.5 lg:px-2 rounded-full text-[13px] font-medium text-slate-400 hover:text-white transition-all">
-            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <!-- Left Slot when Game is ON: Soi Lỗi + Ném Gạch replace Đổi bộ 5 từ + Tỷ lệ -->
+        <div id="gameSubModeControls" style="display:none" class="hidden order-2 sm:order-1 lg:order-2 grid grid-cols-2 sm:flex lg:grid lg:grid-cols-1 sm:flex-wrap items-center gap-2 w-full sm:w-auto lg:w-full">
+          <button id="btnSelectGameTypo" type="button" class="theme-pill-active w-full sm:w-auto lg:w-full inline-flex items-center justify-center gap-2 h-9 px-3.5 sm:px-4 rounded-full text-[13px] font-semibold border whitespace-nowrap transition-all cursor-pointer">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="11" cy="11" r="7"></circle>
-              <path d="m20 20-3.5-3.5"></path>
+              <path d="m20 20-3.8-3.8"></path>
             </svg>
             <span>Soi Lỗi</span>
           </button>
+          <button id="btnSelectGameBrick" type="button" class="w-full sm:w-auto lg:w-full inline-flex items-center justify-center gap-2 h-9 px-3.5 sm:px-4 rounded-full text-[13px] font-medium bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 whitespace-nowrap transition-all cursor-pointer">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+              <path d="M3 10h18"></path>
+              <path d="M3 14.5h18"></path>
+              <path d="M9 5v5"></path>
+              <path d="M15 10v4.5"></path>
+              <path d="M9 14.5V19"></path>
+            </svg>
+            <span>Ném Gạch</span>
+          </button>
+        </div>
+
+        <!-- Right Slot: Original Bản chuẩn / Game switch -->
+        <div id="modeSwitchWrap" class="order-1 sm:order-2 lg:order-1 w-full sm:w-auto lg:w-full sm:ml-auto lg:ml-0 grid grid-cols-2 sm:inline-flex lg:grid lg:grid-cols-1 items-center gap-1 rounded-2xl lg:rounded-2xl sm:rounded-full bg-white/5 p-1 border border-white/10 shrink-0">
+          <button id="btnModePoster" type="button" class="theme-mode-active inline-flex items-center justify-center gap-2 h-9 px-3.5 rounded-full text-[13px] font-semibold border transition-all cursor-pointer">
+            <svg class="w-[18px] h-[18px] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 4.5h6a3.5 3.5 0 0 1 3.5 3.5v11.5a2.5 2.5 0 0 0-2.5-2.5H3z"></path>
+              <path d="M21 4.5h-6A3.5 3.5 0 0 0 11.5 8v11.5a2.5 2.5 0 0 1 2.5-2.5h7z"></path>
+            </svg>
+            <span>Bản chuẩn</span>
+          </button>
+          <button id="btnModeTrap" type="button" class="inline-flex items-center justify-center gap-2 h-9 px-3.5 rounded-full text-[13px] font-medium text-slate-400 hover:text-white border border-transparent transition-all cursor-pointer">
+            <svg class="w-[18px] h-[18px] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2.5" y="6.5" width="19" height="11" rx="4.5"></rect>
+              <path d="M6.5 12h4"></path>
+              <path d="M8.5 10v4"></path>
+              <circle cx="15.2" cy="10.8" r="1"></circle>
+              <circle cx="17.4" cy="13.2" r="1"></circle>
+            </svg>
+            <span>Game</span>
+          </button>
         </div>
       </div>
-      <div class="w-full border-t border-white/10 my-0.5 lg:hidden" aria-hidden="true"></div>
+      <div id="posterDividerBar" class="w-full border-t border-white/10 my-0.5 lg:hidden" aria-hidden="true"></div>
     </div>
     </div>
     <div id="desktopLevelSlot" class="hidden lg:flex flex-col items-center justify-center w-full lg:mt-12"></div>
@@ -2078,33 +2436,223 @@
           </div>
             </section>
 
-      <!-- TYPO TRAP VIEW -->
-      <section id="trapView" class="hidden theme-surface-card relative rounded-3xl border border-white/10 bg-slate-900/65 backdrop-blur-xl shadow-2xl overflow-hidden p-5 sm:p-8 transition-colors duration-500">
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
-                <div>
-                  <span class="text-xs font-semibold uppercase tracking-wider text-rose-400">Mini-Game Thị Giác</span>
-                  <h2 class="text-xl sm:text-2xl font-bold text-white mt-0.5">Soi Lỗi Thiết Kế</h2>
-                </div>
-                <div class="text-xs text-slate-400 bg-white/5 px-3 py-1.5 rounded-full border border-white/10">
-                  Điểm nhạy: <span id="trapScore" class="text-amber-400 font-bold">0</span>
+      <!-- GAME HUB VIEW (SOI LỖI & NÉM GẠCH) -->
+      <section id="trapView" class="hidden theme-surface-card relative rounded-3xl border border-white/10 bg-slate-900/65 backdrop-blur-xl shadow-2xl overflow-hidden p-4 sm:p-7 transition-colors duration-500">
+        <!-- SUBGAME 1: SOI LỖI THIẾT KẾ (Đồng bộ nhịp hàng & vị trí thẻ điểm với Ném Gạch) -->
+        <div id="subgameTypo" class="space-y-4">
+          <div class="flex flex-wrap items-start justify-between gap-3">
+            <div>
+              <span class="theme-opposite-pill inline-block px-2.5 py-0.5 rounded-full border text-[11px] font-extrabold uppercase tracking-wider mb-1">Mini-Game Thị Giác</span>
+              <h2 class="text-xl sm:text-2xl font-bold text-white mt-0.5">Soi Lỗi Thiết Kế</h2>
+              <p id="trapPrompt" class="text-xs sm:text-sm text-slate-300 mt-1 leading-relaxed"></p>
+            </div>
+            <div class="theme-opposite-pill flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-full border shrink-0">
+              <span>Điểm nhạy:</span>
+              <strong id="trapScore" class="font-black">0</strong>
+            </div>
+          </div>
+          <div id="trapOptionsGrid" class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-5"></div>
+          <div id="trapFeedback" class="hidden rounded-2xl p-4 text-sm border mb-5"></div>
+
+          <div class="flex items-center justify-center pt-1">
+            <button id="btnNextTrap" type="button" class="theme-solid-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold shadow-md transition-all cursor-pointer">
+              Thử Thách Tiếp Theo →
+            </button>
+          </div>
+        </div>
+
+        <!-- SUBGAME 2: NÉM GẠCH (NPC vs PLAYER / PvP TÂM GIAO) -->
+        <div id="subgameBrick" class="hidden">
+          <!-- Setup / Lobby Panel -->
+          <div id="brickSetupPanel" class="space-y-4">
+            <div class="flex flex-wrap items-start justify-between gap-3">
+              <div>
+                <span class="theme-opposite-pill inline-block px-2.5 py-0.5 rounded-full border text-[11px] font-extrabold uppercase tracking-wider mb-1">Đấu Trường Phản Xạ · 45 Giây</span>
+                <h2 class="text-xl sm:text-2xl font-bold text-white mt-0.5">Ném Gạch</h2>
+                <p class="text-xs text-slate-400 mt-1 leading-relaxed">
+                  Đối thủ ném gạch chữ sang — chọn đúng viên gạch nghĩa ngược lại để <strong class="text-emerald-300">đập bật trúng đầu đối thủ (+1)</strong>. Chọn sai hoặc chậm sẽ bị <strong class="text-rose-300">xuyên thủng gạch &amp; trúng đầu (+1 cho đối thủ)</strong>!
+                </p>
+              </div>
+              <div class="theme-opposite-pill flex items-center gap-2 text-xs font-bold px-3 py-1.5 rounded-full border shrink-0">
+                <span>Thắng trận:</span>
+                <strong id="brickWinStreak" class="font-black">0</strong>
+              </div>
+            </div>
+
+            <!-- Options Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-1">
+              <!-- Chế độ đối thủ -->
+              <div class="rounded-2xl border border-white/10 bg-white/[0.03] p-3.5">
+                <label class="block text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-2">1. Chế độ đấu</label>
+                <div class="grid grid-cols-2 gap-2">
+                  <button type="button" data-brick-opponent="npc" class="js-brick-opt-opp theme-pill-active px-3 py-2 rounded-xl text-xs font-bold border text-center cursor-pointer transition-all">
+                    Đấu Máy (NPC)
+                  </button>
+                  <button type="button" data-brick-opponent="pvp" class="js-brick-opt-opp px-3 py-2 rounded-xl text-xs font-semibold bg-white/5 text-slate-300 border border-white/10 text-center cursor-pointer transition-all">
+                    Thách Đấu Chat
+                  </button>
                 </div>
               </div>
 
-              <p id="trapPrompt" class="text-sm sm:text-base text-slate-300 mb-5"></p>
-              <div id="trapOptionsGrid" class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-5"></div>
-              <div id="trapFeedback" class="hidden rounded-2xl p-4 text-sm border mb-5"></div>
-
-              <div class="flex items-center justify-between">
-                <button id="btnBackToPoster" type="button" class="px-4 py-2 rounded-xl text-xs font-medium bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 transition-all">
-                  ← Quay lại Bản chuẩn
-                </button>
-                <button id="btnNextTrap" type="button" class="px-4 py-2 rounded-xl text-xs font-semibold bg-amber-500 hover:bg-amber-400 text-slate-950 transition-all">
-                  Thử Thách Tiếp Theo →
-                </button>
+              <!-- Mức từ vựng -->
+              <div class="rounded-2xl border border-white/10 bg-white/[0.03] p-3.5">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <label for="brickLevelSelect" class="block text-[11px] font-semibold uppercase tracking-wider text-slate-400">2. Nguồn từ theo Mức</label>
+                  <span id="brickPoolCountBadge" class="text-[11px] theme-accent-text font-bold"></span>
+                </div>
+                <select id="brickLevelSelect" class="w-full rounded-xl bg-slate-950/70 border border-white/15 px-3 py-2 text-xs text-white focus:outline-none focus:border-amber-400"></select>
               </div>
+
+              <!-- Chiều dịch (h5: bỏ hết ký tự & icon nhỏ, chỉ giữ text rõ ràng) -->
+              <div class="rounded-2xl border border-white/10 bg-white/[0.03] p-3.5">
+                <label class="block text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-2">3. Chiều ném gạch</label>
+                <div class="grid grid-cols-2 gap-1.5">
+                  <button type="button" data-brick-dir="mixed" class="js-brick-opt-dir theme-pill-active px-2.5 py-2 rounded-xl text-xs font-bold border cursor-pointer transition-all">
+                    Trộn Anh ⇄ Việt
+                  </button>
+                  <button type="button" data-brick-dir="en2vi" class="js-brick-opt-dir px-2.5 py-2 rounded-xl text-xs font-semibold bg-white/5 text-slate-300 border border-white/10 cursor-pointer transition-all">
+                    Anh → Việt
+                  </button>
+                  <button type="button" data-brick-dir="vi2en" class="js-brick-opt-dir px-2.5 py-2 rounded-xl text-xs font-semibold bg-white/5 text-slate-300 border border-white/10 cursor-pointer transition-all">
+                    Việt → Anh
+                  </button>
+                  <button type="button" data-brick-dir="zh2vi" class="js-brick-opt-dir px-2.5 py-2 rounded-xl text-xs font-semibold bg-white/5 text-slate-300 border border-white/10 cursor-pointer transition-all">
+                    Hán → Việt
+                  </button>
+                </div>
+              </div>
+
+              <!-- Số gạch từ & Tốc độ -->
+              <div class="rounded-2xl border border-white/10 bg-white/[0.03] p-3.5">
+                <label class="block text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-2">4. Số chữ / lượt &amp; Tốc độ</label>
+                <div class="flex flex-wrap items-center gap-1.5 mb-2">
+                  <button type="button" data-brick-count="5" class="js-brick-opt-cnt px-2.5 py-1.5 rounded-xl text-xs font-semibold bg-white/5 text-slate-300 border border-white/10 cursor-pointer">5 từ</button>
+                  <button type="button" data-brick-count="10" class="js-brick-opt-cnt theme-pill-active px-2.5 py-1.5 rounded-xl text-xs font-bold border cursor-pointer">10 từ</button>
+                  <button type="button" data-brick-count="15" class="js-brick-opt-cnt px-2.5 py-1.5 rounded-xl text-xs font-semibold bg-white/5 text-slate-300 border border-white/10 cursor-pointer">15 từ</button>
+                </div>
+                <div class="grid grid-cols-3 gap-1.5">
+                  <button type="button" data-brick-speed="chill" class="js-brick-opt-spd px-2 py-1 rounded-lg text-[11px] font-semibold bg-white/5 text-slate-300 border border-white/10 cursor-pointer">Thư giãn</button>
+                  <button type="button" data-brick-speed="normal" class="js-brick-opt-spd theme-pill-active px-2 py-1 rounded-lg text-[11px] font-bold border cursor-pointer">Chuẩn</button>
+                  <button type="button" data-brick-speed="fast" class="js-brick-opt-spd px-2 py-1 rounded-lg text-[11px] font-semibold bg-white/5 text-slate-300 border border-white/10 cursor-pointer">Gắt</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-center pt-2">
+              <button id="btnStartBrickMatch" type="button" class="theme-solid-btn inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl text-xs sm:text-sm font-bold shadow-lg cursor-pointer transition-all">
+                <span>Bắt Đầu Ném Gạch (45s) →</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Active Battle Arena -->
+          <div id="brickArenaPanel" class="hidden space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <button id="btnBackToBrickSetup" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 transition-all cursor-pointer">
+                <span>← Quay lại cài đặt</span>
+              </button>
+              <span class="text-[11px] text-slate-400">Đấu trường 45 giây</span>
+            </div>
+            <!-- Scoreboard & 45s Timer -->
+            <div class="flex items-center justify-between gap-2 rounded-2xl border border-white/10 bg-white/[0.04] px-3.5 py-2.5">
+              <div class="flex items-center gap-2">
+                <span class="text-xs font-bold text-emerald-300">Bạn</span>
+                <span id="brickPlayerScore" class="px-2.5 py-0.5 rounded-lg bg-emerald-500/20 border border-emerald-400/40 text-emerald-200 font-extrabold text-sm">0</span>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <span id="brickRoundBadge" class="text-[11px] text-slate-400 font-medium">Lượt 1/10</span>
+                <span class="text-slate-600">•</span>
+                <span id="brickTimerText" class="px-2.5 py-0.5 rounded-full bg-amber-500/20 border border-amber-400/40 text-amber-300 font-mono font-bold text-xs">45s</span>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <span id="brickNpcScore" class="px-2.5 py-0.5 rounded-lg bg-rose-500/20 border border-rose-400/40 text-rose-200 font-extrabold text-sm">0</span>
+                <span id="brickOppNameLabel" class="text-xs font-bold text-rose-300">NPC</span>
+              </div>
+            </div>
+
+            <!-- Visual Battle Stage -->
+            <div id="brickStageBox" class="relative h-44 sm:h-48 rounded-2xl border border-white/15 bg-gradient-to-b from-slate-950/75 via-slate-900/60 to-slate-950/80 overflow-hidden select-none">
+              <!-- Ground / Center Line -->
+              <div class="absolute inset-y-3 left-1/2 w-px border-l border-dashed border-white/15"></div>
+              <div class="absolute bottom-3 inset-x-4 h-1.5 rounded-full bg-white/10"></div>
+
+              <!-- Shot Progress Bar at Top of Arena -->
+              <div class="absolute top-0 inset-x-0 h-1.5 bg-white/5">
+                <div id="brickShotProgress" class="h-full bg-gradient-to-r from-emerald-400 via-amber-400 to-rose-500 transition-none" style="width: 100%;"></div>
+              </div>
+
+              <!-- Left Fighter: Player -->
+              <div id="brickPlayerAvatar" class="absolute left-3 sm:left-5 bottom-5 flex flex-col items-center z-10">
+                <div class="relative w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-emerald-500/20 border-2 border-emerald-400/60 flex items-center justify-center text-2xl sm:text-3xl shadow-lg">
+                  <span id="brickPlayerFace">🧑</span>
+                  <span id="brickPlayerBonkTag" class="hidden absolute -top-5 left-1/2 -translate-x-1/2 text-xs font-black text-rose-400 whitespace-nowrap">💥 +1 NPC!</span>
+                </div>
+                <span class="mt-1 text-[10px] font-bold uppercase tracking-wider text-emerald-300">Bạn</span>
+              </div>
+
+              <!-- Right Fighter: NPC / Rival -->
+              <div id="brickNpcAvatar" class="absolute right-3 sm:right-5 bottom-5 flex flex-col items-center z-10">
+                <div class="relative w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-rose-500/20 border-2 border-rose-400/60 flex items-center justify-center text-2xl sm:text-3xl shadow-lg">
+                  <span id="brickNpcFace">🤖</span>
+                  <span id="brickNpcBonkTag" class="hidden absolute -top-5 left-1/2 -translate-x-1/2 text-xs font-black text-emerald-300 whitespace-nowrap">💥 +1 Bạn!</span>
+                </div>
+                <span id="brickNpcTag" class="mt-1 text-[10px] font-bold uppercase tracking-wider text-rose-300">NPC</span>
+              </div>
+
+              <!-- Incoming Enemy Brick (flies Right -> Left) -->
+              <div id="enemyBrickProjectile" class="absolute top-1/2 -translate-y-1/2 z-20 px-3.5 py-2 rounded-xl border-2 border-rose-400/80 bg-gradient-to-br from-rose-600/90 to-amber-700/90 text-white font-bold text-sm sm:text-base shadow-xl whitespace-nowrap" style="left: 74%; transform: translate(-50%, -50%);">
+                <span class="text-[10px] uppercase tracking-wider opacity-80 block leading-none mb-0.5" id="enemyBrickLangBadge">EN</span>
+                <span id="enemyBrickText">serendipity</span>
+              </div>
+
+              <!-- Player Counter Brick (flies Left -> Mid/Right when thrown) -->
+              <div id="playerBrickProjectile" class="hidden absolute top-1/2 z-20 px-3.5 py-2 rounded-xl border-2 border-emerald-300 bg-gradient-to-br from-emerald-500 to-teal-600 text-slate-950 font-extrabold text-sm sm:text-base shadow-xl whitespace-nowrap" style="left: 22%; transform: translate(-50%, -50%);">
+                <span id="playerBrickText">Duyên tình cờ</span>
+              </div>
+
+              <!-- Mid-Air Clash Effect -->
+              <div id="brickClashFx" class="hidden absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-30 pointer-events-none text-3xl sm:text-4xl font-black text-amber-300 drop-shadow">
+                💥
+              </div>
+            </div>
+
+            <!-- Player Brick Hand (Choices) -->
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span id="brickHandPrompt" class="text-xs font-semibold text-slate-300">Chọn nhanh viên gạch nghĩa tương ứng để ném chặn:</span>
+                <button id="btnQuitBrickMatch" type="button" class="text-[11px] text-slate-400 hover:text-rose-300 underline cursor-pointer">Dừng trận</button>
+              </div>
+              <div id="brickChoicesGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-2"></div>
+            </div>
+
+            <!-- Live Round Status Banner -->
+            <div id="brickRoundToast" class="min-h-[38px] rounded-xl px-3.5 py-2 text-xs font-medium bg-white/5 border border-white/10 text-slate-300 flex items-center justify-between gap-2">
+              <span id="brickRoundToastText">Sẵn sàng đỡ đòn!</span>
+              <span id="brickComboBadge" class="hidden text-[11px] font-bold text-amber-300">🔥 Chuỗi 2</span>
+            </div>
+          </div>
+
+          <!-- Match Summary Panel -->
+          <div id="brickResultPanel" class="hidden rounded-2xl border border-white/15 bg-white/[0.04] p-5 text-center space-y-3.5">
+            <div id="brickResultEmoji" class="text-4xl">🏆</div>
+            <h3 id="brickResultTitle" class="text-xl font-extrabold text-white">Chiến Thắng!</h3>
+            <p id="brickResultDesc" class="text-xs sm:text-sm text-slate-300 max-w-md mx-auto"></p>
+            <div id="brickMissedReviewBox" class="brick-review-card hidden text-left rounded-2xl border p-3.5 max-h-44 overflow-y-auto space-y-2"></div>
+            <div class="flex flex-wrap items-center justify-center gap-2.5 pt-1">
+              <button id="btnBrickBackLobby" type="button" class="px-4 py-2 rounded-xl text-xs font-semibold bg-white/10 hover:bg-white/15 text-slate-200 border border-white/15 cursor-pointer">
+                ⚙ Đổi tùy chọn
+              </button>
+              <button id="btnBrickPlayAgain" type="button" class="theme-solid-btn px-5 py-2 rounded-xl text-xs font-bold shadow cursor-pointer">
+                ↻ Đấu Lại Ngay
+              </button>
+            </div>
+          </div>
+        </div>
       </section>
       <!-- Footer Navigation -->
-      <footer class="pt-1 flex items-center justify-between gap-3 text-xs text-slate-400">
+      <footer id="posterFooterNav" class="pt-1 flex items-center justify-between gap-3 text-xs text-slate-400">
         <div class="flex items-center gap-2">
           <button id="btnPrevScene" type="button" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10 transition-all">← Trước</button>
           <button id="btnNextScene" type="button" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10 transition-all">Tiếp →</button>
@@ -2126,21 +2674,231 @@
     </span>
   </div>
 
-  <!-- FLOATING SCROLL TO ENGLISH SECTION BUTTON -->
-  <button id="btnScrollToEn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-full border border-white/20 bg-slate-900/85 backdrop-blur-md text-slate-100 hover:border-amber-400/60 shadow-xl text-xs font-semibold cursor-pointer" title="Cuộn lên phần Tiếng Anh" aria-label="Cuộn lên phần Tiếng Anh">
-    <svg class="w-4 h-4 text-amber-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <!-- FLOATING SCROLL TO ENGLISH SECTION BUTTON (Circular icon button matching corner stack) -->
+  <button id="btnScrollToEn" type="button" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-white/20 bg-slate-900/85 backdrop-blur-md text-slate-100 hover:border-amber-400/60 shadow-xl cursor-pointer" title="Cuộn lên phần Tiếng Anh" aria-label="Cuộn lên phần Tiếng Anh">
+    <svg class="w-4 h-4 theme-accent-text shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <path d="M12 19V5"></path>
       <path d="m5 12 7-7 7 7"></path>
     </svg>
-    <span class="hidden sm:inline">Lên Tiếng Anh</span>
   </button>
 
-  <!-- FLOATING FEEDBACK BUTTON -->
-  <button id="btnOpenFeedback" type="button" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-white/20 bg-slate-900/85 backdrop-blur-md text-slate-100 hover:border-sky-400/60 shadow-xl cursor-pointer" title="Gửi góp ý hoặc báo lỗi" aria-label="Gửi góp ý hoặc báo lỗi">
-    <svg class="w-4 h-4 theme-accent-label" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+
+  <!-- FLOATING TÂM GIAO CHAT & CHALLENGE BUTTON (Compact round icon button) -->
+  <button id="btnYahooChat" type="button" class="inline-flex items-center justify-center w-10 h-10 rounded-full border shadow-xl cursor-pointer" title="Mở Tâm Giao · Thách đấu" aria-label="Mở Tâm Giao · Thách đấu">
+    <svg class="w-4 h-4 theme-accent-text shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
       <path d="M8 9h8"></path>
       <path d="M8 13h5"></path>
+    </svg>
+    <span id="yahooUnreadDot" class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-emerald-400"></span>
+  </button>
+
+  <!-- TÂM GIAO CHAT & CHALLENGE WINDOW (THEME-ADAPTIVE) -->
+  <div id="yahooChatWindow" class="hidden flex flex-col rounded-2xl border backdrop-blur-xl">
+    <!-- Theme Header Bar (h3: Tâm Giao · Thách Đấu) -->
+    <div class="yahoo-theme-header px-3.5 py-2.5 flex items-center justify-between gap-2 shrink-0">
+      <div class="flex items-center gap-2 min-w-0">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-lg bg-black/15 shrink-0">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          </svg>
+        </span>
+        <div class="min-w-0">
+          <div class="text-xs font-extrabold tracking-tight truncate">Tâm Giao · Thách Đấu</div>
+          <div class="flex items-center gap-1.5 text-[10px] opacity-95">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 inline-block animate-pulse"></span>
+            <span id="chatOnlineCountText" class="font-bold">0 đang online</span>
+            <span>·</span>
+            <span id="yahooRoomStatusText" class="truncate">Mức 1</span>
+          </div>
+        </div>
+      </div>
+      <div class="flex items-center gap-1.5 shrink-0">
+        <button id="btnYahooBuzz" type="button" class="btn-buzz-opposite px-2.5 py-1 rounded-lg text-[10px] font-black tracking-wider uppercase shadow cursor-pointer" title="Gửi BUZZ! rung cửa sổ">
+          BUZZ!
+        </button>
+        <button id="btnCloseYahooChat" type="button" class="w-7 h-7 rounded-lg bg-black/15 hover:bg-black/25 text-xs flex items-center justify-center cursor-pointer" aria-label="Thu nhỏ hộp thoại">
+          ✕
+        </button>
+      </div>
+    </div>
+
+    <!-- User Profile Strip (Avatar + Name + Edit button with confirmation popup) -->
+    <div class="yahoo-theme-subbar px-3 py-2 border-b border-white/10 flex items-center justify-between gap-2 text-[11px] shrink-0">
+      <div class="flex items-center gap-2 min-w-0">
+        <span id="chatUserAvatarDisplay" class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-white/10 border border-white/15 text-sm shrink-0">🧑</span>
+        <div class="min-w-0">
+          <div class="flex items-center gap-1">
+            <span id="chatUserNameDisplay" class="theme-accent-text font-extrabold truncate">Bạn Học</span>
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0" title="Đang trực tuyến"></span>
+          </div>
+          <div id="chatUserLevelSubtitle" class="text-[10px] text-slate-400 font-medium">Mức 1 · 0 từ đã học</div>
+        </div>
+      </div>
+      <button id="btnOpenChatProfileEdit" type="button" class="px-2 py-1 rounded-lg bg-white/10 hover:bg-white/15 border border-white/15 text-[10px] font-semibold cursor-pointer shrink-0">
+        ✎ Đổi tên / Avatar
+      </button>
+    </div>
+
+    <!-- Real-time Online Members Strip (h4: Only real active tabs/peers, no fake users or bots) -->
+    <div class="yahoo-theme-subbar px-3 py-1.5 border-b border-white/10 shrink-0">
+      <div class="flex items-center justify-between gap-1 mb-1">
+        <span class="text-[10px] font-bold text-slate-400 flex items-center gap-1">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 inline-block"></span>
+          <span>Người chơi đang online (<span id="chatOnlineCountBadge">0</span>):</span>
+        </span>
+        <span id="chatOnlineHintText" class="text-[9px] text-slate-400">Chạm tên để mời đấu</span>
+      </div>
+      <div id="chatOnlineMembersList" class="flex flex-wrap items-center gap-1"></div>
+    </div>
+
+    <!-- Opponent & Challenge Trigger (h6: Short concise subtitle) -->
+    <div class="yahoo-theme-subbar px-3 py-2 border-b border-white/10 space-y-1 text-[11px] shrink-0">
+      <div class="flex items-center justify-between gap-1.5">
+        <div class="flex items-center gap-1.5 min-w-0 flex-1">
+          <span class="theme-accent-text font-semibold shrink-0">Đấu với:</span>
+          <select id="yahooOpponentSelect" class="yahoo-theme-input rounded-lg border px-2 py-1 text-[11px] min-w-0 flex-1 focus:outline-none">
+            <option value="bot_linh">Bot Mức 1 (50 từ)</option>
+            <option value="bot_minh">Bot Mức 2 (150 từ)</option>
+            <option value="pvp_room">Người chơi online / Mã P2P</option>
+          </select>
+        </div>
+        <button id="btnToggleChallengeDrawer" type="button" class="theme-solid-btn px-2.5 py-1 rounded-lg font-extrabold text-[11px] shadow cursor-pointer transition-all shrink-0">
+          ⚔️ Thách đấu
+        </button>
+      </div>
+      <p id="chatOpponentExplain" class="text-[10px] text-slate-400 leading-snug">
+        Thách đấu phản xạ 45s cùng Bot hoặc người chơi đang online.
+      </p>
+    </div>
+
+    <!-- Collapsible Challenge Config Drawer -->
+    <div id="yahooChallengeDrawer" class="hidden px-3 py-2 yahoo-theme-subbar border-b border-white/10 space-y-1.5 text-[11px] shrink-0 max-h-48 overflow-y-auto">
+      <div class="flex items-center justify-between">
+        <span class="theme-accent-text font-bold">⚔️ Thiết lập kèo Ném Gạch (45s)</span>
+        <button id="btnCloseChallengeDrawer" type="button" class="text-slate-400 hover:text-white text-xs cursor-pointer">✕</button>
+      </div>
+
+      <div class="grid grid-cols-2 gap-1.5">
+        <div>
+          <label class="block text-[10px] text-slate-400 mb-0.5">Luật chọn Mức</label>
+          <select id="yahooLevelRule" class="yahoo-theme-input w-full rounded-lg border px-2 py-1 text-[11px]">
+            <option value="lower">Ưu tiên người mức thấp hơn</option>
+            <option value="same">Bắt buộc cùng 1 mức</option>
+            <option value="mine">Theo mức của mình</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-[10px] text-slate-400 mb-0.5">Mức đấu &amp; Số từ</label>
+          <div class="flex gap-1">
+            <select id="yahooMatchLevel" class="yahoo-theme-input w-1/2 rounded-lg border px-1.5 py-1 text-[11px]"></select>
+            <select id="yahooWordCount" class="yahoo-theme-input w-1/2 rounded-lg border px-1.5 py-1 text-[11px]">
+              <option value="5">5 từ</option>
+              <option value="10" selected>10 từ</option>
+              <option value="15">15 từ</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-1.5">
+        <div>
+          <label class="block text-[10px] text-slate-400 mb-0.5">Chiều ném gạch</label>
+          <select id="yahooDirection" class="yahoo-theme-input w-full rounded-lg border px-2 py-1 text-[11px]">
+            <option value="mixed">Trộn Anh ⇄ Việt</option>
+            <option value="en2vi">Anh → Việt</option>
+            <option value="vi2en">Việt → Anh</option>
+            <option value="zh2vi">Hán → Việt</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-[10px] text-slate-400 mb-0.5">Tốc độ gạch bay</label>
+          <select id="yahooSpeed" class="yahoo-theme-input w-full rounded-lg border px-2 py-1 text-[11px]">
+            <option value="chill">Thư giãn</option>
+            <option value="normal" selected>Chuẩn</option>
+            <option value="fast">Gắt</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Optional P2P Invite Code Copy/Paste when PvP Online selected -->
+      <div id="yahooP2pRoomBox" class="hidden rounded-xl bg-white/5 border border-white/10 p-2 space-y-1.5">
+        <div class="flex items-center justify-between gap-1">
+          <span class="text-[10px] text-slate-300 font-semibold">Mã kèo thách đấu (gửi cho bạn):</span>
+          <button id="btnCopyChallengeCode" type="button" class="theme-pill-active px-2 py-0.5 rounded border text-[10px] font-bold cursor-pointer">Sao chép mã</button>
+        </div>
+        <input id="yahooChallengeCodeOut" type="text" readonly class="yahoo-theme-input w-full rounded border px-2 py-1 text-[10px] font-mono" />
+        <div class="flex items-center gap-1">
+          <input id="yahooChallengeCodeIn" type="text" placeholder="Dán mã thách đấu từ bạn bè..." class="yahoo-theme-input flex-1 rounded border px-2 py-1 text-[10px] font-mono" />
+          <button id="btnAcceptCodeChallenge" type="button" class="theme-solid-btn px-2 py-1 rounded font-bold text-[10px] cursor-pointer shrink-0">Nhận kèo</button>
+        </div>
+      </div>
+
+      <button id="btnSendYahooChallenge" type="button" class="theme-solid-btn w-full py-2 rounded-xl font-extrabold text-xs shadow cursor-pointer">
+        🚀 Gửi Lời Thách Đấu &amp; Vào Trận!
+      </button>
+    </div>
+
+    <!-- Chat Messages Feed -->
+    <div id="yahooMessagesList" class="yahoo-theme-feed p-3 space-y-2 overflow-y-auto text-xs"></div>
+
+    <!-- Animated Emoticon Picker + Input -->
+    <div class="p-2.5 border-t border-white/10 yahoo-theme-subbar shrink-0 space-y-1.5">
+      <div class="flex items-center justify-between gap-1">
+        <div id="yahooQuickEmoBar" class="flex items-center gap-1 overflow-x-auto py-0.5"></div>
+        <button id="btnToggleAllYahooEmo" type="button" class="theme-pill-active px-2 py-1 rounded-lg border text-[10px] font-bold shrink-0 cursor-pointer" title="Mở toàn bộ 94 biểu tượng cảm xúc động">
+          + Cảm xúc
+        </button>
+      </div>
+      <div id="yahooFullEmoGrid" class="hidden grid grid-cols-5 gap-1 max-h-32 overflow-y-auto p-1.5 rounded-xl bg-white/5 border border-white/10"></div>
+      <form id="yahooChatForm" class="flex items-center gap-1.5">
+        <input id="yahooChatInput" type="text" maxlength="220" placeholder="Nhắn tin hoặc gõ /thachdau ..." class="yahoo-theme-input flex-1 rounded-xl border px-3 py-1.5 text-xs focus:outline-none min-w-0" />
+        <button type="submit" class="theme-solid-btn px-3 py-1.5 rounded-xl font-bold text-xs cursor-pointer shrink-0">
+          Gửi
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- PROFILE EDIT & CONFIRMATION POPUP MODAL (h2) -->
+  <div id="chatProfileModal" class="hidden fixed inset-0 z-[65] flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
+    <div id="chatProfileCard" class="yahoo-theme-subbar w-full max-w-sm rounded-3xl border border-white/15 p-5 shadow-2xl space-y-3.5" style="background: var(--theme-card-bg, rgba(15, 23, 42, 0.96));">
+      <div class="flex items-center justify-between pb-2 border-b border-white/10">
+        <h3 class="text-sm font-extrabold">Thiết Lập Tên &amp; Avatar Thách Đấu</h3>
+        <button id="btnCloseChatProfileModal" type="button" class="w-7 h-7 rounded-lg bg-white/10 hover:bg-white/20 text-xs flex items-center justify-center cursor-pointer">✕</button>
+      </div>
+
+      <div>
+        <label for="chatProfileNameInput" class="block text-[11px] font-semibold text-slate-400 mb-1">Tên hiển thị của bạn</label>
+        <input id="chatProfileNameInput" type="text" maxlength="24" placeholder="Nhập biệt danh..." class="yahoo-theme-input w-full rounded-xl border px-3 py-2 text-xs font-semibold focus:outline-none" />
+      </div>
+
+      <div>
+        <label class="block text-[11px] font-semibold text-slate-400 mb-1.5">Chọn Avatar</label>
+        <div id="chatAvatarPickerGrid" class="grid grid-cols-6 gap-1.5"></div>
+      </div>
+
+      <!-- Confirmation Step -->
+      <div id="chatProfileConfirmBox" class="rounded-2xl border border-white/15 bg-white/5 p-3 text-xs space-y-2">
+        <p class="font-semibold">Bạn có đồng ý lưu thay đổi tên &amp; avatar này không?</p>
+        <div class="flex items-center justify-end gap-2">
+          <button id="btnCancelChatProfile" type="button" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-white/10 hover:bg-white/15 border border-white/15 cursor-pointer">
+            Không đổi
+          </button>
+          <button id="btnConfirmChatProfile" type="button" class="theme-solid-btn px-3.5 py-1.5 rounded-xl text-xs font-extrabold shadow cursor-pointer">
+            Đồng ý thay đổi
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING FEEDBACK / BUG REPORT BUTTON (Original position, triangle warning icon) -->
+  <button id="btnOpenFeedback" type="button" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-white/20 bg-slate-900/85 backdrop-blur-md text-slate-100 hover:border-sky-400/60 shadow-xl cursor-pointer" title="Báo cáo lỗi hoặc gửi góp ý" aria-label="Báo cáo lỗi hoặc gửi góp ý">
+    <svg class="w-4 h-4 theme-accent-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+      <line x1="12" y1="9" x2="12" y2="13"></line>
+      <line x1="12" y1="17" x2="12.01" y2="17"></line>
     </svg>
   </button>
 
@@ -2336,6 +3094,7 @@
     </div>
   </div>
 
+  <script src="yahoo-emo.js"></script>
   <script>
     const WORD_BANK = [
       {
@@ -3184,6 +3943,7 @@
       muted: false,
       musicVolume: 1,
       mode: 'poster',
+      gameSubMode: 'typo',
       enContext: 'general',
       enGuidedStep: 'need_word',
       trapScore: 0,
@@ -4408,7 +5168,8 @@
       const sc = state.sessionWords[state.sceneIdx];
       if (!sc) return;
       state.trapAnswered = false;
-      document.getElementById('trapPrompt').textContent = `Chọn 2 ô "${sc.enWord}" bị viết SAI để mở khóa nút đi tiếp:`;
+      // h3: Không hiện sẵn chữ gốc để tránh gợi ý đáp án
+      document.getElementById('trapPrompt').textContent = 'Chọn 2 ô bị viết SAI chính tả để mở khóa nút đi tiếp:';
       document.getElementById('trapScore').textContent = String(state.trapScore);
 
       const feedback = document.getElementById('trapFeedback');
@@ -4465,12 +5226,18 @@
       const shuffled = [rightOpt, flaw1, flaw2].filter(Boolean).sort(() => Math.random() - 0.5);
 
       const foundSet = new Set();
+      const cardEntries = [];
+      const wordLen = String(sc.enWord || '').length;
+      const wordSizeClass = wordLen >= 13
+        ? 'text-lg sm:text-xl'
+        : (wordLen >= 9 ? 'text-xl sm:text-2xl' : 'text-2xl sm:text-3xl');
 
       shuffled.forEach((opt, optIdx) => {
         const btn = document.createElement('button');
         btn.type = 'button';
-        btn.className = 'trap-option rounded-2xl border border-white/15 bg-white/[0.04] hover:bg-white/[0.08] p-6 text-center cursor-pointer flex flex-col items-center justify-center min-h-[115px]';
-        btn.innerHTML = `<span class="font-editorial text-2xl sm:text-3xl font-bold tracking-wider text-white">${opt.display}</span>`;
+        btn.className = 'trap-option rounded-2xl border border-white/15 bg-white/[0.04] hover:bg-white/[0.08] p-4 sm:p-5 text-center cursor-pointer flex flex-col items-center justify-center min-h-[115px] overflow-hidden';
+        btn.innerHTML = `<span class="font-editorial ${wordSizeClass} font-bold tracking-wider text-white break-words max-w-full">${opt.display}</span>`;
+        cardEntries.push({ btn, opt });
 
         btn.addEventListener('click', () => {
           if (state.trapAnswered || foundSet.has(optIdx)) return;
@@ -4480,23 +5247,42 @@
             foundSet.add(optIdx);
             state.trapScore += 1;
             document.getElementById('trapScore').textContent = String(state.trapScore);
-            btn.classList.add('border-emerald-400', 'bg-emerald-500/15', 'cursor-default');
+            btn.classList.remove('hover:bg-white/[0.08]', 'cursor-pointer', 'trap-picked-right');
+            btn.classList.add('trap-picked-wrong', 'border-emerald-400', 'bg-emerald-500/20', 'cursor-default');
 
             if (foundSet.size < 2) {
               feedback.className = 'rounded-2xl p-4 text-sm border mb-5 bg-amber-500/10 border-amber-500/30 text-amber-200';
-              feedback.textContent = `Đã tìm thấy 1/2 ô sai: ${opt.reason} Hãy chọn thêm 1 ô sai nữa.`;
+              feedback.innerHTML = `Đã tìm thấy <strong>1/2</strong> ô sai: ${opt.reason} Hãy chọn thêm 1 ô sai nữa.`;
             } else {
               state.trapAnswered = true;
-              feedback.className = 'rounded-2xl p-4 text-sm border mb-5 bg-emerald-500/10 border-emerald-500/30 text-emerald-200';
-              feedback.textContent = `Chuẩn mắt thiết kế! Đã tìm đủ 2/2 ô sai (${opt.reason}). Bấm "Thử Thách Tiếp Theo →" để đi tiếp.`;
+              // h4: Khi đã tìm đủ 2 ô sai -> làm sáng ô viết ĐÚNG, chữ viết liền mạch dễ đọc + nghĩa tiếng Việt + cỡ chữ responsive
+              const cleanRightSize = wordLen >= 13
+                ? 'text-lg sm:text-xl'
+                : (wordLen >= 9 ? 'text-xl sm:text-2xl' : 'text-2xl sm:text-3xl');
+              cardEntries.forEach(entry => {
+                entry.btn.classList.remove('hover:bg-white/[0.08]', 'cursor-pointer');
+                entry.btn.classList.add('cursor-default');
+                if (!entry.opt.isTargetFlaw) {
+                  entry.btn.classList.remove('trap-picked-right', 'border-rose-400', 'bg-rose-500/20');
+                  entry.btn.classList.add('trap-revealed-right');
+                  entry.btn.innerHTML = `
+                    <span class="theme-opposite-pill inline-block px-2 py-0.5 rounded-full border text-[10px] font-extrabold uppercase tracking-wider mb-1.5">Chữ đúng</span>
+                    <span class="font-editorial ${cleanRightSize} font-extrabold tracking-normal text-white leading-tight break-words max-w-full">${sc.enWord}</span>
+                    <span class="theme-accent-text text-xs font-bold mt-1.5 leading-snug">${formatShortMeaning(sc)}</span>
+                  `;
+                }
+              });
+              feedback.className = 'rounded-2xl p-4 text-sm border mb-5 bg-emerald-500/15 border-emerald-400/40 text-emerald-200';
+              feedback.innerHTML = `Chuẩn mắt thiết kế! Đã tìm đủ <strong>2/2</strong> ô sai (${opt.reason}). Bấm <strong>"Thử Thách Tiếp Theo →"</strong> để đi tiếp.`;
               btnNext.disabled = false;
               btnNext.className = 'theme-solid-btn px-4 py-2 rounded-xl text-xs font-semibold shadow-md cursor-pointer transition-all';
             }
             playChimeFeedback(true);
           } else {
-            btn.classList.add('border-rose-400', 'bg-rose-500/15');
-            feedback.className = 'rounded-2xl p-4 text-sm border mb-5 bg-rose-500/10 border-rose-500/30 text-rose-200';
-            feedback.textContent = `Ô này viết ĐÚNG rồi! Hãy tìm 2 ô bị viết sai nhé (${foundSet.size}/2).`;
+            btn.classList.remove('hover:bg-white/[0.08]');
+            btn.classList.add('trap-picked-right', 'border-rose-400', 'bg-rose-500/20');
+            feedback.className = 'rounded-2xl p-4 text-sm border mb-5 bg-rose-500/15 border-rose-400/40 text-rose-200';
+            feedback.innerHTML = `Ô này viết <strong>ĐÚNG</strong> rồi! Hãy tìm 2 ô bị viết sai nhé (${foundSet.size}/2).`;
             playChimeFeedback(false);
           }
           feedback.classList.remove('hidden');
@@ -4594,18 +5380,45 @@
       const posterView = document.getElementById('posterView');
       const trapView = document.getElementById('trapView');
       const btnPoster = document.getElementById('btnModePoster');
-      const btnTrap = document.getElementById('btnModeTrap');
+      const btnGame = document.getElementById('btnModeTrap');
+      const gameSubWrap = document.getElementById('gameSubModeControls');
+      const btnTypoTop = document.getElementById('btnSelectGameTypo');
+      const btnBrickTop = document.getElementById('btnSelectGameBrick');
 
-      if (state.mode === 'poster') {
+      // h2 & h6: Bản chuẩn hiện Đổi bộ 5 từ + Tỷ lệ; Game ẩn cụm đó và thay bằng Soi Lỗi + Ném Gạch
+      const posterOnlyIds = ['posterSessionControls', 'posterDividerBar', 'sceneTabsStickyWrap', 'topColorBarWrap', 'posterFooterNav'];
+      const isPoster = state.mode === 'poster';
+      posterOnlyIds.forEach(pid => {
+        const el = document.getElementById(pid);
+        if (el) {
+          el.classList.toggle('hidden', !isPoster);
+          el.style.display = isPoster ? '' : 'none';
+        }
+      });
+      if (gameSubWrap) {
+        gameSubWrap.classList.toggle('hidden', isPoster);
+        gameSubWrap.style.display = isPoster ? 'none' : '';
+      }
+
+      const baseModeBtn = 'inline-flex items-center justify-center gap-1.5 h-8 px-3.5 rounded-full text-[13px] transition-all cursor-pointer';
+      const baseSubBtn = 'w-full sm:w-auto lg:w-full inline-flex items-center justify-center gap-2 h-9 px-3.5 sm:px-4 rounded-full text-[13px] border whitespace-nowrap transition-all cursor-pointer';
+      if (isPoster) {
         posterView.classList.remove('hidden');
         trapView.classList.add('hidden');
-        btnPoster.className = 'theme-pill-active inline-flex items-center justify-center gap-1.5 flex-1 sm:flex-none sm:min-w-[114px] h-full px-3.5 rounded-full text-[13px] font-medium border transition-all';
-        btnTrap.className = 'inline-flex items-center justify-center gap-1.5 flex-1 sm:flex-none sm:min-w-[114px] h-full px-3.5 rounded-full text-[13px] font-medium text-slate-400 hover:text-white border border-transparent transition-all';
+        if (btnPoster) btnPoster.className = `theme-mode-active ${baseModeBtn} font-semibold border`;
+        if (btnGame) btnGame.className = `${baseModeBtn} font-medium text-slate-400 hover:text-white border border-transparent`;
       } else {
         posterView.classList.add('hidden');
         trapView.classList.remove('hidden');
-        btnTrap.className = 'theme-trap-active inline-flex items-center justify-center gap-1.5 flex-1 sm:flex-none sm:min-w-[114px] h-full px-3.5 rounded-full text-[13px] font-medium border transition-all';
-        btnPoster.className = 'inline-flex items-center justify-center gap-1.5 flex-1 sm:flex-none sm:min-w-[114px] h-full px-3.5 rounded-full text-[13px] font-medium text-slate-400 hover:text-white border border-transparent transition-all';
+        if (btnPoster) btnPoster.className = `${baseModeBtn} font-medium text-slate-400 hover:text-white border border-transparent`;
+        if (btnGame) btnGame.className = `theme-mode-active ${baseModeBtn} font-semibold border`;
+        const isBrick = state.gameSubMode === 'brick';
+        if (btnTypoTop) btnTypoTop.className = !isBrick
+          ? `theme-pill-active ${baseSubBtn} font-semibold`
+          : `${baseSubBtn} font-medium bg-white/5 hover:bg-white/10 text-slate-300 border-white/10`;
+        if (btnBrickTop) btnBrickTop.className = isBrick
+          ? `theme-pill-active ${baseSubBtn} font-semibold`
+          : `${baseSubBtn} font-medium bg-white/5 hover:bg-white/10 text-slate-300 border-white/10`;
       }
     }
 
@@ -4977,13 +5790,48 @@
       });
     }
 
+    function syncGameSubModeUI() {
+      const typoBox = document.getElementById('subgameTypo');
+      const brickBox = document.getElementById('subgameBrick');
+      const btnTypoTop = document.getElementById('btnSelectGameTypo');
+      const btnBrickTop = document.getElementById('btnSelectGameBrick');
+      if (!typoBox || !brickBox) return;
+      const isBrick = state.gameSubMode === 'brick';
+      typoBox.classList.toggle('hidden', isBrick);
+      brickBox.classList.toggle('hidden', !isBrick);
+
+      const baseTopBtn = 'w-full sm:w-auto lg:w-full inline-flex items-center justify-center gap-2 h-9 px-3.5 sm:px-4 rounded-full text-[13px] border whitespace-nowrap transition-all cursor-pointer';
+      if (btnTypoTop) {
+        btnTypoTop.className = !isBrick
+          ? `theme-pill-active ${baseTopBtn} font-semibold`
+          : `${baseTopBtn} font-medium bg-white/5 hover:bg-white/10 text-slate-300 border-white/10`;
+      }
+      if (btnBrickTop) {
+        btnBrickTop.className = isBrick
+          ? `theme-pill-active ${baseTopBtn} font-semibold`
+          : `${baseTopBtn} font-medium bg-white/5 hover:bg-white/10 text-slate-300 border-white/10`;
+      }
+
+      if (isBrick) {
+        if (typeof refreshBrickSetupLevels === 'function') refreshBrickSetupLevels();
+      } else {
+        if (typeof stopBrickMatchLoop === 'function') stopBrickMatchLoop();
+      }
+    }
+
     function renderAll() {
       renderGlobalClasses();
       renderTabs();
       if (state.mode === 'poster') {
+        if (typeof stopBrickMatchLoop === 'function') stopBrickMatchLoop();
         renderPoster();
       } else {
-        renderTrap();
+        syncGameSubModeUI();
+        if (state.gameSubMode === 'brick') {
+          if (typeof refreshBrickSetupLevels === 'function') refreshBrickSetupLevels();
+        } else {
+          renderTrap();
+        }
       }
     }
 
@@ -5038,7 +5886,7 @@
       renderAll();
     });
 
-    document.getElementById('btnModeTrap').addEventListener('click', () => {
+    document.getElementById('btnModeTrap')?.addEventListener('click', () => {
       state.mode = 'trap';
       renderAll();
     });
@@ -5095,7 +5943,7 @@
       if (state.mode === 'poster') triggerHanziRhythm(false);
     });
 
-    document.getElementById('btnBackToPoster').addEventListener('click', () => {
+    document.getElementById('btnBackToPoster')?.addEventListener('click', () => {
       state.mode = 'poster';
       renderAll();
     });
@@ -5209,32 +6057,12 @@
       msg.classList.remove('hidden');
     });
 
-    function decodeSyncPayload(inputStr) {
-      const trimmed = String(inputStr || '').trim();
-      if (!trimmed) throw new Error('Empty');
-      if (trimmed.startsWith('{')) {
-        return JSON.parse(trimmed);
-      }
-      let cleaned = trimmed.replace(/^["'`\s]+|["'`\s]+$/g, '').replace(/\s+/g, '').replace(/-/g, '+').replace(/_/g, '/');
-      const pad = cleaned.length % 4;
-      if (pad === 2) cleaned += '==';
-      else if (pad === 3) cleaned += '=';
-      const bin = atob(cleaned);
-      try {
-        return JSON.parse(decodeURIComponent(escape(bin)));
-      } catch (_) {
-        return JSON.parse(bin);
-      }
-    }
-
     document.getElementById('btnImportCode').addEventListener('click', () => {
-      const raw = document.getElementById('syncCodeInput').value;
+      const raw = document.getElementById('syncCodeInput').value.trim();
       const msg = document.getElementById('syncStatusMsg');
       try {
-        const decoded = decodeSyncPayload(raw);
-        if (!decoded || typeof decoded !== 'object' || !decoded.learned || typeof decoded.learned !== 'object') {
-          throw new Error('Invalid');
-        }
+        const decoded = JSON.parse(decodeURIComponent(escape(atob(raw))));
+        if (!decoded || typeof decoded !== 'object' || !decoded.learned) throw new Error('Invalid');
         state.notebook.learned = decoded.learned;
         state.notebook.totalSeconds = Number(decoded.totalSeconds) || 0;
         if (decoded.themeId && THEMES.some(t => t.id === decoded.themeId)) {
@@ -5253,7 +6081,7 @@
         renderNotebookModal();
         renderAll();
         msg.className = 'text-xs mt-2 text-emerald-300';
-        msg.textContent = `Đã khôi phục Sổ học tập thành công (${Object.keys(state.notebook.learned).length} từ)!`;
+        msg.textContent = 'Đã khôi phục Sổ học tập thành công!';
       } catch (_) {
         msg.className = 'text-xs mt-2 text-rose-300';
         msg.textContent = 'Mã không hợp lệ, vui lòng kiểm tra lại.';
@@ -5527,6 +6355,8 @@
       rootStyle.setProperty('--theme-accent-bg', pal.accentBg);
       rootStyle.setProperty('--theme-accent-text', pal.accentText);
       rootStyle.setProperty('--theme-opposite-accent-text', oppositePal.accentText);
+      rootStyle.setProperty('--theme-opposite-solid', oppositePal.solid);
+      rootStyle.setProperty('--theme-opposite-solid-text', oppositePal.solidText);
       rootStyle.setProperty('--theme-accent-border', pal.accentBorder);
       rootStyle.setProperty('--theme-accent-solid', pal.solid);
       rootStyle.setProperty('--theme-accent-solid-text', pal.solidText);
@@ -5650,6 +6480,20 @@
         setHeaderExtrasExpanded(!isExpanded);
       });
     }
+    window.addEventListener('scroll', () => {
+      if (window.innerWidth >= 640) return;
+      if (btnShowExtras && btnShowExtras.getAttribute('aria-expanded') === 'true') {
+        const enBox = document.getElementById('enSectionBox');
+        const trapBox = document.getElementById('trapView');
+        const target = (state.mode === 'trap' ? trapBox : enBox);
+        if (target) {
+          const rect = target.getBoundingClientRect();
+          if (rect.top < 140) {
+            setHeaderExtrasExpanded(false);
+          }
+        }
+      }
+    }, { passive: true });
 
     document.getElementById('btnThemePicker').addEventListener('click', (e) => {
       e.stopPropagation();
@@ -5678,7 +6522,6 @@
       const wasOpen = pop && !pop.classList.contains('hidden');
 
       if (wasOpen) {
-        // Bấm vào icon thêm lần nữa khi thanh đang mở -> tắt nhạc nền
         state.musicVolume = 0;
         saveThemePrefs();
         pop.classList.add('hidden');
@@ -5688,7 +6531,6 @@
       }
 
       if (Number(state.musicVolume) <= 0) {
-        // Nếu đang tắt -> mở lại mặc định 100% và chìa thanh chọn
         state.musicVolume = 1;
         saveThemePrefs();
         renderAll();
@@ -5758,27 +6600,12 @@
       btnScrollToEn.classList.toggle('visible', scrolledToZh);
       const btnFbFloat = document.getElementById('btnOpenFeedback');
       if (btnFbFloat) btnFbFloat.classList.toggle('above-scroll', scrolledToZh);
+      const btnTgFloat = document.getElementById('btnYahooChat');
+      if (btnTgFloat) btnTgFloat.classList.toggle('above-scroll', scrolledToZh);
+      const winTgFloat = document.getElementById('yahooChatWindow');
+      if (winTgFloat) winTgFloat.classList.toggle('above-scroll', scrolledToZh);
     }
-    function autoCollapseHeaderExtrasOnScroll() {
-      if (window.innerWidth >= 640) return;
-      if (!btnShowExtras || btnShowExtras.getAttribute('aria-expanded') !== 'true') return;
-      const targetSection = (state.mode === 'trap')
-        ? document.getElementById('trapView')
-        : document.getElementById('enSectionBox');
-      const reachedSection = targetSection && targetSection.getBoundingClientRect().top <= 140;
-      if (reachedSection || window.scrollY > 120) {
-        setHeaderExtrasExpanded(false);
-        const themePop = document.getElementById('themePickerPopover');
-        const musicPop = document.getElementById('musicPopover');
-        if (themePop) themePop.classList.add('hidden');
-        if (musicPop) musicPop.classList.add('hidden');
-      }
-    }
-
-    window.addEventListener('scroll', () => {
-      updateScrollToEnBtn();
-      autoCollapseHeaderExtrasOnScroll();
-    }, { passive: true });
+    window.addEventListener('scroll', updateScrollToEnBtn, { passive: true });
     window.addEventListener('resize', updateScrollToEnBtn, { passive: true });
     if (btnScrollToEn) {
       btnScrollToEn.addEventListener('click', () => {
@@ -5958,6 +6785,1394 @@
       });
     })();
 
+
+    // =========================================================================
+    // BRICK THROW GAME ENGINE (NÉM GẠCH TỪ VỰNG) & YAHOO! MESSENGER CHALLENGE
+    // =========================================================================
+    const brickGame = {
+      opponentType: 'npc',      // 'npc' | 'pvp'
+      opponentName: 'NPC',
+      opponentEmoji: '🤖',
+      opponentLevel: 1,
+      levelChoice: 'learned_all',
+      direction: 'mixed',       // 'mixed' | 'en2vi' | 'vi2en' | 'zh2vi'
+      wordCount: 10,
+      speed: 'normal',          // 'chill' | 'normal' | 'fast'
+      winStreak: 0,
+      active: false,
+      roundLock: false,
+      matchSecondsLeft: 45,
+      matchTimerId: null,
+      flightRafId: null,
+      shotStartTs: 0,
+      shotDurationMs: 5200,
+      queue: [],
+      roundIdx: 0,
+      currentItem: null,
+      playerScore: 0,
+      npcScore: 0,
+      combo: 0,
+      missedWords: []
+    };
+
+    function getShotDurationForSpeed(spd) {
+      if (spd === 'chill') return 7200;
+      if (spd === 'fast') return 3600;
+      return 5200;
+    }
+
+    function getBrickPoolByLevelChoice(choice) {
+      const grouped = getLearnedWordsGroupedByLevel();
+      const learnedAll = [];
+      grouped.forEach(entries => entries.forEach(e => learnedAll.push(e.w)));
+
+      if (choice === 'learned_all') {
+        return learnedAll.length > 0 ? learnedAll : WORD_BANK.slice(0, 20);
+      }
+      if (String(choice).startsWith('lvl_')) {
+        const lvlNum = Number(String(choice).replace('lvl_', '')) || 1;
+        const entries = grouped.get(lvlNum) || [];
+        if (entries.length > 0) return entries.map(e => e.w);
+        // Fallback nếu người chơi chưa mở tới mức đó: lấy từ tương ứng theo ngưỡng mức
+        const startIdx = lvlNum === 1 ? 0 : Math.min(WORD_BANK.length - 10, (lvlNum - 1) * 15);
+        return WORD_BANK.slice(startIdx, startIdx + 25);
+      }
+      return learnedAll.length > 0 ? learnedAll : WORD_BANK.slice(0, 20);
+    }
+
+    function refreshBrickSetupLevels() {
+      const sel = document.getElementById('brickLevelSelect');
+      const badge = document.getElementById('brickPoolCountBadge');
+      if (!sel) return;
+      const grouped = getLearnedWordsGroupedByLevel();
+      const learnedCount = Object.keys(state.notebook.learned || {}).length;
+      const prevVal = sel.value || brickGame.levelChoice;
+
+      const opts = [];
+      opts.push({
+        val: 'learned_all',
+        label: learnedCount > 0
+          ? `Tất cả từ đã học (${learnedCount} từ)`
+          : `Kho khởi đầu Mức 1 (20 từ mẫu)`
+      });
+      const maxLvl = Math.max(1, computeLevelProgress(learnedCount).currentLevel);
+      for (let l = 1; l <= maxLvl; l++) {
+        const cnt = (grouped.get(l) || []).length;
+        opts.push({
+          val: `lvl_${l}`,
+          label: `Mức ${l} (${cnt > 0 ? `${cnt} từ đã học` : '20 từ luyện tập'})`
+        });
+      }
+
+      sel.innerHTML = opts.map(o => `<option value="${o.val}">${o.label}</option>`).join('');
+      if (opts.some(o => o.val === prevVal)) sel.value = prevVal;
+      brickGame.levelChoice = sel.value;
+
+      const pool = getBrickPoolByLevelChoice(brickGame.levelChoice);
+      if (badge) badge.textContent = `Kho: ${pool.length} từ`;
+    }
+
+    function stopBrickMatchLoop() {
+      brickGame.active = false;
+      if (brickGame.matchTimerId) {
+        clearInterval(brickGame.matchTimerId);
+        brickGame.matchTimerId = null;
+      }
+      if (brickGame.flightRafId) {
+        cancelAnimationFrame(brickGame.flightRafId);
+        brickGame.flightRafId = null;
+      }
+    }
+
+    function formatShortMeaning(w) {
+      const raw = String(w.label || w.enMeaning || '').trim();
+      return raw;
+    }
+
+    function buildBrickRoundSpec(wordObj, pool) {
+      let dir = brickGame.direction;
+      if (dir === 'mixed') {
+        dir = Math.random() < 0.5 ? 'en2vi' : 'vi2en';
+      }
+      let promptText = '';
+      let promptTag = '';
+      let answerText = '';
+
+      if (dir === 'en2vi') {
+        promptText = wordObj.enWord;
+        promptTag = 'EN → VI';
+        answerText = formatShortMeaning(wordObj);
+      } else if (dir === 'vi2en') {
+        promptText = formatShortMeaning(wordObj);
+        promptTag = 'VI → EN';
+        answerText = wordObj.enWord;
+      } else {
+        promptText = `${wordObj.zhChar} (${wordObj.zhPinyin})`;
+        promptTag = 'ZH → VI';
+        answerText = formatShortMeaning(wordObj);
+      }
+
+      const distractorsPool = (pool.length >= 6 ? pool : WORD_BANK)
+        .filter(item => item.id !== wordObj.id)
+        .sort(() => Math.random() - 0.5);
+
+      const choiceCount = Math.min(5, Math.max(4, brickGame.wordCount >= 10 ? 5 : 4));
+      const choices = [{ id: wordObj.id, text: answerText, isCorrect: true }];
+      for (const cand of distractorsPool) {
+        if (choices.length >= choiceCount) break;
+        const cText = dir === 'vi2en' ? cand.enWord : formatShortMeaning(cand);
+        if (!choices.some(x => x.text.toLowerCase() === cText.toLowerCase())) {
+          choices.push({ id: cand.id, text: cText, isCorrect: false });
+        }
+      }
+      choices.sort(() => Math.random() - 0.5);
+      return { word: wordObj, dir, promptText, promptTag, answerText, choices };
+    }
+
+    function setBrickToast(msg, tone = 'neutral') {
+      const box = document.getElementById('brickRoundToast');
+      const txt = document.getElementById('brickRoundToastText');
+      if (!box || !txt) return;
+      txt.textContent = msg;
+      if (tone === 'good') {
+        box.className = 'min-h-[38px] rounded-xl px-3.5 py-2 text-xs font-semibold bg-emerald-500/15 border border-emerald-400/35 text-emerald-200 flex items-center justify-between gap-2';
+      } else if (tone === 'bad') {
+        box.className = 'min-h-[38px] rounded-xl px-3.5 py-2 text-xs font-semibold bg-rose-500/15 border border-rose-400/35 text-rose-200 flex items-center justify-between gap-2';
+      } else {
+        box.className = 'min-h-[38px] rounded-xl px-3.5 py-2 text-xs font-medium bg-white/5 border border-white/10 text-slate-300 flex items-center justify-between gap-2';
+      }
+      const comboEl = document.getElementById('brickComboBadge');
+      if (comboEl) {
+        if (brickGame.combo >= 2) {
+          comboEl.textContent = `🔥 Chuỗi ${brickGame.combo}`;
+          comboEl.classList.remove('hidden');
+        } else {
+          comboEl.classList.add('hidden');
+        }
+      }
+    }
+
+    function startBrickMatch(overrideOpts = null) {
+      if (overrideOpts) {
+        if (overrideOpts.opponentType) brickGame.opponentType = overrideOpts.opponentType;
+        if (overrideOpts.opponentName) brickGame.opponentName = overrideOpts.opponentName;
+        if (overrideOpts.opponentEmoji) brickGame.opponentEmoji = overrideOpts.opponentEmoji;
+        if (overrideOpts.levelChoice) brickGame.levelChoice = overrideOpts.levelChoice;
+        if (overrideOpts.direction) brickGame.direction = overrideOpts.direction;
+        if (overrideOpts.wordCount) brickGame.wordCount = Number(overrideOpts.wordCount) || 10;
+        if (overrideOpts.speed) brickGame.speed = overrideOpts.speed;
+      }
+
+      stopBrickMatchLoop();
+      keepAudioSessionAwakeOnGesture();
+
+      const pool = getBrickPoolByLevelChoice(brickGame.levelChoice);
+      const totalRounds = Math.max(5, Math.min(20, Number(brickGame.wordCount) || 10));
+      const queue = [];
+      while (queue.length < totalRounds) {
+        const batch = [...pool].sort(() => Math.random() - 0.5);
+        for (const w of batch) {
+          if (queue.length < totalRounds) queue.push(w);
+        }
+      }
+
+      brickGame.queue = queue;
+      brickGame.roundIdx = 0;
+      brickGame.playerScore = 0;
+      brickGame.npcScore = 0;
+      brickGame.combo = 0;
+      brickGame.missedWords = [];
+      brickGame.matchSecondsLeft = 45;
+      brickGame.shotDurationMs = getShotDurationForSpeed(brickGame.speed);
+      brickGame.active = true;
+      brickGame.roundLock = false;
+
+      document.getElementById('brickSetupPanel').classList.add('hidden');
+      document.getElementById('brickResultPanel').classList.add('hidden');
+      document.getElementById('brickArenaPanel').classList.remove('hidden');
+
+      document.getElementById('brickPlayerScore').textContent = '0';
+      document.getElementById('brickNpcScore').textContent = '0';
+      document.getElementById('brickOppNameLabel').textContent = brickGame.opponentName || 'NPC';
+      document.getElementById('brickNpcTag').textContent = brickGame.opponentName || 'NPC';
+      document.getElementById('brickNpcFace').textContent = brickGame.opponentEmoji || '🤖';
+      document.getElementById('brickPlayerFace').textContent = '🧑';
+      document.getElementById('brickTimerText').textContent = '45s';
+
+      brickGame.matchTimerId = setInterval(() => {
+        if (!brickGame.active) return;
+        brickGame.matchSecondsLeft -= 1;
+        const timerEl = document.getElementById('brickTimerText');
+        if (timerEl) {
+          timerEl.textContent = `${Math.max(0, brickGame.matchSecondsLeft)}s`;
+          if (brickGame.matchSecondsLeft <= 10) {
+            timerEl.className = 'px-2.5 py-0.5 rounded-full bg-rose-500/25 border border-rose-400/50 text-rose-300 font-mono font-bold text-xs animate-pulse';
+          } else {
+            timerEl.className = 'px-2.5 py-0.5 rounded-full bg-amber-500/20 border border-amber-400/40 text-amber-300 font-mono font-bold text-xs';
+          }
+        }
+        if (brickGame.matchSecondsLeft <= 0) {
+          finishBrickMatch('Hết 45 giây thi đấu!');
+        }
+      }, 1000);
+
+      launchNextBrickRound();
+    }
+
+    function launchNextBrickRound() {
+      if (!brickGame.active) return;
+      if (brickGame.roundIdx >= brickGame.queue.length || brickGame.matchSecondsLeft <= 0) {
+        finishBrickMatch('Đã hoàn thành toàn bộ lượt ném gạch!');
+        return;
+      }
+
+      brickGame.roundLock = false;
+      const wordObj = brickGame.queue[brickGame.roundIdx];
+      const pool = getBrickPoolByLevelChoice(brickGame.levelChoice);
+      const spec = buildBrickRoundSpec(wordObj, pool);
+      brickGame.currentItem = spec;
+
+      document.getElementById('brickRoundBadge').textContent = `Lượt ${brickGame.roundIdx + 1}/${brickGame.queue.length}`;
+      document.getElementById('enemyBrickLangBadge').textContent = spec.promptTag;
+      document.getElementById('enemyBrickText').textContent = spec.promptText;
+
+      const enemyProj = document.getElementById('enemyBrickProjectile');
+      const playerProj = document.getElementById('playerBrickProjectile');
+      const clashFx = document.getElementById('brickClashFx');
+      enemyProj.style.transition = 'none';
+      enemyProj.style.opacity = '1';
+      enemyProj.style.left = '76%';
+      enemyProj.style.transform = 'translate(-50%, -50%) scale(1)';
+      playerProj.classList.add('hidden');
+      playerProj.style.transition = 'none';
+      clashFx.classList.add('hidden');
+
+      document.getElementById('brickPlayerBonkTag').classList.add('hidden');
+      document.getElementById('brickNpcBonkTag').classList.add('hidden');
+      document.getElementById('brickPlayerFace').textContent = '🧑';
+      document.getElementById('brickNpcFace').textContent = brickGame.opponentEmoji || '🤖';
+
+      const grid = document.getElementById('brickChoicesGrid');
+      grid.innerHTML = '';
+      spec.choices.forEach(ch => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'brick-tile rounded-xl border border-white/15 bg-white/[0.07] hover:bg-white/[0.14] px-2.5 py-2.5 text-xs sm:text-[13px] font-bold text-white text-center cursor-pointer leading-snug';
+        btn.textContent = ch.text;
+        btn.addEventListener('click', () => handleBrickChoice(ch, btn));
+        grid.appendChild(btn);
+      });
+
+      setBrickToast(`Đỡ đòn "${spec.promptText}" — chọn gạch nghĩa tương ứng!`, 'neutral');
+
+      // Animate enemy brick flying from right (76%) toward player's head (18%)
+      brickGame.shotStartTs = performance.now();
+      const stepFlight = (now) => {
+        if (!brickGame.active || brickGame.roundLock) return;
+        const elapsed = now - brickGame.shotStartTs;
+        const ratio = Math.min(1, elapsed / brickGame.shotDurationMs);
+        const curLeft = 76 - ratio * 58; // 76% -> 18%
+        enemyProj.style.left = `${curLeft.toFixed(2)}%`;
+
+        const progEl = document.getElementById('brickShotProgress');
+        if (progEl) progEl.style.width = `${Math.max(0, (1 - ratio) * 100).toFixed(1)}%`;
+
+        if (ratio >= 1) {
+          handleBrickTimeout();
+          return;
+        }
+        brickGame.flightRafId = requestAnimationFrame(stepFlight);
+      };
+      brickGame.flightRafId = requestAnimationFrame(stepFlight);
+    }
+
+    function handleBrickChoice(choice, btnEl) {
+      if (!brickGame.active || brickGame.roundLock) return;
+      brickGame.roundLock = true;
+      if (brickGame.flightRafId) cancelAnimationFrame(brickGame.flightRafId);
+
+      const spec = brickGame.currentItem;
+      markWordTouched(spec.word.id);
+
+      document.querySelectorAll('#brickChoicesGrid button').forEach(b => { b.disabled = true; });
+
+      const enemyProj = document.getElementById('enemyBrickProjectile');
+      const playerProj = document.getElementById('playerBrickProjectile');
+      const clashFx = document.getElementById('brickClashFx');
+      const stageBox = document.getElementById('brickStageBox');
+
+      playerProj.textContent = choice.text;
+      playerProj.classList.remove('hidden');
+      playerProj.style.opacity = '1';
+      playerProj.style.left = '22%';
+      playerProj.style.transform = 'translate(-50%, -50%) scale(1)';
+
+      const enemyCurLeft = parseFloat(enemyProj.style.left) || 52;
+      const meetPoint = Math.max(32, Math.min(62, (22 + enemyCurLeft) / 2));
+
+      if (choice.isCorrect) {
+        // Player throws counter-brick -> collides mid-air & deflects enemy brick into NPC's head!
+        btnEl.classList.add('border-emerald-400', 'bg-emerald-500/25', 'text-emerald-200');
+        playChimeFeedback(true);
+
+        requestAnimationFrame(() => {
+          playerProj.style.transition = 'left 0.2s cubic-bezier(0.2, 0.9, 0.3, 1)';
+          enemyProj.style.transition = 'left 0.2s linear';
+          playerProj.style.left = `${meetPoint}%`;
+          enemyProj.style.left = `${meetPoint + 3}%`;
+        });
+
+        setTimeout(() => {
+          if (!brickGame.active) return;
+          clashFx.style.left = `${meetPoint}%`;
+          clashFx.classList.remove('hidden');
+          clashFx.classList.add('clash-burst');
+
+          // Enemy brick bounces back & hits NPC head!
+          enemyProj.style.transition = 'left 0.26s cubic-bezier(0.2, 0.9, 0.3, 1), transform 0.26s ease';
+          enemyProj.style.left = '86%';
+          enemyProj.style.transform = 'translate(-50%, -62%) rotate(22deg) scale(1.08)';
+
+          playerProj.style.transition = 'left 0.26s ease, opacity 0.26s ease';
+          playerProj.style.left = `${meetPoint + 14}%`;
+          playerProj.style.opacity = '0.2';
+        }, 200);
+
+        setTimeout(() => {
+          if (!brickGame.active) return;
+          brickGame.playerScore += 1;
+          brickGame.combo += 1;
+          document.getElementById('brickPlayerScore').textContent = String(brickGame.playerScore);
+          document.getElementById('brickNpcFace').textContent = '😵';
+          document.getElementById('brickNpcBonkTag').classList.remove('hidden');
+          const npcAv = document.getElementById('brickNpcAvatar');
+          npcAv.classList.remove('fighter-bonk');
+          void npcAv.offsetWidth;
+          npcAv.classList.add('fighter-bonk');
+
+          setBrickToast(`Chuẩn xác! "${spec.promptText}" = "${spec.answerText}" (+1 điểm cho bạn)`, 'good');
+        }, 460);
+
+        setTimeout(() => {
+          brickGame.roundIdx += 1;
+          launchNextBrickRound();
+        }, 1080);
+      } else {
+        // Wrong brick -> enemy brick pierces right through player's brick & hits player's head!
+        btnEl.classList.add('border-rose-400', 'bg-rose-500/25', 'text-rose-200');
+        document.querySelectorAll('#brickChoicesGrid button').forEach(b => {
+          if (b.textContent === spec.answerText) {
+            b.classList.add('border-emerald-400/70', 'bg-emerald-500/15', 'text-emerald-200');
+          }
+        });
+        playChimeFeedback(false);
+        brickGame.missedWords.push(spec);
+
+        requestAnimationFrame(() => {
+          playerProj.style.transition = 'left 0.18s linear';
+          enemyProj.style.transition = 'left 0.18s linear';
+          playerProj.style.left = `${meetPoint}%`;
+          enemyProj.style.left = `${meetPoint + 2}%`;
+        });
+
+        setTimeout(() => {
+          if (!brickGame.active) return;
+          // Player brick shatters/drops, enemy brick pierces through to 14% (Player head)
+          playerProj.style.transition = 'transform 0.25s ease, opacity 0.25s ease';
+          playerProj.style.transform = 'translate(-50%, 35%) rotate(-28deg) scale(0.55)';
+          playerProj.style.opacity = '0';
+
+          enemyProj.style.transition = 'left 0.24s cubic-bezier(0.3, 0.9, 0.4, 1), transform 0.24s ease';
+          enemyProj.style.left = '14%';
+          enemyProj.style.transform = 'translate(-50%, -60%) rotate(-18deg) scale(1.1)';
+        }, 185);
+
+        setTimeout(() => {
+          if (!brickGame.active) return;
+          brickGame.npcScore += 1;
+          brickGame.combo = 0;
+          document.getElementById('brickNpcScore').textContent = String(brickGame.npcScore);
+          document.getElementById('brickPlayerFace').textContent = '😵';
+          document.getElementById('brickPlayerBonkTag').classList.remove('hidden');
+
+          const plAv = document.getElementById('brickPlayerAvatar');
+          plAv.classList.remove('fighter-bonk');
+          void plAv.offsetWidth;
+          plAv.classList.add('fighter-bonk');
+
+          stageBox.classList.remove('arena-shake');
+          void stageBox.offsetWidth;
+          stageBox.classList.add('arena-shake');
+
+          setBrickToast(`Bị xuyên thủng! "${spec.promptText}" phải là "${spec.answerText}" (+1 ${brickGame.opponentName})`, 'bad');
+        }, 430);
+
+        setTimeout(() => {
+          brickGame.roundIdx += 1;
+          launchNextBrickRound();
+        }, 1250);
+      }
+    }
+
+    function handleBrickTimeout() {
+      if (!brickGame.active || brickGame.roundLock) return;
+      brickGame.roundLock = true;
+      const spec = brickGame.currentItem;
+      brickGame.missedWords.push(spec);
+      playChimeFeedback(false);
+
+      document.querySelectorAll('#brickChoicesGrid button').forEach(b => {
+        b.disabled = true;
+        if (b.textContent === spec.answerText) {
+          b.classList.add('border-emerald-400/70', 'bg-emerald-500/15', 'text-emerald-200');
+        }
+      });
+
+      const enemyProj = document.getElementById('enemyBrickProjectile');
+      const stageBox = document.getElementById('brickStageBox');
+      enemyProj.style.left = '14%';
+      enemyProj.style.transform = 'translate(-50%, -60%) rotate(-16deg) scale(1.1)';
+
+      brickGame.npcScore += 1;
+      brickGame.combo = 0;
+      document.getElementById('brickNpcScore').textContent = String(brickGame.npcScore);
+      document.getElementById('brickPlayerFace').textContent = '😵';
+      document.getElementById('brickPlayerBonkTag').classList.remove('hidden');
+
+      const plAv = document.getElementById('brickPlayerAvatar');
+      plAv.classList.remove('fighter-bonk');
+      void plAv.offsetWidth;
+      plAv.classList.add('fighter-bonk');
+
+      stageBox.classList.remove('arena-shake');
+      void stageBox.offsetWidth;
+      stageBox.classList.add('arena-shake');
+
+      setBrickToast(`Chậm tay mất rồi! "${spec.promptText}" = "${spec.answerText}" (+1 ${brickGame.opponentName})`, 'bad');
+
+      setTimeout(() => {
+        brickGame.roundIdx += 1;
+        launchNextBrickRound();
+      }, 1200);
+    }
+
+    function finishBrickMatch(reasonText) {
+      stopBrickMatchLoop();
+      document.getElementById('brickArenaPanel').classList.add('hidden');
+      const resPanel = document.getElementById('brickResultPanel');
+      resPanel.classList.remove('hidden');
+
+      const p = brickGame.playerScore;
+      const n = brickGame.npcScore;
+      const emojiEl = document.getElementById('brickResultEmoji');
+      const titleEl = document.getElementById('brickResultTitle');
+      const descEl = document.getElementById('brickResultDesc');
+
+      if (p > n) {
+        brickGame.winStreak += 1;
+        document.getElementById('brickWinStreak').textContent = String(brickGame.winStreak);
+        emojiEl.textContent = '🏆';
+        titleEl.textContent = `Bạn Thắng ${p} – ${n}!`;
+        descEl.textContent = `${reasonText} Phản xạ ném gạch rất bén — bạn đã hạ gục ${brickGame.opponentName}!`;
+        playChimeFeedback(true);
+      } else if (p < n) {
+        brickGame.winStreak = 0;
+        document.getElementById('brickWinStreak').textContent = '0';
+        emojiEl.textContent = '🤕';
+        titleEl.textContent = `${brickGame.opponentName} Thắng ${n} – ${p}`;
+        descEl.textContent = `${reasonText} Ôn lại các từ vừa bị xuyên thủng bên dưới rồi phục thù nhé!`;
+      } else {
+        emojiEl.textContent = '🤝';
+        titleEl.textContent = `Hòa Nhau ${p} – ${n}!`;
+        descEl.textContent = `${reasonText} Hai bên ngang tài ngang sức!`;
+      }
+
+      const missedBox = document.getElementById('brickMissedReviewBox');
+      if (brickGame.missedWords.length > 0) {
+        const uniq = [];
+        brickGame.missedWords.forEach(item => {
+          if (!uniq.some(u => u.word.id === item.word.id)) uniq.push(item);
+        });
+        missedBox.innerHTML = `<div class="theme-accent-text text-xs font-extrabold mb-1.5">📌 Các viên gạch cần nhớ kỹ (${uniq.length} từ):</div>` +
+          uniq.map(u => `<div class="text-xs flex items-center justify-between gap-2 py-1 border-b border-white/10 last:border-0">
+            <span class="font-extrabold text-white">${u.word.enWord} <span class="theme-accent-text font-hanzi font-bold ml-1">${u.word.zhChar}</span></span>
+            <span class="font-semibold text-slate-300">${formatShortMeaning(u.word)}</span>
+          </div>`).join('');
+        missedBox.classList.remove('hidden');
+      } else {
+        missedBox.classList.add('hidden');
+      }
+
+      if (brickGame.opponentType === 'pvp') {
+        appendYahooMessage(
+          'Hệ thống',
+          `🏁 Kết quả kèo với ${brickGame.opponentName}: Bạn ${p} – ${n} ${brickGame.opponentName}!`,
+          'system'
+        );
+      }
+    }
+
+    // Bind Brick Game Lobby Controls
+    document.getElementById('btnSelectGameTypo')?.addEventListener('click', () => {
+      state.mode = 'trap';
+      state.gameSubMode = 'typo';
+      renderAll();
+    });
+    document.getElementById('btnSelectGameBrick')?.addEventListener('click', () => {
+      state.mode = 'trap';
+      state.gameSubMode = 'brick';
+      renderAll();
+    });
+
+    document.querySelectorAll('.js-brick-opt-opp').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const val = btn.dataset.brickOpponent;
+        brickGame.opponentType = val;
+        document.querySelectorAll('.js-brick-opt-opp').forEach(b => {
+          const active = b.dataset.brickOpponent === val;
+          b.className = active
+            ? 'js-brick-opt-opp theme-pill-active px-3 py-2 rounded-xl text-xs font-bold border text-center cursor-pointer transition-all'
+            : 'js-brick-opt-opp px-3 py-2 rounded-xl text-xs font-semibold bg-white/5 text-slate-300 border border-white/10 text-center cursor-pointer transition-all';
+        });
+        const hint = document.getElementById('brickOppHint');
+        if (val === 'pvp') {
+          if (hint) hint.textContent = 'Mở hộp chat Yahoo! để gửi lời mời thách đấu & chọn mức ưu tiên.';
+          openYahooChatWindow(true);
+        } else {
+          brickGame.opponentName = 'NPC';
+          brickGame.opponentEmoji = '🤖';
+          if (hint) hint.textContent = 'Đấu trực tiếp với NPC theo vốn từ trong Mức đã học của bạn.';
+        }
+      });
+    });
+
+    document.getElementById('brickLevelSelect')?.addEventListener('change', (e) => {
+      brickGame.levelChoice = e.target.value;
+      const pool = getBrickPoolByLevelChoice(brickGame.levelChoice);
+      const badge = document.getElementById('brickPoolCountBadge');
+      if (badge) badge.textContent = `Kho: ${pool.length} từ`;
+    });
+
+    document.querySelectorAll('.js-brick-opt-dir').forEach(btn => {
+      btn.addEventListener('click', () => {
+        brickGame.direction = btn.dataset.brickDir;
+        document.querySelectorAll('.js-brick-opt-dir').forEach(b => {
+          const active = b.dataset.brickDir === brickGame.direction;
+          b.className = active
+            ? 'js-brick-opt-dir theme-pill-active px-2.5 py-1.5 rounded-xl text-[11px] font-bold border cursor-pointer transition-all'
+            : 'js-brick-opt-dir px-2.5 py-1.5 rounded-xl text-[11px] font-semibold bg-white/5 text-slate-300 border border-white/10 cursor-pointer transition-all';
+        });
+      });
+    });
+
+    document.querySelectorAll('.js-brick-opt-cnt').forEach(btn => {
+      btn.addEventListener('click', () => {
+        brickGame.wordCount = Number(btn.dataset.brickCount) || 10;
+        document.querySelectorAll('.js-brick-opt-cnt').forEach(b => {
+          const active = Number(b.dataset.brickCount) === brickGame.wordCount;
+          b.className = active
+            ? 'js-brick-opt-cnt theme-pill-active px-2.5 py-1.5 rounded-xl text-xs font-bold border cursor-pointer'
+            : 'js-brick-opt-cnt px-2.5 py-1.5 rounded-xl text-xs font-semibold bg-white/5 text-slate-300 border border-white/10 cursor-pointer';
+        });
+      });
+    });
+
+    document.querySelectorAll('.js-brick-opt-spd').forEach(btn => {
+      btn.addEventListener('click', () => {
+        brickGame.speed = btn.dataset.brickSpeed;
+        document.querySelectorAll('.js-brick-opt-spd').forEach(b => {
+          const active = b.dataset.brickSpeed === brickGame.speed;
+          b.className = active
+            ? 'js-brick-opt-spd theme-pill-active px-2 py-1 rounded-lg text-[11px] font-bold border cursor-pointer'
+            : 'js-brick-opt-spd px-2 py-1 rounded-lg text-[11px] font-semibold bg-white/5 text-slate-300 border border-white/10 cursor-pointer';
+        });
+      });
+    });
+
+    document.getElementById('btnStartBrickMatch')?.addEventListener('click', () => {
+      if (brickGame.opponentType === 'pvp') {
+        openYahooChatWindow(true);
+        return;
+      }
+      startBrickMatch({ opponentType: 'npc', opponentName: 'NPC', opponentEmoji: '🤖' });
+    });
+    function returnToBrickSetup() {
+      stopBrickMatchLoop();
+      document.getElementById('brickArenaPanel').classList.add('hidden');
+      document.getElementById('brickResultPanel').classList.add('hidden');
+      document.getElementById('brickSetupPanel').classList.remove('hidden');
+    }
+    document.getElementById('btnQuitBrickMatch')?.addEventListener('click', returnToBrickSetup);
+    document.getElementById('btnBackToBrickSetup')?.addEventListener('click', returnToBrickSetup);
+    document.getElementById('btnBrickPlayAgain')?.addEventListener('click', () => startBrickMatch());
+    document.getElementById('btnBrickBackLobby')?.addEventListener('click', () => {
+      stopBrickMatchLoop();
+      document.getElementById('brickResultPanel').classList.add('hidden');
+      document.getElementById('brickSetupPanel').classList.remove('hidden');
+    });
+
+
+    // =========================================================================
+    // TÂM GIAO CHAT & CHALLENGE INTEGRATION
+    // =========================================================================
+    const CHAT_PROFILE_KEY = 'lang_emotion_tamgiao_profile_v1';
+    const CHAT_AVATAR_CHOICES = ['🧑', '👩', '👨', '🦊', '🐼', '🐯', '🐸', '🦉', '🦄', '🤖', '🧙', '🧑‍🎓'];
+    const chatUserProfile = (() => {
+      try {
+        const saved = JSON.parse(localStorage.getItem(CHAT_PROFILE_KEY) || '{}');
+        return {
+          name: (saved.name && String(saved.name).trim()) || 'Bạn Học',
+          avatar: saved.avatar || '🧑'
+        };
+      } catch (_) {
+        return { name: 'Bạn Học', avatar: '🧑' };
+      }
+    })();
+
+    function saveChatUserProfile() {
+      try {
+        localStorage.setItem(CHAT_PROFILE_KEY, JSON.stringify(chatUserProfile));
+      } catch (_) {}
+    }
+
+    const YAHOO_BOTS = {
+      bot_linh: { id: 'bot_linh', name: 'Bot Mức 1', emoji: '🤖', level: 1, words: 50, speed: 'normal', role: 'Bot Mức 1' },
+      bot_minh: { id: 'bot_minh', name: 'Bot Mức 2', emoji: '🤖', level: 2, words: 150, speed: 'fast', role: 'Bot Mức 2' }
+    };
+
+    // Stage 2: Real-time Global WebSocket Relay (wss://nncx-arena.lynn15021990.workers.dev/ws)
+    // with automatic local BroadcastChannel + localStorage fallback
+    const TG_ARENA_WS_URL = 'wss://nncx-arena.lynn15021990.workers.dev/ws';
+    const TG_PRESENCE_KEY = 'nncx_tg_live_presence_v1';
+    let tgSessionId = 'tg_' + Math.random().toString(36).slice(2, 8);
+    const tgGuestCode = String(Math.floor(100 + Math.random() * 900));
+    let tgSelectedPeer = null;
+    let tgRemoteOnlineUsers = [];
+    let tgSocket = null;
+    let tgSocketConnected = false;
+    let tgChannel = null;
+    try {
+      if ('BroadcastChannel' in window) {
+        tgChannel = new BroadcastChannel('nncx_tam_giao_channel');
+      }
+    } catch (_) {}
+
+    function sendArenaPacket(payload) {
+      try {
+        if (tgSocket && tgSocket.readyState === WebSocket.OPEN) {
+          tgSocket.send(JSON.stringify(payload));
+          return true;
+        }
+      } catch (_) {}
+      try {
+        if (tgChannel) {
+          tgChannel.postMessage(payload);
+        }
+      } catch (_) {}
+      return false;
+    }
+
+    function connectTamGiaoWebSocket() {
+      if (!TG_ARENA_WS_URL || typeof WebSocket === 'undefined') return;
+      try {
+        const ws = new WebSocket(TG_ARENA_WS_URL);
+        tgSocket = ws;
+        ws.onopen = () => {
+          tgSocketConnected = true;
+          const me = getMyPublicPresence();
+          ws.send(JSON.stringify({
+            type: 'presence',
+            name: me.displayName,
+            avatar: me.avatar,
+            level: me.level
+          }));
+        };
+        ws.onmessage = (ev) => {
+          try {
+            const data = JSON.parse(ev.data);
+            if (!data) return;
+            if (data.type === 'welcome' && data.id) {
+              tgSessionId = data.id;
+              const me = getMyPublicPresence();
+              ws.send(JSON.stringify({
+                type: 'presence',
+                name: me.displayName,
+                avatar: me.avatar,
+                level: me.level
+              }));
+            } else if (data.type === 'online_list' && Array.isArray(data.users)) {
+              tgRemoteOnlineUsers = data.users.filter(u => u && u.id !== tgSessionId);
+              if (tgSelectedPeer && !tgRemoteOnlineUsers.some(u => u.id === tgSelectedPeer.id)) {
+                tgSelectedPeer = null;
+              }
+              renderChatProfileAndOnlineList();
+            } else if (data.type === 'chat' && data.from && data.from.id !== tgSessionId) {
+              const scopeTag = data.scope === 'private' ? '🔒 Riêng' : '🌐 Sảnh';
+              appendYahooMessage(`${data.from.avatar} ${data.from.name} [${scopeTag}]`, data.text, 'peer');
+              const win = document.getElementById('yahooChatWindow');
+              if (win && win.classList.contains('hidden')) {
+                document.getElementById('yahooUnreadDot')?.classList.remove('hidden');
+              }
+            } else if (data.type === 'buzz' && data.from && data.from.id !== tgSessionId) {
+              openYahooChatWindow(false);
+              const win = document.getElementById('yahooChatWindow');
+              if (win) {
+                win.classList.remove('yahoo-buzzing');
+                void win.offsetWidth;
+                win.classList.add('yahoo-buzzing');
+              }
+              playChimeFeedback(false);
+              appendYahooMessage('Hệ thống', `⚡ BUZZ!!! ${data.from.avatar} ${data.from.name} vừa rung chuông gọi bạn!`, 'system');
+            } else if (data.type === 'challenge' && data.from && data.from.id !== tgSessionId) {
+              handleIncomingPvpChallenge(data.from, data.cfg);
+            }
+          } catch (_) {}
+        };
+        ws.onclose = () => {
+          tgSocketConnected = false;
+          tgRemoteOnlineUsers = [];
+          renderChatProfileAndOnlineList();
+          setTimeout(connectTamGiaoWebSocket, 5000);
+        };
+        ws.onerror = () => {
+          tgSocketConnected = false;
+        };
+      } catch (_) {}
+    }
+
+    function handleIncomingPvpChallenge(fromPeer, cfg) {
+      openYahooChatWindow(false);
+      const win = document.getElementById('yahooChatWindow');
+      if (win) {
+        win.classList.remove('yahoo-buzzing');
+        void win.offsetWidth;
+        win.classList.add('yahoo-buzzing');
+      }
+      playChimeFeedback(false);
+      const c = cfg || { lvl: 1, cnt: 10, dir: 'mixed', spd: 'normal' };
+      const peerName = fromPeer.displayName || fromPeer.name || 'Người chơi';
+      const peerAv = fromPeer.avatar || '🧑';
+      appendYahooMessage('Hệ thống', `⚡ ${peerAv} ${peerName} mời bạn đấu Ném Gạch (Mức ${c.lvl} · ${c.cnt} từ · 45s)!`, 'system');
+      const list = document.getElementById('yahooMessagesList');
+      if (list) {
+        const acceptBtn = document.createElement('button');
+        acceptBtn.type = 'button';
+        acceptBtn.className = 'theme-solid-btn px-3 py-1.5 rounded-xl text-[11px] font-extrabold shadow cursor-pointer';
+        acceptBtn.textContent = `⚔️ Chấp nhận đấu với ${peerName}`;
+        acceptBtn.addEventListener('click', () => {
+          sendArenaPacket({ type: 'challenge_accept', toId: fromPeer.id, cfg: c });
+          document.getElementById('yahooChatWindow')?.classList.add('hidden');
+          state.mode = 'trap';
+          state.gameSubMode = 'brick';
+          renderAll();
+          startBrickMatch({
+            opponentType: 'pvp',
+            opponentName: peerName,
+            opponentEmoji: peerAv,
+            levelChoice: `lvl_${c.lvl || 1}`,
+            wordCount: c.cnt || 10,
+            direction: c.dir || 'mixed',
+            speed: c.spd || 'normal'
+          });
+        });
+        list.appendChild(acceptBtn);
+        list.scrollTop = list.scrollHeight;
+      }
+    }
+
+    function getMyPublicPresence() {
+      const learnedCount = Object.keys(state.notebook.learned || {}).length;
+      const myLvl = computeLevelProgress(learnedCount).currentLevel;
+      const raw = (chatUserProfile.name || '').trim();
+      const isDefault = !raw || raw === 'Bạn Học';
+      return {
+        id: tgSessionId,
+        displayName: isDefault ? `Noname #${tgGuestCode}` : raw,
+        avatar: chatUserProfile.avatar || '🧑',
+        level: myLvl,
+        ts: Date.now()
+      };
+    }
+
+    function readLiveOtherPeers() {
+      const now = Date.now();
+      let map = {};
+      try {
+        map = JSON.parse(localStorage.getItem(TG_PRESENCE_KEY) || '{}') || {};
+      } catch (_) { map = {}; }
+      map[tgSessionId] = getMyPublicPresence();
+      const activeOthers = [];
+      Object.keys(map).forEach(k => {
+        if (!map[k] || (now - Number(map[k].ts || 0)) > 15000) {
+          delete map[k];
+        } else if (k !== tgSessionId) {
+          activeOthers.push(map[k]);
+        }
+      });
+      try {
+        localStorage.setItem(TG_PRESENCE_KEY, JSON.stringify(map));
+      } catch (_) {}
+      return activeOthers;
+    }
+
+    function broadcastPresenceHeartbeat() {
+      const me = getMyPublicPresence();
+      readLiveOtherPeers();
+      if (tgSocket && tgSocket.readyState === WebSocket.OPEN) {
+        try {
+          tgSocket.send(JSON.stringify({
+            type: 'presence',
+            name: me.displayName,
+            avatar: me.avatar,
+            level: me.level
+          }));
+        } catch (_) {}
+      }
+      try {
+        if (tgChannel) {
+          tgChannel.postMessage({ type: 'presence', peer: me });
+        }
+      } catch (_) {}
+      renderChatProfileAndOnlineList();
+    }
+
+    window.addEventListener('beforeunload', () => {
+      try {
+        const map = JSON.parse(localStorage.getItem(TG_PRESENCE_KEY) || '{}') || {};
+        delete map[tgSessionId];
+        localStorage.setItem(TG_PRESENCE_KEY, JSON.stringify(map));
+        if (tgChannel) tgChannel.postMessage({ type: 'leave', id: tgSessionId });
+      } catch (_) {}
+    });
+
+    window.addEventListener('storage', (e) => {
+      if (e.key === TG_PRESENCE_KEY) renderChatProfileAndOnlineList();
+    });
+
+    function renderChatProfileAndOnlineList() {
+      const nameEl = document.getElementById('chatUserNameDisplay');
+      const avEl = document.getElementById('chatUserAvatarDisplay');
+      const arenaAvEl = document.getElementById('brickPlayerFace');
+      if (nameEl) nameEl.textContent = chatUserProfile.name;
+      if (avEl) avEl.textContent = chatUserProfile.avatar;
+      if (arenaAvEl) arenaAvEl.textContent = chatUserProfile.avatar;
+      const lvlSubEl = document.getElementById('chatUserLevelSubtitle');
+      if (lvlSubEl) {
+        const lc = Object.keys(state.notebook.learned || {}).length;
+        const lv = computeLevelProgress(lc).currentLevel;
+        lvlSubEl.textContent = `Mức ${lv} · ${lc} từ đã học`;
+      }
+
+      // Stage 2: Kết hợp người chơi thực từ Cloudflare WebSocket + tab cục bộ (0 fake, 0 bot)
+      const localPeers = readLiveOtherPeers();
+      const mergedMap = new Map();
+      tgRemoteOnlineUsers.forEach(u => mergedMap.set(u.id, u));
+      localPeers.forEach(u => {
+        if (!mergedMap.has(u.id)) mergedMap.set(u.id, u);
+      });
+      const otherOnlineUsers = Array.from(mergedMap.values());
+
+      const countText = document.getElementById('chatOnlineCountText');
+      const countBadge = document.getElementById('chatOnlineCountBadge');
+      const hintText = document.getElementById('chatOnlineHintText');
+      if (countText) countText.textContent = `${otherOnlineUsers.length} đang online`;
+      if (countBadge) countBadge.textContent = String(otherOnlineUsers.length);
+      if (hintText) {
+        hintText.textContent = otherOnlineUsers.length > 0 ? 'Chạm tên để mời đấu' : 'Chưa có người khác mở trang';
+      }
+
+      const listEl = document.getElementById('chatOnlineMembersList');
+      if (listEl) {
+        listEl.innerHTML = '';
+        if (otherOnlineUsers.length === 0) {
+          const emptyNote = document.createElement('span');
+          emptyNote.className = 'text-[10px] text-slate-400 italic';
+          emptyNote.textContent = 'Chưa có người chơi thực nào online — bạn có thể đấu với Bot hoặc mở thêm tab để thử.';
+          listEl.appendChild(emptyNote);
+        } else {
+          otherOnlineUsers.forEach(u => {
+            const pill = document.createElement('button');
+            pill.type = 'button';
+            const isSelected = tgSelectedPeer && tgSelectedPeer.id === u.id;
+            pill.className = isSelected
+              ? 'theme-pill-active inline-flex items-center gap-1 px-2 py-0.5 rounded-full border text-[10px] font-bold cursor-pointer transition-all'
+              : 'inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-[10px] font-semibold cursor-pointer transition-all';
+            pill.title = `Mời ${u.displayName} (Mức ${u.level}) thách đấu`;
+            pill.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span><span>${u.avatar}</span><span>${u.displayName}</span>`;
+            pill.addEventListener('click', () => {
+              tgSelectedPeer = u;
+              const sel = document.getElementById('yahooOpponentSelect');
+              if (sel) {
+                sel.value = 'pvp_room';
+                syncYahooChallengeOptions();
+              }
+              renderChatProfileAndOnlineList();
+              document.getElementById('yahooChallengeDrawer')?.classList.remove('hidden');
+              appendYahooMessage('Hệ thống', `👋 Đã chọn mời ${u.avatar} ${u.displayName} (Mức ${u.level}). Bấm "Gửi Lời Thách Đấu" để mời trực tiếp!`, 'system');
+            });
+            listEl.appendChild(pill);
+          });
+        }
+      }
+    }
+
+    let pendingAvatarChoice = chatUserProfile.avatar;
+    function openChatProfileModal() {
+      const modal = document.getElementById('chatProfileModal');
+      const inp = document.getElementById('chatProfileNameInput');
+      const grid = document.getElementById('chatAvatarPickerGrid');
+      if (!modal || !inp || !grid) return;
+      inp.value = chatUserProfile.name;
+      pendingAvatarChoice = chatUserProfile.avatar;
+
+      const renderAvGrid = () => {
+        grid.innerHTML = '';
+        CHAT_AVATAR_CHOICES.forEach(av => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = av === pendingAvatarChoice
+            ? 'theme-pill-active h-9 rounded-xl border text-lg flex items-center justify-center cursor-pointer'
+            : 'h-9 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-lg flex items-center justify-center cursor-pointer';
+          b.textContent = av;
+          b.addEventListener('click', () => {
+            pendingAvatarChoice = av;
+            renderAvGrid();
+          });
+          grid.appendChild(b);
+        });
+      };
+      renderAvGrid();
+      modal.classList.remove('hidden');
+      inp.focus();
+    }
+
+    document.getElementById('btnOpenChatProfileEdit')?.addEventListener('click', openChatProfileModal);
+    document.getElementById('btnCloseChatProfileModal')?.addEventListener('click', () => {
+      document.getElementById('chatProfileModal')?.classList.add('hidden');
+    });
+    document.getElementById('btnCancelChatProfile')?.addEventListener('click', () => {
+      document.getElementById('chatProfileModal')?.classList.add('hidden');
+    });
+    document.getElementById('btnConfirmChatProfile')?.addEventListener('click', () => {
+      const inp = document.getElementById('chatProfileNameInput');
+      const nextName = (inp?.value || '').trim().slice(0, 24) || 'Bạn Học';
+      chatUserProfile.name = nextName;
+      chatUserProfile.avatar = pendingAvatarChoice || '🧑';
+      saveChatUserProfile();
+      renderChatProfileAndOnlineList();
+      document.getElementById('chatProfileModal')?.classList.add('hidden');
+      appendYahooMessage('Hệ thống', `✅ Đã cập nhật hồ sơ thành ${chatUserProfile.avatar} ${chatUserProfile.name}!`, 'system');
+    });
+
+    function formatYahooEmojis(rawText) {
+      const escaped = String(rawText || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+      const pack = Array.isArray(window.CHAT_EMO_PACK) ? window.CHAT_EMO_PACK : (Array.isArray(window.YAHOO_EMO_PACK) ? window.YAHOO_EMO_PACK : []);
+      if (!pack.length) return escaped;
+      const lookup = {};
+      const patterns = [];
+      [...pack].sort((a, b) => b.code.length - a.code.length).forEach(item => {
+        const escCode = item.code
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;');
+        lookup[escCode] = item;
+        patterns.push(escCode.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+      });
+      const combinedRegex = new RegExp(patterns.join('|'), 'g');
+      return escaped.replace(combinedRegex, (matched) => {
+        const item = lookup[matched];
+        if (!item) return matched;
+        const visual = item.svg || item.icon || matched;
+        const safeLabel = String(item.label || '').replace(/"/g, '&quot;');
+        return `<span title="${safeLabel}" class="inline-flex items-center align-middle mx-0.5">${visual}</span>`;
+      });
+    }
+
+    function appendYahooMessage(sender, text, kind = 'peer') {
+      const list = document.getElementById('yahooMessagesList');
+      if (!list) return;
+      const now = new Date();
+      const hh = String(now.getHours()).padStart(2, '0');
+      const mm = String(now.getMinutes()).padStart(2, '0');
+      const row = document.createElement('div');
+      if (kind === 'system') {
+        row.className = 'rounded-xl bg-white/5 border border-white/15 px-2.5 py-1.5 text-[11px] theme-accent-text font-semibold';
+        row.innerHTML = formatYahooEmojis(text);
+      } else if (kind === 'me') {
+        row.className = 'leading-relaxed';
+        row.innerHTML = `<span class="theme-accent-text font-extrabold">${chatUserProfile.avatar} ${chatUserProfile.name}</span> <span class="text-[10px] text-slate-400">(${hh}:${mm})</span>: <span class="text-slate-100">${formatYahooEmojis(text)}</span>`;
+      } else {
+        row.className = 'leading-relaxed';
+        row.innerHTML = `<span class="font-extrabold text-amber-300">${sender}</span> <span class="text-[10px] text-slate-400">(${hh}:${mm})</span>: <span class="text-slate-200">${formatYahooEmojis(text)}</span>`;
+      }
+      list.appendChild(row);
+      list.scrollTop = list.scrollHeight;
+    }
+
+    (function initYahooEmojiBar() {
+      const quickBar = document.getElementById('yahooQuickEmoBar');
+      const fullGrid = document.getElementById('yahooFullEmoGrid');
+      const toggleBtn = document.getElementById('btnToggleAllYahooEmo');
+      const inp = document.getElementById('yahooChatInput');
+      const pack = Array.isArray(window.CHAT_EMO_PACK) ? window.CHAT_EMO_PACK : (Array.isArray(window.YAHOO_EMO_PACK) ? window.YAHOO_EMO_PACK : []);
+      if (!quickBar || !fullGrid || !inp) return;
+
+      const quickCodes = [':rofl:', ':plus_one:', '>:D<', ':x', ':scream:', 'B)', ':cry:', ':rose:'];
+      const quickItems = quickCodes.map(c => pack.find(p => p.code === c)).filter(Boolean);
+
+      const insertCode = (code) => {
+        inp.value = `${inp.value} ${code}`.trim();
+        inp.focus();
+      };
+
+      quickItems.forEach(item => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'p-1 rounded-lg hover:bg-white/10 cursor-pointer shrink-0 flex items-center justify-center';
+        b.title = `${item.label} (${item.code})`;
+        b.innerHTML = item.svg || item.icon || item.code;
+        b.addEventListener('click', () => insertCode(item.code));
+        quickBar.appendChild(b);
+      });
+
+      pack.forEach(item => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'flex flex-col items-center justify-center p-1.5 rounded-lg hover:bg-white/10 cursor-pointer';
+        b.title = `${item.label} (${item.code})`;
+        b.innerHTML = `${item.svg || item.icon || ''}<span class="text-[9px] font-mono text-slate-400 mt-0.5 truncate max-w-full">${item.code}</span>`;
+        b.addEventListener('click', () => {
+          insertCode(item.code);
+        });
+        fullGrid.appendChild(b);
+      });
+
+      if (toggleBtn) {
+        toggleBtn.addEventListener('click', (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          const willShow = fullGrid.classList.contains('hidden');
+          fullGrid.classList.toggle('hidden', !willShow);
+          toggleBtn.classList.toggle('theme-opposite-pill', willShow);
+          toggleBtn.textContent = willShow ? '✕ Đóng cảm xúc' : '+ Cảm xúc';
+          if (willShow) {
+            fullGrid.scrollTop = 0;
+          }
+        });
+      }
+    })();
+
+    function syncYahooChallengeOptions() {
+      const learnedCount = Object.keys(state.notebook.learned || {}).length;
+      const myLvl = computeLevelProgress(learnedCount).currentLevel;
+      const statusEl = document.getElementById('yahooRoomStatusText');
+      if (statusEl) statusEl.textContent = `Mức ${myLvl} (${learnedCount} từ)`;
+
+      const oppKey = document.getElementById('yahooOpponentSelect')?.value || 'bot_linh';
+      const rule = document.getElementById('yahooLevelRule')?.value || 'lower';
+      const lvlSel = document.getElementById('yahooMatchLevel');
+      const p2pBox = document.getElementById('yahooP2pRoomBox');
+
+      if (p2pBox) p2pBox.classList.toggle('hidden', oppKey !== 'pvp_room');
+
+      const oppLvl = YAHOO_BOTS[oppKey] ? YAHOO_BOTS[oppKey].level : myLvl;
+      const maxAvailableLvl = Math.max(myLvl, oppLvl, 2);
+
+      if (lvlSel) {
+        lvlSel.innerHTML = '';
+        for (let l = 1; l <= maxAvailableLvl; l++) {
+          const opt = document.createElement('option');
+          opt.value = String(l);
+          opt.textContent = `Mức ${l}`;
+          lvlSel.appendChild(opt);
+        }
+        if (rule === 'lower') {
+          lvlSel.value = String(Math.min(myLvl, oppLvl));
+        } else if (rule === 'same') {
+          lvlSel.value = String(Math.min(myLvl, oppLvl));
+        } else {
+          lvlSel.value = String(myLvl);
+        }
+      }
+
+      const codeOut = document.getElementById('yahooChallengeCodeOut');
+      if (codeOut && lvlSel) {
+        const payload = {
+          v: 1,
+          host: chatUserProfile.name,
+          lvl: Number(lvlSel.value) || 1,
+          cnt: Number(document.getElementById('yahooWordCount')?.value || 10),
+          dir: document.getElementById('yahooDirection')?.value || 'mixed',
+          spd: document.getElementById('yahooSpeed')?.value || 'normal'
+        };
+        codeOut.value = 'TGDUEL-' + btoa(unescape(encodeURIComponent(JSON.stringify(payload))));
+      }
+    }
+
+    function openYahooChatWindow(openChallenge = false) {
+      const win = document.getElementById('yahooChatWindow');
+      const dot = document.getElementById('yahooUnreadDot');
+      if (!win) return;
+      win.classList.remove('hidden');
+      if (dot) dot.classList.add('hidden');
+      renderChatProfileAndOnlineList();
+      syncYahooChallengeOptions();
+      if (openChallenge) {
+        document.getElementById('yahooChallengeDrawer')?.classList.remove('hidden');
+      }
+    }
+
+    document.getElementById('btnYahooChat')?.addEventListener('click', () => {
+      const win = document.getElementById('yahooChatWindow');
+      if (!win) return;
+      if (win.classList.contains('hidden')) {
+        openYahooChatWindow(false);
+      } else {
+        win.classList.add('hidden');
+      }
+    });
+    document.getElementById('btnCloseYahooChat')?.addEventListener('click', () => {
+      document.getElementById('yahooChatWindow')?.classList.add('hidden');
+    });
+    document.getElementById('btnOpenYahooFromLobby')?.addEventListener('click', () => {
+      openYahooChatWindow(true);
+    });
+    document.getElementById('btnToggleChallengeDrawer')?.addEventListener('click', () => {
+      const dr = document.getElementById('yahooChallengeDrawer');
+      if (!dr) return;
+      const isHidden = dr.classList.toggle('hidden');
+      if (!isHidden) syncYahooChallengeOptions();
+    });
+    document.getElementById('btnCloseChallengeDrawer')?.addEventListener('click', () => {
+      document.getElementById('yahooChallengeDrawer')?.classList.add('hidden');
+    });
+
+    ['yahooOpponentSelect', 'yahooLevelRule', 'yahooMatchLevel', 'yahooWordCount', 'yahooDirection', 'yahooSpeed'].forEach(id => {
+      document.getElementById(id)?.addEventListener('change', syncYahooChallengeOptions);
+    });
+
+    document.getElementById('btnYahooBuzz')?.addEventListener('click', () => {
+      const win = document.getElementById('yahooChatWindow');
+      if (win) {
+        win.classList.remove('yahoo-buzzing');
+        void win.offsetWidth;
+        win.classList.add('yahoo-buzzing');
+      }
+      playChimeFeedback(false);
+      sendArenaPacket({ type: 'buzz', toId: tgSelectedPeer ? tgSelectedPeer.id : null });
+      appendYahooMessage('Hệ thống', `⚡ BUZZ!!! ${chatUserProfile.name} vừa rung chuông gọi đối thủ vào kèo!`, 'system');
+    });
+
+    document.getElementById('btnCopyChallengeCode')?.addEventListener('click', async () => {
+      const inp = document.getElementById('yahooChallengeCodeOut');
+      if (!inp) return;
+      try {
+        await navigator.clipboard.writeText(inp.value);
+        appendYahooMessage('Hệ thống', '📋 Đã chép mã kèo! Gửi mã này cho bạn học dán vào ô Nhận kèo.', 'system');
+      } catch (_) {
+        inp.select();
+      }
+    });
+
+    document.getElementById('btnAcceptCodeChallenge')?.addEventListener('click', () => {
+      const raw = (document.getElementById('yahooChallengeCodeIn')?.value || '').trim();
+      if (!raw.startsWith('TGDUEL-') && !raw.startsWith('YDUEL-')) {
+        appendYahooMessage('Hệ thống', '⚠️ Mã thách đấu chưa đúng định dạng TGDUEL-...', 'system');
+        return;
+      }
+      try {
+        const b64 = raw.startsWith('TGDUEL-') ? raw.slice(7) : raw.slice(6);
+        const cfg = JSON.parse(decodeURIComponent(escape(atob(b64))));
+        const learnedCount = Object.keys(state.notebook.learned || {}).length;
+        const myLvl = computeLevelProgress(learnedCount).currentLevel;
+        const finalLvl = Math.min(myLvl, Number(cfg.lvl) || 1);
+        appendYahooMessage('Hệ thống', `✅ Đã nhận kèo P2P (ưu tiên mức thấp hơn: Mức ${finalLvl} · ${cfg.cnt || 10} từ)!`, 'system');
+        document.getElementById('yahooChatWindow')?.classList.add('hidden');
+        state.mode = 'trap';
+        state.gameSubMode = 'brick';
+        renderAll();
+        startBrickMatch({
+          opponentType: 'pvp',
+          opponentName: cfg.host || 'Đối thủ P2P',
+          opponentEmoji: '🧑‍🎓',
+          levelChoice: `lvl_${finalLvl}`,
+          wordCount: cfg.cnt || 10,
+          direction: cfg.dir || 'mixed',
+          speed: cfg.spd || 'normal'
+        });
+      } catch (_) {
+        appendYahooMessage('Hệ thống', '⚠️ Không giải mã được kèo này.', 'system');
+      }
+    });
+
+    document.getElementById('btnSendYahooChallenge')?.addEventListener('click', () => {
+      const oppKey = document.getElementById('yahooOpponentSelect')?.value || 'bot_linh';
+      const chosenLvl = Number(document.getElementById('yahooMatchLevel')?.value || 1);
+      const chosenCnt = Number(document.getElementById('yahooWordCount')?.value || 10);
+      const chosenDir = document.getElementById('yahooDirection')?.value || 'mixed';
+      const chosenSpd = document.getElementById('yahooSpeed')?.value || 'normal';
+
+      if (oppKey === 'pvp_room') {
+        syncYahooChallengeOptions();
+        const me = getMyPublicPresence();
+        if (tgSelectedPeer) {
+          sendArenaPacket({
+            type: 'challenge',
+            from: me,
+            toId: tgSelectedPeer.id,
+            cfg: { lvl: chosenLvl, cnt: chosenCnt, dir: chosenDir, spd: chosenSpd }
+          });
+          appendYahooMessage('Hệ thống', `⚔️ Đã gửi lời mời thách đấu trực tiếp tới ${tgSelectedPeer.avatar} ${tgSelectedPeer.displayName} (Mức ${chosenLvl} · ${chosenCnt} từ)!`, 'system');
+        } else {
+          appendYahooMessage('Hệ thống', `🌐 Đã tạo mã kèo Mức ${chosenLvl} (${chosenCnt} từ). Hãy bấm "Sao chép mã" hoặc chạm tên người chơi đang online để mời!`, 'system');
+        }
+        return;
+      }
+
+      const bot = YAHOO_BOTS[oppKey] || YAHOO_BOTS.bot_linh;
+      appendYahooMessage(chatUserProfile.name, `⚔️ Thách đấu ${bot.name} ném gạch Mức ${chosenLvl} (${chosenCnt} từ · 45s)!`, 'me');
+      setTimeout(() => {
+        appendYahooMessage(bot.name, `Nhận kèo luôn! =)) Chơi Mức ${chosenLvl} nhé, chuẩn bị đỡ gạch nè! 🧱`, 'peer');
+      }, 320);
+      setTimeout(() => {
+        document.getElementById('yahooChatWindow')?.classList.add('hidden');
+        state.mode = 'trap';
+        state.gameSubMode = 'brick';
+        renderAll();
+        startBrickMatch({
+          opponentType: 'pvp',
+          opponentName: bot.name,
+          opponentEmoji: bot.emoji,
+          levelChoice: `lvl_${chosenLvl}`,
+          wordCount: chosenCnt,
+          direction: chosenDir,
+          speed: chosenSpd
+        });
+      }, 850);
+    });
+
+    function validateChatMessageSafety(text) {
+      const s = String(text || '').trim();
+      // 1. Chặn mọi link URL / tên miền
+      if (/(https?:\/\/|www\.|[a-z0-9-]+\.(com|vn|net|org|io|me|xyz|info|biz|co|edu|gov|gg|tk|ml|ga|cf|shop|online|site|club|vip)\b)/i.test(s)) {
+        return '🚫 Không được gửi đường link hoặc tên miền trong phòng chat.';
+      }
+      // 2. Chặn dãy nhiều hơn 5 chữ số (kể cả có dấu cách, dấu chấm, gạch ngang chen giữa như SĐT / STK)
+      const digitRuns = s.match(/(?:\d[\s.\-_]*){6,}/g);
+      if (digitRuns) {
+        for (const run of digitRuns) {
+          const pureDigits = run.replace(/\D/g, '');
+          if (pureDigits.length > 5) {
+            return '🚫 Vì bảo mật, không được gửi dãy hơn 5 chữ số (SĐT / tài khoản ngân hàng).';
+          }
+        }
+      }
+      // 3. Chặn từ ngữ thô tục / xúc phạm
+      const badWordPattern = /(?:^|\s|[^a-zA-ZÀ-ỹ0-9])(địt|đụ|lồn|cặc|buồi|dái|đéo|đĩ|phò|chó đẻ|mẹ mày|bố mày|vcl|vl|vkl|cc|clm|đmm|dm|dkm|fuck|shit|bitch|dick|pussy|asshole|bastard|slut|whore)(?=$|\s|[^a-zA-ZÀ-ỹ0-9])/i;
+      if (badWordPattern.test(s)) {
+        return '🚫 Tin nhắn chứa từ ngữ không phù hợp, vui lòng giữ lịch sự.';
+      }
+      return '';
+    }
+
+    document.getElementById('yahooChatForm')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const inp = document.getElementById('yahooChatInput');
+      if (!inp) return;
+      const msg = inp.value.trim();
+      if (!msg) return;
+      const blockReason = validateChatMessageSafety(msg);
+      if (blockReason) {
+        appendYahooMessage('Hệ thống', blockReason, 'system');
+        return;
+      }
+      inp.value = '';
+      const roomScope = tgSelectedPeer ? `🔒 Riêng với ${tgSelectedPeer.displayName}` : '🌐 Sảnh chung';
+      appendYahooMessage(`${chatUserProfile.name} [${roomScope}]`, msg, 'me');
+      sendArenaPacket({
+        type: 'chat',
+        from: getMyPublicPresence(),
+        toId: tgSelectedPeer ? tgSelectedPeer.id : null,
+        text: msg
+      });
+      if (/^\/thachdau/i.test(msg)) {
+        document.getElementById('yahooChallengeDrawer')?.classList.remove('hidden');
+        syncYahooChallengeOptions();
+        return;
+      }
+      const oppKey = document.getElementById('yahooOpponentSelect')?.value || 'bot_linh';
+      if (oppKey !== 'pvp_room') {
+        const bot = YAHOO_BOTS[oppKey] || YAHOO_BOTS.bot_linh;
+        setTimeout(() => {
+          const replies = [
+            'Sẵn sàng! Bấm nút ⚔️ Thách đấu phía trên để vào trận 45s nhé! :-bd',
+            'Chọn mức từ rồi gửi kèo qua đây là đấu ngay! =))',
+            'Mình đang chờ gạch của bạn đây 🧱💥'
+          ];
+          appendYahooMessage(bot.name, replies[Math.floor(Math.random() * replies.length)], 'peer');
+        }, 420);
+      }
+    });
+
+    if (tgChannel) {
+      tgChannel.onmessage = (ev) => {
+        const data = ev?.data;
+        if (!data) return;
+        if (data.type === 'presence' || data.type === 'leave') {
+          renderChatProfileAndOnlineList();
+        } else if (data.type === 'chat' && data.from && data.from.id !== tgSessionId) {
+          appendYahooMessage(`${data.from.avatar} ${data.from.displayName}`, data.text, 'peer');
+          const win = document.getElementById('yahooChatWindow');
+          if (win && win.classList.contains('hidden')) {
+            document.getElementById('yahooUnreadDot')?.classList.remove('hidden');
+          }
+        } else if (data.type === 'challenge' && data.from && data.from.id !== tgSessionId) {
+          if (!data.toId || data.toId === tgSessionId) {
+            openYahooChatWindow(false);
+            const win = document.getElementById('yahooChatWindow');
+            if (win) {
+              win.classList.remove('yahoo-buzzing');
+              void win.offsetWidth;
+              win.classList.add('yahoo-buzzing');
+            }
+            playChimeFeedback(false);
+            const c = data.cfg || { lvl: 1, cnt: 10, dir: 'mixed', spd: 'normal' };
+            appendYahooMessage('Hệ thống', `⚡ ${data.from.avatar} ${data.from.displayName} mời bạn đấu Ném Gạch (Mức ${c.lvl} · ${c.cnt} từ · 45s)!`, 'system');
+            const list = document.getElementById('yahooMessagesList');
+            if (list) {
+              const acceptBtn = document.createElement('button');
+              acceptBtn.type = 'button';
+              acceptBtn.className = 'theme-solid-btn px-3 py-1.5 rounded-xl text-[11px] font-extrabold shadow cursor-pointer';
+              acceptBtn.textContent = `⚔️ Chấp nhận đấu với ${data.from.displayName}`;
+              acceptBtn.addEventListener('click', () => {
+                document.getElementById('yahooChatWindow')?.classList.add('hidden');
+                state.mode = 'trap';
+                state.gameSubMode = 'brick';
+                renderAll();
+                startBrickMatch({
+                  opponentType: 'pvp',
+                  opponentName: data.from.displayName,
+                  opponentEmoji: data.from.avatar || '🧑',
+                  levelChoice: `lvl_${c.lvl || 1}`,
+                  wordCount: c.cnt || 10,
+                  direction: c.dir || 'mixed',
+                  speed: c.spd || 'normal'
+                });
+              });
+              list.appendChild(acceptBtn);
+              list.scrollTop = list.scrollHeight;
+            }
+          }
+        }
+      };
+    }
+
+    connectTamGiaoWebSocket();
+    broadcastPresenceHeartbeat();
+    setInterval(broadcastPresenceHeartbeat, 4000);
     applyTheme();
     renderAll();
 
@@ -6008,7 +8223,7 @@
           desc: 'Hiển thị đầy đủ từ vựng tách nhịp màu, câu giao tiếp đời thường/công sở và phần chiết tự chữ Trung Quốc kèm giọng đọc.'
         },
         {
-          id: 'btnModeTrap',
+          id: 'btnSelectGameTypo',
           title: 'Soi Lỗi',
           icon: '<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>',
           desc: 'Luyện tinh mắt nhận diện mặt chữ: ẩn bớt gợi ý để bạn tìm nhanh bản viết bị sai chính tả.'
