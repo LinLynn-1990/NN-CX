@@ -2017,11 +2017,15 @@
       max-height: 120px !important;
       overflow-y: auto !important;
     }
-    /* Prevent iOS Safari / mobile browser auto-zoom when tapping chat or form inputs */
-    @media (max-width: 767px) {
+    /* Prevent iOS Safari / mobile browser auto-zoom on touch devices without enlarging narrow desktop windows */
+    @media (max-width: 767px) and (pointer: coarse) {
       #yahooChatWindow input,
       #yahooChatWindow select,
       #chatProfileModal input,
+      #notebookModal input,
+      #notebookModal textarea,
+      #notebookModal select,
+      #resetNotebookConfirmModal input,
       #feedbackModal input,
       #feedbackModal textarea,
       #feedbackModal select {
@@ -3035,7 +3039,10 @@
         </button>
         <div id="syncPanelBody" class="hidden px-4 pb-4 pt-1 border-t border-white/10">
           <p class="text-[11px] text-slate-400 mb-2.5">Copy mã này sang điện thoại hoặc máy tính khác rồi bấm Nhập mã để giữ nguyên tiến độ.</p>
-          <textarea id="syncCodeInput" rows="2" placeholder="Dán mã Sổ học tập vào đây để khôi phục..." class="w-full rounded-xl bg-black/40 border border-white/15 p-2.5 text-xs font-mono text-slate-200 focus:outline-none focus:border-amber-400 mb-2.5"></textarea>
+          <div class="relative mb-2.5">
+            <textarea id="syncCodeInput" rows="2" placeholder="Dán mã Sổ học tập vào đây để khôi phục..." class="w-full rounded-xl bg-black/40 border border-white/15 p-2.5 pr-9 text-xs font-mono text-slate-200 focus:outline-none focus:border-amber-400"></textarea>
+            <button id="btnClearSyncCode" type="button" title="Xoá nhanh mã đang dán" aria-label="Xoá nhanh mã đang dán" class="absolute top-2 right-2 w-6 h-6 rounded-full bg-white/10 hover:bg-white/20 text-slate-300 border border-white/15 text-xs font-bold flex items-center justify-center cursor-pointer transition-all">✕</button>
+          </div>
           <div class="flex flex-wrap items-center gap-2">
             <button id="btnExportCode" type="button" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-amber-500 hover:bg-amber-400 text-slate-950 transition-all">
               Xuất &amp; Copy Mã
@@ -6062,33 +6069,87 @@
       document.getElementById('notebookModal').classList.add('hidden');
     });
 
-    document.getElementById('btnExportCode').addEventListener('click', () => {
+    document.getElementById('btnClearSyncCode')?.addEventListener('click', () => {
+      const inp = document.getElementById('syncCodeInput');
+      const msg = document.getElementById('syncStatusMsg');
+      if (inp) {
+        inp.value = '';
+        if (window.matchMedia('(pointer: fine)').matches) inp.focus();
+      }
+      if (msg) {
+        msg.textContent = '';
+        msg.classList.add('hidden');
+      }
+    });
+
+    function decodeNotebookSyncCode(inputStr) {
+      let cleaned = String(inputStr || '')
+        .replace(/[​-‍﻿]/g, '')
+        .replace(/\s+/g, '')
+        .replace(/-/g, '+')
+        .replace(/_/g, '/');
+      if (!cleaned) throw new Error('EMPTY');
+      // If user accidentally copied surrounding quote marks or prefix text, keep only base64 chars
+      cleaned = cleaned.replace(/^["'`]+|["'`]+$/g, '');
+      const rem = cleaned.length % 4;
+      if (rem === 2) cleaned += '==';
+      else if (rem === 3) cleaned += '=';
+      else if (rem === 1) throw new Error('TRUNCATED');
+      const binStr = atob(cleaned);
+      let jsonStr = '';
+      if (typeof TextDecoder !== 'undefined') {
+        const bytes = new Uint8Array(binStr.length);
+        for (let i = 0; i < binStr.length; i++) bytes[i] = binStr.charCodeAt(i);
+        jsonStr = new TextDecoder('utf-8').decode(bytes);
+      } else {
+        jsonStr = decodeURIComponent(escape(binStr));
+      }
+      return JSON.parse(jsonStr);
+    }
+
+    document.getElementById('btnExportCode').addEventListener('click', async () => {
       const payload = { ...state.notebook, themeId: state.themeId, themeSyncMood: state.themeSyncMood, mood: state.mood };
-      const code = btoa(unescape(encodeURIComponent(JSON.stringify(payload))));
+      const jsonStr = JSON.stringify(payload);
+      let code = '';
+      if (typeof TextEncoder !== 'undefined') {
+        const bytes = new TextEncoder().encode(jsonStr);
+        let bin = '';
+        for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+        code = btoa(bin);
+      } else {
+        code = btoa(unescape(encodeURIComponent(jsonStr)));
+      }
       const input = document.getElementById('syncCodeInput');
-      input.value = code;
-      input.select();
+      const msg = document.getElementById('syncStatusMsg');
+      if (input) input.value = code;
       let copied = false;
       try {
         if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(code);
+          await navigator.clipboard.writeText(code);
           copied = true;
         }
       } catch (_) {}
-      if (!copied) {
-        try { document.execCommand('copy'); copied = true; } catch (_) {}
+      if (!copied && input) {
+        try {
+          input.select();
+          input.setSelectionRange(0, code.length);
+          copied = document.execCommand('copy');
+        } catch (_) {}
       }
-      const msg = document.getElementById('syncStatusMsg');
-      msg.className = 'text-xs mt-2 text-emerald-300';
-      msg.textContent = copied ? 'Đã xuất và copy mã Sổ học tập!' : 'Đã xuất mã vào ô bên trên, hãy copy để lưu.';
-      msg.classList.remove('hidden');
+      if (msg) {
+        msg.className = 'text-xs mt-2 text-emerald-300';
+        msg.textContent = copied ? 'Đã xuất và copy mã Sổ học tập!' : 'Đã xuất mã vào ô bên trên, hãy chạm giữ để copy.';
+        msg.classList.remove('hidden');
+      }
     });
 
     document.getElementById('btnImportCode').addEventListener('click', () => {
-      const raw = document.getElementById('syncCodeInput').value.trim();
+      const inp = document.getElementById('syncCodeInput');
+      const raw = inp ? inp.value : '';
       const msg = document.getElementById('syncStatusMsg');
+      if (inp && window.matchMedia('(pointer: coarse)').matches) inp.blur();
       try {
-        const decoded = JSON.parse(decodeURIComponent(escape(atob(raw))));
+        const decoded = decodeNotebookSyncCode(raw);
         if (!decoded || typeof decoded !== 'object' || !decoded.learned) throw new Error('Invalid');
         state.notebook.learned = decoded.learned;
         state.notebook.totalSeconds = Number(decoded.totalSeconds) || 0;
