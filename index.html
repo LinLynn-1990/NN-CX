@@ -1936,11 +1936,19 @@
       border-color: var(--theme-accent-border, rgba(255, 255, 255, 0.28)) !important;
     }
     .trap-option.trap-revealed-right {
-      border-color: var(--theme-accent-solid, #0284c7) !important;
-      background-color: var(--theme-accent-bg, rgba(2, 132, 199, 0.18)) !important;
-      box-shadow: 0 0 0 2px var(--theme-accent-solid, #0284c7), 0 10px 26px rgba(0, 0, 0, 0.16) !important;
+      border-color: var(--theme-opposite-solid, #f59e0b) !important;
+      background-color: var(--theme-opposite-accent-bg, rgba(245, 158, 11, 0.16)) !important;
+      box-shadow: 0 0 0 2px var(--theme-opposite-solid, #f59e0b), 0 10px 26px rgba(0, 0, 0, 0.16) !important;
       transform: none !important;
       cursor: default !important;
+    }
+    .trap-option.trap-revealed-right .trap-right-badge {
+      background-color: var(--theme-opposite-solid, #f59e0b) !important;
+      color: var(--theme-opposite-solid-text, #ffffff) !important;
+      border-color: var(--theme-opposite-accent-border, rgba(255, 255, 255, 0.3)) !important;
+    }
+    .trap-option.trap-revealed-right .trap-right-meaning {
+      color: var(--theme-opposite-accent-text, #b45309) !important;
     }
     .trap-option.trap-revealed-right:hover {
       transform: none !important;
@@ -2025,6 +2033,79 @@
       }
       #notebookModal textarea#syncCodeInput {
         scroll-margin-bottom: 120px;
+      }
+    }
+
+
+    /* === h1, h2 (Option A), h4: Mobile full-sheet chat + zero keyboard gap + rock-solid game header alignment === */
+    html {
+      scrollbar-gutter: stable;
+    }
+    #subgameTypo .game-hdr-badge,
+    #subgameBrick .game-hdr-badge {
+      display: inline-flex;
+      align-items: center;
+      height: 24px;
+      line-height: 1;
+      padding: 0 10px;
+      margin-bottom: 6px;
+      vertical-align: top;
+    }
+    #subgameTypo .game-hdr-title,
+    #subgameBrick .game-hdr-title {
+      font-size: 1.25rem;
+      line-height: 1.35;
+      margin: 0;
+      padding: 0;
+      font-weight: 700;
+      vertical-align: baseline;
+    }
+    @media (min-width: 640px) {
+      #subgameTypo .game-hdr-title,
+      #subgameBrick .game-hdr-title {
+        font-size: 1.5rem;
+      }
+    }
+    #subgameTypo .game-hdr-score,
+    #subgameBrick .game-hdr-score {
+      display: inline-flex;
+      align-items: center;
+      height: 30px;
+      line-height: 1;
+      padding: 0 12px;
+    }
+    /* Keep subgame tab icons completely still on switch */
+    #btnSubgameTypo, #btnSubgameBrick {
+      font-weight: 600 !important;
+      border-width: 1px !important;
+      box-sizing: border-box;
+    }
+    /* Mobile full-sheet chat when open (Option A: hide all 3 floating bottom-right icons) */
+    @media (max-width: 767px) {
+      body.mobile-chat-open #btnYahooChat,
+      body.mobile-chat-open #btnOpenFeedback,
+      body.mobile-chat-open #btnScrollToEn {
+        display: none !important;
+      }
+      body.mobile-chat-open #yahooChatWindow,
+      body.mobile-chat-open #yahooChatWindow.above-scroll {
+        left: 0.5rem !important;
+        right: 0.5rem !important;
+        width: auto !important;
+        top: var(--mob-chat-top, max(8px, env(safe-area-inset-top))) !important;
+        bottom: var(--mob-chat-bottom, max(8px, env(safe-area-inset-bottom))) !important;
+        height: var(--mob-chat-height, auto) !important;
+        max-height: none !important;
+        overflow: hidden !important;
+        z-index: 60 !important;
+      }
+      body.mobile-chat-open #yahooChatWindow > div:first-child {
+        flex-shrink: 0;
+      }
+      body.mobile-chat-open #yahooMessagesList {
+        flex: 1 1 auto !important;
+        min-height: 90px !important;
+        max-height: none !important;
       }
     }
 
@@ -2465,11 +2546,11 @@
         <div id="subgameTypo" class="space-y-4">
           <div class="flex flex-wrap items-start justify-between gap-3">
             <div>
-              <span class="theme-opposite-pill inline-block px-2.5 py-0.5 rounded-full border text-[11px] font-extrabold uppercase tracking-wider mb-1">Mini-Game Thị Giác</span>
-              <h2 class="text-xl sm:text-2xl font-bold text-white mt-0.5 leading-tight">Soi Lỗi Thiết Kế</h2>
+              <span class="theme-opposite-pill game-hdr-badge rounded-full border text-[11px] font-extrabold uppercase tracking-wider">Mini-Game Thị Giác</span>
+              <h2 class="game-hdr-title text-white">Soi Lỗi Thiết Kế</h2>
               <p id="trapPrompt" class="text-xs sm:text-sm text-slate-300 mt-1 leading-relaxed"></p>
             </div>
-            <div class="theme-opposite-pill flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-full border shrink-0">
+            <div class="theme-opposite-pill game-hdr-score gap-1.5 text-xs font-bold rounded-full border shrink-0">
               <span>Điểm nhạy:</span>
               <strong id="trapScore" class="font-black">0</strong>
             </div>
@@ -2490,13 +2571,13 @@
           <div id="brickSetupPanel" class="space-y-4">
             <div class="flex flex-wrap items-start justify-between gap-3">
               <div>
-                <span class="theme-opposite-pill inline-block px-2.5 py-0.5 rounded-full border text-[11px] font-extrabold uppercase tracking-wider mb-1">Đấu Trường Phản Xạ · 45 Giây</span>
-                <h2 class="text-xl sm:text-2xl font-bold text-white mt-0.5 leading-tight">Ném Gạch</h2>
+                <span class="theme-opposite-pill game-hdr-badge rounded-full border text-[11px] font-extrabold uppercase tracking-wider">Đấu Trường Phản Xạ · 45 Giây</span>
+                <h2 class="game-hdr-title text-white">Ném Gạch</h2>
                 <p class="text-xs sm:text-sm text-slate-300 mt-1 leading-relaxed">
                   Đối thủ ném gạch chữ sang — chọn đúng viên gạch nghĩa ngược lại để <strong class="text-emerald-300">đập bật trúng đầu đối thủ (+1)</strong>.<br />Chọn sai hoặc chậm sẽ bị <strong class="text-rose-300">xuyên thủng gạch &amp; trúng đầu (+1 cho đối thủ)</strong>!
                 </p>
               </div>
-              <div class="theme-opposite-pill flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-full border shrink-0">
+              <div class="theme-opposite-pill game-hdr-score gap-1.5 text-xs font-bold rounded-full border shrink-0">
                 <span>Thắng trận:</span>
                 <strong id="brickWinStreak" class="font-black">0</strong>
               </div>
@@ -5297,9 +5378,9 @@
                   entry.btn.classList.remove('trap-picked-right', 'border-rose-400', 'bg-rose-500/20');
                   entry.btn.classList.add('trap-revealed-right');
                   entry.btn.innerHTML = `
-                    <span class="theme-opposite-pill inline-block px-2 py-0.5 rounded-full border text-[10px] font-extrabold uppercase tracking-wider mb-1.5">Chữ đúng</span>
+                    <span class="trap-right-badge inline-block px-2.5 py-0.5 rounded-full border text-[10px] font-extrabold uppercase tracking-wider mb-1.5">Chữ đúng</span>
                     <span class="font-editorial ${cleanRightSize} font-extrabold tracking-normal text-white leading-tight break-words max-w-full">${sc.enWord}</span>
-                    <span class="theme-accent-text text-xs font-bold mt-1.5 leading-snug">${formatShortMeaning(sc)}</span>
+                    <span class="trap-right-meaning text-xs font-bold mt-1.5 leading-snug">${formatShortMeaning(sc)}</span>
                   `;
                 }
               });
@@ -6518,6 +6599,8 @@
       rootStyle.setProperty('--theme-accent-bg', pal.accentBg);
       rootStyle.setProperty('--theme-accent-text', pal.accentText);
       rootStyle.setProperty('--theme-opposite-accent-text', oppositePal.accentText);
+      rootStyle.setProperty('--theme-opposite-accent-bg', oppositePal.accentBg);
+      rootStyle.setProperty('--theme-opposite-accent-border', oppositePal.accentBorder);
       rootStyle.setProperty('--theme-opposite-solid', oppositePal.solid);
       rootStyle.setProperty('--theme-opposite-solid-text', oppositePal.solidText);
       rootStyle.setProperty('--theme-accent-border', pal.accentBorder);
@@ -8446,11 +8529,12 @@
         if (!data) return;
         if (data.type === 'presence' || data.type === 'leave') {
       
-    // === h1: Mobile virtual keyboard handling (keep chat & notebook sync input visible above keyboard) ===
+    // === h1 & h2 (Option A): Mobile full-sheet chat + visualViewport keyboard docking ===
     (function setupMobileKeyboardDock() {
       const chatWin = document.getElementById('yahooChatWindow');
       const syncInp = document.getElementById('syncCodeInput');
       const chatInp = document.getElementById('yahooChatInput');
+      const root = document.documentElement;
 
       if (syncInp) {
         syncInp.addEventListener('focus', () => {
@@ -8461,35 +8545,60 @@
         });
       }
 
-      if (window.visualViewport && chatWin) {
-        const updateChatForKeyboard = () => {
-          if (!window.matchMedia('(max-width: 767px)').matches || chatWin.classList.contains('hidden')) {
-            chatWin.style.bottom = '';
-            chatWin.style.maxHeight = '';
-            chatWin.style.top = '';
-            return;
-          }
-          const vv = window.visualViewport;
+      const syncBodyChatState = () => {
+        if (!chatWin) return;
+        const isOpen = !chatWin.classList.contains('hidden');
+        const isMob = window.matchMedia('(max-width: 767px)').matches;
+        document.body.classList.toggle('mobile-chat-open', isOpen && isMob);
+        if (!isOpen || !isMob) {
+          root.style.removeProperty('--mob-chat-top');
+          root.style.removeProperty('--mob-chat-bottom');
+          root.style.removeProperty('--mob-chat-height');
+        } else {
+          updateChatForKeyboard();
+        }
+      };
+
+      const updateChatForKeyboard = () => {
+        if (!chatWin) return;
+        const isOpen = !chatWin.classList.contains('hidden');
+        const isMob = window.matchMedia('(max-width: 767px)').matches;
+        if (!isOpen || !isMob) return;
+
+        const vv = window.visualViewport;
+        if (vv) {
           const kbHeight = Math.max(0, window.innerHeight - vv.height - vv.offsetTop);
           if (kbHeight > 80) {
-            chatWin.style.top = 'auto';
-            chatWin.style.bottom = `${Math.round(kbHeight + 8)}px`;
-            chatWin.style.maxHeight = `${Math.max(240, Math.round(vv.height - 16))}px`;
+            // Keyboard is open: pin sheet strictly inside the visible viewport above keyboard
+            const topPx = Math.max(6, Math.round(vv.offsetTop + 6));
+            const heightPx = Math.max(220, Math.round(vv.height - 12));
+            root.style.setProperty('--mob-chat-top', `${topPx}px`);
+            root.style.setProperty('--mob-chat-bottom', 'auto');
+            root.style.setProperty('--mob-chat-height', `${heightPx}px`);
             const feed = document.getElementById('yahooMessagesList');
             if (feed) feed.scrollTop = feed.scrollHeight;
-          } else {
-            chatWin.style.top = '';
-            chatWin.style.bottom = '';
-            chatWin.style.maxHeight = '';
+            return;
           }
-        };
+        }
+        // Keyboard closed: full-height sheet covering top header down to safe bottom
+        root.style.setProperty('--mob-chat-top', 'max(8px, env(safe-area-inset-top))');
+        root.style.setProperty('--mob-chat-bottom', 'max(8px, env(safe-area-inset-bottom))');
+        root.style.setProperty('--mob-chat-height', 'auto');
+      };
+
+      if (chatWin && window.MutationObserver) {
+        new MutationObserver(syncBodyChatState).observe(chatWin, { attributes: true, attributeFilter: ['class'] });
+      }
+      window.addEventListener('resize', syncBodyChatState, { passive: true });
+      if (window.visualViewport) {
         window.visualViewport.addEventListener('resize', updateChatForKeyboard);
         window.visualViewport.addEventListener('scroll', updateChatForKeyboard);
-        if (chatInp) {
-          chatInp.addEventListener('focus', () => setTimeout(updateChatForKeyboard, 120));
-          chatInp.addEventListener('blur', () => setTimeout(updateChatForKeyboard, 150));
-        }
       }
+      if (chatInp) {
+        chatInp.addEventListener('focus', () => setTimeout(updateChatForKeyboard, 120));
+        chatInp.addEventListener('blur', () => setTimeout(updateChatForKeyboard, 180));
+      }
+      syncBodyChatState();
     })();
 
     renderChatProfileAndOnlineList();
