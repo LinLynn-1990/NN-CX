@@ -2074,14 +2074,76 @@
       line-height: 1;
       padding: 0 12px;
     }
-    /* Keep subgame tab icons completely still on switch */
-    #btnSubgameTypo, #btnSubgameBrick {
+    /* Keep subgame tab icons & text completely still on switch (REAL button IDs) */
+    #btnSelectGameTypo, #btnSelectGameBrick {
       font-weight: 600 !important;
       border-width: 1px !important;
-      box-sizing: border-box;
+      box-sizing: border-box !important;
+      line-height: 1 !important;
+      height: 36px !important;
     }
-    /* Mobile full-sheet chat when open (Option A: hide all 3 floating bottom-right icons) */
+    #btnSelectGameTypo svg, #btnSelectGameBrick svg {
+      flex-shrink: 0 !important;
+      width: 16px !important;
+      height: 16px !important;
+    }
+    /* Lock exact vertical position & baseline of badge + title between both games */
+    #subgameTypo > div:first-child > div:first-child,
+    #brickSetupPanel > div:first-child > div:first-child {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    #subgameTypo .game-hdr-badge,
+    #subgameBrick .game-hdr-badge {
+      display: inline-flex !important;
+      align-items: center !important;
+      height: 24px !important;
+      line-height: 1 !important;
+      padding: 0 10px !important;
+      margin: 0 0 8px 0 !important;
+      box-sizing: border-box !important;
+    }
+    #subgameTypo .game-hdr-title,
+    #subgameBrick .game-hdr-title {
+      font-size: 20px !important;
+      line-height: 28px !important;
+      height: 28px !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      font-weight: 700 !important;
+      display: flex !important;
+      align-items: baseline !important;
+      box-sizing: border-box !important;
+    }
+    @media (min-width: 640px) {
+      #subgameTypo .game-hdr-title,
+      #subgameBrick .game-hdr-title {
+        font-size: 24px !important;
+        line-height: 32px !important;
+        height: 32px !important;
+      }
+    }
+    #subgameTypo > div:first-child p,
+    #brickSetupPanel > div:first-child p {
+      margin-top: 6px !important;
+      font-size: 13px !important;
+      line-height: 1.5 !important;
+    }
+    /* Mobile full-sheet chat when open (Option A: lock background scroll + hide 3 floating icons) */
     @media (max-width: 767px) {
+      html.mobile-chat-lock,
+      body.mobile-chat-open {
+        overflow: hidden !important;
+        overscroll-behavior: none !important;
+        touch-action: manipulation;
+      }
+      body.mobile-chat-open {
+        position: fixed !important;
+        left: 0 !important;
+        right: 0 !important;
+        width: 100% !important;
+      }
       body.mobile-chat-open #btnYahooChat,
       body.mobile-chat-open #btnOpenFeedback,
       body.mobile-chat-open #btnScrollToEn {
@@ -2089,23 +2151,29 @@
       }
       body.mobile-chat-open #yahooChatWindow,
       body.mobile-chat-open #yahooChatWindow.above-scroll {
-        left: 0.5rem !important;
-        right: 0.5rem !important;
+        position: fixed !important;
+        left: 8px !important;
+        right: 8px !important;
         width: auto !important;
-        top: var(--mob-chat-top, max(8px, env(safe-area-inset-top))) !important;
-        bottom: var(--mob-chat-bottom, max(8px, env(safe-area-inset-bottom))) !important;
-        height: var(--mob-chat-height, auto) !important;
+        top: max(8px, env(safe-area-inset-top));
+        bottom: max(8px, env(safe-area-inset-bottom));
+        height: auto;
         max-height: none !important;
         overflow: hidden !important;
-        z-index: 60 !important;
+        display: flex !important;
+        flex-direction: column !important;
+        z-index: 90 !important;
+        border-radius: 1rem !important;
       }
-      body.mobile-chat-open #yahooChatWindow > div:first-child {
+      body.mobile-chat-open #yahooChatWindow > * {
         flex-shrink: 0;
       }
       body.mobile-chat-open #yahooMessagesList {
-        flex: 1 1 auto !important;
-        min-height: 90px !important;
+        flex: 1 1 0% !important;
+        min-height: 0 !important;
         max-height: none !important;
+        overflow-y: auto !important;
+        -webkit-overflow-scrolling: touch;
       }
     }
 
@@ -2289,7 +2357,7 @@
             </svg>
             <span>Soi Lỗi</span>
           </button>
-          <button id="btnSelectGameBrick" type="button" class="w-full sm:w-auto lg:w-full inline-flex items-center justify-center gap-2 h-9 px-3.5 sm:px-4 rounded-full text-[13px] font-medium bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 whitespace-nowrap transition-all cursor-pointer">
+          <button id="btnSelectGameBrick" type="button" class="w-full sm:w-auto lg:w-full inline-flex items-center justify-center gap-2 h-9 px-3.5 sm:px-4 rounded-full text-[13px] font-semibold bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 whitespace-nowrap transition-all cursor-pointer">
             <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <rect x="3" y="5" width="18" height="14" rx="2"></rect>
               <path d="M3 10h18"></path>
@@ -5916,12 +5984,12 @@
       if (btnTypoTop) {
         btnTypoTop.className = !isBrick
           ? `theme-pill-active ${baseTopBtn} font-semibold`
-          : `${baseTopBtn} font-medium bg-white/5 hover:bg-white/10 text-slate-300 border-white/10`;
+          : `${baseTopBtn} font-semibold bg-white/5 hover:bg-white/10 text-slate-300 border-white/10`;
       }
       if (btnBrickTop) {
         btnBrickTop.className = isBrick
           ? `theme-pill-active ${baseTopBtn} font-semibold`
-          : `${baseTopBtn} font-medium bg-white/5 hover:bg-white/10 text-slate-300 border-white/10`;
+          : `${baseTopBtn} font-semibold bg-white/5 hover:bg-white/10 text-slate-300 border-white/10`;
       }
 
       if (isBrick) {
@@ -8294,6 +8362,7 @@
       const dot = document.getElementById('yahooUnreadDot');
       if (!win) return;
       win.classList.remove('hidden');
+      if (typeof window.__syncMobileChatLayout === 'function') window.__syncMobileChatLayout();
       if (dot) dot.classList.add('hidden');
       renderChatProfileAndOnlineList();
       syncYahooChallengeOptions();
@@ -8529,12 +8598,15 @@
         if (!data) return;
         if (data.type === 'presence' || data.type === 'leave') {
       
-    // === h1 & h2 (Option A): Mobile full-sheet chat + visualViewport keyboard docking ===
+    // === h1 & h2 (Option A): iOS Safari/Brave bulletproof full-sheet chat + background scroll-lock ===
     (function setupMobileKeyboardDock() {
       const chatWin = document.getElementById('yahooChatWindow');
       const syncInp = document.getElementById('syncCodeInput');
       const chatInp = document.getElementById('yahooChatInput');
-      const root = document.documentElement;
+      const htmlEl = document.documentElement;
+      const bodyEl = document.body;
+      let savedScrollY = 0;
+      let isScrollLocked = false;
 
       if (syncInp) {
         syncInp.addEventListener('focus', () => {
@@ -8545,46 +8617,73 @@
         });
       }
 
-      const syncBodyChatState = () => {
-        if (!chatWin) return;
-        const isOpen = !chatWin.classList.contains('hidden');
-        const isMob = window.matchMedia('(max-width: 767px)').matches;
-        document.body.classList.toggle('mobile-chat-open', isOpen && isMob);
-        if (!isOpen || !isMob) {
-          root.style.removeProperty('--mob-chat-top');
-          root.style.removeProperty('--mob-chat-bottom');
-          root.style.removeProperty('--mob-chat-height');
-        } else {
-          updateChatForKeyboard();
+      const lockPageScroll = () => {
+        if (isScrollLocked) return;
+        savedScrollY = window.scrollY || window.pageYOffset || 0;
+        htmlEl.classList.add('mobile-chat-lock');
+        bodyEl.classList.add('mobile-chat-open');
+        bodyEl.style.top = `-${savedScrollY}px`;
+        isScrollLocked = true;
+      };
+
+      const unlockPageScroll = () => {
+        if (!isScrollLocked) {
+          htmlEl.classList.remove('mobile-chat-lock');
+          bodyEl.classList.remove('mobile-chat-open');
+          return;
         }
+        htmlEl.classList.remove('mobile-chat-lock');
+        bodyEl.classList.remove('mobile-chat-open');
+        bodyEl.style.top = '';
+        isScrollLocked = false;
+        window.scrollTo(0, savedScrollY);
+      };
+
+      const clearInlineChatBox = () => {
+        if (!chatWin) return;
+        chatWin.style.removeProperty('top');
+        chatWin.style.removeProperty('bottom');
+        chatWin.style.removeProperty('height');
       };
 
       const updateChatForKeyboard = () => {
         if (!chatWin) return;
         const isOpen = !chatWin.classList.contains('hidden');
         const isMob = window.matchMedia('(max-width: 767px)').matches;
-        if (!isOpen || !isMob) return;
-
-        const vv = window.visualViewport;
-        if (vv) {
-          const kbHeight = Math.max(0, window.innerHeight - vv.height - vv.offsetTop);
-          if (kbHeight > 80) {
-            // Keyboard is open: pin sheet strictly inside the visible viewport above keyboard
-            const topPx = Math.max(6, Math.round(vv.offsetTop + 6));
-            const heightPx = Math.max(220, Math.round(vv.height - 12));
-            root.style.setProperty('--mob-chat-top', `${topPx}px`);
-            root.style.setProperty('--mob-chat-bottom', 'auto');
-            root.style.setProperty('--mob-chat-height', `${heightPx}px`);
-            const feed = document.getElementById('yahooMessagesList');
-            if (feed) feed.scrollTop = feed.scrollHeight;
-            return;
-          }
+        if (!isOpen || !isMob) {
+          clearInlineChatBox();
+          return;
         }
-        // Keyboard closed: full-height sheet covering top header down to safe bottom
-        root.style.setProperty('--mob-chat-top', 'max(8px, env(safe-area-inset-top))');
-        root.style.setProperty('--mob-chat-bottom', 'max(8px, env(safe-area-inset-bottom))');
-        root.style.setProperty('--mob-chat-height', 'auto');
+        const vv = window.visualViewport;
+        if (vv && vv.height > 120) {
+          const topPx = Math.max(6, Math.round(vv.offsetTop + 6));
+          const heightPx = Math.max(200, Math.round(vv.height - 12));
+          chatWin.style.setProperty('top', `${topPx}px`, 'important');
+          chatWin.style.setProperty('bottom', 'auto', 'important');
+          chatWin.style.setProperty('height', `${heightPx}px`, 'important');
+          const feed = document.getElementById('yahooMessagesList');
+          if (feed) feed.scrollTop = feed.scrollHeight;
+        } else {
+          clearInlineChatBox();
+        }
       };
+
+      const syncBodyChatState = () => {
+        if (!chatWin) return;
+        const isOpen = !chatWin.classList.contains('hidden');
+        const isMob = window.matchMedia('(max-width: 767px)').matches;
+        if (isOpen && isMob) {
+          lockPageScroll();
+          updateChatForKeyboard();
+          requestAnimationFrame(updateChatForKeyboard);
+          setTimeout(updateChatForKeyboard, 120);
+        } else {
+          clearInlineChatBox();
+          unlockPageScroll();
+        }
+      };
+
+      window.__syncMobileChatLayout = syncBodyChatState;
 
       if (chatWin && window.MutationObserver) {
         new MutationObserver(syncBodyChatState).observe(chatWin, { attributes: true, attributeFilter: ['class'] });
@@ -8595,8 +8694,15 @@
         window.visualViewport.addEventListener('scroll', updateChatForKeyboard);
       }
       if (chatInp) {
-        chatInp.addEventListener('focus', () => setTimeout(updateChatForKeyboard, 120));
-        chatInp.addEventListener('blur', () => setTimeout(updateChatForKeyboard, 180));
+        chatInp.addEventListener('focus', () => {
+          setTimeout(updateChatForKeyboard, 80);
+          setTimeout(updateChatForKeyboard, 280);
+          setTimeout(updateChatForKeyboard, 520);
+        });
+        chatInp.addEventListener('blur', () => {
+          setTimeout(updateChatForKeyboard, 120);
+          setTimeout(updateChatForKeyboard, 320);
+        });
       }
       syncBodyChatState();
     })();
