@@ -2130,6 +2130,39 @@
       font-size: 13px !important;
       line-height: 1.5 !important;
     }
+
+    /* Mobile chat feed expansion: 1-row online scroll + auto-hide profile/challenge while typing */
+    @media (max-width: 767px) {
+      #chatOnlineMembersList {
+        flex-wrap: nowrap !important;
+        overflow-x: auto !important;
+        overflow-y: hidden !important;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding-bottom: 2px;
+      }
+      #chatOnlineMembersList::-webkit-scrollbar {
+        display: none;
+      }
+      #chatOnlineMembersList > button {
+        flex-shrink: 0 !important;
+        white-space: nowrap !important;
+      }
+      body.mobile-chat-open .mob-chat-profile,
+      body.mobile-chat-open .mob-chat-challenge {
+        padding-top: 6px !important;
+        padding-bottom: 6px !important;
+      }
+      body.mobile-chat-open .mob-chat-online {
+        padding-top: 5px !important;
+        padding-bottom: 5px !important;
+      }
+      body.mobile-chat-open.mobile-chat-kb-open .mob-chat-profile,
+      body.mobile-chat-open.mobile-chat-kb-open .mob-chat-challenge {
+        display: none !important;
+      }
+    }
+
     /* Mobile full-sheet chat when open (Option A: lock background scroll + hide 3 floating icons) */
     @media (max-width: 767px) {
       html.mobile-chat-lock,
@@ -2897,7 +2930,7 @@
     </div>
 
     <!-- User Profile Strip (Avatar + Name + Edit button with confirmation popup) -->
-    <div class="yahoo-theme-subbar px-3 py-2 border-b border-white/10 flex items-center justify-between gap-2 text-[11px] shrink-0">
+    <div class="mob-chat-profile yahoo-theme-subbar px-3 py-2 border-b border-white/10 flex items-center justify-between gap-2 text-[11px] shrink-0">
       <div class="flex items-center gap-2 min-w-0">
         <span id="chatUserAvatarDisplay" class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-white/10 border border-white/15 text-sm shrink-0">🧑</span>
         <div class="min-w-0">
@@ -2914,7 +2947,7 @@
     </div>
 
     <!-- Real-time Online Members Strip + Live Sync Button -->
-    <div class="yahoo-theme-subbar px-3 py-1.5 border-b border-white/10 shrink-0">
+    <div class="mob-chat-online yahoo-theme-subbar px-3 py-1.5 border-b border-white/10 shrink-0">
       <div class="flex items-center justify-between gap-1 mb-1">
         <span class="text-[10px] font-bold text-slate-400 flex items-center gap-1">
           <span id="tgServerStatusDot" class="w-2 h-2 rounded-full bg-amber-400 inline-block animate-pulse" title="Đang kết nối máy chủ"></span>
@@ -2928,7 +2961,7 @@
     </div>
 
     <!-- Opponent & Challenge Trigger (h6: Short concise subtitle) -->
-    <div class="yahoo-theme-subbar px-3 py-2 border-b border-white/10 space-y-1 text-[11px] shrink-0">
+    <div class="mob-chat-challenge yahoo-theme-subbar px-3 py-2 border-b border-white/10 space-y-1 text-[11px] shrink-0">
       <div class="flex items-center justify-between gap-1.5">
         <div class="flex items-center gap-1.5 min-w-0 flex-1">
           <span class="theme-accent-text font-semibold shrink-0">Đấu với:</span>
@@ -2942,7 +2975,7 @@
           ⚔️ Thách đấu
         </button>
       </div>
-      <p id="chatOpponentExplain" class="text-[10px] text-slate-400 leading-snug">
+      <p id="chatOpponentExplain" class="hidden sm:block text-[10px] text-slate-400 leading-snug">
         Thách đấu phản xạ 45s cùng Bot hoặc người chơi đang online.
       </p>
     </div>
@@ -8629,11 +8662,11 @@
       const unlockPageScroll = () => {
         if (!isScrollLocked) {
           htmlEl.classList.remove('mobile-chat-lock');
-          bodyEl.classList.remove('mobile-chat-open');
+          bodyEl.classList.remove('mobile-chat-open', 'mobile-chat-kb-open');
           return;
         }
         htmlEl.classList.remove('mobile-chat-lock');
-        bodyEl.classList.remove('mobile-chat-open');
+        bodyEl.classList.remove('mobile-chat-open', 'mobile-chat-kb-open');
         bodyEl.style.top = '';
         isScrollLocked = false;
         window.scrollTo(0, savedScrollY);
@@ -8656,6 +8689,8 @@
         }
         const vv = window.visualViewport;
         if (vv && vv.height > 120) {
+          const kbLikelyOpen = (window.screen && window.screen.height ? (vv.height < window.screen.height * 0.68) : (window.innerHeight - vv.height > 110)) || (window.innerHeight - vv.height > 110);
+          bodyEl.classList.toggle('mobile-chat-kb-open', kbLikelyOpen);
           const topPx = Math.max(6, Math.round(vv.offsetTop + 6));
           const heightPx = Math.max(200, Math.round(vv.height - 12));
           chatWin.style.setProperty('top', `${topPx}px`, 'important');
@@ -8695,13 +8730,17 @@
       }
       if (chatInp) {
         chatInp.addEventListener('focus', () => {
+          if (window.matchMedia('(max-width: 767px)').matches) bodyEl.classList.add('mobile-chat-kb-open');
           setTimeout(updateChatForKeyboard, 80);
           setTimeout(updateChatForKeyboard, 280);
           setTimeout(updateChatForKeyboard, 520);
         });
         chatInp.addEventListener('blur', () => {
-          setTimeout(updateChatForKeyboard, 120);
-          setTimeout(updateChatForKeyboard, 320);
+          setTimeout(() => {
+            if (document.activeElement !== chatInp) bodyEl.classList.remove('mobile-chat-kb-open');
+            updateChatForKeyboard();
+          }, 180);
+          setTimeout(updateChatForKeyboard, 380);
         });
       }
       syncBodyChatState();
