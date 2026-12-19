@@ -2860,7 +2860,7 @@
         </div>
         <input id="yahooChallengeCodeOut" type="text" readonly class="yahoo-theme-input w-full rounded border px-2 py-1 text-[10px] font-mono" />
         <div class="flex items-center gap-1">
-          <input id="yahooChallengeCodeIn" type="text" placeholder="Dán mã thách đấu từ bạn bè..." class="yahoo-theme-input flex-1 rounded border px-2 py-1 text-[10px] font-mono" />
+          <input id="yahooChallengeCodeIn" type="text" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" placeholder="Dán mã thách đấu từ bạn bè..." class="yahoo-theme-input flex-1 rounded border px-2 py-1 text-[10px] font-mono" />
           <button id="btnAcceptCodeChallenge" type="button" class="theme-solid-btn px-2 py-1 rounded font-bold text-[10px] cursor-pointer shrink-0">Nhận kèo</button>
         </div>
       </div>
@@ -3040,7 +3040,7 @@
         <div id="syncPanelBody" class="hidden px-4 pb-4 pt-1 border-t border-white/10">
           <p class="text-[11px] text-slate-400 mb-2.5">Copy mã này sang điện thoại hoặc máy tính khác rồi bấm Nhập mã để giữ nguyên tiến độ.</p>
           <div class="relative mb-2.5">
-            <textarea id="syncCodeInput" rows="2" placeholder="Dán mã Sổ học tập vào đây để khôi phục..." class="w-full rounded-xl bg-black/40 border border-white/15 p-2.5 pr-9 text-xs font-mono text-slate-200 focus:outline-none focus:border-amber-400"></textarea>
+            <textarea id="syncCodeInput" rows="2" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" placeholder="Dán mã Sổ học tập vào đây để khôi phục..." class="w-full rounded-xl bg-black/40 border border-white/15 p-2.5 pr-9 text-xs font-mono text-slate-200 focus:outline-none focus:border-amber-400"></textarea>
             <button id="btnClearSyncCode" type="button" title="Xoá nhanh mã đang dán" aria-label="Xoá nhanh mã đang dán" class="absolute top-2 right-2 w-6 h-6 rounded-full bg-white/10 hover:bg-white/20 text-slate-300 border border-white/15 text-xs font-bold flex items-center justify-center cursor-pointer transition-all">✕</button>
           </div>
           <div class="flex flex-wrap items-center gap-2">
@@ -6155,7 +6155,7 @@
         .replace(/\s+/g, '')
         .replace(/^["'`]+|["'`]+$/g, '');
       if (!cleaned) throw new Error('EMPTY');
-      if (cleaned.startsWith('NNCX2:')) {
+      if (/^nncx2:/i.test(cleaned)) {
         const payloadB64 = cleaned.slice(6);
         const compBytes = base64ToBytes(payloadB64);
         if (typeof DecompressionStream === 'undefined' || typeof Blob === 'undefined') {
@@ -6171,7 +6171,7 @@
         }
         return expandCompactNotebook(JSON.parse(text));
       }
-      if (cleaned.startsWith('NNCX1:')) {
+      if (/^nncx1:/i.test(cleaned)) {
         const bytes = base64ToBytes(cleaned.slice(6));
         const text = new TextDecoder('utf-8').decode(bytes);
         return expandCompactNotebook(JSON.parse(text));
@@ -7860,10 +7860,21 @@
       return activeOthers;
     }
 
+    let tgLastServerPollAt = 0;
     function broadcastPresenceHeartbeat() {
       const me = getMyPublicPresence();
       readLiveOtherPeers();
-      syncTamGiaoServer(null);
+      const now = Date.now();
+      const chatOpen = (() => {
+        const w = document.getElementById('yahooChatWindow');
+        return w && !w.classList.contains('hidden');
+      })();
+      const inLivePvp = typeof brickGame !== 'undefined' && brickGame.active && brickGame.opponentType === 'live_pvp';
+      const minInterval = inLivePvp ? 2200 : (chatOpen ? 5000 : 18000);
+      if (!document.hidden && (now - tgLastServerPollAt >= minInterval)) {
+        tgLastServerPollAt = now;
+        syncTamGiaoServer(null);
+      }
       try {
         if (tgChannel) {
           tgChannel.postMessage({ type: 'presence', peer: me });
