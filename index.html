@@ -6082,43 +6082,112 @@
       }
     });
 
-    function decodeNotebookSyncCode(inputStr) {
+    function bytesToUrlSafeBase64(bytes) {
+      let bin = '';
+      for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+      return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/g, '');
+    }
+
+    function base64ToBytes(b64) {
+      let s = String(b64 || '').replace(/-/g, '+').replace(/_/g, '/');
+      const rem = s.length % 4;
+      if (rem === 2) s += '==';
+      else if (rem === 3) s += '=';
+      else if (rem === 1) throw new Error('TRUNCATED');
+      const bin = atob(s);
+      const out = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+      return out;
+    }
+
+    async function encodeNotebookSyncCode() {
+      const compactLearned = {};
+      Object.entries(state.notebook.learned || {}).forEach(([id, info]) => {
+        const hits = Math.max(1, Number(info?.hits) || 1);
+        const sec = Math.floor((Number(info?.lastSeen) || 0) / 1000);
+        compactLearned[id] = [hits, sec];
+      });
+      const compactObj = {
+        v: 2,
+        l: compactLearned,
+        t: Math.floor(Number(state.notebook.totalSeconds) || 0),
+        th: state.themeId || 'default',
+        sm: state.themeSyncMood ? 1 : 0,
+        m: state.mood === 'upbeat' ? 1 : 0
+      };
+      const jsonBytes = new TextEncoder().encode(JSON.stringify(compactObj));
+      if (typeof CompressionStream !== 'undefined') {
+        try {
+          const cs = new CompressionStream('deflate');
+          const writer = cs.writable.getWriter();
+          writer.write(jsonBytes);
+          writer.close();
+          const compBuf = await new Response(cs.readable).arrayBuffer();
+          return 'NNCX2:' + bytesToUrlSafeBase64(new Uint8Array(compBuf));
+        } catch (_) {}
+      }
+      return 'NNCX1:' + bytesToUrlSafeBase64(jsonBytes);
+    }
+
+    function expandCompactNotebook(obj) {
+      if (!obj || typeof obj !== 'object') throw new Error('INVALID');
+      if (obj.v === 2 && obj.l && typeof obj.l === 'object') {
+        const learned = {};
+        Object.entries(obj.l).forEach(([id, arr]) => {
+          if (Array.isArray(arr)) {
+            learned[id] = { hits: Math.max(1, Number(arr[0]) || 1), lastSeen: (Number(arr[1]) || 0) * 1000 };
+          } else if (arr && typeof arr === 'object') {
+            learned[id] = { hits: Math.max(1, Number(arr.hits) || 1), lastSeen: Number(arr.lastSeen) || 0 };
+          }
+        });
+        return {
+          learned,
+          totalSeconds: Number(obj.t) || 0,
+          themeId: obj.th,
+          themeSyncMood: Boolean(obj.sm),
+          mood: obj.m === 1 ? 'upbeat' : 'calm'
+        };
+      }
+      if (obj.learned && typeof obj.learned === 'object') return obj;
+      throw new Error('INVALID');
+    }
+
+    async function decodeNotebookSyncCode(inputStr) {
       let cleaned = String(inputStr || '')
         .replace(/[​-‍﻿]/g, '')
         .replace(/\s+/g, '')
-        .replace(/-/g, '+')
-        .replace(/_/g, '/');
+        .replace(/^["'`]+|["'`]+$/g, '');
       if (!cleaned) throw new Error('EMPTY');
-      // If user accidentally copied surrounding quote marks or prefix text, keep only base64 chars
-      cleaned = cleaned.replace(/^["'`]+|["'`]+$/g, '');
-      const rem = cleaned.length % 4;
-      if (rem === 2) cleaned += '==';
-      else if (rem === 3) cleaned += '=';
-      else if (rem === 1) throw new Error('TRUNCATED');
-      const binStr = atob(cleaned);
-      let jsonStr = '';
-      if (typeof TextDecoder !== 'undefined') {
-        const bytes = new Uint8Array(binStr.length);
-        for (let i = 0; i < binStr.length; i++) bytes[i] = binStr.charCodeAt(i);
-        jsonStr = new TextDecoder('utf-8').decode(bytes);
-      } else {
-        jsonStr = decodeURIComponent(escape(binStr));
+      if (cleaned.startsWith('NNCX2:')) {
+        const payloadB64 = cleaned.slice(6);
+        const compBytes = base64ToBytes(payloadB64);
+        if (typeof DecompressionStream === 'undefined') throw new Error('UNSUPPORTED_DECOMPRESS');
+        const ds = new DecompressionStream('deflate');
+        const writer = ds.writable.getWriter();
+        writer.write(compBytes);
+        writer.close();
+        let text = '';
+        try {
+          const outBuf = await new Response(ds.readable).arrayBuffer();
+          text = new TextDecoder('utf-8').decode(outBuf);
+        } catch (_) {
+          throw new Error('TRUNCATED');
+        }
+        return expandCompactNotebook(JSON.parse(text));
       }
-      return JSON.parse(jsonStr);
+      if (cleaned.startsWith('NNCX1:')) {
+        const bytes = base64ToBytes(cleaned.slice(6));
+        const text = new TextDecoder('utf-8').decode(bytes);
+        return expandCompactNotebook(JSON.parse(text));
+      }
+      // Legacy plain Base64 JSON format
+      const bytes = base64ToBytes(cleaned);
+      const text = new TextDecoder('utf-8').decode(bytes);
+      return expandCompactNotebook(JSON.parse(text));
     }
 
     document.getElementById('btnExportCode').addEventListener('click', async () => {
-      const payload = { ...state.notebook, themeId: state.themeId, themeSyncMood: state.themeSyncMood, mood: state.mood };
-      const jsonStr = JSON.stringify(payload);
-      let code = '';
-      if (typeof TextEncoder !== 'undefined') {
-        const bytes = new TextEncoder().encode(jsonStr);
-        let bin = '';
-        for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
-        code = btoa(bin);
-      } else {
-        code = btoa(unescape(encodeURIComponent(jsonStr)));
-      }
+      const code = await encodeNotebookSyncCode();
       const input = document.getElementById('syncCodeInput');
       const msg = document.getElementById('syncStatusMsg');
       if (input) input.value = code;
@@ -6138,19 +6207,21 @@
       }
       if (msg) {
         msg.className = 'text-xs mt-2 text-emerald-300';
-        msg.textContent = copied ? 'Đã xuất và copy mã Sổ học tập!' : 'Đã xuất mã vào ô bên trên, hãy chạm giữ để copy.';
+        msg.textContent = copied
+          ? `Đã xuất & copy mã ngắn (${code.length} ký tự)!`
+          : `Đã xuất mã ngắn (${code.length} ký tự) vào ô trên, hãy chạm giữ để copy.`;
         msg.classList.remove('hidden');
       }
     });
 
-    document.getElementById('btnImportCode').addEventListener('click', () => {
+    document.getElementById('btnImportCode').addEventListener('click', async () => {
       const inp = document.getElementById('syncCodeInput');
       const raw = inp ? inp.value : '';
       const msg = document.getElementById('syncStatusMsg');
       if (inp && window.matchMedia('(pointer: coarse)').matches) inp.blur();
       try {
-        const decoded = decodeNotebookSyncCode(raw);
-        if (!decoded || typeof decoded !== 'object' || !decoded.learned) throw new Error('Invalid');
+        const decoded = await decodeNotebookSyncCode(raw);
+        if (!decoded || typeof decoded !== 'object' || !decoded.learned) throw new Error('INVALID');
         state.notebook.learned = decoded.learned;
         state.notebook.totalSeconds = Number(decoded.totalSeconds) || 0;
         if (decoded.themeId && THEMES.some(t => t.id === decoded.themeId)) {
@@ -6169,10 +6240,17 @@
         renderNotebookModal();
         renderAll();
         msg.className = 'text-xs mt-2 text-emerald-300';
-        msg.textContent = 'Đã khôi phục Sổ học tập thành công!';
-      } catch (_) {
+        msg.textContent = `Đã khôi phục thành công (${Object.keys(decoded.learned).length} từ)!`;
+      } catch (err) {
+        const reason = String(err && err.message || '');
         msg.className = 'text-xs mt-2 text-rose-300';
-        msg.textContent = 'Mã không hợp lệ, vui lòng kiểm tra lại.';
+        if (reason === 'EMPTY') {
+          msg.textContent = 'Ô mã đang trống, hãy dán mã Sổ học tập trước khi bấm Khôi phục.';
+        } else if (reason === 'TRUNCATED' || err instanceof SyntaxError) {
+          msg.textContent = 'Mã bị cắt cụt hoặc thiếu ký tự (thường do Zalo/app chat cắt bớt). Hãy bấm Xuất lại mã ngắn mới rồi gửi lại.';
+        } else {
+          msg.textContent = 'Mã không hợp lệ, hãy bấm nút ✕ để xoá và dán lại.';
+        }
       }
       msg.classList.remove('hidden');
     });
