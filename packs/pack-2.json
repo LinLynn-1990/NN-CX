@@ -698,23 +698,15 @@
       ],
       "enSentence": [
         {
-          "text": "Kind praise made",
-          "type": "fast"
+          "type": "fast",
+          "text": "Kind praise made her"
         },
         {
-          "text": "BLUSH",
-          "type": "stress"
-        },
-        {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
-        },
-        {
-          "text": "her",
-          "type": "fast"
+          "type": "stress",
+          "text": "BLUSH"
         }
       ],
-      "enSpeakText": "Kind praise made blush her",
+      "enSpeakText": "Kind praise made her blush.",
       "enMeaning": "Lời khen chân thành khiến cô ấy hơi đỏ mặt.",
       "zhChar": "羞",
       "zhPinyin": "xiū",
@@ -2420,23 +2412,15 @@
       ],
       "enSentence": [
         {
-          "text": "Autumn colors are",
-          "type": "fast"
+          "type": "fast",
+          "text": "Autumn colors are a visual"
         },
         {
-          "text": "FEAST",
-          "type": "stress"
-        },
-        {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
-        },
-        {
-          "text": "a visual",
-          "type": "fast"
+          "type": "stress",
+          "text": "FEAST"
         }
       ],
-      "enSpeakText": "Autumn colors are feast a visual",
+      "enSpeakText": "Autumn colors are a visual feast.",
       "enMeaning": "Sắc thu là bữa tiệc thị giác tuyệt đẹp.",
       "zhChar": "宴",
       "zhPinyin": "yàn",
@@ -3745,23 +3729,15 @@
       ],
       "enSentence": [
         {
-          "text": "Warm lamps chase",
-          "type": "fast"
+          "type": "fast",
+          "text": "Warm lamps chase away evening"
         },
         {
-          "text": "GLOOM",
-          "type": "stress"
-        },
-        {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
-        },
-        {
-          "text": "away evening",
-          "type": "fast"
+          "type": "stress",
+          "text": "GLOOM"
         }
       ],
-      "enSpeakText": "Warm lamps chase gloom away evening",
+      "enSpeakText": "Warm lamps chase away evening gloom.",
       "enMeaning": "Ánh đèn ấm xua tan vẻ u ám buổi tối.",
       "zhChar": "阴",
       "zhPinyin": "yīn",
@@ -6003,23 +5979,23 @@
       ],
       "enSentence": [
         {
-          "text": "Helping silently is",
-          "type": "fast"
+          "type": "fast",
+          "text": "Helping silently is a"
         },
         {
-          "text": "NOBLE",
-          "type": "stress"
+          "type": "stress",
+          "text": "NOBLE"
         },
         {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
+          "type": "pause",
+          "text": "[nghỉ 0.3s]"
         },
         {
-          "text": "a",
-          "type": "fast"
+          "type": "fast",
+          "text": "deed."
         }
       ],
-      "enSpeakText": "Helping silently is noble a",
+      "enSpeakText": "Helping silently is a noble deed.",
       "enMeaning": "Giúp đỡ thầm lặng là một nghĩa cử cao đẹp.",
       "zhChar": "雅",
       "zhPinyin": "yǎ",
@@ -6470,22 +6446,14 @@
         "chunks": [
           {
             "type": "fast",
-            "text": "Handle tough questions"
+            "text": "Handle tough questions with"
           },
           {
             "type": "stress",
             "text": "POISE"
-          },
-          {
-            "type": "pause",
-            "ms": 400
-          },
-          {
-            "type": "fast",
-            "text": "with"
           }
         ],
-        "speakText": "Handle tough questions poise with",
+        "speakText": "Handle tough questions with poise.",
         "meaning": "Xử lý câu hỏi khó bằng phong thái tự tin điềm đạm.",
         "zhSentence": "从容镇定地应对棘手问题。",
         "zhSentencePinyin": "Cóngróng zhèndìng de yìngduì jíshǒu wèntí."
@@ -6733,7 +6701,7 @@
         "chunks": [
           {
             "type": "fast",
-            "text": "The seal stamp adds"
+            "text": "The seal stamp adds a"
           },
           {
             "type": "stress",
@@ -6741,14 +6709,14 @@
           },
           {
             "type": "pause",
-            "ms": 400
+            "ms": 300
           },
           {
             "type": "fast",
-            "text": "a"
+            "text": "touch."
           }
         ],
-        "speakText": "The seal stamp adds quaint a",
+        "speakText": "The seal stamp adds a quaint touch.",
         "meaning": "Con dấu đỏ tạo nét cổ điển rất riêng cho web.",
         "zhSentence": "小印章增添了一丝古朴的韵味。",
         "zhSentencePinyin": "Xiǎo yìnzhāng zēngtiān le yì sī gǔpǔ de yùnwèi."
@@ -7338,23 +7306,15 @@
       ],
       "enSentence": [
         {
-          "text": "Soft flute music woke",
-          "type": "fast"
+          "type": "fast",
+          "text": "Soft flute music woke a sweet"
         },
         {
-          "text": "REVERIE",
-          "type": "stress"
-        },
-        {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
-        },
-        {
-          "text": "a sweet",
-          "type": "fast"
+          "type": "stress",
+          "text": "REVERIE"
         }
       ],
-      "enSpeakText": "Soft flute music woke reverie a sweet",
+      "enSpeakText": "Soft flute music woke a sweet reverie.",
       "enMeaning": "Tiếng sáo êm khơi gợi một giấc mơ đẹp miên man.",
       "zhChar": "梦",
       "zhPinyin": "mèng",
@@ -8063,22 +8023,14 @@
         "chunks": [
           {
             "type": "fast",
-            "text": "The whole room gave"
+            "text": "The whole room gave a relieved"
           },
           {
             "type": "stress",
             "text": "SIGH"
-          },
-          {
-            "type": "pause",
-            "ms": 400
-          },
-          {
-            "type": "fast",
-            "text": "a relieved"
           }
         ],
-        "speakText": "The whole room gave sigh a relieved",
+        "speakText": "The whole room gave a relieved sigh.",
         "meaning": "Cả phòng họp thở phào khi bản vá chạy ổn.",
         "zhSentence": "补丁生效后大家都松了一口气。",
         "zhSentencePinyin": "Bǔdīng shēngxiào hòu dàjiā dōu sōng le yì kǒuqì."
@@ -9204,23 +9156,15 @@
       ],
       "enSentence": [
         {
-          "text": "She approaches mornings",
-          "type": "fast"
+          "type": "fast",
+          "text": "She approaches mornings with"
         },
         {
-          "text": "ZEST",
-          "type": "stress"
-        },
-        {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
-        },
-        {
-          "text": "with",
-          "type": "fast"
+          "type": "stress",
+          "text": "ZEST"
         }
       ],
-      "enSpeakText": "She approaches mornings zest with",
+      "enSpeakText": "She approaches mornings with zest.",
       "enMeaning": "Cô ấy đón mỗi buổi sáng đầy hứng khởi.",
       "zhChar": "劲",
       "zhPinyin": "jìn",
@@ -9616,23 +9560,15 @@
       ],
       "enSentence": [
         {
-          "text": "The misty valley left",
-          "type": "fast"
+          "type": "fast",
+          "text": "The misty valley left us"
         },
         {
-          "text": "BREATHLESS",
-          "type": "stress"
-        },
-        {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
-        },
-        {
-          "text": "us",
-          "type": "fast"
+          "type": "stress",
+          "text": "BREATHLESS"
         }
       ],
-      "enSpeakText": "The misty valley left breathless us",
+      "enSpeakText": "The misty valley left us breathless.",
       "enMeaning": "Thung lũng sương mù khiến chúng tôi ngỡ ngàng lặng người.",
       "zhChar": "叹",
       "zhPinyin": "tàn",
@@ -9681,22 +9617,14 @@
         "chunks": [
           {
             "type": "fast",
-            "text": "The speed gain left"
+            "text": "The speed gain left the reviewers"
           },
           {
             "type": "stress",
             "text": "BREATHLESS"
-          },
-          {
-            "type": "pause",
-            "ms": 400
-          },
-          {
-            "type": "fast",
-            "text": "the reviewers"
           }
         ],
-        "speakText": "The speed gain left breathless the reviewers",
+        "speakText": "The speed gain left the reviewers breathless.",
         "meaning": "Tốc độ tải mới khiến người đánh giá trầm trồ.",
         "zhSentence": "加载速度的提升让评审赞叹不已。",
         "zhSentencePinyin": "Jiāzài sùdù de tíshēng ràng píngshěn zàntàn bùyǐ."
@@ -9894,23 +9822,15 @@
       ],
       "enSentence": [
         {
-          "text": "A good book is",
-          "type": "fast"
+          "type": "fast",
+          "text": "A good book is a quiet"
         },
         {
-          "text": "COMPANION",
-          "type": "stress"
-        },
-        {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
-        },
-        {
-          "text": "a quiet",
-          "type": "fast"
+          "type": "stress",
+          "text": "COMPANION"
         }
       ],
-      "enSpeakText": "A good book is companion a quiet",
+      "enSpeakText": "A good book is a quiet companion.",
       "enMeaning": "Cuốn sách hay là người bạn đồng hành tĩnh lặng.",
       "zhChar": "伴",
       "zhPinyin": "bàn",
@@ -9959,22 +9879,14 @@
         "chunks": [
           {
             "type": "fast",
-            "text": "This app acts as"
+            "text": "This app acts as a daily"
           },
           {
             "type": "stress",
             "text": "COMPANION"
-          },
-          {
-            "type": "pause",
-            "ms": 400
-          },
-          {
-            "type": "fast",
-            "text": "a daily"
           }
         ],
-        "speakText": "This app acts as companion a daily",
+        "speakText": "This app acts as a daily companion.",
         "meaning": "Ứng dụng này như người bạn đồng hành học tập mỗi ngày.",
         "zhSentence": "这款应用就像日常学习的贴心伙伴。",
         "zhSentencePinyin": "Zhè kuǎn yìngyòng jiù xiàng rìcháng xuéxí de tiēxīn huǒbàn."
@@ -10172,23 +10084,15 @@
       ],
       "enSentence": [
         {
-          "text": "Rainy afternoons invite",
-          "type": "fast"
+          "type": "fast",
+          "text": "Rainy afternoons invite a soft"
         },
         {
-          "text": "DAYDREAM",
-          "type": "stress"
-        },
-        {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
-        },
-        {
-          "text": "a soft",
-          "type": "fast"
+          "type": "stress",
+          "text": "DAYDREAM"
         }
       ],
-      "enSpeakText": "Rainy afternoons invite daydream a soft",
+      "enSpeakText": "Rainy afternoons invite a soft daydream.",
       "enMeaning": "Buổi chiều mưa khẽ mời gọi chút mơ mộng.",
       "zhChar": "想",
       "zhPinyin": "xiǎng",
@@ -10277,7 +10181,8 @@
           "word": "drift",
           "note": "trôi theo dòng suy nghĩ miên man"
         }
-      ]
+      ],
+      "sentencePos": "n"
     },
     {
       "id": "delightful",
@@ -11006,23 +10911,23 @@
       ],
       "enSentence": [
         {
-          "text": "Ocean waves never fail",
-          "type": "fast"
+          "type": "fast",
+          "text": "Ocean waves never fail to"
         },
         {
-          "text": "FASCINATE",
-          "type": "stress"
+          "type": "stress",
+          "text": "FASCINATE"
         },
         {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
+          "type": "pause",
+          "text": "[nghỉ 0.3s]"
         },
         {
-          "text": "to",
-          "type": "fast"
+          "type": "fast",
+          "text": "us."
         }
       ],
-      "enSpeakText": "Ocean waves never fail fascinate to",
+      "enSpeakText": "Ocean waves never fail to fascinate us.",
       "enMeaning": "Sóng biển luôn khiến lòng người say mê ngắm nhìn.",
       "zhChar": "引",
       "zhPinyin": "yǐn",
@@ -11140,23 +11045,15 @@
       ],
       "enSentence": [
         {
-          "text": "Candlelight gave a",
-          "type": "fast"
+          "type": "fast",
+          "text": "Candlelight gave a warm"
         },
         {
-          "text": "FLICKER",
-          "type": "stress"
-        },
-        {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
-        },
-        {
-          "text": "warm",
-          "type": "fast"
+          "type": "stress",
+          "text": "FLICKER"
         }
       ],
-      "enSpeakText": "Candlelight gave a flicker warm",
+      "enSpeakText": "Candlelight gave a warm flicker.",
       "enMeaning": "Ánh nến lập lòe tỏa hơi ấm dịu dàng.",
       "zhChar": "烁",
       "zhPinyin": "shuò",
@@ -11245,7 +11142,8 @@
           "word": "flutter",
           "note": "rung nhẹ như cánh bướm hoặc ngọn nến"
         }
-      ]
+      ],
+      "sentencePos": "n"
     },
     {
       "id": "flourish",
@@ -11617,22 +11515,14 @@
         "chunks": [
           {
             "type": "fast",
-            "text": "Every theme carries"
+            "text": "Every theme carries its own subtle"
           },
           {
             "type": "stress",
             "text": "FRAGRANCE"
-          },
-          {
-            "type": "pause",
-            "ms": 400
-          },
-          {
-            "type": "fast",
-            "text": "its own subtle"
           }
         ],
-        "speakText": "Every theme carries fragrance its own subtle",
+        "speakText": "Every theme carries its own subtle fragrance.",
         "meaning": "Mỗi chủ đề mang một \"hương vị\" thẩm mỹ riêng.",
         "zhSentence": "每个主题都有自己独特的氛围质感。",
         "zhSentencePinyin": "Měi gè zhǔtí dōu yǒu zìjǐ dútè de fēnwéi zhìgǎn."
@@ -11756,22 +11646,14 @@
         "chunks": [
           {
             "type": "fast",
-            "text": "Make sure every"
+            "text": "Make sure every request is"
           },
           {
             "type": "stress",
             "text": "FULFILLED"
-          },
-          {
-            "type": "pause",
-            "ms": 400
-          },
-          {
-            "type": "fast",
-            "text": "request is"
           }
         ],
-        "speakText": "Make sure every fulfilled request is",
+        "speakText": "Make sure every request is fulfilled.",
         "meaning": "Đảm bảo mọi yêu cầu trong danh sách đều được hoàn tất.",
         "zhSentence": "确保清单上的每项需求都已完成。",
         "zhSentencePinyin": "Quèbǎo qīngdān shàng de měi xiàng xūqiú dōu yǐ wánchéng."
@@ -12381,23 +12263,15 @@
       ],
       "enSentence": [
         {
-          "text": "Silence lets you hear",
-          "type": "fast"
+          "type": "fast",
+          "text": "Silence lets you hear your own"
         },
         {
-          "text": "HEARTBEAT",
-          "type": "stress"
-        },
-        {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
-        },
-        {
-          "text": "your own",
-          "type": "fast"
+          "type": "stress",
+          "text": "HEARTBEAT"
         }
       ],
-      "enSpeakText": "Silence lets you hear heartbeat your own",
+      "enSpeakText": "Silence lets you hear your own heartbeat.",
       "enMeaning": "Sự tĩnh lặng giúp bạn nghe rõ nhịp tim mình.",
       "zhChar": "搏",
       "zhPinyin": "bó",
@@ -12446,7 +12320,7 @@
         "chunks": [
           {
             "type": "fast",
-            "text": "User feedback is"
+            "text": "User feedback is the"
           },
           {
             "type": "stress",
@@ -12454,14 +12328,14 @@
           },
           {
             "type": "pause",
-            "ms": 400
+            "ms": 300
           },
           {
             "type": "fast",
-            "text": "the"
+            "text": "of the product."
           }
         ],
-        "speakText": "User feedback is heartbeat the",
+        "speakText": "User feedback is the heartbeat of the product.",
         "meaning": "Phản hồi người dùng là nhịp đập sống của sản phẩm.",
         "zhSentence": "用户反馈是产品持续进步的脉搏。",
         "zhSentencePinyin": "Yònghù fǎnkuì shì chǎnpǐn chíxù jìnbù de màibó."
@@ -12520,23 +12394,15 @@
       ],
       "enSentence": [
         {
-          "text": "Rain on tin roofs",
-          "type": "fast"
+          "type": "fast",
+          "text": "Rain on tin roofs makes me"
         },
         {
-          "text": "HOMESICK",
-          "type": "stress"
-        },
-        {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
-        },
-        {
-          "text": "makes me",
-          "type": "fast"
+          "type": "stress",
+          "text": "HOMESICK"
         }
       ],
-      "enSpeakText": "Rain on tin roofs homesick makes me",
+      "enSpeakText": "Rain on tin roofs makes me homesick.",
       "enMeaning": "Tiếng mưa trên mái nhà khiến tôi hơi nhớ nhà.",
       "zhChar": "乡",
       "zhPinyin": "xiāng",
@@ -12858,22 +12724,14 @@
         "chunks": [
           {
             "type": "fast",
-            "text": "Great craft leaves"
+            "text": "Great craft leaves users"
           },
           {
             "type": "stress",
             "text": "INSPIRED"
-          },
-          {
-            "type": "pause",
-            "ms": 400
-          },
-          {
-            "type": "fast",
-            "text": "users"
           }
         ],
-        "speakText": "Great craft leaves inspired users",
+        "speakText": "Great craft leaves users inspired.",
         "meaning": "Sự chỉn chu sẽ truyền cảm hứng cho chính người dùng.",
         "zhSentence": "精良的细节设计能让用户深受启发。",
         "zhSentencePinyin": "Jīngliáng de xìjié shèjì néng ràng yònghù shēnshòu qǐfā."
@@ -12932,23 +12790,23 @@
       ],
       "enSentence": [
         {
-          "text": "A quiet café offered",
-          "type": "fast"
+          "type": "fast",
+          "text": "A quiet café offered an"
         },
         {
-          "text": "INTIMATE",
-          "type": "stress"
+          "type": "stress",
+          "text": "INTIMATE"
         },
         {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
+          "type": "pause",
+          "text": "[nghỉ 0.3s]"
         },
         {
-          "text": "an",
-          "type": "fast"
+          "type": "fast",
+          "text": "chat."
         }
       ],
-      "enSpeakText": "A quiet café offered intimate an",
+      "enSpeakText": "A quiet café offered an intimate chat.",
       "enMeaning": "Quán cà phê nhỏ mang lại không gian trò chuyện ấm cúng.",
       "zhChar": "密",
       "zhPinyin": "mì",
@@ -13136,22 +12994,14 @@
         "chunks": [
           {
             "type": "fast",
-            "text": "Code reviews work best"
+            "text": "Code reviews work best with"
           },
           {
             "type": "stress",
             "text": "KINDNESS"
-          },
-          {
-            "type": "pause",
-            "ms": 400
-          },
-          {
-            "type": "fast",
-            "text": "with"
           }
         ],
-        "speakText": "Code reviews work best kindness with",
+        "speakText": "Code reviews work best with kindness.",
         "meaning": "Đánh giá code hiệu quả nhất khi góp ý với sự tử tế.",
         "zhSentence": "带着善意进行代码评审效果最好。",
         "zhSentencePinyin": "Dàizhe shànyì jìnxíng dàimǎ píngshěn xiàoguǒ zuì hǎo."

@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover" />
   <title>Ngôn Ngữ &amp; Cảm Xúc — Học Tiếng Anh &amp; Tiếng Trung qua Typography &amp; Âm Thanh</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -2017,19 +2017,14 @@
       max-height: 120px !important;
       overflow-y: auto !important;
     }
-    /* Prevent iOS Safari / mobile browser auto-zoom on touch devices without enlarging narrow desktop windows */
+    /* Keep chat controls compact on mobile (auto-zoom prevented via viewport maximum-scale=1.0) */
     @media (max-width: 767px) and (pointer: coarse) {
       #yahooChatWindow input,
-      #yahooChatWindow select,
-      #chatProfileModal input,
-      #notebookModal input,
-      #notebookModal textarea,
-      #notebookModal select,
-      #resetNotebookConfirmModal input,
-      #feedbackModal input,
-      #feedbackModal textarea,
-      #feedbackModal select {
-        font-size: 16px !important;
+      #yahooChatWindow select {
+        font-size: 12px;
+      }
+      #notebookModal textarea#syncCodeInput {
+        scroll-margin-bottom: 120px;
       }
     }
 
@@ -2471,7 +2466,7 @@
           <div class="flex flex-wrap items-start justify-between gap-3">
             <div>
               <span class="theme-opposite-pill inline-block px-2.5 py-0.5 rounded-full border text-[11px] font-extrabold uppercase tracking-wider mb-1">Mini-Game Thị Giác</span>
-              <h2 class="text-xl sm:text-2xl font-bold text-white mt-0.5">Soi Lỗi Thiết Kế</h2>
+              <h2 class="text-xl sm:text-2xl font-bold text-white mt-0.5 leading-tight">Soi Lỗi Thiết Kế</h2>
               <p id="trapPrompt" class="text-xs sm:text-sm text-slate-300 mt-1 leading-relaxed"></p>
             </div>
             <div class="theme-opposite-pill flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-full border shrink-0">
@@ -2496,12 +2491,12 @@
             <div class="flex flex-wrap items-start justify-between gap-3">
               <div>
                 <span class="theme-opposite-pill inline-block px-2.5 py-0.5 rounded-full border text-[11px] font-extrabold uppercase tracking-wider mb-1">Đấu Trường Phản Xạ · 45 Giây</span>
-                <h2 class="text-xl sm:text-2xl font-bold text-white mt-0.5">Ném Gạch</h2>
-                <p class="text-xs text-slate-400 mt-1 leading-relaxed">
-                  Đối thủ ném gạch chữ sang — chọn đúng viên gạch nghĩa ngược lại để <strong class="text-emerald-300">đập bật trúng đầu đối thủ (+1)</strong>. Chọn sai hoặc chậm sẽ bị <strong class="text-rose-300">xuyên thủng gạch &amp; trúng đầu (+1 cho đối thủ)</strong>!
+                <h2 class="text-xl sm:text-2xl font-bold text-white mt-0.5 leading-tight">Ném Gạch</h2>
+                <p class="text-xs sm:text-sm text-slate-300 mt-1 leading-relaxed">
+                  Đối thủ ném gạch chữ sang — chọn đúng viên gạch nghĩa ngược lại để <strong class="text-emerald-300">đập bật trúng đầu đối thủ (+1)</strong>.<br />Chọn sai hoặc chậm sẽ bị <strong class="text-rose-300">xuyên thủng gạch &amp; trúng đầu (+1 cho đối thủ)</strong>!
                 </p>
               </div>
-              <div class="theme-opposite-pill flex items-center gap-2 text-xs font-bold px-3 py-1.5 rounded-full border shrink-0">
+              <div class="theme-opposite-pill flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-full border shrink-0">
                 <span>Thắng trận:</span>
                 <strong id="brickWinStreak" class="font-black">0</strong>
               </div>
@@ -3043,18 +3038,20 @@
             <textarea id="syncCodeInput" rows="2" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" placeholder="Dán mã Sổ học tập vào đây để khôi phục..." class="w-full rounded-xl bg-black/40 border border-white/15 p-2.5 pr-9 text-xs font-mono text-slate-200 focus:outline-none focus:border-amber-400"></textarea>
             <button id="btnClearSyncCode" type="button" title="Xoá nhanh mã đang dán" aria-label="Xoá nhanh mã đang dán" class="absolute top-2 right-2 w-6 h-6 rounded-full bg-white/10 hover:bg-white/20 text-slate-300 border border-white/15 text-xs font-bold flex items-center justify-center cursor-pointer transition-all">✕</button>
           </div>
-          <div class="flex flex-wrap items-center gap-2">
-            <button id="btnExportCode" type="button" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-amber-500 hover:bg-amber-400 text-slate-950 transition-all">
+          <div class="grid grid-cols-2 gap-2">
+            <button id="btnExportCode" type="button" class="w-full px-3 py-2 rounded-xl text-xs font-semibold text-center bg-amber-500 hover:bg-amber-400 text-slate-950 transition-all">
               Xuất &amp; Copy Mã
             </button>
-            <button id="btnImportCode" type="button" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 border border-emerald-500/30 transition-all">
+            <button id="btnImportCode" type="button" class="w-full px-3 py-2 rounded-xl text-xs font-semibold text-center bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 border border-emerald-500/30 transition-all">
               Nhập Mã Khôi Phục
             </button>
-            <button id="btnResetNotebook" type="button" class="ml-auto px-3 py-2 rounded-xl text-xs font-medium text-rose-300 hover:bg-rose-500/15 transition-all">
+          </div>
+          <div class="flex items-center justify-between gap-2 mt-2">
+            <p id="syncStatusMsg" class="hidden text-xs flex-1 min-w-0 leading-snug"></p>
+            <button id="btnResetNotebook" type="button" class="ml-auto shrink-0 px-2.5 py-1.5 rounded-xl text-xs font-medium text-rose-300 hover:bg-rose-500/15 transition-all">
               Xóa Sổ
             </button>
           </div>
-          <p id="syncStatusMsg" class="hidden text-xs mt-2"></p>
         </div>
       </div>
     </div>
@@ -6202,7 +6199,7 @@
         } catch (_) {}
       }
       if (msg) {
-        msg.className = 'text-xs mt-2 text-emerald-300';
+        msg.className = 'text-xs flex-1 min-w-0 leading-snug text-emerald-300';
         msg.textContent = copied
           ? `Đã xuất & copy mã ngắn (${code.length} ký tự)!`
           : `Đã xuất mã ngắn (${code.length} ký tự) vào ô trên, hãy chạm giữ để copy.`;
@@ -6235,13 +6232,13 @@
         generateSessionSet();
         renderNotebookModal();
         renderAll();
-        msg.className = 'text-xs mt-2 text-emerald-300';
+        msg.className = 'text-xs flex-1 min-w-0 leading-snug text-emerald-300';
         msg.textContent = `Đã khôi phục thành công (${Object.keys(decoded.learned).length} từ)!`;
       } catch (err) {
         const reason = String(err && err.message || '');
         const cleanLen = String(raw || '').replace(/\s+/g, '').length;
         const prefix = String(raw || '').trim().slice(0, 6);
-        msg.className = 'text-xs mt-2 text-rose-300';
+        msg.className = 'text-xs flex-1 min-w-0 leading-snug text-rose-300';
         if (reason === 'EMPTY') {
           msg.textContent = 'Ô mã đang trống, hãy dán mã Sổ học tập trước khi bấm Khôi phục.';
         } else if (reason === 'UNSUPPORTED_DECOMPRESS') {
@@ -7632,7 +7629,17 @@
     const TG_ARENA_SYNC_URL = 'https://nncx-arena.lynn15021990.workers.dev/sync';
     const TG_PRESENCE_KEY = 'nncx_tg_live_presence_v1';
     let tgSessionId = 'tg_' + Math.random().toString(36).slice(2, 8);
-    const tgGuestCode = String(Math.floor(100 + Math.random() * 900));
+    let tgGuestCode = '';
+    try {
+      tgGuestCode = localStorage.getItem('nncx_tg_guest_code') || '';
+      if (!/^\d{3}$/.test(tgGuestCode)) {
+        tgGuestCode = String(Math.floor(100 + Math.random() * 900));
+        localStorage.setItem('nncx_tg_guest_code', tgGuestCode);
+      }
+    } catch (e) {
+      tgGuestCode = String(Math.floor(100 + Math.random() * 900));
+    }
+    let tgLastTagPrefix = '';
     let tgSelectedPeer = null;
     let tgRemoteOnlineUsers = [];
     let tgLastEventSeq = 0;
@@ -7929,10 +7936,36 @@
       const listEl = document.getElementById('chatOnlineMembersList');
       if (listEl) {
         listEl.innerHTML = '';
+        // Always show 🌐 Sảnh pill first so user can switch back from private DM to public lobby anytime
+        const lobbyPill = document.createElement('button');
+        lobbyPill.type = 'button';
+        const isLobbyActive = !tgSelectedPeer;
+        lobbyPill.className = isLobbyActive
+          ? 'theme-pill-active inline-flex items-center gap-1 px-2 py-0.5 rounded-full border text-[10px] font-bold cursor-pointer transition-all'
+          : 'inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-[10px] font-semibold cursor-pointer transition-all';
+        lobbyPill.title = 'Quay về chế độ chat chung cả Sảnh';
+        lobbyPill.innerHTML = '<span>🌐</span><span>Sảnh</span>';
+        lobbyPill.addEventListener('click', () => {
+          tgSelectedPeer = null;
+          const chatInp = document.getElementById('yahooChatInput');
+          if (chatInp) {
+            if (tgLastTagPrefix && chatInp.value.startsWith(tgLastTagPrefix)) {
+              chatInp.value = chatInp.value.slice(tgLastTagPrefix.length);
+            } else {
+              chatInp.value = chatInp.value.replace(/^@(?:Noname #\d+|\S+)\s*/, '');
+            }
+            tgLastTagPrefix = '';
+            chatInp.placeholder = 'Nhắn chung cả sảnh hoặc gõ /thachdau ...';
+            chatInp.focus();
+          }
+          renderChatProfileAndOnlineList();
+        });
+        listEl.appendChild(lobbyPill);
+
         if (otherOnlineUsers.length === 0) {
           const emptyNote = document.createElement('span');
           emptyNote.className = 'text-[10px] text-slate-400 italic';
-          emptyNote.textContent = 'Chưa có người chơi thực nào online — bạn có thể đấu với Bot hoặc mở thêm tab để thử.';
+          emptyNote.textContent = 'Chưa có người chơi khác online.';
           listEl.appendChild(emptyNote);
         } else {
           otherOnlineUsers.forEach(u => {
@@ -7942,7 +7975,7 @@
             pill.className = isSelected
               ? 'theme-pill-active inline-flex items-center gap-1 px-2 py-0.5 rounded-full border text-[10px] font-bold cursor-pointer transition-all'
               : 'inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-[10px] font-semibold cursor-pointer transition-all';
-            pill.title = `Mời ${u.displayName} (Mức ${u.level}) thách đấu`;
+            pill.title = `Nhắn riêng / mời ${u.displayName} (Mức ${u.level}) thách đấu`;
             pill.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span><span>${u.avatar}</span><span>${u.displayName}</span>`;
             pill.addEventListener('click', () => {
               tgSelectedPeer = u;
@@ -7954,8 +7987,15 @@
               const chatInp = document.getElementById('yahooChatInput');
               if (chatInp) {
                 const tagPrefix = `@${u.displayName} `;
-                const withoutOldTag = chatInp.value.replace(/^@[^\s]+\s*/, '');
-                chatInp.value = tagPrefix + withoutOldTag;
+                let rest = chatInp.value;
+                if (tgLastTagPrefix && rest.startsWith(tgLastTagPrefix)) {
+                  rest = rest.slice(tgLastTagPrefix.length);
+                } else {
+                  rest = rest.replace(/^@(?:Noname #\d+|\S+)\s*/, '');
+                }
+                tgLastTagPrefix = tagPrefix;
+                chatInp.value = tagPrefix + rest;
+                chatInp.placeholder = `Nhắn riêng cho ${u.displayName} ...`;
                 chatInp.focus();
                 chatInp.setSelectionRange(chatInp.value.length, chatInp.value.length);
               }
@@ -8405,7 +8445,54 @@
         const data = ev?.data;
         if (!data) return;
         if (data.type === 'presence' || data.type === 'leave') {
-          renderChatProfileAndOnlineList();
+      
+    // === h1: Mobile virtual keyboard handling (keep chat & notebook sync input visible above keyboard) ===
+    (function setupMobileKeyboardDock() {
+      const chatWin = document.getElementById('yahooChatWindow');
+      const syncInp = document.getElementById('syncCodeInput');
+      const chatInp = document.getElementById('yahooChatInput');
+
+      if (syncInp) {
+        syncInp.addEventListener('focus', () => {
+          if (!window.matchMedia('(max-width: 767px)').matches) return;
+          setTimeout(() => {
+            try { syncInp.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e) {}
+          }, 280);
+        });
+      }
+
+      if (window.visualViewport && chatWin) {
+        const updateChatForKeyboard = () => {
+          if (!window.matchMedia('(max-width: 767px)').matches || chatWin.classList.contains('hidden')) {
+            chatWin.style.bottom = '';
+            chatWin.style.maxHeight = '';
+            chatWin.style.top = '';
+            return;
+          }
+          const vv = window.visualViewport;
+          const kbHeight = Math.max(0, window.innerHeight - vv.height - vv.offsetTop);
+          if (kbHeight > 80) {
+            chatWin.style.top = 'auto';
+            chatWin.style.bottom = `${Math.round(kbHeight + 8)}px`;
+            chatWin.style.maxHeight = `${Math.max(240, Math.round(vv.height - 16))}px`;
+            const feed = document.getElementById('yahooMessagesList');
+            if (feed) feed.scrollTop = feed.scrollHeight;
+          } else {
+            chatWin.style.top = '';
+            chatWin.style.bottom = '';
+            chatWin.style.maxHeight = '';
+          }
+        };
+        window.visualViewport.addEventListener('resize', updateChatForKeyboard);
+        window.visualViewport.addEventListener('scroll', updateChatForKeyboard);
+        if (chatInp) {
+          chatInp.addEventListener('focus', () => setTimeout(updateChatForKeyboard, 120));
+          chatInp.addEventListener('blur', () => setTimeout(updateChatForKeyboard, 150));
+        }
+      }
+    })();
+
+    renderChatProfileAndOnlineList();
         } else {
           processIncomingArenaEvent(data, '');
         }

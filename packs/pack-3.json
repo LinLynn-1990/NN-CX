@@ -2708,23 +2708,15 @@
       ],
       "enSentence": [
         {
-          "text": "Take a breath before",
-          "type": "fast"
+          "type": "fast",
+          "text": "Take a breath before you"
         },
         {
-          "text": "DECIDE",
-          "type": "stress"
-        },
-        {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
-        },
-        {
-          "text": "you",
-          "type": "fast"
+          "type": "stress",
+          "text": "DECIDE"
         }
       ],
-      "enSpeakText": "Take a breath before decide you",
+      "enSpeakText": "Take a breath before you decide.",
       "enMeaning": "Hít thở một nhịp rồi hãy quyết định.",
       "zhChar": "决",
       "zhPinyin": "jué",
@@ -2842,23 +2834,23 @@
       ],
       "enSentence": [
         {
-          "text": "Sometimes it helps",
-          "type": "fast"
+          "type": "fast",
+          "text": "Sometimes it helps to"
         },
         {
-          "text": "DEFER",
-          "type": "stress"
+          "type": "stress",
+          "text": "DEFER"
         },
         {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
+          "type": "pause",
+          "text": "[nghỉ 0.3s]"
         },
         {
-          "text": "to",
-          "type": "fast"
+          "type": "fast",
+          "text": "a step."
         }
       ],
-      "enSpeakText": "Sometimes it helps defer to",
+      "enSpeakText": "Sometimes it helps to defer a step.",
       "enMeaning": "Đôi khi lùi lại nhường một bước lại hay.",
       "zhChar": "缓",
       "zhPinyin": "huǎn",
@@ -3110,23 +3102,23 @@
       ],
       "enSentence": [
         {
-          "text": "A brief rain",
-          "type": "fast"
+          "type": "fast",
+          "text": "A brief rain may"
         },
         {
-          "text": "DELAY",
-          "type": "stress"
+          "type": "stress",
+          "text": "DELAY"
         },
         {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
+          "type": "pause",
+          "text": "[nghỉ 0.3s]"
         },
         {
-          "text": "may",
-          "type": "fast"
+          "type": "fast",
+          "text": "the trip."
         }
       ],
-      "enSpeakText": "A brief rain delay may",
+      "enSpeakText": "A brief rain may delay the trip.",
       "enMeaning": "Cơn mưa ngắn có thể làm trễ chuyến đi một chút.",
       "zhChar": "延",
       "zhPinyin": "yán",
@@ -4316,23 +4308,15 @@
       ],
       "enSentence": [
         {
-          "text": "Do not let small",
-          "type": "fast"
+          "type": "fast",
+          "text": "Do not let small worries"
         },
         {
-          "text": "ESCALATE",
-          "type": "stress"
-        },
-        {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
-        },
-        {
-          "text": "worries",
-          "type": "fast"
+          "type": "stress",
+          "text": "ESCALATE"
         }
       ],
-      "enSpeakText": "Do not let small escalate worries",
+      "enSpeakText": "Do not let small worries escalate.",
       "enMeaning": "Đừng để nỗi lo nhỏ leo thang thành chuyện lớn.",
       "zhChar": "报",
       "zhPinyin": "bào",
@@ -4728,23 +4712,23 @@
       ],
       "enSentence": [
         {
-          "text": "Quiet plans work when",
-          "type": "fast"
+          "type": "fast",
+          "text": "Quiet plans work when we"
         },
         {
-          "text": "EXECUTE",
-          "type": "stress"
+          "type": "stress",
+          "text": "EXECUTE"
         },
         {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
+          "type": "pause",
+          "text": "[nghỉ 0.3s]"
         },
         {
-          "text": "we",
-          "type": "fast"
+          "type": "fast",
+          "text": "them."
         }
       ],
-      "enSpeakText": "Quiet plans work when execute we",
+      "enSpeakText": "Quiet plans work when we execute them.",
       "enMeaning": "Kế hoạch hay chỉ có giá trị khi ta bắt tay thực hiện.",
       "zhChar": "行",
       "zhPinyin": "xíng",
@@ -5200,22 +5184,14 @@
         "chunks": [
           {
             "type": "fast",
-            "text": "Thank you for"
+            "text": "Thank you for your clear"
           },
           {
             "type": "stress",
             "text": "FEEDBACK"
-          },
-          {
-            "type": "pause",
-            "ms": 400
-          },
-          {
-            "type": "fast",
-            "text": "your clear"
           }
         ],
-        "speakText": "Thank you for feedback your clear",
+        "speakText": "Thank you for your clear feedback.",
         "meaning": "Cảm ơn phản hồi rất rõ ràng của bạn.",
         "zhSentence": "感谢你提供这么清晰的反馈意见。",
         "zhSentencePinyin": "Gǎnxiè nǐ tígōng zhème qīngxī de fǎnkuì yìjiàn."
@@ -5403,23 +5379,23 @@
       ],
       "enSentence": [
         {
-          "text": "Place a bookmark",
-          "type": "fast"
+          "type": "fast",
+          "text": "Place a bookmark to"
         },
         {
-          "text": "FLAG",
-          "type": "stress"
+          "type": "stress",
+          "text": "FLAG"
         },
         {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
+          "type": "pause",
+          "text": "[nghỉ 0.3s]"
         },
         {
-          "text": "to",
-          "type": "fast"
+          "type": "fast",
+          "text": "your spot."
         }
       ],
-      "enSpeakText": "Place a bookmark flag to",
+      "enSpeakText": "Place a bookmark to flag your spot.",
       "enMeaning": "Đặt dấu trang để nhớ đoạn văn yêu thích.",
       "zhChar": "标",
       "zhPinyin": "biāo",
@@ -6674,22 +6650,14 @@
         "chunks": [
           {
             "type": "fast",
-            "text": "Document every step"
+            "text": "Document every step before the"
           },
           {
             "type": "stress",
             "text": "HANDOFF"
-          },
-          {
-            "type": "pause",
-            "ms": 400
-          },
-          {
-            "type": "fast",
-            "text": "before the"
           }
         ],
-        "speakText": "Document every step handoff before the",
+        "speakText": "Document every step before the handoff.",
         "meaning": "Ghi chú đầy đủ từng bước trước khi bàn giao ca.",
         "zhSentence": "交接之前请把每一步都记录清楚。",
         "zhSentencePinyin": "Jiāojiē zhīqián qǐng bǎ měi yí bù dōu jìlù qīngchu."
@@ -6743,23 +6711,15 @@
       ],
       "enSentence": [
         {
-          "text": "Small kindness leaves",
-          "type": "fast"
+          "type": "fast",
+          "text": "Small kindness leaves a lasting"
         },
         {
-          "text": "IMPACT",
-          "type": "stress"
-        },
-        {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
-        },
-        {
-          "text": "a lasting",
-          "type": "fast"
+          "type": "stress",
+          "text": "IMPACT"
         }
       ],
-      "enSpeakText": "Small kindness leaves impact a lasting",
+      "enSpeakText": "Small kindness leaves a lasting impact.",
       "enMeaning": "Lòng tốt nhỏ bé để lại tác động bền lâu.",
       "zhChar": "效",
       "zhPinyin": "xiào",
@@ -6808,22 +6768,14 @@
         "chunks": [
           {
             "type": "fast",
-            "text": "Focus on fixes"
+            "text": "Focus on fixes with the highest"
           },
           {
             "type": "stress",
             "text": "IMPACT"
-          },
-          {
-            "type": "pause",
-            "ms": 400
-          },
-          {
-            "type": "fast",
-            "text": "with the highest"
           }
         ],
-        "speakText": "Focus on fixes impact with the highest",
+        "speakText": "Focus on fixes with the highest impact.",
         "meaning": "Ưu tiên những chỉnh sửa mang lại hiệu quả cao nhất.",
         "zhSentence": "优先处理影响力最大的优化项。",
         "zhSentencePinyin": "Yōuxiān chǔlǐ yǐngxiǎnglì zuì dà de yōuhuà xiàng."
@@ -7676,23 +7628,23 @@
       ],
       "enSentence": [
         {
-          "text": "Quiet confidence helps",
-          "type": "fast"
+          "type": "fast",
+          "text": "Quiet confidence helps"
         },
         {
-          "text": "LEAD",
-          "type": "stress"
+          "type": "stress",
+          "text": "LEAD"
         },
         {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
+          "type": "pause",
+          "text": "[nghỉ 0.3s]"
         },
         {
-          "text": "others",
-          "type": "fast"
+          "type": "fast",
+          "text": "others."
         }
       ],
-      "enSpeakText": "Quiet confidence helps lead others",
+      "enSpeakText": "Quiet confidence helps lead others.",
       "enMeaning": "Sự tự tin điềm đạm giúp dẫn dắt mọi người nhẹ nhàng.",
       "zhChar": "领",
       "zhPinyin": "lǐng",
@@ -8272,22 +8224,14 @@
         "chunks": [
           {
             "type": "fast",
-            "text": "Every newcomer gets"
+            "text": "Every newcomer gets a peer"
           },
           {
             "type": "stress",
             "text": "MENTOR"
-          },
-          {
-            "type": "pause",
-            "ms": 400
-          },
-          {
-            "type": "fast",
-            "text": "a peer"
           }
         ],
-        "speakText": "Every newcomer gets mentor a peer",
+        "speakText": "Every newcomer gets a peer mentor.",
         "meaning": "Mỗi thành viên mới đều có một người đồng hành hướng dẫn.",
         "zhSentence": "每位新人都会分配一位导师带教。",
         "zhSentencePinyin": "Měi wèi xīnrén dōu huì fēnpèi yí wèi dǎoshī dàijiāo."
@@ -8614,23 +8558,15 @@
       ],
       "enSentence": [
         {
-          "text": "Finishing a book",
-          "type": "fast"
+          "type": "fast",
+          "text": "Finishing a book is a sweet"
         },
         {
-          "text": "MILESTONE",
-          "type": "stress"
-        },
-        {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
-        },
-        {
-          "text": "is a sweet",
-          "type": "fast"
+          "type": "stress",
+          "text": "MILESTONE"
         }
       ],
-      "enSpeakText": "Finishing a book milestone is a sweet",
+      "enSpeakText": "Finishing a book is a sweet milestone.",
       "enMeaning": "Đọc xong một cuốn sách là cột mốc nhỏ thật vui.",
       "zhChar": "碑",
       "zhPinyin": "bēi",
@@ -8679,22 +8615,14 @@
         "chunks": [
           {
             "type": "fast",
-            "text": "Reaching 400 words"
+            "text": "Reaching 400 words is a great"
           },
           {
             "type": "stress",
             "text": "MILESTONE"
-          },
-          {
-            "type": "pause",
-            "ms": 400
-          },
-          {
-            "type": "fast",
-            "text": "is a great"
           }
         ],
-        "speakText": "Reaching 400 words milestone is a great",
+        "speakText": "Reaching 400 words is a great milestone.",
         "meaning": "Đạt mốc 400 từ là một cột mốc đáng nhớ.",
         "zhSentence": "词库突破四百词是一个很棒的里程碑。",
         "zhSentencePinyin": "Cíkù tūpò sìbǎi cí shì yí gè hěn bàng de lǐchéngbēi."
@@ -8813,7 +8741,7 @@
         "chunks": [
           {
             "type": "fast",
-            "text": "Your local folder"
+            "text": "Your local folder should"
           },
           {
             "type": "stress",
@@ -8821,14 +8749,14 @@
           },
           {
             "type": "pause",
-            "ms": 400
+            "ms": 300
           },
           {
             "type": "fast",
-            "text": "should"
+            "text": "GitHub."
           }
         ],
-        "speakText": "Your local folder mirror should",
+        "speakText": "Your local folder should mirror GitHub.",
         "meaning": "Thư mục máy bạn nên khớp cấu trúc với GitHub.",
         "zhSentence": "本地文件夹结构应与线上仓库保持一致。",
         "zhSentencePinyin": "Běndì wénjiànjiā jiégòu yīng yǔ xiànshàng cāngkù bǎochí yízhì."
@@ -9284,23 +9212,15 @@
       ],
       "enSentence": [
         {
-          "text": "Creative joy matters",
-          "type": "fast"
+          "type": "fast",
+          "text": "Creative joy matters more than"
         },
         {
-          "text": "OUTPUT",
-          "type": "stress"
-        },
-        {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
-        },
-        {
-          "text": "more than",
-          "type": "fast"
+          "type": "stress",
+          "text": "OUTPUT"
         }
       ],
-      "enSpeakText": "Creative joy matters output more than",
+      "enSpeakText": "Creative joy matters more than output.",
       "enMeaning": "Niềm vui sáng tạo quan trọng hơn số lượng thành phẩm.",
       "zhChar": "果",
       "zhPinyin": "guǒ",
@@ -9552,23 +9472,15 @@
       ],
       "enSentence": [
         {
-          "text": "Sunlight through leaves",
-          "type": "fast"
+          "type": "fast",
+          "text": "Sunlight through leaves forms a warm"
         },
         {
-          "text": "PATCH",
-          "type": "stress"
-        },
-        {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
-        },
-        {
-          "text": "forms a warm",
-          "type": "fast"
+          "type": "stress",
+          "text": "PATCH"
         }
       ],
-      "enSpeakText": "Sunlight through leaves patch forms a warm",
+      "enSpeakText": "Sunlight through leaves forms a warm patch.",
       "enMeaning": "Nắng xuyên qua tán lá tạo thành mảng sáng ấm áp.",
       "zhChar": "补",
       "zhPinyin": "bǔ",
@@ -10818,22 +10730,14 @@
         "chunks": [
           {
             "type": "fast",
-            "text": "Add the request to"
+            "text": "Add the request to our review"
           },
           {
             "type": "stress",
             "text": "QUEUE"
-          },
-          {
-            "type": "pause",
-            "ms": 400
-          },
-          {
-            "type": "fast",
-            "text": "our review"
           }
         ],
-        "speakText": "Add the request to queue our review",
+        "speakText": "Add the request to our review queue.",
         "meaning": "Đưa yêu cầu vào hàng đợi rà soát của nhóm.",
         "zhSentence": "把这个需求放进我们的评审队列。",
         "zhSentencePinyin": "Bǎ zhège xūqiú fàngjìn wǒmen de píngshěn duìliè."
@@ -11284,23 +11188,23 @@
       ],
       "enSentence": [
         {
-          "text": "Slow mornings help",
-          "type": "fast"
+          "type": "fast",
+          "text": "Slow mornings help us"
         },
         {
-          "text": "REFINE",
-          "type": "stress"
+          "type": "stress",
+          "text": "REFINE"
         },
         {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
+          "type": "pause",
+          "text": "[nghỉ 0.3s]"
         },
         {
-          "text": "us",
-          "type": "fast"
+          "type": "fast",
+          "text": "our minds."
         }
       ],
-      "enSpeakText": "Slow mornings help refine us",
+      "enSpeakText": "Slow mornings help us refine our minds.",
       "enMeaning": "Những buổi sáng chậm rãi giúp ta gọt giũa tâm trí.",
       "zhChar": "精",
       "zhPinyin": "jīng",
@@ -12490,23 +12394,23 @@
       ],
       "enSentence": [
         {
-          "text": "Take five minutes",
-          "type": "fast"
+          "type": "fast",
+          "text": "Take five minutes to"
         },
         {
-          "text": "REVIEW",
-          "type": "stress"
+          "type": "stress",
+          "text": "REVIEW"
         },
         {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
+          "type": "pause",
+          "text": "[nghỉ 0.3s]"
         },
         {
-          "text": "to",
-          "type": "fast"
+          "type": "fast",
+          "text": "your notes."
         }
       ],
-      "enSpeakText": "Take five minutes review to",
+      "enSpeakText": "Take five minutes to review your notes.",
       "enMeaning": "Dành năm phút buổi tối ôn lại những từ đã lưu.",
       "zhChar": "复",
       "zhPinyin": "fù",
@@ -12624,23 +12528,23 @@
       ],
       "enSentence": [
         {
-          "text": "It is okay",
-          "type": "fast"
+          "type": "fast",
+          "text": "It is okay to"
         },
         {
-          "text": "REVISE",
-          "type": "stress"
+          "type": "stress",
+          "text": "REVISE"
         },
         {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
+          "type": "pause",
+          "text": "[nghỉ 0.3s]"
         },
         {
-          "text": "to",
-          "type": "fast"
+          "type": "fast",
+          "text": "your dreams."
         }
       ],
-      "enSpeakText": "It is okay revise to",
+      "enSpeakText": "It is okay to revise your dreams.",
       "enMeaning": "Điều chỉnh lại ước mơ theo thời gian cũng chẳng sao cả.",
       "zhChar": "改",
       "zhPinyin": "gǎi",
@@ -12957,7 +12861,7 @@
         "chunks": [
           {
             "type": "fast",
-            "text": "JSON packs let"
+            "text": "JSON packs let us"
           },
           {
             "type": "stress",
@@ -12965,14 +12869,14 @@
           },
           {
             "type": "pause",
-            "ms": 400
+            "ms": 300
           },
           {
             "type": "fast",
-            "text": "us"
+            "text": "easily."
           }
         ],
-        "speakText": "JSON packs let scale us",
+        "speakText": "JSON packs let us scale easily.",
         "meaning": "Các gói JSON giúp mở rộng từ vựng lên hàng nghìn từ dễ dàng.",
         "zhSentence": "JSON 词包让我们轻松扩展到上千词汇。",
         "zhSentencePinyin": "JSON cíbāo ràng wǒmen qīngsōng kuòzhǎn dào shàng qiān cíhuì."
@@ -13160,23 +13064,15 @@
       ],
       "enSentence": [
         {
-          "text": "Rest your eyes",
-          "type": "fast"
+          "type": "fast",
+          "text": "Rest your eyes away from the"
         },
         {
-          "text": "SCREEN",
-          "type": "stress"
-        },
-        {
-          "text": "[nghỉ 0.4s]",
-          "type": "pause"
-        },
-        {
-          "text": "away from the",
-          "type": "fast"
+          "type": "stress",
+          "text": "SCREEN"
         }
       ],
-      "enSpeakText": "Rest your eyes screen away from the",
+      "enSpeakText": "Rest your eyes away from the screen.",
       "enMeaning": "Cho mắt nghỉ ngơi rời khỏi màn hình một lát.",
       "zhChar": "筛",
       "zhPinyin": "shāi",
@@ -13265,7 +13161,8 @@
           "word": "sort",
           "note": "phân loại theo nhóm"
         }
-      ]
+      ],
+      "sentencePos": "n"
     },
     {
       "id": "share",
