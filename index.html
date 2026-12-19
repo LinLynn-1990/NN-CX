@@ -8642,7 +8642,13 @@
         const data = ev?.data;
         if (!data) return;
         if (data.type === 'presence' || data.type === 'leave') {
-      
+          renderChatProfileAndOnlineList();
+        } else {
+          processIncomingArenaEvent(data, '');
+        }
+      };
+    }
+
     // === h1 & h2 (Option A): iOS Safari/Brave bulletproof full-sheet chat + background scroll-lock ===
     (function setupMobileKeyboardDock() {
       const chatWin = document.getElementById('yahooChatWindow');
@@ -8757,13 +8763,6 @@
       }
       syncBodyChatState();
     })();
-
-    renderChatProfileAndOnlineList();
-        } else {
-          processIncomingArenaEvent(data, '');
-        }
-      };
-    }
 
     connectTamGiaoWebSocket();
     broadcastPresenceHeartbeat();
