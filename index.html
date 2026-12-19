@@ -6116,13 +6116,10 @@
         m: state.mood === 'upbeat' ? 1 : 0
       };
       const jsonBytes = new TextEncoder().encode(JSON.stringify(compactObj));
-      if (typeof CompressionStream !== 'undefined') {
+      if (typeof CompressionStream !== 'undefined' && typeof Blob !== 'undefined') {
         try {
-          const cs = new CompressionStream('deflate');
-          const writer = cs.writable.getWriter();
-          writer.write(jsonBytes);
-          writer.close();
-          const compBuf = await new Response(cs.readable).arrayBuffer();
+          const stream = new Blob([jsonBytes]).stream().pipeThrough(new CompressionStream('deflate'));
+          const compBuf = await new Response(stream).arrayBuffer();
           return 'NNCX2:' + bytesToUrlSafeBase64(new Uint8Array(compBuf));
         } catch (_) {}
       }
@@ -6161,14 +6158,13 @@
       if (cleaned.startsWith('NNCX2:')) {
         const payloadB64 = cleaned.slice(6);
         const compBytes = base64ToBytes(payloadB64);
-        if (typeof DecompressionStream === 'undefined') throw new Error('UNSUPPORTED_DECOMPRESS');
-        const ds = new DecompressionStream('deflate');
-        const writer = ds.writable.getWriter();
-        writer.write(compBytes);
-        writer.close();
+        if (typeof DecompressionStream === 'undefined' || typeof Blob === 'undefined') {
+          throw new Error('UNSUPPORTED_DECOMPRESS');
+        }
         let text = '';
         try {
-          const outBuf = await new Response(ds.readable).arrayBuffer();
+          const stream = new Blob([compBytes]).stream().pipeThrough(new DecompressionStream('deflate'));
+          const outBuf = await new Response(stream).arrayBuffer();
           text = new TextDecoder('utf-8').decode(outBuf);
         } catch (_) {
           throw new Error('TRUNCATED');
@@ -6243,13 +6239,17 @@
         msg.textContent = `Đã khôi phục thành công (${Object.keys(decoded.learned).length} từ)!`;
       } catch (err) {
         const reason = String(err && err.message || '');
+        const cleanLen = String(raw || '').replace(/\s+/g, '').length;
+        const prefix = String(raw || '').trim().slice(0, 6);
         msg.className = 'text-xs mt-2 text-rose-300';
         if (reason === 'EMPTY') {
           msg.textContent = 'Ô mã đang trống, hãy dán mã Sổ học tập trước khi bấm Khôi phục.';
+        } else if (reason === 'UNSUPPORTED_DECOMPRESS') {
+          msg.textContent = 'Trình duyệt trên máy này chưa hỗ trợ giải nén NNCX2 — hãy cập nhật trình duyệt mới nhất.';
         } else if (reason === 'TRUNCATED' || err instanceof SyntaxError) {
-          msg.textContent = 'Mã bị cắt cụt hoặc thiếu ký tự (thường do Zalo/app chat cắt bớt). Hãy bấm Xuất lại mã ngắn mới rồi gửi lại.';
+          msg.textContent = `Mã bị cắt cụt hoặc sai ký tự (${cleanLen} ký tự, đầu "${prefix}"). Hãy xuất lại mã mới hoặc gửi qua Ghi chú/Email thay vì Zalo.`;
         } else {
-          msg.textContent = 'Mã không hợp lệ, hãy bấm nút ✕ để xoá và dán lại.';
+          msg.textContent = `Mã không hợp lệ (${cleanLen} ký tự, đầu "${prefix}"). Hãy bấm ✕ để xoá và dán lại.`;
         }
       }
       msg.classList.remove('hidden');
