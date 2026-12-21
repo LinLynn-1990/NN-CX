@@ -1986,24 +1986,72 @@
       flex-direction: column;
       overscroll-behavior: contain;
     }
-    @media (min-width: 768px), (orientation: landscape) and (min-width: 640px) {
+    /* Desktop/tablet narrow or portrait (incl. narrow <768px desktop windows): narrow width (302px) + tall floating height */
+    @media (max-width: 1023px) and (pointer: fine), (orientation: portrait) and (pointer: fine), (min-width: 768px) and (max-width: 1023px), (min-width: 768px) and (orientation: portrait) {
       #yahooChatWindow {
+        position: fixed !important;
+        right: 1rem !important;
+        bottom: 7.5rem !important;
+        width: min(302px, calc(100vw - 2rem)) !important;
+        height: calc(100dvh - 9.5rem) !important;
+        max-height: calc(100dvh - 9.5rem) !important;
+        overflow: hidden !important;
+        display: flex !important;
+        flex-direction: column !important;
+      }
+      #yahooChatWindow.above-scroll {
+        bottom: 10.5rem !important;
+        height: calc(100dvh - 12.25rem) !important;
+        max-height: calc(100dvh - 12.25rem) !important;
+      }
+      #yahooChatWindow > * {
+        flex-shrink: 0;
+      }
+      #yahooChatWindow #yahooMessagesList {
+        flex: 1 1 0% !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        overflow-y: auto !important;
+      }
+      #chatOnlineMembersList {
+        flex-wrap: nowrap !important;
+        overflow-x: auto !important;
+        scrollbar-width: none;
+        padding-bottom: 2px;
+      }
+      #chatOnlineMembersList::-webkit-scrollbar {
+        display: none;
+      }
+      #chatOnlineMembersList > button {
+        flex-shrink: 0 !important;
+        white-space: nowrap !important;
+      }
+      #yahooFullEmoGrid:not(.hidden) {
+        grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+        max-height: 120px !important;
+      }
+    }
+    /* Desktop landscape & wide/full (>= 1024px & landscape): expanded +30% floating box */
+    @media (min-width: 1024px) and (orientation: landscape) {
+      #yahooChatWindow {
+        position: fixed !important;
         right: 1.25rem !important;
         bottom: 7.75rem !important;
-        width: min(504px, calc(100vw - 2.5rem)) !important;
-        max-height: min(784px, calc(100dvh - 6.5rem)) !important;
+        width: min(459px, calc(100vw - 2.5rem)) !important;
+        max-height: min(714px, calc(100dvh - 6.5rem)) !important;
       }
       #yahooChatWindow.above-scroll {
         bottom: 10.75rem !important;
-        max-height: min(784px, calc(100dvh - 11.25rem)) !important;
+        max-height: min(714px, calc(100dvh - 11.25rem)) !important;
       }
-      #yahooMessagesList {
-        min-height: 150px !important;
-        max-height: 310px !important;
+      #yahooChatWindow #yahooMessagesList {
+        flex: 1 1 0% !important;
+        min-height: 136px !important;
+        max-height: 282px !important;
       }
       #yahooFullEmoGrid:not(.hidden) {
         grid-template-columns: repeat(8, minmax(0, 1fr)) !important;
-        max-height: 168px !important;
+        max-height: 154px !important;
       }
     }
     #yahooChatWindow.hidden {
@@ -2016,7 +2064,6 @@
     #yahooMessagesList {
       flex: 1 1 auto !important;
       min-height: 84px !important;
-      max-height: 185px !important;
       overflow-y: auto !important;
     }
     /* Emoji drawer scrolls cleanly inside chat window on mobile & narrow desktop */
@@ -2131,8 +2178,8 @@
       line-height: 1.5 !important;
     }
 
-    /* Mobile chat feed expansion: 1-row online scroll + auto-hide profile/challenge while typing */
-    @media (max-width: 767px) {
+    /* Mobile chat feed expansion: 1-row online scroll + auto-hide profile/challenge while typing (touch phones only) */
+    @media (max-width: 767px) and (pointer: coarse) {
       #chatOnlineMembersList {
         flex-wrap: nowrap !important;
         overflow-x: auto !important;
@@ -2163,8 +2210,8 @@
       }
     }
 
-    /* Mobile full-sheet chat when open (Option A: lock background scroll + hide 3 floating icons) */
-    @media (max-width: 767px) {
+    /* Mobile full-sheet chat when open (touch phones only: desktop narrow windows stay floating!) */
+    @media (max-width: 767px) and (pointer: coarse) {
       html.mobile-chat-lock,
       body.mobile-chat-open {
         overflow: hidden !important;
@@ -2921,14 +2968,8 @@
             <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
           </svg>
         </span>
-        <div class="min-w-0">
+        <div class="min-w-0 flex items-center">
           <div class="text-xs font-extrabold tracking-tight truncate">Tâm Giao · Thách Đấu</div>
-          <div class="flex items-center gap-1.5 text-[10px] opacity-95">
-            <span class="w-2 h-2 rounded-full bg-emerald-400 inline-block animate-pulse"></span>
-            <span id="chatOnlineCountText" class="font-bold">0 đang online</span>
-            <span>·</span>
-            <span id="yahooRoomStatusText" class="truncate">Mức 1</span>
-          </div>
         </div>
       </div>
       <div class="flex items-center gap-1.5 shrink-0">
@@ -8661,7 +8702,7 @@
 
       if (syncInp) {
         syncInp.addEventListener('focus', () => {
-          if (!window.matchMedia('(max-width: 767px)').matches) return;
+          if (!window.matchMedia('(max-width: 767px) and (pointer: coarse)').matches) return;
           setTimeout(() => {
             try { syncInp.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e) {}
           }, 280);
@@ -8700,7 +8741,7 @@
       const updateChatForKeyboard = () => {
         if (!chatWin) return;
         const isOpen = !chatWin.classList.contains('hidden');
-        const isMob = window.matchMedia('(max-width: 767px)').matches;
+        const isMob = window.matchMedia('(max-width: 767px) and (pointer: coarse)').matches;
         if (!isOpen || !isMob) {
           clearInlineChatBox();
           return;
@@ -8724,7 +8765,7 @@
       const syncBodyChatState = () => {
         if (!chatWin) return;
         const isOpen = !chatWin.classList.contains('hidden');
-        const isMob = window.matchMedia('(max-width: 767px)').matches;
+        const isMob = window.matchMedia('(max-width: 767px) and (pointer: coarse)').matches;
         if (isOpen && isMob) {
           lockPageScroll();
           updateChatForKeyboard();
@@ -8748,7 +8789,7 @@
       }
       if (chatInp) {
         chatInp.addEventListener('focus', () => {
-          if (window.matchMedia('(max-width: 767px)').matches) bodyEl.classList.add('mobile-chat-kb-open');
+          if (window.matchMedia('(max-width: 767px) and (pointer: coarse)').matches) bodyEl.classList.add('mobile-chat-kb-open');
           setTimeout(updateChatForKeyboard, 80);
           setTimeout(updateChatForKeyboard, 280);
           setTimeout(updateChatForKeyboard, 520);
