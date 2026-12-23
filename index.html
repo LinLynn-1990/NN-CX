@@ -2270,6 +2270,414 @@
     }
 
   </style>
+
+<style id="batch12UpgradeCss">
+  /* Bamboo / Wooden Plaque styling for the 5 vocabulary tabs */
+  #wordTabsNav button,
+  .word-tab-btn,
+  [data-word-idx],
+  #wordList button,
+  button[id^="wordTab"],
+  .session-word-btn {
+    position: relative;
+    background-image:
+      repeating-linear-gradient(
+        8deg,
+        rgba(120, 80, 35, 0.10) 0px,
+        rgba(120, 80, 35, 0.10) 1.5px,
+        transparent 1.5px,
+        transparent 5.5px
+      ),
+      repeating-linear-gradient(
+        90deg,
+        rgba(90, 58, 24, 0.06) 0px,
+        rgba(90, 58, 24, 0.06) 1px,
+        transparent 1px,
+        transparent 28px
+      ),
+      linear-gradient(180deg, rgba(255,255,255,0.34) 0%, rgba(160,120,70,0.12) 100%) !important;
+    border-bottom-width: 3px !important;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.10), inset 0 1px 0 rgba(255,255,255,0.45) !important;
+    transition: transform 0.12s ease, box-shadow 0.12s ease !important;
+  }
+  #wordTabsNav button:active,
+  .word-tab-btn:active,
+  [data-word-idx]:active {
+    transform: translateY(1.5px) scale(0.985) !important;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.14), inset 0 1px 2px rgba(0,0,0,0.08) !important;
+  }
+  /* Larger (+40%) triangle dropdown arrows across Notebook & UI */
+  #btnNotebookHideToggle,
+  #notebookLevelAccordion button span,
+  .notebook-caret,
+  button[id*="Collapse"] span,
+  details > summary::marker {
+    font-size: 1.05em;
+  }
+  .tri-arrow,
+  [class*="caret"],
+  .nb-caret {
+    display: inline-block;
+    transform: scale(1.4);
+    transform-origin: center;
+  }
+  /* Slimmer secondary controls bar above 5 cards */
+  #posterSessionControls {
+    opacity: 0.92;
+  }
+  #posterSessionControls button {
+    font-size: 12.5px !important;
+  }
+  /* Bot pill blue status dot */
+  .tg-bot-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 9999px;
+    background: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.22);
+    margin-right: 2px;
+  }
+  /* Sticky right icon rail for HDSD modal */
+  #helpQuickRail {
+    position: sticky;
+    top: 12px;
+    align-self: flex-start;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 6px;
+    border-radius: 14px;
+    background: rgba(15, 23, 42, 0.06);
+    border: 1px solid rgba(15, 23, 42, 0.10);
+  }
+  #helpQuickRail button {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+    cursor: pointer;
+    transition: transform 0.12s ease, background 0.12s ease;
+  }
+  #helpQuickRail button:hover {
+    transform: scale(1.1);
+    background: rgba(16, 185, 129, 0.18);
+  }
+</style>
+
+
+<style id="sceneTabsWoodCss">
+  /* Kiểu 1: Vân tre xước mịn (+20% độ xước), bóng 3D đậm nổi khối, chữ to +3pt (16.5px) */
+  #sceneTabs button {
+    position: relative;
+    border-radius: 10px !important;
+    border: 1.5px solid rgba(122, 92, 54, 0.38) !important;
+    border-bottom: 4.5px solid rgba(86, 62, 32, 0.58) !important;
+    background-color: #f3e8d4 !important;
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='60'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.018 0.38' numOctaves='3' seed='4'/%3E%3CfeColorMatrix type='matrix' values='0.55 0 0 0 0.42 0 0.42 0 0 0.30 0 0 0.25 0 0.15 0 0 0 0.47 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E"),
+      linear-gradient(180deg, rgba(255,252,245,0.42) 0%, rgba(196,162,118,0.22) 100%) !important;
+    color: #261e15 !important;
+    font-size: 16.5px !important;
+    line-height: 1.25 !important;
+    font-weight: 600 !important;
+    box-shadow: 0 6px 12px rgba(48, 32, 14, 0.24), 0 2px 3px rgba(48, 32, 14, 0.18), inset 0 1px 0 rgba(255,255,255,0.78) !important;
+    transition: transform 0.1s ease, box-shadow 0.1s ease, filter 0.12s ease !important;
+  }
+  #sceneTabs button:hover {
+    filter: brightness(1.025);
+    transform: translateY(-1px);
+  }
+  #sceneTabs button:active {
+    transform: translateY(3px) !important;
+    border-bottom-width: 1.5px !important;
+    box-shadow: 0 1px 3px rgba(48, 32, 14, 0.26) !important;
+  }
+  /* Thẻ đang chọn: gỗ nhuộm xanh ngọc đậm + chữ trắng tương phản cao */
+  #sceneTabs button.theme-pill-active,
+  #sceneTabs button[aria-selected="true"],
+  #sceneTabs button.active {
+    color: #ffffff !important;
+    background-color: var(--theme-accent-solid, var(--theme-solid, var(--theme-accent, #126155))) !important;
+    background-image:
+      linear-gradient(180deg, rgba(0, 0, 0, 0.12) 0%, rgba(0, 0, 0, 0.30) 100%),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='60'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.018 0.38' numOctaves='3' seed='4'/%3E%3CfeColorMatrix type='matrix' values='0.55 0 0 0 0.42 0 0.42 0 0 0.30 0 0 0.25 0 0.15 0 0 0 0.22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E") !important;
+    border-color: rgba(0, 0, 0, 0.32) !important;
+    border-bottom: 4.5px solid rgba(0, 0, 0, 0.46) !important;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.28);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.26), 0 2px 4px rgba(0, 0, 0, 0.18), inset 0 1px 0 rgba(255,255,255,0.28) !important;
+  }
+  #sceneTabs button.theme-pill-active span,
+  #sceneTabs button[aria-selected="true"] span,
+  #sceneTabs button.active span {
+    color: #ffffff !important;
+  }
+</style>
+
+
+<style id="h1h7PolishCss">
+  /* h2: Keep Sổ học tập on a single line on desktop sidebar */
+  #btnOpenNotebook {
+    white-space: nowrap !important;
+  }
+  /* h6: Increase height of the 5 wooden vocabulary plaques by +5px */
+  #sceneTabs button {
+    min-height: 41px !important;
+    padding-top: 9px !important;
+    padding-bottom: 9px !important;
+  }
+  /* h3: Center desktop level circle vertically in remaining left-column space */
+  @media (min-width: 1024px) {
+    #levelProgressWrap,
+    .desktop-level-ring {
+      margin-top: auto !important;
+      margin-bottom: auto !important;
+      align-self: center !important;
+    }
+  }
+  /* h1: Lock Bot pill height to exact same compact height as user pills */
+  [data-tg-bot="1"] {
+    height: 26px !important;
+    padding: 0 9px !important;
+    font-size: 11.5px !important;
+    line-height: 1 !important;
+  }
+</style>
+
+
+<style id="desktopSidebarOverlapFix">
+  @media (min-width: 1024px) {
+    #btnOpenNotebook {
+      width: 100% !important;
+      justify-content: center !important;
+    }
+    #btnDesktopHelp {
+      margin: 0 !important;
+    }
+  }
+</style>
+
+
+<style id="uniformBambooTabsCss">
+  #sceneTabs button:not(.theme-pill-active):not([aria-selected="true"]):not(.active) {
+    background-color: #f3e8d4 !important;
+  }
+</style>
+
+
+<style id="syncGuideAndThemeBtn">
+  /* Unify all 4 header circular buttons: ? (#btnMobileGuide), Theme (#btnThemePicker), Music (#btnMusicPicker), Speech (#btnMute) */
+  body #btnMobileGuide,
+  body #btnThemePicker,
+  body #btnMusicPicker,
+  body #btnMute {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 36px !important;
+    height: 36px !important;
+    min-width: 36px !important;
+    min-height: 36px !important;
+    padding: 0 !important;
+    border-radius: 9999px !important;
+    border-width: 1px !important;
+    border-style: solid !important;
+    flex-shrink: 0 !important;
+    opacity: 1 !important;
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    border-color: var(--theme-accent-border, rgba(255, 255, 255, 0.16)) !important;
+    color: var(--theme-speaker-color, #cbd5e1) !important;
+  }
+  body.theme-light #btnMobileGuide,
+  body.theme-light #btnThemePicker,
+  body.theme-light #btnMusicPicker,
+  body.theme-light #btnMute {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    border-color: var(--theme-accent-border, rgba(255, 255, 255, 0.16)) !important;
+    color: var(--theme-speaker-color, #cbd5e1) !important;
+  }
+  body.theme-rain #btnMobileGuide,
+  body.theme-rain #btnThemePicker,
+  body.theme-rain #btnMusicPicker,
+  body.theme-rain #btnMute {
+    background-color: rgba(248, 250, 252, 0.68) !important;
+    border-color: rgba(51, 65, 85, 0.28) !important;
+    color: #0f172a !important;
+    backdrop-filter: blur(14px) saturate(130%) !important;
+    -webkit-backdrop-filter: blur(14px) saturate(130%) !important;
+  }
+  body.theme-dark-art #btnMobileGuide,
+  body.theme-dark-art #btnThemePicker,
+  body.theme-dark-art #btnMusicPicker,
+  body.theme-dark-art #btnMute {
+    background-color: var(--theme-card-bg, rgba(15, 23, 42, 0.48)) !important;
+    border-color: var(--theme-card-border, rgba(255, 255, 255, 0.16)) !important;
+  }
+</style>
+
+<style id="solidBambooBacking">
+  /* Solid opaque backing so background wallpaper never bleeds through #sceneTabs at any viewport */
+  body:not(.theme-dark-art):not(.theme-rain) #sceneTabs button:not(.theme-pill-active) {
+    background-color: #f3e8d4 !important;
+    opacity: 1 !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+  /* Hồ sen (lotus) & Cánh đồng hoa (flower): vân xước +40% (alpha 0.34), cạnh tối +30% bão hòa ấm */
+  body.theme-lotus #sceneTabs button:not(.theme-pill-active),
+  body.theme-flower #sceneTabs button:not(.theme-pill-active) {
+    background-color: #f0eeeb !important;
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='60'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.018 0.38' numOctaves='3' seed='4'/%3E%3CfeColorMatrix type='matrix' values='0.44 0 0 0 0.42 0 0.38 0 0 0.37 0 0 0.32 0 0.32 0 0 0 0.34 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E"),
+      linear-gradient(180deg, rgba(255,253,250,0.48) 0%, rgba(196,178,158,0.24) 100%) !important;
+    border-color: rgba(128, 108, 88, 0.34) !important;
+    border-bottom-color: rgba(116, 90, 64, 0.56) !important;
+    opacity: 1 !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+  /* Biển đêm (nightsea): gỗ lim nâu đen đậm (#24140e -> #180c07) kèm vân gỗ đỏ nâu mảnh, đúng mẫu hình gỗ lim */
+  body.theme-dark-art.theme-nightsea #sceneTabs button:not(.theme-pill-active),
+  body.theme-nightsea #sceneTabs button:not(.theme-pill-active) {
+    background-color: #20120c !important;
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='60'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.018 0.38' numOctaves='3' seed='4'/%3E%3CfeColorMatrix type='matrix' values='0.46 0 0 0 0 0 0.22 0 0 0 0 0 0.10 0 0 0 0 0 0.52 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E"),
+      linear-gradient(180deg, rgba(52, 26, 15, 0.58) 0%, rgba(16, 8, 5, 0.84) 100%) !important;
+    color: #f5ebd9 !important;
+    border: 1.5px solid rgba(138, 84, 46, 0.42) !important;
+    border-bottom: 4.5px solid #110804 !important;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.58), 0 2px 4px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(196, 132, 82, 0.22) !important;
+    opacity: 1 !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+  body.theme-nightsea #sceneTabs button.theme-pill-active,
+  body.theme-nightsea #sceneTabs button[aria-selected="true"],
+  body.theme-nightsea #sceneTabs button.active {
+    background-color: #0284c7 !important;
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='60'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.018 0.38' numOctaves='3' seed='4'/%3E%3CfeColorMatrix type='matrix' values='0.06 0 0 0 0 0 0.14 0 0 0 0 0 0.28 0 0 0 0 0 0.56 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E"),
+      linear-gradient(180deg, rgba(56, 189, 248, 0.22) 0%, rgba(3, 84, 132, 0.42) 100%) !important;
+    color: #ffffff !important;
+    border-color: rgba(125, 211, 252, 0.52) !important;
+    border-bottom-color: #0369a1 !important;
+    box-shadow: 0 6px 14px rgba(14, 165, 233, 0.32), 0 2px 4px rgba(2, 6, 18, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.48) !important;
+    opacity: 1 !important;
+  }
+  /* Đồng bộ toàn bộ nút/badge nền xanh trong Biển đêm (Sổ học tập, Thẻ Từ, Game, MINI-GAME THỊ GIÁC, Điểm nhạy) sang nền #0284c7 + chữ trắng tinh #ffffff */
+  body.theme-nightsea {
+    --theme-accent-solid: #0284c7;
+    --theme-accent-solid-text: #ffffff;
+  }
+  body.theme-nightsea #btnOpenNotebook,
+  body.theme-nightsea #btnModePoster.bg-white\/15,
+  body.theme-nightsea #btnModePoster.theme-pill-active,
+  body.theme-nightsea #btnModeTrap.bg-white\/15,
+  body.theme-nightsea #btnModeTrap.theme-pill-active {
+    background-color: #0284c7 !important;
+    color: #ffffff !important;
+    border-color: rgba(125, 211, 252, 0.52) !important;
+    box-shadow: 0 4px 12px rgba(2, 132, 199, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.28) !important;
+    opacity: 1 !important;
+  }
+  body.theme-nightsea #btnOpenNotebook svg,
+  body.theme-nightsea #btnModePoster.bg-white\/15 svg,
+  body.theme-nightsea #btnModePoster.theme-pill-active svg,
+  body.theme-nightsea #btnModeTrap.bg-white\/15 svg,
+  body.theme-nightsea #btnModeTrap.theme-pill-active svg {
+    color: #ffffff !important;
+    stroke: #ffffff !important;
+  }
+  body.theme-nightsea #btnShowHeaderExtras {
+    background-color: rgba(10, 14, 24, 0.84) !important;
+    border-color: rgba(186, 230, 253, 0.34) !important;
+    color: #f8fafc !important;
+    backdrop-filter: blur(8px) !important;
+    -webkit-backdrop-filter: blur(8px) !important;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.45) !important;
+  }
+  body.theme-nightsea #btnPrevScene,
+  body.theme-nightsea #btnNextScene {
+    background-color: rgba(10, 14, 24, 0.50) !important;
+    border-color: rgba(186, 230, 253, 0.30) !important;
+    color: #f8fafc !important;
+    backdrop-filter: blur(6px) !important;
+    -webkit-backdrop-filter: blur(6px) !important;
+  }
+</style>
+
+<style id="stickyDockBambooSync">
+  /* Đồng bộ thẻ tre + vân gỗ tự nhiên + màu riêng từng theme cho thanh cuộn #mobileStickyDock (dek dọc hẹp & mob) */
+  #mobileStickyDock .sticky-tab {
+    position: relative;
+    border-radius: 8px !important;
+    border: 1.5px solid rgba(122, 92, 54, 0.38) !important;
+    border-bottom: 3.5px solid rgba(86, 62, 32, 0.58) !important;
+    background-color: #f3e8d4 !important;
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='60'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.018 0.38' numOctaves='3' seed='4'/%3E%3CfeColorMatrix type='matrix' values='0.55 0 0 0 0.42 0 0.42 0 0 0.30 0 0 0.25 0 0.15 0 0 0 0.47 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E"),
+      linear-gradient(180deg, rgba(255,252,245,0.42) 0%, rgba(196,162,118,0.22) 100%) !important;
+    color: #261e15 !important;
+    font-weight: 600 !important;
+    opacity: 1 !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    box-shadow: 0 3px 6px rgba(48, 32, 14, 0.22), inset 0 1px 0 rgba(255,255,255,0.72) !important;
+    transition: transform 0.1s ease, box-shadow 0.1s ease, filter 0.12s ease !important;
+  }
+  #mobileStickyDock .sticky-tab:active {
+    transform: translateY(2px) !important;
+    border-bottom-width: 1.5px !important;
+    box-shadow: 0 1px 2px rgba(48, 32, 14, 0.25) !important;
+  }
+  #mobileStickyDock .sticky-tab.theme-pill-active,
+  #mobileStickyDock .sticky-tab[aria-selected="true"],
+  #mobileStickyDock .sticky-tab.active {
+    color: #ffffff !important;
+    background-color: var(--theme-accent-solid, var(--theme-solid, var(--theme-accent, #126155))) !important;
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='60'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.018 0.38' numOctaves='3' seed='4'/%3E%3CfeColorMatrix type='matrix' values='0.14 0 0 0 0.04 0 0.26 0 0 0.08 0 0 0.22 0 0.06 0 0 0 0.42 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E"),
+      linear-gradient(180deg, rgba(255,255,255,0.16) 0%, rgba(0,0,0,0.22) 100%) !important;
+    border-color: rgba(16, 62, 54, 0.55) !important;
+    border-bottom-color: rgba(8, 38, 32, 0.80) !important;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255,255,255,0.28) !important;
+  }
+  /* Hồ sen & Cánh đồng hoa */
+  body.theme-lotus #mobileStickyDock .sticky-tab:not(.theme-pill-active),
+  body.theme-flower #mobileStickyDock .sticky-tab:not(.theme-pill-active) {
+    background-color: #f0eeeb !important;
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='60'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.018 0.38' numOctaves='3' seed='4'/%3E%3CfeColorMatrix type='matrix' values='0.44 0 0 0 0.42 0 0.38 0 0 0.37 0 0 0.32 0 0.32 0 0 0 0.34 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E"),
+      linear-gradient(180deg, rgba(255,253,250,0.48) 0%, rgba(196,178,158,0.24) 100%) !important;
+    border-color: rgba(128, 108, 88, 0.34) !important;
+    border-bottom-color: rgba(116, 90, 64, 0.56) !important;
+  }
+  /* Biển đêm (nightsea): gỗ lim nâu đen + nút xanh vân gỗ chữ trắng */
+  body.theme-nightsea #mobileStickyDock .sticky-tab:not(.theme-pill-active) {
+    background-color: #20120c !important;
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='60'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.018 0.38' numOctaves='3' seed='4'/%3E%3CfeColorMatrix type='matrix' values='0.46 0 0 0 0 0 0.22 0 0 0 0 0 0.10 0 0 0 0 0 0.52 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E"),
+      linear-gradient(180deg, rgba(52, 26, 15, 0.58) 0%, rgba(16, 8, 5, 0.84) 100%) !important;
+    color: #f5ebd9 !important;
+    border-color: rgba(138, 84, 46, 0.42) !important;
+    border-bottom-color: #110804 !important;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.48), inset 0 1px 0 rgba(196, 132, 82, 0.22) !important;
+  }
+  body.theme-nightsea #mobileStickyDock .sticky-tab.theme-pill-active,
+  body.theme-nightsea #mobileStickyDock .sticky-tab[aria-selected="true"],
+  body.theme-nightsea #mobileStickyDock .sticky-tab.active {
+    background-color: #0284c7 !important;
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='60'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.018 0.38' numOctaves='3' seed='4'/%3E%3CfeColorMatrix type='matrix' values='0.06 0 0 0 0 0 0.14 0 0 0 0 0 0.28 0 0 0 0 0 0.56 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E"),
+      linear-gradient(180deg, rgba(56, 189, 248, 0.22) 0%, rgba(3, 84, 132, 0.42) 100%) !important;
+    color: #ffffff !important;
+    border-color: rgba(125, 211, 252, 0.52) !important;
+    border-bottom-color: #0369a1 !important;
+  }
+</style>
 </head>
 <body class="mood-calm antialiased selection:bg-amber-500/30">
   <svg width="0" height="0" style="position:absolute;pointer-events:none" aria-hidden="true"><defs><filter id="inkBlur" x="-35%" y="-35%" width="170%" height="170%"><feGaussianBlur stdDeviation="1.45"/></filter></defs></svg>
@@ -2350,7 +2758,7 @@
         <!-- Notebook / Sync Button + Active Level Review Tag -->
         <div class="order-1 lg:order-2 lg:flex-1 flex flex-wrap items-center gap-1.5 min-w-0">
           <button id="btnOpenNotebook" type="button" class="lg:flex-1 lg:justify-center theme-notebook-btn inline-flex items-center gap-1.5 h-9 px-3 sm:px-3.5 rounded-full text-[13px] font-semibold border transition-all shrink-0">
-            <span>Sổ học tập</span>
+            <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Sổ học tập</span>
             <span id="notebookCountBadge" class="px-1.5 py-0.5 rounded-full bg-white/20 text-[11px] font-bold leading-none">0</span>
           </button>
           <div id="reviewLevelTag" class="hidden items-center gap-1 h-8 px-2.5 rounded-full text-[11.5px] font-bold border transition-all max-w-full">
@@ -2407,7 +2815,7 @@
           </div>
 
           <!-- Mobile Quick Feature Guide Button -->
-          <button id="btnMobileGuide" type="button" class="sm:hidden inline-flex items-center justify-center w-9 h-9 rounded-full text-[14px] font-bold border border-white/15 bg-white/5 text-slate-200 transition-all shrink-0" title="Hướng dẫn nhanh các nút" aria-label="Hướng dẫn nhanh các nút">?</button>
+          <button id="btnMobileGuide" type="button" class="inline-flex items-center justify-center w-9 h-9 rounded-full text-[14px] font-bold border border-white/15 bg-white/5 text-slate-200 hover:border-white/30 transition-all shrink-0" title="Hướng dẫn nhanh các nút" aria-label="Hướng dẫn nhanh các nút">?</button>
 
           <!-- Mobile / Narrow-Vertical Show Toggle (becomes compact ✕ button when expanded so row never jumps) -->
           <button id="btnShowHeaderExtras" type="button" aria-expanded="false" class="sm:hidden inline-flex items-center justify-center gap-1 px-3 h-9 rounded-full text-[12px] font-medium border border-white/15 bg-white/5 text-slate-300 transition-all shrink-0" title="Mở rộng / Thu gọn thanh công cụ">
@@ -2427,16 +2835,16 @@
       </div>
     </header>
 
-    <!-- Difficulty Ratio, Refresh & Mode Switch (Bản chuẩn | Game) -->
+    <!-- Difficulty Ratio, Refresh & Mode Switch (Thẻ Từ | Game) -->
     <div class="flex flex-col gap-2.5 pt-3.5 pb-2 lg:pb-0">
       <div class="flex flex-wrap lg:flex-col items-center lg:items-stretch justify-between gap-2">
-        <!-- Left Slot: Bản chuẩn controls (Đổi bộ 5 từ + Tỷ lệ) -->
+        <!-- Left Slot: Thẻ Từ controls (Đổi bộ 5 từ + Tỷ lệ) -->
         <div id="posterSessionControls" class="order-2 sm:order-1 lg:order-2 grid grid-cols-2 sm:flex lg:grid lg:grid-cols-1 sm:flex-wrap items-center gap-2 w-full sm:w-auto lg:w-full">
           <button id="btnNewSession" type="button" class="theme-pill-active w-full sm:w-auto lg:w-full inline-flex items-center justify-center h-9 px-3 sm:px-3.5 rounded-full text-[13px] font-medium border whitespace-nowrap transition-all" title="Trộn lại 5 từ mới (70% từ sổ cũ + 30% từ mới)">
-            ↻ Đổi bộ 5 từ
+            <svg class="w-5 h-5 mr-1.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>Đổi bộ 5 từ
           </button>
           <button id="btnToggleRatio" type="button" class="w-full sm:w-auto lg:w-full inline-flex items-center justify-center h-9 px-3 sm:px-3.5 rounded-full text-[13px] font-medium bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 whitespace-nowrap transition-all" title="Đổi tỷ lệ từ ngắn/dễ và từ dài trong phiên">
-            Tỷ lệ: <span id="ratioText" class="theme-accent-text font-semibold ml-1">4 Dễ : 1 Dài</span>
+            <svg class="w-5 h-5 mr-1.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>Độ khó: <span id="ratioText" class="theme-accent-text font-semibold ml-1">4 Ngắn : 1 Dài</span>
           </button>
         </div>
 
@@ -2462,17 +2870,17 @@
           </button>
         </div>
 
-        <!-- Right Slot: Original Bản chuẩn / Game switch -->
+        <!-- Right Slot: Original Thẻ Từ / Game switch -->
         <div id="modeSwitchWrap" class="order-1 sm:order-2 lg:order-1 w-full sm:w-auto lg:w-full sm:ml-auto lg:ml-0 grid grid-cols-2 sm:inline-flex lg:grid lg:grid-cols-1 items-center gap-1 rounded-2xl lg:rounded-2xl sm:rounded-full bg-white/5 p-1 border border-white/10 shrink-0">
           <button id="btnModePoster" type="button" class="theme-mode-active inline-flex items-center justify-center gap-2 h-9 px-3.5 rounded-full text-[13px] font-semibold border transition-all cursor-pointer">
-            <svg class="w-[18px] h-[18px] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M3 4.5h6a3.5 3.5 0 0 1 3.5 3.5v11.5a2.5 2.5 0 0 0-2.5-2.5H3z"></path>
               <path d="M21 4.5h-6A3.5 3.5 0 0 0 11.5 8v11.5a2.5 2.5 0 0 1 2.5-2.5h7z"></path>
             </svg>
-            <span>Bản chuẩn</span>
+            <span>Thẻ Từ</span>
           </button>
           <button id="btnModeTrap" type="button" class="inline-flex items-center justify-center gap-2 h-9 px-3.5 rounded-full text-[13px] font-medium text-slate-400 hover:text-white border border-transparent transition-all cursor-pointer">
-            <svg class="w-[18px] h-[18px] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="w-[23px] h-[23px] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <rect x="2.5" y="6.5" width="19" height="11" rx="4.5"></rect>
               <path d="M6.5 12h4"></path>
               <path d="M8.5 10v4"></path>
@@ -3783,7 +4191,7 @@
       },
       {
         id: 'serendipity',
-        label: 'Tình cờ đẹp',
+        label: 'Hữu duyên / Tình cờ',
         difficulty: 'long',
         calmVoice: 'guzheng',
         upbeatVoice: 'chiptune',
@@ -3804,7 +4212,7 @@
           { text: 'SERENDIPITY.', type: 'stress' }
         ],
         enSpeakText: 'Meeting you was pure... serendipity.',
-        enMeaning: 'Gặp được bạn là một sự tình cờ tuyệt đẹp.',
+        enMeaning: 'Gặp được bạn đúng là hữu duyên.',
         zhChar: '缘',
         zhPinyin: 'yuán',
         zhHanViet: 'Hán-Việt: Duyên',
@@ -4080,7 +4488,7 @@
           { type: 'stress', text: 'SERENDIPITY.' }
         ],
         speakText: 'Finding the right partner was pure serendipity.',
-        meaning: 'Tìm được đúng đối tác thực sự là một cái duyên tình cờ.',
+        meaning: 'Việc tìm thấy người bạn đồng hành phù hợp hoàn toàn là một sự tình cờ đầy may mắn.',
         zhSentence: '能遇到合适的合作伙伴真是一场美丽的巧合。',
         zhSentencePinyin: 'Néng yùdào héshì de hézuò huǒbàn zhēnshì yìchǎng měilì de qiǎohé.'
       },
@@ -4853,7 +5261,10 @@
       const candidates = langPrefix === 'zh'
         ? availableVoices.filter(isChineseVoice)
         : availableVoices.filter(v => (v.lang || '').toLowerCase().startsWith(langPrefix));
+      const isNaturalZh = v => /natural|neural|enhanced|premium|xiaoxiao|yunxi|tingting|meijia/i.test(v.name || '');
       const matchedVoice =
+        (langPrefix === 'zh' ? candidates.find(v => isNaturalZh(v) && (v.lang || '').toLowerCase().replace('_', '-') === lang.toLowerCase()) : null) ||
+        (langPrefix === 'zh' ? candidates.find(isNaturalZh) : null) ||
         candidates.find(v => v.localService && (v.lang || '').toLowerCase().replace('_', '-') === lang.toLowerCase()) ||
         candidates.find(v => v.localService) ||
         candidates.find(v => (v.lang || '').toLowerCase().replace('_', '-') === lang.toLowerCase()) ||
@@ -5600,7 +6011,7 @@
       document.getElementById('orderStatusText').textContent = state.showOrder ? 'Hiện' : 'Ẩn';
       document.getElementById('orderStatusText').className = state.showOrder ? 'theme-accent-text font-semibold' : 'text-slate-400';
 
-      document.getElementById('ratioText').textContent = state.ratioMode === '4-1' ? '4 Dễ : 1 Dài' : '3 Ngắn : 2 Dài';
+      document.getElementById('ratioText').textContent = state.ratioMode === '4-1' ? '4 Ngắn : 1 Dài' : '3 Ngắn : 2 Dài';
 
       const reviewTag = document.getElementById('reviewLevelTag');
       const reviewTagText = document.getElementById('reviewLevelTagText');
@@ -5658,7 +6069,7 @@
       const btnTypoTop = document.getElementById('btnSelectGameTypo');
       const btnBrickTop = document.getElementById('btnSelectGameBrick');
 
-      // h2 & h6: Bản chuẩn hiện Đổi bộ 5 từ + Tỷ lệ; Game ẩn cụm đó và thay bằng Soi Lỗi + Ném Gạch
+      // h2 & h6: Thẻ Từ hiện Đổi bộ 5 từ + Tỷ lệ; Game ẩn cụm đó và thay bằng Soi Lỗi + Ném Gạch
       const posterOnlyIds = ['posterSessionControls', 'posterDividerBar', 'sceneTabsStickyWrap', 'topColorBarWrap', 'posterFooterNav'];
       const isPoster = state.mode === 'poster';
       posterOnlyIds.forEach(pid => {
@@ -5966,7 +6377,7 @@
                 }">
                   ${isExpanded ? '▴ Ẩn ví dụ' : '▾ Câu ví dụ'}
                 </button>
-                <button type="button" class="js-nb-study px-2.5 py-1 rounded-lg text-[11px] font-medium bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border border-emerald-500/30 transition-all" title="Đưa từ này lên màn hình Bản chuẩn">
+                <button type="button" class="js-nb-study px-2.5 py-1 rounded-lg text-[11px] font-medium bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border border-emerald-500/30 transition-all" title="Đưa từ này lên màn hình Thẻ Từ">
                   ↗ Học lại
                 </button>
               </div>
@@ -6721,6 +7132,24 @@
           dot.style.animationDelay = `-${(i * 0.43) % 4}s`;
           container.appendChild(dot);
         }
+        // Sao lấp lánh trên bầu trời đêm (phần trên hình nền)
+        for (let i = 0; i < 28; i++) {
+          const star = document.createElement('span');
+          star.className = 'nightsea-sparkle';
+          const isWarm = i % 3 === 0;
+          const size = 1.8 + (i % 3) * 1.1;
+          star.style.width = `${size}px`;
+          star.style.height = `${size}px`;
+          star.style.left = `${2 + (i * 7.3) % 96}%`;
+          star.style.top = `${2 + (i * 5.9) % 44}%`;
+          star.style.backgroundColor = isWarm ? '#fef3c7' : '#e0f2fe';
+          star.style.boxShadow = isWarm
+            ? '0 0 7px rgba(253, 230, 138, 0.9), 0 0 14px rgba(251, 191, 36, 0.45)'
+            : '0 0 7px rgba(186, 230, 253, 0.95), 0 0 14px rgba(56, 189, 248, 0.45)';
+          star.style.animationDuration = `${2.8 + (i % 5) * 0.85}s`;
+          star.style.animationDelay = `-${(i * 0.67) % 5}s`;
+          container.appendChild(star);
+        }
       } else if (theme.particles === 'flower') {
         for (let i = 0; i < 14; i++) {
           const mote = document.createElement('span');
@@ -6788,6 +7217,8 @@
       document.body.classList.toggle('theme-rain', Boolean(theme.isRain));
       document.body.classList.toggle('theme-pine', theme.id === 'pine');
       document.body.classList.toggle('theme-nightsea', theme.id === 'nightsea');
+      document.body.classList.toggle('theme-lotus', theme.id === 'lotus');
+      document.body.classList.toggle('theme-flower', theme.id === 'flower');
       document.body.classList.toggle('theme-dark-art', theme.isDark && Boolean(theme.bgImage));
 
       if (backdrop) {
@@ -8860,7 +9291,7 @@
         },
         {
           id: 'btnModePoster',
-          title: 'Bản chuẩn',
+          title: 'Thẻ Từ',
           icon: '<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>',
           desc: 'Hiển thị đầy đủ từ vựng tách nhịp màu, câu giao tiếp đời thường/công sở và phần chiết tự chữ Trung Quốc kèm giọng đọc.'
         },
@@ -8878,7 +9309,7 @@
         },
         {
           id: 'btnToggleRatio',
-          title: 'Tỷ lệ: Dễ : Dài',
+          title: 'Độ khó: Ngắn : Dài',
           icon: '<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"></line><line x1="4" y1="10" x2="4" y2="3"></line><line x1="12" y1="21" x2="12" y2="12"></line><line x1="12" y1="8" x2="12" y2="3"></line><line x1="20" y1="21" x2="20" y2="16"></line><line x1="20" y1="12" x2="20" y2="3"></line><line x1="2" y1="14" x2="6" y2="14"></line><line x1="10" y1="8" x2="14" y2="8"></line><line x1="18" y1="16" x2="22" y2="16"></line></svg>',
           desc: 'Chỉnh tỷ lệ phân bổ giữa từ ngắn dễ nhớ và từ dài thử thách trong mỗi lượt 5 từ.'
         },
@@ -9006,5 +9437,130 @@
   <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b8bc7f77cf8942e9b0c835e44cf0704f"}'></script>
   <!-- End Cloudflare Web Analytics -->
 
+
+<script id="batch12UpgradeJs">
+(function() {
+  // Subtle Web Audio bamboo/wood "lóc cốc" tap sound (~40ms)
+  window.playWoodTap = function() {
+    try {
+      if (window.state && window.state.muted) return;
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      if (!window.__woodTapCtx) window.__woodTapCtx = new AC();
+      const ctx = window.__woodTapCtx;
+      if (ctx.state === 'suspended') ctx.resume().catch(() => {});
+      const now = ctx.currentTime;
+
+      function woodHit(t, nFreq, tFreq, q, vol, durScale) {
+        const len = Math.max(1, Math.floor(ctx.sampleRate * 0.013 * durScale));
+        const buf = ctx.createBuffer(1, len, ctx.sampleRate);
+        const d = buf.getChannelData(0);
+        for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.exp(-i / (len * 0.22));
+        const s = ctx.createBufferSource(); s.buffer = buf;
+        const bp = ctx.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.setValueAtTime(nFreq, t); bp.Q.setValueAtTime(q, t);
+        const gn = ctx.createGain(); gn.gain.setValueAtTime(vol, t); gn.gain.exponentialRampToValueAtTime(0.001, t + 0.013 * durScale);
+        s.connect(bp); bp.connect(gn); gn.connect(ctx.destination); s.start(t);
+
+        const o = ctx.createOscillator(); const go = ctx.createGain();
+        o.type = 'sine'; o.frequency.setValueAtTime(tFreq, t);
+        o.frequency.exponentialRampToValueAtTime(tFreq * 0.78, t + 0.022 * durScale);
+        go.gain.setValueAtTime(vol * 0.45, t); go.gain.exponentialRampToValueAtTime(0.001, t + 0.026 * durScale);
+        o.connect(go); go.connect(ctx.destination); o.start(t); o.stop(t + 0.030 * durScale);
+      }
+
+      // Kiểu A bỏ nốt cao ở giữa -> LC1 (Trung gọn) → LC3 (Trầm dày)
+      woodHit(now, 1380, 560, 2.2, 0.62, 1.0);
+      woodHit(now + 0.068, 1120, 440, 2.0, 0.56, 1.05);
+    } catch (_) {}
+  };
+
+  // Trigger wood-tap when clicking any of the 5 vocabulary tabs
+  document.addEventListener('click', function(e) {
+    const tab = e.target.closest('#sceneTabs button, [data-word-idx], .word-tab-btn');
+    if (tab) window.playWoodTap();
+  }, true);
+
+  // Inject 🤖 Bot Tra Từ pill right after 🌐 Sảnh whenever online list renders
+  function ensureBotPill() {
+    const list = document.getElementById('chatOnlineMembersList');
+    if (!list || list.querySelector('[data-tg-bot="1"]')) return;
+    const lobby = list.querySelector('button');
+    const botBtn = document.createElement('button');
+    botBtn.type = 'button';
+    botBtn.setAttribute('data-tg-bot', '1');
+    botBtn.className = 'inline-flex items-center gap-1 h-6 px-2 rounded-full text-[11.5px] leading-none font-medium bg-white/95 hover:bg-blue-50 text-slate-700 border border-slate-300/80 whitespace-nowrap shrink-0 transition-all cursor-pointer';
+    botBtn.innerHTML = '<span class="tg-bot-dot" aria-hidden="true"></span><span class="leading-none">🤖 Bot</span>';
+    botBtn.title = 'Chat riêng với Bot để tra nhanh từ vựng (gõ từ tiếng Anh hoặc tiếng Việt)';
+    botBtn.addEventListener('click', function() {
+      const input = document.getElementById('yahooChatInput');
+      if (input) {
+        input.placeholder = 'Gõ từ cần tra (vd: calm, missed)...';
+        input.focus();
+      }
+      window.__tgBotMode = true;
+      botBtn.classList.add('ring-2', 'ring-blue-500');
+    });
+    if (lobby && lobby.nextSibling) list.insertBefore(botBtn, lobby.nextSibling);
+    else list.appendChild(botBtn);
+  }
+  const obs = new MutationObserver(ensureBotPill);
+  window.addEventListener('DOMContentLoaded', () => {
+    ensureBotPill();
+    const list = document.getElementById('chatOnlineMembersList');
+    if (list) obs.observe(list, { childList: true });
+  });
+  setTimeout(ensureBotPill, 800);
+})();
+</script>
+
+
+<script id="responsiveGuideThemePlacement">
+(function() {
+  function syncGuideThemeLayout() {
+    const guideBtn = document.getElementById('btnMobileGuide');
+    const themeBtn = document.getElementById('btnThemePicker');
+    const headerIcons = document.getElementById('headerIconActions');
+    if (!guideBtn || !themeBtn || !headerIcons) return;
+
+    const themeWrap = themeBtn.parentElement;
+    // Find mood toggle container row
+    const controlsWrap = headerIcons.closest('.flex.flex-wrap.items-center.justify-between');
+    if (!controlsWrap) return;
+
+    let topRow = document.getElementById('desktopTopIconRow');
+    if (!topRow) {
+      topRow = document.createElement('div');
+      topRow.id = 'desktopTopIconRow';
+      topRow.className = 'w-full flex items-center gap-2 mb-1';
+    }
+
+    if (window.innerWidth >= 1024) {
+      // h1: Desktop horizontal sidebar -> [?] [Theme] on row ABOVE Đang Lắng - Đang Vui
+      if (!topRow.parentElement) {
+        controlsWrap.parentElement.insertBefore(topRow, controlsWrap);
+      }
+      topRow.style.display = 'flex';
+      if (guideBtn.parentElement !== topRow) topRow.appendChild(guideBtn);
+      if (themeWrap.parentElement !== topRow) topRow.appendChild(themeWrap);
+    } else {
+      // h2: Desktop vertical / tablet / mobile -> [?] right to the LEFT of [Theme]
+      if (topRow.parentElement) topRow.style.display = 'none';
+      if (themeWrap.parentElement !== headerIcons) {
+        headerIcons.insertBefore(themeWrap, headerIcons.firstChild);
+      }
+      if (guideBtn.parentElement !== headerIcons) {
+        headerIcons.insertBefore(guideBtn, themeWrap);
+      }
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', syncGuideThemeLayout);
+  } else {
+    syncGuideThemeLayout();
+  }
+  window.addEventListener('resize', syncGuideThemeLayout);
+})();
+</script>
 </body>
 </html>

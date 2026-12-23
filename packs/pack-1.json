@@ -1,5 +1,5 @@
 {
-  "name": "Gói 1 · Cảm xúc & Giao tiếp (50 từ)",
+  "name": "Gói 1 · Cảm xúc & Giao tiếp (100 từ)",
   "words": [
     {
       "id": "tender",
@@ -6832,6 +6832,5071 @@
         {
           "word": "flexible",
           "note": "linh hoạt, không cứng nhắc"
+        }
+      ]
+    },
+    {
+      "id": "blissful",
+      "label": "Hạnh phúc viên mãn",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "An yên · Tròn đầy",
+      "enWord": "blissful",
+      "enParts": [
+        {
+          "text": "bliss",
+          "color": "#fb7185",
+          "note": "1. niềm vui"
+        },
+        {
+          "text": "ful",
+          "color": "#fbbf24",
+          "note": "2. tràn đầy"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "A blissful morning.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "A blissful morning.",
+      "enMeaning": "Một buổi sáng hạnh phúc trọn vẹn.",
+      "zhChar": "幸福",
+      "zhPinyin": "xìngfú",
+      "zhHanViet": "Hán-Việt: Hạnh Phúc",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "祝你永远幸福。",
+      "zhSentencePinyin": "Zhù nǐ yǒngyuǎn xìngfú.",
+      "zhStory": "Trọn vẹn niềm vui từ bên trong.",
+      "zhBlocks": [
+        {
+          "name": "幸福",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "xìngfú",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "b l i s s f u l",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "b l i s f u l",
+          "isTargetFlaw": true,
+          "reason": "Thiếu chữ s."
+        },
+        {
+          "display": "b l i s s f u l",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"blissful\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "We had a blissful team retreat."
+          }
+        ],
+        "speakText": "We had a blissful team retreat.",
+        "meaning": "Chúng tôi có chuyến nghỉ dưỡng gắn kết rất trọn vẹn.",
+        "zhSentence": "我们的团队活动非常愉快。",
+        "zhSentencePinyin": "Wǒmen de tuánduì huódòng fēicháng yúkuài."
+      },
+      "secondTrap": {
+        "display": "b l i s s f u l l",
+        "isTargetFlaw": true,
+        "reason": "Thừa chữ l."
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "joyful",
+          "note": "rạng rỡ vui tươi"
+        },
+        {
+          "word": "serene",
+          "note": "thanh thản bình yên"
+        }
+      ]
+    },
+    {
+      "id": "delight",
+      "label": "Niềm hân hoan",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Rạng rỡ · Vui sướng",
+      "enWord": "delight",
+      "enParts": [
+        {
+          "text": "de",
+          "color": "#fb7185",
+          "note": "1. càng"
+        },
+        {
+          "text": "light",
+          "color": "#fbbf24",
+          "note": "2. nhẹ nhàng"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "A smile of delight.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "A smile of delight.",
+      "enMeaning": "Nụ cười tràn đầy niềm vui.",
+      "zhChar": "喜悦",
+      "zhPinyin": "xǐyuè",
+      "zhHanViet": "Hán-Việt: Hỉ Duyệt",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "心中充满喜悦。",
+      "zhSentencePinyin": "Xīnzhōng chōngmǎn xǐyuè.",
+      "zhStory": "Ánh sáng vui tươi lan tỏa trong tim.",
+      "zhBlocks": [
+        {
+          "name": "喜悦",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "xǐyuè",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "d e l i g h t",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "d e l i t e",
+          "isTargetFlaw": true,
+          "reason": "Viết sai thành ite."
+        },
+        {
+          "display": "d e l i g h t",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"delight\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "To our delight, the launch succeeded."
+          }
+        ],
+        "speakText": "To our delight, the launch succeeded.",
+        "meaning": "Thật vui mừng khi buổi ra mắt thành công.",
+        "zhSentence": "令我们高兴的是，发布很成功。",
+        "zhSentencePinyin": "Lìng wǒmen gāoxìng de shì, fābù hěn chénggōng."
+      },
+      "secondTrap": {
+        "display": "d e l i g t h",
+        "isTargetFlaw": true,
+        "reason": "Đảo gh thành th."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "joy",
+          "note": "niềm vui tự nhiên"
+        },
+        {
+          "word": "pleasure",
+          "note": "sự hài lòng"
+        }
+      ]
+    },
+    {
+      "id": "eagerness",
+      "label": "Sự háo hức",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Nhiệt tình · Sẵn sàng",
+      "enWord": "eagerness",
+      "enParts": [
+        {
+          "text": "ea",
+          "color": "#fb7185",
+          "note": "1. êm"
+        },
+        {
+          "text": "ger",
+          "color": "#fbbf24",
+          "note": "2. nhanh"
+        },
+        {
+          "text": "ness",
+          "color": "#34d399",
+          "note": "3. danh từ"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Full of eagerness.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Full of eagerness.",
+      "enMeaning": "Tràn đầy sự háo hức.",
+      "zhChar": "渴望",
+      "zhPinyin": "kěwàng",
+      "zhHanViet": "Hán-Việt: Khát Vọng",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "他眼中充满渴望。",
+      "zhSentencePinyin": "Tā yǎnzhōng chōngmǎn kěwàng.",
+      "zhStory": "Khao khát được học hỏi và trải nghiệm.",
+      "zhBlocks": [
+        {
+          "name": "渴望",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "kěwàng",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "e a g e r n e s s",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "e a g e r n e s",
+          "isTargetFlaw": true,
+          "reason": "Thiếu chữ s."
+        },
+        {
+          "display": "e a g e r n e s s",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"eagerness\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "She showed great eagerness to learn."
+          }
+        ],
+        "speakText": "She showed great eagerness to learn.",
+        "meaning": "Cô ấy thể hiện tinh thần ham học hỏi rất cao.",
+        "zhSentence": "她表现出极大的学习热情。",
+        "zhSentencePinyin": "Tā biǎoxiàn chū jídà de xuéxí rèqíng."
+      },
+      "secondTrap": {
+        "display": "e a g e r n i s s",
+        "isTargetFlaw": true,
+        "reason": "Nhầm e thành i."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "enthusiasm",
+          "note": "nhiệt huyết"
+        },
+        {
+          "word": "zest",
+          "note": "hứng khởi"
+        }
+      ]
+    },
+    {
+      "id": "empathy",
+      "label": "Sự đồng cảm",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Thấu hiểu · Sẻ chia",
+      "enWord": "empathy",
+      "enParts": [
+        {
+          "text": "em",
+          "color": "#fb7185",
+          "note": "1. trong"
+        },
+        {
+          "text": "pa",
+          "color": "#fbbf24",
+          "note": "2. cảm"
+        },
+        {
+          "text": "thy",
+          "color": "#34d399",
+          "note": "3. tâm"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Listen with empathy.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Listen with empathy.",
+      "enMeaning": "Hãy lắng nghe bằng sự đồng cảm.",
+      "zhChar": "共情",
+      "zhPinyin": "gòngqíng",
+      "zhHanViet": "Hán-Việt: Cộng Tình",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "沟通需要共情。",
+      "zhSentencePinyin": "Gōutōng xūyào gòngqíng.",
+      "zhStory": "Cùng chung nhịp đập cảm xúc với người khác.",
+      "zhBlocks": [
+        {
+          "name": "共情",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "gòngqíng",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "e m p a t h y",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "e m p a t y",
+          "isTargetFlaw": true,
+          "reason": "Thiếu chữ h."
+        },
+        {
+          "display": "e m p a t h y",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"empathy\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Good leaders practice empathy daily."
+          }
+        ],
+        "speakText": "Good leaders practice empathy daily.",
+        "meaning": "Người lãnh đạo giỏi luôn thực hành sự đồng cảm.",
+        "zhSentence": "优秀的领导者懂得共情。",
+        "zhSentencePinyin": "Yōuxiù de lǐngdǎozhě dǒngde gòngqíng."
+      },
+      "secondTrap": {
+        "display": "e m p o t h y",
+        "isTargetFlaw": true,
+        "reason": "Nhầm a thành o."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "compassion",
+          "note": "lòng trắc ẩn"
+        },
+        {
+          "word": "understanding",
+          "note": "sự thấu hiểu"
+        }
+      ]
+    },
+    {
+      "id": "fondness",
+      "label": "Sự yêu mến",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Thân thương · Ấm áp",
+      "enWord": "fondness",
+      "enParts": [
+        {
+          "text": "fond",
+          "color": "#fb7185",
+          "note": "1. quý"
+        },
+        {
+          "text": "ness",
+          "color": "#fbbf24",
+          "note": "2. danh từ"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "A fondness for tea.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "A fondness for tea.",
+      "enMeaning": "Niềm yêu thích dành cho trà.",
+      "zhChar": "喜爱",
+      "zhPinyin": "xǐ'ài",
+      "zhHanViet": "Hán-Việt: Hỉ Ái",
+      "zhLayout": "Trên → Dưới",
+      "zhSentence": "她对茶有特别的喜爱。",
+      "zhSentencePinyin": "Tā duì chá yǒu tèbié de xǐ'ài.",
+      "zhStory": "Tình cảm dịu nhẹ và bền lâu.",
+      "zhBlocks": [
+        {
+          "name": "喜爱",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "xǐ'ài",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "f o n d n e s s",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "f o n d n e s",
+          "isTargetFlaw": true,
+          "reason": "Thiếu chữ s."
+        },
+        {
+          "display": "f o n d n e s s",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"fondness\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "He has a fondness for clean design."
+          }
+        ],
+        "speakText": "He has a fondness for clean design.",
+        "meaning": "Anh ấy rất thích thiết kế tối giản.",
+        "zhSentence": "他非常喜爱简洁的设计。",
+        "zhSentencePinyin": "Tā fēicháng xǐ'ài jiǎnjié de shèjì."
+      },
+      "secondTrap": {
+        "display": "f a n d n e s s",
+        "isTargetFlaw": true,
+        "reason": "Nhầm o thành a."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "affection",
+          "note": "tình cảm trìu mến"
+        },
+        {
+          "word": "liking",
+          "note": "sự ưa thích"
+        }
+      ]
+    },
+    {
+      "id": "harmony",
+      "label": "Sự hài hòa",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Cân bằng · Êm ả",
+      "enWord": "harmony",
+      "enParts": [
+        {
+          "text": "har",
+          "color": "#fb7185",
+          "note": "1. hòa"
+        },
+        {
+          "text": "mo",
+          "color": "#fbbf24",
+          "note": "2. nhịp"
+        },
+        {
+          "text": "ny",
+          "color": "#34d399",
+          "note": "3. đuôi"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Live in harmony.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Live in harmony.",
+      "enMeaning": "Sống trong sự hài hòa.",
+      "zhChar": "和谐",
+      "zhPinyin": "héxié",
+      "zhHanViet": "Hán-Việt: Hòa Hài",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "团队合作非常和谐。",
+      "zhSentencePinyin": "Tuánduì hézuò fēicháng héxié.",
+      "zhStory": "Mọi yếu tố hòa quyện tự nhiên.",
+      "zhBlocks": [
+        {
+          "name": "和谐",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "héxié",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "h a r m o n y",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "h a r m o n e y",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e."
+        },
+        {
+          "display": "h a r m o n y",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"harmony\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Balance keeps the team in harmony."
+          }
+        ],
+        "speakText": "Balance keeps the team in harmony.",
+        "meaning": "Sự cân bằng giúp cả nhóm làm việc ăn ý.",
+        "zhSentence": "平衡让团队保持和谐。",
+        "zhSentencePinyin": "Pínghéng ràng tuánduì bǎochí héxié."
+      },
+      "secondTrap": {
+        "display": "h a r m i n y",
+        "isTargetFlaw": true,
+        "reason": "Nhầm o thành i."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "balance",
+          "note": "sự cân bằng"
+        },
+        {
+          "word": "unity",
+          "note": "sự gắn kết"
+        }
+      ]
+    },
+    {
+      "id": "patience",
+      "label": "Sự kiên nhẫn",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Điềm tĩnh · Bền bỉ",
+      "enWord": "patience",
+      "enParts": [
+        {
+          "text": "pa",
+          "color": "#fb7185",
+          "note": "1. tâm"
+        },
+        {
+          "text": "tience",
+          "color": "#fbbf24",
+          "note": "2. nhẫn"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Growth takes patience.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Growth takes patience.",
+      "enMeaning": "Sự trưởng thành cần kiên nhẫn.",
+      "zhChar": "耐心",
+      "zhPinyin": "nàixīn",
+      "zhHanViet": "Hán-Việt: Nại Tâm",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "请多一点耐心。",
+      "zhSentencePinyin": "Qǐng duō yìdiǎn nàixīn.",
+      "zhStory": "Tâm vững vàng trước thời gian.",
+      "zhBlocks": [
+        {
+          "name": "耐心",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "nàixīn",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "p a t i e n c e",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "p a t i a n c e",
+          "isTargetFlaw": true,
+          "reason": "Nhầm e thành a."
+        },
+        {
+          "display": "p a t i e n c e",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"patience\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Thank you for your patience."
+          }
+        ],
+        "speakText": "Thank you for your patience.",
+        "meaning": "Cảm ơn bạn đã kiên nhẫn chờ đợi.",
+        "zhSentence": "感谢你的耐心等待。",
+        "zhSentencePinyin": "Gǎnxiè nǐ de nàixīn děngdài."
+      },
+      "secondTrap": {
+        "display": "p a t e i n c e",
+        "isTargetFlaw": true,
+        "reason": "Đảo ie thành ei."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "tolerance",
+          "note": "sự bao dung"
+        },
+        {
+          "word": "persistence",
+          "note": "sự bền bỉ"
+        }
+      ]
+    },
+    {
+      "id": "warmth",
+      "label": "Hơi ấm · Sự chân thành",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Ấm áp · Gần gũi",
+      "enWord": "warmth",
+      "enParts": [
+        {
+          "text": "war",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "mth",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "I felt real warmth.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "I felt real warmth.",
+      "enMeaning": "Tôi cảm nhận được sự ấm áp thật sự.",
+      "zhChar": "温暖",
+      "zhPinyin": "wēnnuǎn",
+      "zhHanViet": "Hán-Việt: Ôn Noãn",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "我感受到了真正的温暖。",
+      "zhSentencePinyin": "wēnnuǎn",
+      "zhStory": "Từ hơi ấm · sự chân thành dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "温暖",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "wēnnuǎn",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "w a r m t h",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "w a r m t h e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "w a r m t h",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"warmth\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "I felt real warmth."
+          }
+        ],
+        "speakText": "I felt real warmth.",
+        "meaning": "Tôi cảm nhận được sự ấm áp thật sự.",
+        "zhSentence": "我感受到了真正的温暖。",
+        "zhSentencePinyin": "wēnnuǎn"
+      },
+      "secondTrap": {
+        "display": "w a r m t",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "yearning",
+      "label": "Nỗi khát khao",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Da diết · Sâu lắng",
+      "enWord": "yearning",
+      "enParts": [
+        {
+          "text": "year",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "ning",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "A yearning for home.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "A yearning for home.",
+      "enMeaning": "Nỗi nhớ mong hướng về gia đình.",
+      "zhChar": "向往",
+      "zhPinyin": "xiàngwǎng",
+      "zhHanViet": "Hán-Việt: Hướng Vãng",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "心中充满对家的向往。",
+      "zhSentencePinyin": "xiàngwǎng",
+      "zhStory": "Từ nỗi khát khao dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "向往",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "xiàngwǎng",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "y e a r n i n g",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "y e a r n i n g e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "y e a r n i n g",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"yearning\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "A yearning for home."
+          }
+        ],
+        "speakText": "A yearning for home.",
+        "meaning": "Nỗi nhớ mong hướng về gia đình.",
+        "zhSentence": "心中充满对家的向往。",
+        "zhSentencePinyin": "xiàngwǎng"
+      },
+      "secondTrap": {
+        "display": "y e a r n i n",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "bravery",
+      "label": "Lòng dũng cảm",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Vững vàng · Mạnh mẽ",
+      "enWord": "bravery",
+      "enParts": [
+        {
+          "text": "bra",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "very",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Respect her quiet bravery.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Respect her quiet bravery.",
+      "enMeaning": "Trân trọng sự dũng cảm thầm lặng của cô ấy.",
+      "zhChar": "勇敢",
+      "zhPinyin": "yǒnggǎn",
+      "zhHanViet": "Hán-Việt: Dũng Cảm",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "敬佩她无声的勇敢。",
+      "zhSentencePinyin": "yǒnggǎn",
+      "zhStory": "Từ lòng dũng cảm dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "勇敢",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "yǒnggǎn",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "b r a v e r y",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "b r a v e r y e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "b r a v e r y",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"bravery\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Respect her quiet bravery."
+          }
+        ],
+        "speakText": "Respect her quiet bravery.",
+        "meaning": "Trân trọng sự dũng cảm thầm lặng của cô ấy.",
+        "zhSentence": "敬佩她无声的勇敢。",
+        "zhSentencePinyin": "yǒnggǎn"
+      },
+      "secondTrap": {
+        "display": "b r a v e r",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "elegance",
+      "label": "Nét thanh lịch",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Nhã nhặn · Tinh tế",
+      "enWord": "elegance",
+      "enParts": [
+        {
+          "text": "eleg",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "ance",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Simple natural elegance.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Simple natural elegance.",
+      "enMeaning": "Nét thanh lịch giản dị tự nhiên.",
+      "zhChar": "优雅",
+      "zhPinyin": "yōuyǎ",
+      "zhHanViet": "Hán-Việt: Ưu Nhã",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "简单而自然的优雅。",
+      "zhSentencePinyin": "yōuyǎ",
+      "zhStory": "Từ nét thanh lịch dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "优雅",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "yōuyǎ",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "e l e g a n c e",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "e l e g a n c e e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "e l e g a n c e",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"elegance\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Simple natural elegance."
+          }
+        ],
+        "speakText": "Simple natural elegance.",
+        "meaning": "Nét thanh lịch giản dị tự nhiên.",
+        "zhSentence": "简单而自然的优雅。",
+        "zhSentencePinyin": "yōuyǎ"
+      },
+      "secondTrap": {
+        "display": "e l e g a n c",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "fidelity",
+      "label": "Lòng trung thành",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Bền chặt · Tin cậy",
+      "enWord": "fidelity",
+      "enParts": [
+        {
+          "text": "fide",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "lity",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Fidelity to our values.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Fidelity to our values.",
+      "enMeaning": "Giữ vững giá trị cốt lõi của chúng ta.",
+      "zhChar": "忠诚",
+      "zhPinyin": "zhōngchéng",
+      "zhHanViet": "Hán-Việt: Trung Thành",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "坚守我们的核心价值。",
+      "zhSentencePinyin": "zhōngchéng",
+      "zhStory": "Từ lòng trung thành dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "忠诚",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "zhōngchéng",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "f i d e l i t y",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "f i d e l i t y e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "f i d e l i t y",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"fidelity\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Fidelity to our values."
+          }
+        ],
+        "speakText": "Fidelity to our values.",
+        "meaning": "Giữ vững giá trị cốt lõi của chúng ta.",
+        "zhSentence": "坚守我们的核心价值。",
+        "zhSentencePinyin": "zhōngchéng"
+      },
+      "secondTrap": {
+        "display": "f i d e l i t",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "humility",
+      "label": "Sự khiêm tốn",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Điềm đạm · Cầu thị",
+      "enWord": "humility",
+      "enParts": [
+        {
+          "text": "humi",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "lity",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Lead with humility.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Lead with humility.",
+      "enMeaning": "Hãy dẫn dắt bằng sự khiêm tốn.",
+      "zhChar": "谦逊",
+      "zhPinyin": "qiānxùn",
+      "zhHanViet": "Hán-Việt: Khiêm Tốn",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "保持谦逊的态度。",
+      "zhSentencePinyin": "qiānxùn",
+      "zhStory": "Từ sự khiêm tốn dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "谦逊",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "qiānxùn",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "h u m i l i t y",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "h u m i l i t y e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "h u m i l i t y",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"humility\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Lead with humility."
+          }
+        ],
+        "speakText": "Lead with humility.",
+        "meaning": "Hãy dẫn dắt bằng sự khiêm tốn.",
+        "zhSentence": "保持谦逊的态度。",
+        "zhSentencePinyin": "qiānxùn"
+      },
+      "secondTrap": {
+        "display": "h u m i l i t",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "jubilee",
+      "label": "Niềm vui hân hoan",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Tưng bừng · Hạnh phúc",
+      "enWord": "jubilee",
+      "enParts": [
+        {
+          "text": "jub",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "ilee",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "A season of jubilee.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "A season of jubilee.",
+      "enMeaning": "Một mùa hân hoan trọn vẹn.",
+      "zhChar": "欢庆",
+      "zhPinyin": "huānqìng",
+      "zhHanViet": "Hán-Việt: Hoan Khánh",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "大家一起欢庆。",
+      "zhSentencePinyin": "huānqìng",
+      "zhStory": "Từ niềm vui hân hoan dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "欢庆",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "huānqìng",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "j u b i l e e",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "j u b i l e e e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "j u b i l e e",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"jubilee\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "A season of jubilee."
+          }
+        ],
+        "speakText": "A season of jubilee.",
+        "meaning": "Một mùa hân hoan trọn vẹn.",
+        "zhSentence": "大家一起欢庆。",
+        "zhSentencePinyin": "huānqìng"
+      },
+      "secondTrap": {
+        "display": "j u b i l e",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "kinship",
+      "label": "Sự gắn kết",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Thân tình · Gần gũi",
+      "enWord": "kinship",
+      "enParts": [
+        {
+          "text": "kin",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "ship",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "We share real kinship.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "We share real kinship.",
+      "enMeaning": "Chúng tôi có sự gắn kết chân thành.",
+      "zhChar": "亲切",
+      "zhPinyin": "qīnqiè",
+      "zhHanViet": "Hán-Việt: Thân Thiết",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "彼此之间感到非常亲切。",
+      "zhSentencePinyin": "qīnqiè",
+      "zhStory": "Từ sự gắn kết dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "亲切",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "qīnqiè",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "k i n s h i p",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "k i n s h i p e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "k i n s h i p",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"kinship\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "We share real kinship."
+          }
+        ],
+        "speakText": "We share real kinship.",
+        "meaning": "Chúng tôi có sự gắn kết chân thành.",
+        "zhSentence": "彼此之间感到非常亲切。",
+        "zhSentencePinyin": "qīnqiè"
+      },
+      "secondTrap": {
+        "display": "k i n s h i",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "loyalty",
+      "label": "Sự trung hậu",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Bền bỉ · Vững tin",
+      "enWord": "loyalty",
+      "enParts": [
+        {
+          "text": "loy",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "alty",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Loyalty builds trust.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Loyalty builds trust.",
+      "enMeaning": "Sự trung thành xây dựng niềm tin.",
+      "zhChar": "忠心",
+      "zhPinyin": "zhōngxīn",
+      "zhHanViet": "Hán-Việt: Trung Tâm",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "忠诚建立信任。",
+      "zhSentencePinyin": "zhōngxīn",
+      "zhStory": "Từ sự trung hậu dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "忠心",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "zhōngxīn",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "l o y a l t y",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "l o y a l t y e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "l o y a l t y",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"loyalty\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Loyalty builds trust."
+          }
+        ],
+        "speakText": "Loyalty builds trust.",
+        "meaning": "Sự trung thành xây dựng niềm tin.",
+        "zhSentence": "忠诚建立信任。",
+        "zhSentencePinyin": "zhōngxīn"
+      },
+      "secondTrap": {
+        "display": "l o y a l t",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "mercy",
+      "label": "Lòng bao dung",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Hiền hòa · Rộng lượng",
+      "enWord": "mercy",
+      "enParts": [
+        {
+          "text": "me",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "rcy",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Show mercy and care.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Show mercy and care.",
+      "enMeaning": "Hãy sống bao dung và sẻ chia.",
+      "zhChar": "仁慈",
+      "zhPinyin": "réncí",
+      "zhHanViet": "Hán-Việt: Nhân Từ",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "心怀仁慈与关怀。",
+      "zhSentencePinyin": "réncí",
+      "zhStory": "Từ lòng bao dung dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "仁慈",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "réncí",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "m e r c y",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "m e r c y e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "m e r c y",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"mercy\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Show mercy and care."
+          }
+        ],
+        "speakText": "Show mercy and care.",
+        "meaning": "Hãy sống bao dung và sẻ chia.",
+        "zhSentence": "心怀仁慈与关怀。",
+        "zhSentencePinyin": "réncí"
+      },
+      "secondTrap": {
+        "display": "m e r c",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "nobility",
+      "label": "Sự cao quý",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Đĩnh đạc · Tự trọng",
+      "enWord": "nobility",
+      "enParts": [
+        {
+          "text": "nobi",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "lity",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Nobility of character.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Nobility of character.",
+      "enMeaning": "Sự cao quý trong nhân cách.",
+      "zhChar": "高尚",
+      "zhPinyin": "gāoshàng",
+      "zhHanViet": "Hán-Việt: Cao Thượng",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "高尚的品格。",
+      "zhSentencePinyin": "gāoshàng",
+      "zhStory": "Từ sự cao quý dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "高尚",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "gāoshàng",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "n o b i l i t y",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "n o b i l i t y e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "n o b i l i t y",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"nobility\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Nobility of character."
+          }
+        ],
+        "speakText": "Nobility of character.",
+        "meaning": "Sự cao quý trong nhân cách.",
+        "zhSentence": "高尚的品格。",
+        "zhSentencePinyin": "gāoshàng"
+      },
+      "secondTrap": {
+        "display": "n o b i l i t",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "optimism",
+      "label": "Sự lạc quan",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Tươi sáng · Hy vọng",
+      "enWord": "optimism",
+      "enParts": [
+        {
+          "text": "opti",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "mism",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Choose quiet optimism.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Choose quiet optimism.",
+      "enMeaning": "Chọn giữ tinh thần lạc quan.",
+      "zhChar": "乐观",
+      "zhPinyin": "lèguān",
+      "zhHanViet": "Hán-Việt: Lạc Quan",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "保持乐观的心态。",
+      "zhSentencePinyin": "lèguān",
+      "zhStory": "Từ sự lạc quan dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "乐观",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "lèguān",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "o p t i m i s m",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "o p t i m i s m e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "o p t i m i s m",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"optimism\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Choose quiet optimism."
+          }
+        ],
+        "speakText": "Choose quiet optimism.",
+        "meaning": "Chọn giữ tinh thần lạc quan.",
+        "zhSentence": "保持乐观的心态。",
+        "zhSentencePinyin": "lèguān"
+      },
+      "secondTrap": {
+        "display": "o p t i m i s",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "quietude",
+      "label": "Sự tĩnh tại",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Tĩnh lặng · Sâu lắng",
+      "enWord": "quietude",
+      "enParts": [
+        {
+          "text": "quie",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "tude",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Morning quietude heals.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Morning quietude heals.",
+      "enMeaning": "Sự tĩnh lặng buổi sớm giúp chữa lành.",
+      "zhChar": "安静",
+      "zhPinyin": "ānjìng",
+      "zhHanViet": "Hán-Việt: An Tĩnh",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "清晨的安静令人安心。",
+      "zhSentencePinyin": "ānjìng",
+      "zhStory": "Từ sự tĩnh tại dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "安静",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "ānjìng",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "q u i e t u d e",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "q u i e t u d e e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "q u i e t u d e",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"quietude\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Morning quietude heals."
+          }
+        ],
+        "speakText": "Morning quietude heals.",
+        "meaning": "Sự tĩnh lặng buổi sớm giúp chữa lành.",
+        "zhSentence": "清晨的安静令人安心。",
+        "zhSentencePinyin": "ānjìng"
+      },
+      "secondTrap": {
+        "display": "q u i e t u d",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "radiance",
+      "label": "Vẻ rạng rỡ",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Tỏa sáng · Tươi tắn",
+      "enWord": "radiance",
+      "enParts": [
+        {
+          "text": "radi",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "ance",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "A smile full of radiance.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "A smile full of radiance.",
+      "enMeaning": "Nụ cười rạng rỡ tỏa sáng.",
+      "zhChar": "光彩",
+      "zhPinyin": "guāngcǎi",
+      "zhHanViet": "Hán-Việt: Quang Thải",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "笑容散发着光彩。",
+      "zhSentencePinyin": "guāngcǎi",
+      "zhStory": "Từ vẻ rạng rỡ dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "光彩",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "guāngcǎi",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "r a d i a n c e",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "r a d i a n c e e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "r a d i a n c e",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"radiance\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "A smile full of radiance."
+          }
+        ],
+        "speakText": "A smile full of radiance.",
+        "meaning": "Nụ cười rạng rỡ tỏa sáng.",
+        "zhSentence": "笑容散发着光彩。",
+        "zhSentencePinyin": "guāngcǎi"
+      },
+      "secondTrap": {
+        "display": "r a d i a n c",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "sincerity",
+      "label": "Sự chân thành",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Thật lòng · Ấm áp",
+      "enWord": "sincerity",
+      "enParts": [
+        {
+          "text": "sinc",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "erity",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Speak with sincerity.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Speak with sincerity.",
+      "enMeaning": "Hãy nói bằng sự chân thành.",
+      "zhChar": "真诚",
+      "zhPinyin": "zhēnchéng",
+      "zhHanViet": "Hán-Việt: Chân Thành",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "请真诚地交流。",
+      "zhSentencePinyin": "zhēnchéng",
+      "zhStory": "Từ sự chân thành dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "真诚",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "zhēnchéng",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "s i n c e r i t y",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "s i n c e r i t y e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "s i n c e r i t y",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"sincerity\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Speak with sincerity."
+          }
+        ],
+        "speakText": "Speak with sincerity.",
+        "meaning": "Hãy nói bằng sự chân thành.",
+        "zhSentence": "请真诚地交流。",
+        "zhSentencePinyin": "zhēnchéng"
+      },
+      "secondTrap": {
+        "display": "s i n c e r i t",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "tenacity",
+      "label": "Sự bền bỉ",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Kiên định · Mạnh mẽ",
+      "enWord": "tenacity",
+      "enParts": [
+        {
+          "text": "tena",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "city",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Success takes tenacity.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Success takes tenacity.",
+      "enMeaning": "Thành công cần sự bền bỉ.",
+      "zhChar": "坚韧",
+      "zhPinyin": "jiānrèn",
+      "zhHanViet": "Hán-Việt: Kiên Nhẫn",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "成功需要坚韧不拔。",
+      "zhSentencePinyin": "jiānrèn",
+      "zhStory": "Từ sự bền bỉ dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "坚韧",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "jiānrèn",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "t e n a c i t y",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "t e n a c i t y e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "t e n a c i t y",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"tenacity\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Success takes tenacity."
+          }
+        ],
+        "speakText": "Success takes tenacity.",
+        "meaning": "Thành công cần sự bền bỉ.",
+        "zhSentence": "成功需要坚韧不拔。",
+        "zhSentencePinyin": "jiānrèn"
+      },
+      "secondTrap": {
+        "display": "t e n a c i t",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "uplift",
+      "label": "Nâng đỡ tinh thần",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Tích cực · Khích lệ",
+      "enWord": "uplift",
+      "enParts": [
+        {
+          "text": "upl",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "ift",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Uplift those around you.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Uplift those around you.",
+      "enMeaning": "Nâng đỡ tinh thần người xung quanh.",
+      "zhChar": "鼓舞",
+      "zhPinyin": "gǔwǔ",
+      "zhHanViet": "Hán-Việt: Cổ Vũ",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "互相鼓励与支持。",
+      "zhSentencePinyin": "gǔwǔ",
+      "zhStory": "Từ nâng đỡ tinh thần dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "鼓舞",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "gǔwǔ",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "u p l i f t",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "u p l i f t e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "u p l i f t",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"uplift\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Uplift those around you."
+          }
+        ],
+        "speakText": "Uplift those around you.",
+        "meaning": "Nâng đỡ tinh thần người xung quanh.",
+        "zhSentence": "互相鼓励与支持。",
+        "zhSentencePinyin": "gǔwǔ"
+      },
+      "secondTrap": {
+        "display": "u p l i f",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "v",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "valor",
+      "label": "Khí phách anh dũng",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Mạnh mẽ · Quả cảm",
+      "enWord": "valor",
+      "enParts": [
+        {
+          "text": "va",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "lor",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Stand with quiet valor.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Stand with quiet valor.",
+      "enMeaning": "Đứng vững với khí phách điềm tĩnh.",
+      "zhChar": "勇毅",
+      "zhPinyin": "yǒngyì",
+      "zhHanViet": "Hán-Việt: Dũng Nghị",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "坚定而勇敢地前行。",
+      "zhSentencePinyin": "yǒngyì",
+      "zhStory": "Từ khí phách anh dũng dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "勇毅",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "yǒngyì",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "v a l o r",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "v a l o r e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "v a l o r",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"valor\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Stand with quiet valor."
+          }
+        ],
+        "speakText": "Stand with quiet valor.",
+        "meaning": "Đứng vững với khí phách điềm tĩnh.",
+        "zhSentence": "坚定而勇敢地前行。",
+        "zhSentencePinyin": "yǒngyì"
+      },
+      "secondTrap": {
+        "display": "v a l o",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "whimsy",
+      "label": "Nét dí dỏm",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Vui tươi · Sáng tạo",
+      "enWord": "whimsy",
+      "enParts": [
+        {
+          "text": "whi",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "msy",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "A touch of whimsy.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "A touch of whimsy.",
+      "enMeaning": "Một chút nét dí dỏm dễ thương.",
+      "zhChar": "童趣",
+      "zhPinyin": "tóngqù",
+      "zhHanViet": "Hán-Việt: Đồng Thú",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "增添一点生活童趣。",
+      "zhSentencePinyin": "tóngqù",
+      "zhStory": "Từ nét dí dỏm dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "童趣",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "tóngqù",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "w h i m s y",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "w h i m s y e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "w h i m s y",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"whimsy\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "A touch of whimsy."
+          }
+        ],
+        "speakText": "A touch of whimsy.",
+        "meaning": "Một chút nét dí dỏm dễ thương.",
+        "zhSentence": "增添一点生活童趣。",
+        "zhSentencePinyin": "tóngqù"
+      },
+      "secondTrap": {
+        "display": "w h i m s",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "zenith",
+      "label": "Đỉnh cao rực rỡ",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Hưng thịnh · Hoàn hảo",
+      "enWord": "zenith",
+      "enParts": [
+        {
+          "text": "zen",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "ith",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "At the zenith of skill.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "At the zenith of skill.",
+      "enMeaning": "Ở đỉnh cao của sự thành thạo.",
+      "zhChar": "巅峰",
+      "zhPinyin": "diānfēng",
+      "zhHanViet": "Hán-Việt: Điên Phong",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "达到事业的巅峰。",
+      "zhSentencePinyin": "diānfēng",
+      "zhStory": "Từ đỉnh cao rực rỡ dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "巅峰",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "diānfēng",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "z e n i t h",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "z e n i t h e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "z e n i t h",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"zenith\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "At the zenith of skill."
+          }
+        ],
+        "speakText": "At the zenith of skill.",
+        "meaning": "Ở đỉnh cao của sự thành thạo.",
+        "zhSentence": "达到事业的巅峰。",
+        "zhSentencePinyin": "diānfēng"
+      },
+      "secondTrap": {
+        "display": "z e n i t",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "amiable",
+      "label": "Thân thiện · Hòa nhã",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Cởi mở · Dễ mến",
+      "enWord": "amiable",
+      "enParts": [
+        {
+          "text": "ami",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "able",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "An amiable neighbor.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "An amiable neighbor.",
+      "enMeaning": "Một người hàng xóm thân thiện.",
+      "zhChar": "和蔼",
+      "zhPinyin": "hé'ǎi",
+      "zhHanViet": "Hán-Việt: Hòa Ái",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "他是一位和蔼的同事。",
+      "zhSentencePinyin": "hé'ǎi",
+      "zhStory": "Từ thân thiện · hòa nhã dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "和蔼",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "hé'ǎi",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "a m i a b l e",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "a m i a b l e e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "a m i a b l e",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"amiable\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "An amiable neighbor."
+          }
+        ],
+        "speakText": "An amiable neighbor.",
+        "meaning": "Một người hàng xóm thân thiện.",
+        "zhSentence": "他是一位和蔼的同事。",
+        "zhSentencePinyin": "hé'ǎi"
+      },
+      "secondTrap": {
+        "display": "a m i a b l",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "buoyant",
+      "label": "Phấn khởi · Nhẹ nhàng",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Vui vẻ · Lạc quan",
+      "enWord": "buoyant",
+      "enParts": [
+        {
+          "text": "buo",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "yant",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "In a buoyant mood.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "In a buoyant mood.",
+      "enMeaning": "Trong tâm trạng thật phấn khởi.",
+      "zhChar": "轻快",
+      "zhPinyin": "qīngkuài",
+      "zhHanViet": "Hán-Việt: Khinh Khoái",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "心情非常轻快。",
+      "zhSentencePinyin": "qīngkuài",
+      "zhStory": "Từ phấn khởi · nhẹ nhàng dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "轻快",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "qīngkuài",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "b u o y a n t",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "b u o y a n t e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "b u o y a n t",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"buoyant\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "In a buoyant mood."
+          }
+        ],
+        "speakText": "In a buoyant mood.",
+        "meaning": "Trong tâm trạng thật phấn khởi.",
+        "zhSentence": "心情非常轻快。",
+        "zhSentencePinyin": "qīngkuài"
+      },
+      "secondTrap": {
+        "display": "b u o y a n",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "dignity",
+      "label": "Phẩm giá tự trọng",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Đĩnh đạc · Tôn trọng",
+      "enWord": "dignity",
+      "enParts": [
+        {
+          "text": "dig",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "nity",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Treat everyone with dignity.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Treat everyone with dignity.",
+      "enMeaning": "Tôn trọng phẩm giá của mọi người.",
+      "zhChar": "尊严",
+      "zhPinyin": "zūnyán",
+      "zhHanViet": "Hán-Việt: Tôn Nghiêm",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "尊重每个人的尊严。",
+      "zhSentencePinyin": "zūnyán",
+      "zhStory": "Từ phẩm giá tự trọng dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "尊严",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "zūnyán",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "d i g n i t y",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "d i g n i t y e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "d i g n i t y",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"dignity\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Treat everyone with dignity."
+          }
+        ],
+        "speakText": "Treat everyone with dignity.",
+        "meaning": "Tôn trọng phẩm giá của mọi người.",
+        "zhSentence": "尊重每个人的尊严。",
+        "zhSentencePinyin": "zūnyán"
+      },
+      "secondTrap": {
+        "display": "d i g n i t",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "earnest",
+      "label": "Nghiêm túc · Chân thành",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Nhiệt huyết · Thật tâm",
+      "enWord": "earnest",
+      "enParts": [
+        {
+          "text": "ear",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "nest",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "An earnest effort.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "An earnest effort.",
+      "enMeaning": "Một nỗ lực thật sự chân thành.",
+      "zhChar": "诚恳",
+      "zhPinyin": "chéngkěn",
+      "zhHanViet": "Hán-Việt: Thành Khẩn",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "非常诚恳的态度。",
+      "zhSentencePinyin": "chéngkěn",
+      "zhStory": "Từ nghiêm túc · chân thành dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "诚恳",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "chéngkěn",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "e a r n e s t",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "e a r n e s t e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "e a r n e s t",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"earnest\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "An earnest effort."
+          }
+        ],
+        "speakText": "An earnest effort.",
+        "meaning": "Một nỗ lực thật sự chân thành.",
+        "zhSentence": "非常诚恳的态度。",
+        "zhSentencePinyin": "chéngkěn"
+      },
+      "secondTrap": {
+        "display": "e a r n e s",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "fervor",
+      "label": "Nhiệt huyết sôi nổi",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Say mê · Mãnh liệt",
+      "enWord": "fervor",
+      "enParts": [
+        {
+          "text": "fer",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "vor",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Work with steady fervor.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Work with steady fervor.",
+      "enMeaning": "Làm việc với nhiệt huyết bền bỉ.",
+      "zhChar": "热忱",
+      "zhPinyin": "rèchén",
+      "zhHanViet": "Hán-Việt: Nhiệt Thầm",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "保持工作热忱。",
+      "zhSentencePinyin": "rèchén",
+      "zhStory": "Từ nhiệt huyết sôi nổi dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "热忱",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "rèchén",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "f e r v o r",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "f e r v o r e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "f e r v o r",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"fervor\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Work with steady fervor."
+          }
+        ],
+        "speakText": "Work with steady fervor.",
+        "meaning": "Làm việc với nhiệt huyết bền bỉ.",
+        "zhSentence": "保持工作热忱。",
+        "zhSentencePinyin": "rèchén"
+      },
+      "secondTrap": {
+        "display": "f e r v o",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "genial",
+      "label": "Vui vẻ · Ấm áp",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Thân mật · Dễ chịu",
+      "enWord": "genial",
+      "enParts": [
+        {
+          "text": "gen",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "ial",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "A genial host.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "A genial host.",
+      "enMeaning": "Một chủ nhà vui vẻ mến khách.",
+      "zhChar": "亲和",
+      "zhPinyin": "qīnhé",
+      "zhHanViet": "Hán-Việt: Thân Hòa",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "氛围十分亲和。",
+      "zhSentencePinyin": "qīnhé",
+      "zhStory": "Từ vui vẻ · ấm áp dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "亲和",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "qīnhé",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "g e n i a l",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "g e n i a l e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "g e n i a l",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"genial\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "A genial host."
+          }
+        ],
+        "speakText": "A genial host.",
+        "meaning": "Một chủ nhà vui vẻ mến khách.",
+        "zhSentence": "氛围十分亲和。",
+        "zhSentencePinyin": "qīnhé"
+      },
+      "secondTrap": {
+        "display": "g e n i a",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "jovial",
+      "label": "Vui tính · Hòa đồng",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Tươi vui · Cởi mở",
+      "enWord": "jovial",
+      "enParts": [
+        {
+          "text": "jov",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "ial",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "A jovial conversation.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "A jovial conversation.",
+      "enMeaning": "Một cuộc trò chuyện vui vẻ.",
+      "zhChar": "开朗",
+      "zhPinyin": "kāilǎng",
+      "zhHanViet": "Hán-Việt: Khai Lãng",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "他性格非常开朗。",
+      "zhSentencePinyin": "kāilǎng",
+      "zhStory": "Từ vui tính · hòa đồng dễ nhớ.",
+      "zhBlocks": [
+        {
+          "name": "开朗",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "kāilǎng",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "j o v i a l",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "j o v i a l e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "j o v i a l",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"jovial\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "A jovial conversation."
+          }
+        ],
+        "speakText": "A jovial conversation.",
+        "meaning": "Một cuộc trò chuyện vui vẻ.",
+        "zhSentence": "他性格非常开朗。",
+        "zhSentencePinyin": "kāilǎng"
+      },
+      "secondTrap": {
+        "display": "j o v i a",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        },
+        {
+          "word": "calm",
+          "note": "nhẹ nhàng"
+        }
+      ]
+    },
+    {
+      "id": "aplomb",
+      "label": "Sự tự tin điềm tĩnh",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Vững vàng · Tự chủ",
+      "enWord": "aplomb",
+      "enParts": [
+        {
+          "text": "apl",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "omb",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Answer with aplomb.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Answer with aplomb.",
+      "enMeaning": "Trả lời với sự tự tin điềm tĩnh.",
+      "zhChar": "沉着",
+      "zhPinyin": "chénzhuó",
+      "zhHanViet": "Hán-Việt: Trầm Trước",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "他回答得非常沉着。",
+      "zhSentencePinyin": "chénzhuó",
+      "zhStory": "Ghi nhớ nét chữ mang nghĩa sự tự tin điềm tĩnh.",
+      "zhBlocks": [
+        {
+          "name": "沉着",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "chénzhuó",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "a p l o m b",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "a p l o m b e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "a p l o m b",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"aplomb\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Answer with aplomb."
+          }
+        ],
+        "speakText": "Answer with aplomb.",
+        "meaning": "Trả lời với sự tự tin điềm tĩnh.",
+        "zhSentence": "他回答得非常沉着。",
+        "zhSentencePinyin": "chénzhuó"
+      },
+      "secondTrap": {
+        "display": "a p l o m",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "n",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "calm",
+          "note": "bình tĩnh"
+        },
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        }
+      ]
+    },
+    {
+      "id": "ardent",
+      "label": "Nhiệt thành · Sôi nổi",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Say mê · Chân thành",
+      "enWord": "ardent",
+      "enParts": [
+        {
+          "text": "ard",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "ent",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "An ardent supporter.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "An ardent supporter.",
+      "enMeaning": "Một người ủng hộ rất nhiệt thành.",
+      "zhChar": "热切",
+      "zhPinyin": "rèqiè",
+      "zhHanViet": "Hán-Việt: Nhiệt Thiết",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "她是一位热切的支持者。",
+      "zhSentencePinyin": "rèqiè",
+      "zhStory": "Ghi nhớ nét chữ mang nghĩa nhiệt thành · sôi nổi.",
+      "zhBlocks": [
+        {
+          "name": "热切",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "rèqiè",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "a r d e n t",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "a r d e n t e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "a r d e n t",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"ardent\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "An ardent supporter."
+          }
+        ],
+        "speakText": "An ardent supporter.",
+        "meaning": "Một người ủng hộ rất nhiệt thành.",
+        "zhSentence": "她是一位热切的支持者。",
+        "zhSentencePinyin": "rèqiè"
+      },
+      "secondTrap": {
+        "display": "a r d e n",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "calm",
+          "note": "bình tĩnh"
+        },
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        }
+      ]
+    },
+    {
+      "id": "bountiful",
+      "label": "Dồi dào · Hào phóng",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Rộng lượng · Trù phú",
+      "enWord": "bountiful",
+      "enParts": [
+        {
+          "text": "boun",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "tiful",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "A bountiful harvest.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "A bountiful harvest.",
+      "enMeaning": "Một mùa thu hoạch dồi dào.",
+      "zhChar": "丰盛",
+      "zhPinyin": "fēngshèng",
+      "zhHanViet": "Hán-Việt: Phong Thịnh",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "今年获得了丰盛的收获。",
+      "zhSentencePinyin": "fēngshèng",
+      "zhStory": "Ghi nhớ nét chữ mang nghĩa dồi dào · hào phóng.",
+      "zhBlocks": [
+        {
+          "name": "丰盛",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "fēngshèng",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "b o u n t i f u l",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "b o u n t i f u l e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "b o u n t i f u l",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"bountiful\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "A bountiful harvest."
+          }
+        ],
+        "speakText": "A bountiful harvest.",
+        "meaning": "Một mùa thu hoạch dồi dào.",
+        "zhSentence": "今年获得了丰盛的收获。",
+        "zhSentencePinyin": "fēngshèng"
+      },
+      "secondTrap": {
+        "display": "b o u n t i f u",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "calm",
+          "note": "bình tĩnh"
+        },
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        }
+      ]
+    },
+    {
+      "id": "caring",
+      "label": "Chu đáo · Quan tâm",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Ấm áp · Dịu dàng",
+      "enWord": "caring",
+      "enParts": [
+        {
+          "text": "car",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "ing",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "A caring listener.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "A caring listener.",
+      "enMeaning": "Một người biết lắng nghe chu đáo.",
+      "zhChar": "体贴",
+      "zhPinyin": "tǐtiē",
+      "zhHanViet": "Hán-Việt: Thể Thiết",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "他是一个很体贴的人。",
+      "zhSentencePinyin": "tǐtiē",
+      "zhStory": "Ghi nhớ nét chữ mang nghĩa chu đáo · quan tâm.",
+      "zhBlocks": [
+        {
+          "name": "体贴",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "tǐtiē",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "c a r i n g",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "c a r i n g e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "c a r i n g",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"caring\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "A caring listener."
+          }
+        ],
+        "speakText": "A caring listener.",
+        "meaning": "Một người biết lắng nghe chu đáo.",
+        "zhSentence": "他是一个很体贴的人。",
+        "zhSentencePinyin": "tǐtiē"
+      },
+      "secondTrap": {
+        "display": "c a r i n",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "calm",
+          "note": "bình tĩnh"
+        },
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        }
+      ]
+    },
+    {
+      "id": "composed",
+      "label": "Điềm tĩnh · Tự chủ",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Vững vàng · Thanh thản",
+      "enWord": "composed",
+      "enParts": [
+        {
+          "text": "comp",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "osed",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Stay composed under pressure.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Stay composed under pressure.",
+      "enMeaning": "Giữ vẻ điềm tĩnh dưới áp lực.",
+      "zhChar": "镇定",
+      "zhPinyin": "zhèndìng",
+      "zhHanViet": "Hán-Việt: Trấn Định",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "在压力下保持镇定。",
+      "zhSentencePinyin": "zhèndìng",
+      "zhStory": "Ghi nhớ nét chữ mang nghĩa điềm tĩnh · tự chủ.",
+      "zhBlocks": [
+        {
+          "name": "镇定",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "zhèndìng",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "c o m p o s e d",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "c o m p o s e d e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "c o m p o s e d",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"composed\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Stay composed under pressure."
+          }
+        ],
+        "speakText": "Stay composed under pressure.",
+        "meaning": "Giữ vẻ điềm tĩnh dưới áp lực.",
+        "zhSentence": "在压力下保持镇定。",
+        "zhSentencePinyin": "zhèndìng"
+      },
+      "secondTrap": {
+        "display": "c o m p o s e",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "calm",
+          "note": "bình tĩnh"
+        },
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        }
+      ]
+    },
+    {
+      "id": "cordial",
+      "label": "Thân mật · Niềm nở",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Hòa nhã · Lịch thiệp",
+      "enWord": "cordial",
+      "enParts": [
+        {
+          "text": "cor",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "dial",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "A cordial welcome.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "A cordial welcome.",
+      "enMeaning": "Một lời chào đón thật niềm nở.",
+      "zhChar": "热情",
+      "zhPinyin": "rèqíng",
+      "zhHanViet": "Hán-Việt: Nhiệt Tình",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "受到热情的欢迎。",
+      "zhSentencePinyin": "rèqíng",
+      "zhStory": "Ghi nhớ nét chữ mang nghĩa thân mật · niềm nở.",
+      "zhBlocks": [
+        {
+          "name": "热情",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "rèqíng",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "c o r d i a l",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "c o r d i a l e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "c o r d i a l",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"cordial\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "A cordial welcome."
+          }
+        ],
+        "speakText": "A cordial welcome.",
+        "meaning": "Một lời chào đón thật niềm nở.",
+        "zhSentence": "受到热情的欢迎。",
+        "zhSentencePinyin": "rèqíng"
+      },
+      "secondTrap": {
+        "display": "c o r d i a",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "calm",
+          "note": "bình tĩnh"
+        },
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        }
+      ]
+    },
+    {
+      "id": "courteous",
+      "label": "Lịch sự · Nhã nhặn",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Tôn trọng · Tinh tế",
+      "enWord": "courteous",
+      "enParts": [
+        {
+          "text": "cour",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "teous",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Keep a courteous reply.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Keep a courteous reply.",
+      "enMeaning": "Giữ lời phản hồi thật nhã nhặn.",
+      "zhChar": "礼貌",
+      "zhPinyin": "lǐmào",
+      "zhHanViet": "Hán-Việt: Lễ Mạo",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "请保持礼貌的回复。",
+      "zhSentencePinyin": "lǐmào",
+      "zhStory": "Ghi nhớ nét chữ mang nghĩa lịch sự · nhã nhặn.",
+      "zhBlocks": [
+        {
+          "name": "礼貌",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "lǐmào",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "c o u r t e o u s",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "c o u r t e o u s e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "c o u r t e o u s",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"courteous\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Keep a courteous reply."
+          }
+        ],
+        "speakText": "Keep a courteous reply.",
+        "meaning": "Giữ lời phản hồi thật nhã nhặn.",
+        "zhSentence": "请保持礼貌的回复。",
+        "zhSentencePinyin": "lǐmào"
+      },
+      "secondTrap": {
+        "display": "c o u r t e o u",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "calm",
+          "note": "bình tĩnh"
+        },
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        }
+      ]
+    },
+    {
+      "id": "decisive",
+      "label": "Quyết đoán · Rõ ràng",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Tự tin · Kiên quyết",
+      "enWord": "decisive",
+      "enParts": [
+        {
+          "text": "deci",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "sive",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Take decisive action.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Take decisive action.",
+      "enMeaning": "Hành động thật quyết đoán.",
+      "zhChar": "果断",
+      "zhPinyin": "guǒduàn",
+      "zhHanViet": "Hán-Việt: Quả Đoán",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "采取果断的行动。",
+      "zhSentencePinyin": "guǒduàn",
+      "zhStory": "Ghi nhớ nét chữ mang nghĩa quyết đoán · rõ ràng.",
+      "zhBlocks": [
+        {
+          "name": "果断",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "guǒduàn",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "d e c i s i v e",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "d e c i s i v e e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "d e c i s i v e",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"decisive\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Take decisive action."
+          }
+        ],
+        "speakText": "Take decisive action.",
+        "meaning": "Hành động thật quyết đoán.",
+        "zhSentence": "采取果断的行动。",
+        "zhSentencePinyin": "guǒduàn"
+      },
+      "secondTrap": {
+        "display": "d e c i s i v",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "calm",
+          "note": "bình tĩnh"
+        },
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        }
+      ]
+    },
+    {
+      "id": "devoted",
+      "label": "Hết lòng · Tận tụy",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Trung thành · Sâu sắc",
+      "enWord": "devoted",
+      "enParts": [
+        {
+          "text": "dev",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "oted",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "A devoted mentor.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "A devoted mentor.",
+      "enMeaning": "Một người hướng dẫn tận tụy.",
+      "zhChar": "忠实",
+      "zhPinyin": "zhōngshí",
+      "zhHanViet": "Hán-Việt: Trung Thực",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "他是一位忠实的导师。",
+      "zhSentencePinyin": "zhōngshí",
+      "zhStory": "Ghi nhớ nét chữ mang nghĩa hết lòng · tận tụy.",
+      "zhBlocks": [
+        {
+          "name": "忠实",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "zhōngshí",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "d e v o t e d",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "d e v o t e d e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "d e v o t e d",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"devoted\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "A devoted mentor."
+          }
+        ],
+        "speakText": "A devoted mentor.",
+        "meaning": "Một người hướng dẫn tận tụy.",
+        "zhSentence": "他是一位忠实的导师。",
+        "zhSentencePinyin": "zhōngshí"
+      },
+      "secondTrap": {
+        "display": "d e v o t e",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "calm",
+          "note": "bình tĩnh"
+        },
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        }
+      ]
+    },
+    {
+      "id": "diligent",
+      "label": "Chăm chỉ · Cẩn thận",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Kiên trì · Trách nhiệm",
+      "enWord": "diligent",
+      "enParts": [
+        {
+          "text": "dili",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "gent",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "A diligent team member.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "A diligent team member.",
+      "enMeaning": "Một thành viên làm việc rất chăm chỉ.",
+      "zhChar": "勤奋",
+      "zhPinyin": "qínfèn",
+      "zhHanViet": "Hán-Việt: Cần Phấn",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "她工作非常勤奋。",
+      "zhSentencePinyin": "qínfèn",
+      "zhStory": "Ghi nhớ nét chữ mang nghĩa chăm chỉ · cẩn thận.",
+      "zhBlocks": [
+        {
+          "name": "勤奋",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "qínfèn",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "d i l i g e n t",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "d i l i g e n t e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "d i l i g e n t",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"diligent\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "A diligent team member."
+          }
+        ],
+        "speakText": "A diligent team member.",
+        "meaning": "Một thành viên làm việc rất chăm chỉ.",
+        "zhSentence": "她工作非常勤奋。",
+        "zhSentencePinyin": "qínfèn"
+      },
+      "secondTrap": {
+        "display": "d i l i g e n",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "calm",
+          "note": "bình tĩnh"
+        },
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        }
+      ]
+    },
+    {
+      "id": "forgiving",
+      "label": "Rộng lượng · Vị tha",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Bao dung · Nhẹ lòng",
+      "enWord": "forgiving",
+      "enParts": [
+        {
+          "text": "forg",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "iving",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "A forgiving spirit.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "A forgiving spirit.",
+      "enMeaning": "Một tinh thần rộng lượng vị tha.",
+      "zhChar": "宽容",
+      "zhPinyin": "kuānróng",
+      "zhHanViet": "Hán-Việt: Khoan Dung",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "保持宽容的心态。",
+      "zhSentencePinyin": "kuānróng",
+      "zhStory": "Ghi nhớ nét chữ mang nghĩa rộng lượng · vị tha.",
+      "zhBlocks": [
+        {
+          "name": "宽容",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "kuānróng",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "f o r g i v i n g",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "f o r g i v i n g e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "f o r g i v i n g",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"forgiving\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "A forgiving spirit."
+          }
+        ],
+        "speakText": "A forgiving spirit.",
+        "meaning": "Một tinh thần rộng lượng vị tha.",
+        "zhSentence": "保持宽容的心态。",
+        "zhSentencePinyin": "kuānróng"
+      },
+      "secondTrap": {
+        "display": "f o r g i v i n",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "calm",
+          "note": "bình tĩnh"
+        },
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        }
+      ]
+    },
+    {
+      "id": "forthright",
+      "label": "Thẳng thắn · Trung thực",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Minh bạch · Tự tin",
+      "enWord": "forthright",
+      "enParts": [
+        {
+          "text": "forth",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "right",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Give a forthright answer.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Give a forthright answer.",
+      "enMeaning": "Đưa ra câu trả lời thẳng thắn.",
+      "zhChar": "直率",
+      "zhPinyin": "zhíshuài",
+      "zhHanViet": "Hán-Việt: Trực Suất",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "请给出直率的回答。",
+      "zhSentencePinyin": "zhíshuài",
+      "zhStory": "Ghi nhớ nét chữ mang nghĩa thẳng thắn · trung thực.",
+      "zhBlocks": [
+        {
+          "name": "直率",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "zhíshuài",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "f o r t h r i g h t",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "f o r t h r i g h t e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "f o r t h r i g h t",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"forthright\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Give a forthright answer."
+          }
+        ],
+        "speakText": "Give a forthright answer.",
+        "meaning": "Đưa ra câu trả lời thẳng thắn.",
+        "zhSentence": "请给出直率的回答。",
+        "zhSentencePinyin": "zhíshuài"
+      },
+      "secondTrap": {
+        "display": "f o r t h r i g h",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "calm",
+          "note": "bình tĩnh"
+        },
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        }
+      ]
+    },
+    {
+      "id": "gallant",
+      "label": "Hào hiệp · Lịch thiệp",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Quả cảm · Đĩnh đạc",
+      "enWord": "gallant",
+      "enParts": [
+        {
+          "text": "gal",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "lant",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "A gallant gesture.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "A gallant gesture.",
+      "enMeaning": "Một cử chỉ thật lịch thiệp hào hiệp.",
+      "zhChar": "英勇",
+      "zhPinyin": "yīngyǒng",
+      "zhHanViet": "Hán-Việt: Anh Dũng",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "非常绅士的举动。",
+      "zhSentencePinyin": "yīngyǒng",
+      "zhStory": "Ghi nhớ nét chữ mang nghĩa hào hiệp · lịch thiệp.",
+      "zhBlocks": [
+        {
+          "name": "英勇",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "yīngyǒng",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "g a l l a n t",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "g a l l a n t e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "g a l l a n t",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"gallant\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "A gallant gesture."
+          }
+        ],
+        "speakText": "A gallant gesture.",
+        "meaning": "Một cử chỉ thật lịch thiệp hào hiệp.",
+        "zhSentence": "非常绅士的举动。",
+        "zhSentencePinyin": "yīngyǒng"
+      },
+      "secondTrap": {
+        "display": "g a l l a n",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "calm",
+          "note": "bình tĩnh"
+        },
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        }
+      ]
+    },
+    {
+      "id": "grounded",
+      "label": "Vững chãi · Thực tế",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Điềm đạm · Bình an",
+      "enWord": "grounded",
+      "enParts": [
+        {
+          "text": "grou",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "nded",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "Stay grounded every day.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "Stay grounded every day.",
+      "enMeaning": "Luôn giữ tâm thế vững chãi thực tế.",
+      "zhChar": "踏实",
+      "zhPinyin": "tāshi",
+      "zhHanViet": "Hán-Việt: Đạp Thực",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "做人做事都要踏实。",
+      "zhSentencePinyin": "tāshi",
+      "zhStory": "Ghi nhớ nét chữ mang nghĩa vững chãi · thực tế.",
+      "zhBlocks": [
+        {
+          "name": "踏实",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "tāshi",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "g r o u n d e d",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "g r o u n d e d e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "g r o u n d e d",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"grounded\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Stay grounded every day."
+          }
+        ],
+        "speakText": "Stay grounded every day.",
+        "meaning": "Luôn giữ tâm thế vững chãi thực tế.",
+        "zhSentence": "做人做事都要踏实。",
+        "zhSentencePinyin": "tāshi"
+      },
+      "secondTrap": {
+        "display": "g r o u n d e",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "calm",
+          "note": "bình tĩnh"
+        },
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        }
+      ]
+    },
+    {
+      "id": "inventive",
+      "label": "Sáng tạo · Độc đáo",
+      "difficulty": "long",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Tươi mới · Linh hoạt",
+      "enWord": "inventive",
+      "enParts": [
+        {
+          "text": "inve",
+          "color": "#fb7185",
+          "note": "1. âm đầu"
+        },
+        {
+          "text": "ntive",
+          "color": "#fbbf24",
+          "note": "2. âm cuối"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "An inventive solution.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "An inventive solution.",
+      "enMeaning": "Một giải pháp đầy sáng tạo.",
+      "zhChar": "有创意",
+      "zhPinyin": "yǒu chuàngyì",
+      "zhHanViet": "Hán-Việt: Hữu Sáng Ý",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "很有创意的想法。",
+      "zhSentencePinyin": "yǒu chuàngyì",
+      "zhStory": "Ghi nhớ nét chữ mang nghĩa sáng tạo · độc đáo.",
+      "zhBlocks": [
+        {
+          "name": "有创意",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "yǒu chuàngyì",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "i n v e n t i v e",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "i n v e n t i v e e",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ e cuối."
+        },
+        {
+          "display": "i n v e n t i v e",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"inventive\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "An inventive solution."
+          }
+        ],
+        "speakText": "An inventive solution.",
+        "meaning": "Một giải pháp đầy sáng tạo.",
+        "zhSentence": "很有创意的想法。",
+        "zhSentencePinyin": "yǒu chuàngyì"
+      },
+      "secondTrap": {
+        "display": "i n v e n t i v",
+        "isTargetFlaw": true,
+        "reason": "Thiếu ký tự cuối."
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "calm",
+          "note": "bình tĩnh"
+        },
+        {
+          "word": "clear",
+          "note": "rõ ràng"
+        }
+      ]
+    },
+    {
+      "id": "joyful",
+      "label": "Vui vẻ rạng rỡ",
+      "difficulty": "short",
+      "calmVoice": "piano_soft",
+      "upbeatVoice": "kalimba_pop",
+      "emotion": "Tươi sáng · Hạnh phúc",
+      "enWord": "joyful",
+      "enParts": [
+        {
+          "text": "joy",
+          "color": "#fb7185",
+          "note": "1. niềm vui"
+        },
+        {
+          "text": "ful",
+          "color": "#fbbf24",
+          "note": "2. tràn đầy"
+        }
+      ],
+      "enSentence": [
+        {
+          "text": "A joyful reunion.",
+          "type": "fast"
+        }
+      ],
+      "enSpeakText": "A joyful reunion.",
+      "enMeaning": "Một buổi sum họp đầy niềm vui.",
+      "zhChar": "欢喜",
+      "zhPinyin": "huānxǐ",
+      "zhHanViet": "Hán-Việt: Hoan Hỉ",
+      "zhLayout": "Trái → Phải",
+      "zhSentence": "心中充满欢喜。",
+      "zhSentencePinyin": "Xīnzhōng chōngmǎn huānxǐ.",
+      "zhStory": "Tràn ngập niềm vui trong lòng.",
+      "zhBlocks": [
+        {
+          "name": "欢",
+          "color": "#fb7185",
+          "clip": "inset(0 0 50% 0)",
+          "badge": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "name": "喜",
+          "color": "#fbbf24",
+          "clip": "inset(50% 0 0 0)",
+          "badge": {
+            "x": 50,
+            "y": 74
+          }
+        }
+      ],
+      "traps": [
+        {
+          "display": "j o y f u l",
+          "isTargetFlaw": false
+        },
+        {
+          "display": "j o y f u l l",
+          "isTargetFlaw": true,
+          "reason": "Thừa chữ l cuối."
+        },
+        {
+          "display": "j o y f u l",
+          "isTargetFlaw": false
+        }
+      ],
+      "trapQuestion": "Tìm bản thiết kế \"joyful\" bị SAI CHÍNH TẢ:",
+      "office": {
+        "chunks": [
+          {
+            "type": "fast",
+            "text": "Wishing you a joyful season."
+          }
+        ],
+        "speakText": "Wishing you a joyful season.",
+        "meaning": "Chúc bạn một mùa lễ hội tràn ngập niềm vui.",
+        "zhSentence": "祝你节日愉快。",
+        "zhSentencePinyin": "Zhù nǐ jiérì yúkuài."
+      },
+      "secondTrap": {
+        "display": "j o i f u l",
+        "isTargetFlaw": true,
+        "reason": "Nhầm y thành i."
+      },
+      "pos": "adj",
+      "icon": "heart",
+      "synonyms": [
+        {
+          "word": "cheerful",
+          "note": "tươi vui"
+        },
+        {
+          "word": "glad",
+          "note": "vui mừng"
         }
       ]
     }
