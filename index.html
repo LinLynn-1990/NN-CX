@@ -4892,8 +4892,9 @@
             if (synth.paused) synth.resume();
             const utter = new SpeechSynthesisUtterance(cleanStr);
             window.__activeUtter = utter;
+            const isIOSVoice = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
             utter.lang = (!forceDefaultVoice && matchedVoice) ? matchedVoice.lang : lang;
-            if (!forceDefaultVoice && matchedVoice) utter.voice = matchedVoice;
+            if (!forceDefaultVoice && matchedVoice && (!isIOSVoice || matchedVoice.localService)) utter.voice = matchedVoice;
             utter.volume = 1.0;
             // Giữ tốc độ chuẩn gần 1.0 cho chữ đơn tiếng Trung để SAPI5 không bỏ qua âm tiết ngắn
             utter.rate = (langPrefix === 'zh' && cleanStr.length <= 2)
@@ -4925,7 +4926,13 @@
           } catch (_) {}
         };
 
-        if (wasBusy) {
+        const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+        if (isIOS) {
+          // On iOS Safari/Brave, speechSynthesis.speak() MUST run synchronously inside the user tap gesture.
+          // Calling it inside setTimeout gets silently blocked, leaving Web Audio notes working while voice stays muted.
+          try { synth.resume(); } catch (_) {}
+          doSpeak(!matchedVoice);
+        } else if (wasBusy) {
           speakDelayTimer = setTimeout(() => doSpeak(false), 95);
         } else {
           doSpeak(false);
