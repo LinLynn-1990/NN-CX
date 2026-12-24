@@ -5610,12 +5610,36 @@
 
       const stage = document.getElementById('hanziStage');
       stage.innerHTML = '';
+      const zhLen = Array.from(sc.zhChar || '').length;
+      stage.style.whiteSpace = 'nowrap';
+      if (zhLen >= 4) {
+        stage.style.fontSize = 'clamp(1.9rem, 6.8vw, 2.8rem)';
+        stage.style.width = 'auto';
+        stage.style.minWidth = '180px';
+        stage.style.padding = '0 10px';
+      } else if (zhLen === 3) {
+        stage.style.fontSize = 'clamp(2.4rem, 8.5vw, 3.6rem)';
+        stage.style.width = 'auto';
+        stage.style.minWidth = '180px';
+        stage.style.padding = '0 10px';
+      } else if (zhLen === 2) {
+        stage.style.fontSize = 'clamp(3.2rem, 11vw, 4.6rem)';
+        stage.style.width = 'auto';
+        stage.style.minWidth = '180px';
+        stage.style.padding = '0 10px';
+      } else {
+        stage.style.fontSize = '';
+        stage.style.width = '';
+        stage.style.minWidth = '';
+        stage.style.padding = '';
+      }
 
       sc.zhBlocks.forEach((blk, bIdx) => {
         const layer = document.createElement('span');
         layer.className = 'hanzi-layer';
         layer.style.color = blk.color;
         layer.style.clipPath = blk.clip;
+        layer.style.whiteSpace = 'nowrap';
         layer.textContent = sc.zhChar;
         stage.appendChild(layer);
 
@@ -9722,6 +9746,102 @@ Bạn thử gõ từ tiếng Anh (vd: wait, dream, fade, serendipity) hoặc ngh
     syncGuideThemeLayout();
   }
   window.addEventListener('resize', syncGuideThemeLayout);
+})();
+</script>
+<script id="nncxDevUnlockJs">
+(function() {
+  const DEV_KEY = 'nncx_dev_unlock';
+  const DEV_HASH = '380ad3016bd7011b22d007dee27e2912b4af520519cdb62c47445695d5468317'; // SHA-256 of default secret code (linh1990)
+
+  async function sha256Hex(str) {
+    const buf = new TextEncoder().encode(String(str || '').trim());
+    const hash = await crypto.subtle.digest('SHA-256', buf);
+    return Array.from(new Uint8Array(hash)).map(b => b.toString(16).padStart(2, '0')).join('');
+  }
+
+  function isUnlocked() {
+    return localStorage.getItem(DEV_KEY) === '1';
+  }
+
+  function applyDevBadge() {
+    let badge = document.getElementById('nncxDevBadge');
+    if (!isUnlocked()) {
+      if (badge) badge.remove();
+      return;
+    }
+    if (badge) return;
+    badge = document.createElement('div');
+    badge.id = 'nncxDevBadge';
+    badge.className = 'fixed bottom-3 left-3 z-[9990] flex items-center gap-2 px-3 py-1.5 rounded-full text-[11px] font-semibold bg-emerald-900/90 text-emerald-100 border border-emerald-400/50 shadow-lg backdrop-blur-md';
+    badge.innerHTML = '<span>🔓 Chế độ Test: Full Pack</span><button type="button" id="nncxDevExitBtn" class="px-2 py-0.5 rounded-full bg-white/15 hover:bg-white/25 text-white transition-all cursor-pointer">Thoát</button>';
+    document.body.appendChild(badge);
+    const exitBtn = document.getElementById('nncxDevExitBtn');
+    if (exitBtn) {
+      exitBtn.addEventListener('click', () => {
+        localStorage.removeItem(DEV_KEY);
+        window.location.href = window.location.pathname;
+      });
+    }
+  }
+
+  async function tryUnlock(raw) {
+    if (!raw) return false;
+    const h = await sha256Hex(raw);
+    if (h === DEV_HASH) {
+      localStorage.setItem(DEV_KEY, '1');
+      window.__nncxDevUnlocked = true;
+      applyDevBadge();
+      if (typeof window.showToast === 'function') {
+        window.showToast('Đã mở khóa Chế độ Test (Full Pack)!', 'success');
+      }
+      return true;
+    }
+    return false;
+  }
+
+  // Method 2: Check ?dev=... URL parameter on load
+  const params = new URLSearchParams(window.location.search);
+  const urlDev = params.get('dev');
+  if (urlDev) {
+    tryUnlock(urlDev).then(ok => {
+      if (ok && window.history && window.history.replaceState) {
+        params.delete('dev');
+        const clean = window.location.pathname + (params.toString() ? '?' + params.toString() : '') + window.location.hash;
+        window.history.replaceState({}, '', clean);
+      }
+    });
+  }
+
+  window.__nncxDevUnlocked = isUnlocked();
+  window.nncxUnlockWithCode = tryUnlock;
+
+  // Method 1: Subtle "Mã Sổ Tay" unlock control inside notebook modal footer or HDSD
+  function injectUnlockTrigger() {
+    if (document.getElementById('nncxSecretCodeBtn')) return;
+    const nb = document.getElementById('notebookModal') || document.getElementById('guideModal');
+    const host = nb ? (nb.querySelector('.border-t') || nb) : null;
+    if (!host) return;
+    const wrap = document.createElement('div');
+    wrap.className = 'mt-2 flex items-center justify-end gap-2';
+    wrap.innerHTML = '<button type="button" id="nncxSecretCodeBtn" class="text-[11px] opacity-60 hover:opacity-100 underline cursor-pointer">🔑 Nhập Mã Sổ Tay (Test)</button>';
+    host.appendChild(wrap);
+    wrap.querySelector('#nncxSecretCodeBtn').addEventListener('click', async () => {
+      const code = window.prompt('Nhập Mã Sổ Tay để mở khóa Full Pack trên trình duyệt này:');
+      if (!code) return;
+      const ok = await tryUnlock(code);
+      if (!ok) alert('Mã chưa đúng rồi bạn ơi.');
+      else alert('Đã mở khóa Full Pack trên trình duyệt này! Tải lại trang để áp dụng đầy đủ.');
+    });
+  }
+
+  window.addEventListener('DOMContentLoaded', () => {
+    applyDevBadge();
+    injectUnlockTrigger();
+  });
+  setTimeout(() => {
+    applyDevBadge();
+    injectUnlockTrigger();
+  }, 900);
 })();
 </script>
 </body>
