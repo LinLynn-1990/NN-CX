@@ -9502,14 +9502,140 @@
     });
     if (lobby && lobby.nextSibling) list.insertBefore(botBtn, lobby.nextSibling);
     else list.appendChild(botBtn);
+
+    // Clicking lobby turns off Bot mode
+    if (lobby && !lobby.__botOffBound) {
+      lobby.__botOffBound = true;
+      lobby.addEventListener('click', function() {
+        window.__tgBotMode = false;
+        const b = list.querySelector('[data-tg-bot="1"]');
+        if (b) b.classList.remove('ring-2', 'ring-blue-500');
+        const input = document.getElementById('yahooChatInput');
+        if (input) input.placeholder = 'Nhập tin nhắn...';
+      });
+    }
   }
-  const obs = new MutationObserver(ensureBotPill);
+
+  function findChatBox() {
+    return document.getElementById('yahooChatMessages')
+      || document.getElementById('chatMessages')
+      || document.querySelector('#yahooChatPanel .overflow-y-auto')
+      || document.querySelector('[id*="ChatMessages"]');
+  }
+
+  function appendBotBubble(text, isUser) {
+    const box = findChatBox();
+    if (!box) return;
+    const row = document.createElement('div');
+    row.className = isUser ? 'flex justify-end my-1.5' : 'flex justify-start my-1.5';
+    const bubble = document.createElement('div');
+    bubble.className = isUser
+      ? 'max-w-[82%] px-3 py-1.5 rounded-2xl rounded-br-sm bg-blue-600 text-white text-[13px] leading-snug shadow-sm'
+      : 'max-w-[86%] px-3 py-2 rounded-2xl rounded-bl-sm bg-white text-slate-800 border border-blue-200 text-[13px] leading-snug shadow-sm';
+    if (!isUser) {
+      const hdr = document.createElement('div');
+      hdr.className = 'text-[10.5px] font-semibold text-blue-600 mb-0.5';
+      hdr.textContent = '🤖 Bot · Tra nhanh từ vựng';
+      bubble.appendChild(hdr);
+    }
+    const body = document.createElement('div');
+    body.style.whiteSpace = 'pre-line';
+    body.textContent = text;
+    bubble.appendChild(body);
+    row.appendChild(bubble);
+    box.appendChild(row);
+    box.scrollTop = box.scrollHeight;
+  }
+
+  function lookupWordForBot(raw) {
+    const q = raw.trim().toLowerCase();
+    if (!q) return null;
+    const pools = [];
+    if (Array.isArray(window.SCENES)) pools.push(...window.SCENES);
+    if (Array.isArray(window.ALL_SCENES)) pools.push(...window.ALL_SCENES);
+    try { if (typeof SCENES !== 'undefined' && Array.isArray(SCENES)) pools.push(...SCENES); } catch (_) {}
+    try { if (typeof ALL_SCENES !== 'undefined' && Array.isArray(ALL_SCENES)) pools.push(...ALL_SCENES); } catch (_) {}
+    try { if (typeof state !== 'undefined' && Array.isArray(state.scenes)) pools.push(...state.scenes); } catch (_) {}
+
+    const seen = new Set();
+    const list = [];
+    for (const item of pools) {
+      if (!item || !item.id || seen.has(item.id)) continue;
+      seen.add(item.id);
+      list.push(item);
+    }
+
+    const exact = list.find(w =>
+      String(w.en || w.word || '').toLowerCase() === q ||
+      String(w.label || '').toLowerCase() === q ||
+      String(w.zh || '').toLowerCase() === q
+    );
+    const match = exact || list.find(w =>
+      String(w.en || w.word || '').toLowerCase().includes(q) ||
+      String(w.label || '').toLowerCase().includes(q) ||
+      String(w.vi || w.meaning || '').toLowerCase().includes(q) ||
+      String(w.zh || '').toLowerCase().includes(q)
+    );
+
+    if (!match) {
+      return `Mình chưa thấy "${raw}" trong kho từ hiện tại.
+Bạn thử gõ từ tiếng Anh (vd: wait, dream, fade, serendipity) hoặc nghĩa tiếng Việt nhé!`;
+    }
+    const en = match.en || match.word || match.id;
+    const vi = match.label || match.vi || match.meaning || '';
+    const zh = match.zh ? `中文: ${match.zh}${match.pinyin ? ' (' + match.pinyin + ')' : ''}` : '';
+    const ex = match.example || (match.examples && match.examples[0] && (match.examples[0].en || match.examples[0])) || '';
+    const parts = [`${en}${vi ? ' — ' + vi : ''}`];
+    if (zh) parts.push(zh);
+    if (ex) parts.push(`Ví dụ: ${typeof ex === 'string' ? ex : ''}`);
+    return parts.join('\n');
+  }
+
+  function handleBotSend(e) {
+    if (!window.__tgBotMode) return;
+    const input = document.getElementById('yahooChatInput');
+    if (!input) return;
+    const text = input.value.trim();
+    if (!text) return;
+    if (e) { e.preventDefault(); e.stopPropagation(); }
+    input.value = '';
+    appendBotBubble(text, true);
+    const reply = lookupWordForBot(text);
+    setTimeout(() => appendBotBubble(reply, false), 180);
+  }
+
+  function bindBotSendHandlers() {
+    const input = document.getElementById('yahooChatInput');
+    if (input && !input.__botKeyBound) {
+      input.__botKeyBound = true;
+      input.addEventListener('keydown', function(e) {
+        if (window.__tgBotMode && e.key === 'Enter' && !e.shiftKey) {
+          handleBotSend(e);
+        }
+      }, true);
+    }
+    const sendBtn = document.getElementById('yahooChatSendBtn')
+      || document.querySelector('#yahooChatPanel button[type="submit"]')
+      || document.querySelector('[id*="ChatSend"]');
+    if (sendBtn && !sendBtn.__botClickBound) {
+      sendBtn.__botClickBound = true;
+      sendBtn.addEventListener('click', function(e) {
+        if (window.__tgBotMode) handleBotSend(e);
+      }, true);
+    }
+  }
+
+  const obs = new MutationObserver(() => {
+    ensureBotPill();
+    bindBotSendHandlers();
+  });
   window.addEventListener('DOMContentLoaded', () => {
     ensureBotPill();
+    bindBotSendHandlers();
     const list = document.getElementById('chatOnlineMembersList');
     if (list) obs.observe(list, { childList: true });
   });
-  setTimeout(ensureBotPill, 800);
+  setTimeout(() => { ensureBotPill(); bindBotSendHandlers(); }, 800);
 })();
 </script>
 
