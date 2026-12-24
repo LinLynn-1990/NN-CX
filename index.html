@@ -6209,8 +6209,11 @@
 
     function renderNotebookModal() {
       hideNotebookMeaningPopover();
-      const learnedEntries = Object.entries(state.notebook.learned);
-      document.getElementById('statSavedWords').textContent = String(learnedEntries.length);
+      const devUnlocked = (typeof localStorage !== 'undefined' && localStorage.getItem('nncx_dev_unlock') === '1');
+      const learnedEntries = devUnlocked
+        ? WORD_BANK.map((w, idx) => [w.id, (state.notebook.learned && state.notebook.learned[w.id]) || { count: 0, order: idx + 1, devPreview: true }])
+        : Object.entries(state.notebook.learned);
+      document.getElementById('statSavedWords').textContent = String(Object.keys(state.notebook.learned || {}).length);
       document.getElementById('statTotalPool').textContent = String(WORD_BANK.length);
       document.getElementById('statTotalTime').textContent = `${Math.max(1, Math.round(state.notebook.totalSeconds / 60))}p`;
 
@@ -9598,6 +9601,8 @@
     const q = raw.trim().toLowerCase();
     if (!q) return null;
     const pools = [];
+    try { if (typeof WORD_BANK !== 'undefined' && Array.isArray(WORD_BANK)) pools.push(...WORD_BANK); } catch (_) {}
+    if (Array.isArray(window.WORD_BANK)) pools.push(...window.WORD_BANK);
     if (Array.isArray(window.SCENES)) pools.push(...window.SCENES);
     if (Array.isArray(window.ALL_SCENES)) pools.push(...window.ALL_SCENES);
     try { if (typeof SCENES !== 'undefined' && Array.isArray(SCENES)) pools.push(...SCENES); } catch (_) {}
@@ -9780,9 +9785,9 @@ Bạn thử gõ từ tiếng Anh (vd: wait, dream, fade, serendipity) hoặc ngh
       browseBtn.addEventListener('click', () => {
         let modal = document.getElementById('nncxDevPackModal');
         if (modal) { modal.remove(); return; }
-        const allWords = (typeof VOCAB_BANK !== 'undefined' && Array.isArray(VOCAB_BANK))
-          ? VOCAB_BANK
-          : ((window.state && Array.isArray(window.state.allWords)) ? window.state.allWords : []);
+        const allWords = (typeof WORD_BANK !== 'undefined' && Array.isArray(WORD_BANK))
+          ? WORD_BANK
+          : ((typeof VOCAB_BANK !== 'undefined' && Array.isArray(VOCAB_BANK)) ? VOCAB_BANK : []);
         const totalPacks = Math.max(1, Math.ceil(allWords.length / 100));
         modal = document.createElement('div');
         modal.id = 'nncxDevPackModal';
