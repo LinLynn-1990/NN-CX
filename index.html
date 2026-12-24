@@ -2974,7 +2974,7 @@
                     <p id="enMeaningVi" class="text-sm text-slate-400 mt-1.5"></p>
                   </div>
                   <div class="pt-1">
-                    <button id="btnPlayEnglishSentence" type="button" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-semibold border border-white/15 transition-all active:scale-95">
+                    <button id="btnPlayEnglishSentence" type="button" class="theme-solid-btn inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs font-semibold shadow-md whitespace-nowrap transition-all active:scale-95">
                       <span>▶</span> Nghe Cả Câu Tiếng Anh
                     </button>
                   </div>
@@ -3045,11 +3045,11 @@
 
                   <div id="zhBlockLegend" class="flex flex-wrap gap-2"></div>
 
-                  <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2 sm:gap-2.5 pt-1">
-                    <button id="btnReplayHanzi" type="button" class="theme-solid-btn w-full sm:w-auto inline-flex items-center justify-center gap-1.5 sm:gap-2 px-2 sm:px-4 py-2.5 rounded-xl text-[11px] sm:text-xs font-semibold shadow-md whitespace-nowrap transition-all active:scale-95">
+                  <div class="flex flex-wrap items-center gap-2 sm:gap-2.5 pt-1">
+                    <button id="btnReplayHanzi" type="button" class="hidden" aria-hidden="true" tabindex="-1">
                       <span>♪</span> Đọc Chữ Tiếng Trung
                     </button>
-                    <button id="btnPlayZhSentence" type="button" class="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 sm:gap-2 px-2 sm:px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-slate-100 text-[11px] sm:text-xs font-semibold border border-white/15 whitespace-nowrap transition-all active:scale-95">
+                    <button id="btnPlayZhSentence" type="button" class="theme-solid-btn inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs font-semibold shadow-md whitespace-nowrap transition-all active:scale-95">
                       <span>▶</span> Đọc Câu Tiếng Trung
                     </button>
                   </div>
@@ -5528,6 +5528,9 @@
       }
 
       const sentEl = document.getElementById('enSentenceRhythm');
+      const hasStressChunk = activeChunks.some(c => c && c.type === 'stress');
+      const targetWordEsc = (sc.enWord || '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const targetWordRe = targetWordEsc ? new RegExp('\\b(' + targetWordEsc + ')\\b', 'gi') : null;
       sentEl.innerHTML = activeChunks
         .map((chunk, idx) => {
           if (chunk.type === 'pause') return '';
@@ -5539,6 +5542,13 @@
             const shiftedPos = (!isOffice && sc.sentencePos && sc.sentencePos !== sc.pos) ? sc.sentencePos : '';
             const posTagHtml = shiftedPos ? `<span class="sent-pos-shift" title="Trong câu này từ đổi vai trò thành (${shiftedPos})">(${shiftedPos})</span>` : '';
             return `<button type="button"${pauseAttr} class="en-sent-chunk js-speak-en-word font-bold tracking-wide underline decoration-2 underline-offset-4 cursor-pointer transition-all" title="Chạm để nghe phát âm từ này">${displayWord}</button>${posTagHtml}`;
+          }
+          if (!hasStressChunk && targetWordRe && targetWordRe.test(chunk.text)) {
+            targetWordRe.lastIndex = 0;
+            const highlighted = chunk.text.replace(targetWordRe, match =>
+              `<button type="button"${pauseAttr} class="en-sent-chunk js-speak-en-word font-bold tracking-wide underline decoration-2 underline-offset-4 cursor-pointer transition-all" title="Chạm để nghe phát âm từ này">${match}</button>`
+            );
+            return `<span${pauseAttr} class="en-sent-chunk text-slate-300 font-normal">${highlighted}</span>`;
           }
           return `<span${pauseAttr} class="en-sent-chunk text-slate-300 font-normal">${chunk.text}</span>`;
         })
@@ -5802,8 +5812,8 @@
         if (wordBtn) {
           wordBtn.classList.add('guide-pulse-word');
           wordBtn.focus({ preventScroll: true });
+          return;
         }
-        return;
       }
       state.enGuidedStep = 'sent_done';
       const playBtn = document.getElementById('btnPlayEnglishSentence');
@@ -9488,32 +9498,45 @@
     const botBtn = document.createElement('button');
     botBtn.type = 'button';
     botBtn.setAttribute('data-tg-bot', '1');
-    botBtn.className = 'inline-flex items-center gap-1 h-6 px-2 rounded-full text-[11.5px] leading-none font-medium bg-white/95 hover:bg-blue-50 text-slate-700 border border-slate-300/80 whitespace-nowrap shrink-0 transition-all cursor-pointer';
+    // Match exact height and vertical padding of Sảnh / member pills
+    botBtn.className = 'inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] leading-tight font-medium bg-white/95 hover:bg-blue-50 text-slate-700 border border-slate-300/80 whitespace-nowrap shrink-0 transition-all cursor-pointer';
+    if (lobby) {
+      const lh = Math.round(lobby.getBoundingClientRect().height);
+      if (lh >= 18 && lh <= 32) {
+        botBtn.style.height = lh + 'px';
+      }
+    }
     botBtn.innerHTML = '<span class="tg-bot-dot" aria-hidden="true"></span><span class="leading-none">🤖 Bot</span>';
     botBtn.title = 'Chat riêng với Bot để tra nhanh từ vựng (gõ từ tiếng Anh hoặc tiếng Việt)';
-    botBtn.addEventListener('click', function() {
+    botBtn.addEventListener('click', function(ev) {
+      ev.preventDefault();
+      ev.stopPropagation();
       const input = document.getElementById('yahooChatInput');
       if (input) {
         input.placeholder = 'Gõ từ cần tra (vd: calm, missed)...';
         input.focus();
       }
       window.__tgBotMode = true;
+      list.querySelectorAll('button').forEach(b => b.classList.remove('ring-2', 'ring-blue-500'));
       botBtn.classList.add('ring-2', 'ring-blue-500');
+      appendBotBubble('🤖 Đang chat riêng với Bot Tra Từ. Bạn gõ từ tiếng Anh hoặc tiếng Việt để mình tra nhanh nhé!', false);
     });
     if (lobby && lobby.nextSibling) list.insertBefore(botBtn, lobby.nextSibling);
     else list.appendChild(botBtn);
 
-    // Clicking lobby turns off Bot mode
-    if (lobby && !lobby.__botOffBound) {
-      lobby.__botOffBound = true;
-      lobby.addEventListener('click', function() {
-        window.__tgBotMode = false;
-        const b = list.querySelector('[data-tg-bot="1"]');
-        if (b) b.classList.remove('ring-2', 'ring-blue-500');
-        const input = document.getElementById('yahooChatInput');
-        if (input) input.placeholder = 'Nhập tin nhắn...';
-      });
-    }
+    // Clicking lobby or any other member turns off Bot mode
+    list.querySelectorAll('button:not([data-tg-bot="1"])').forEach(otherBtn => {
+      if (!otherBtn.__botOffBound) {
+        otherBtn.__botOffBound = true;
+        otherBtn.addEventListener('click', function() {
+          window.__tgBotMode = false;
+          const b = list.querySelector('[data-tg-bot="1"]');
+          if (b) b.classList.remove('ring-2', 'ring-blue-500');
+          const input = document.getElementById('yahooChatInput');
+          if (input) input.placeholder = 'Nhập tin nhắn...';
+        });
+      }
+    });
   }
 
   function findChatBox() {
@@ -9614,13 +9637,26 @@ Bạn thử gõ từ tiếng Anh (vd: wait, dream, fade, serendipity) hoặc ngh
         }
       }, true);
     }
+    const form = (input && input.closest('form')) || document.getElementById('yahooChatForm');
+    if (form && !form.__botSubmitBound) {
+      form.__botSubmitBound = true;
+      form.addEventListener('submit', function(e) {
+        if (window.__tgBotMode) {
+          handleBotSend(e);
+          e.stopImmediatePropagation();
+        }
+      }, true);
+    }
     const sendBtn = document.getElementById('yahooChatSendBtn')
       || document.querySelector('#yahooChatPanel button[type="submit"]')
       || document.querySelector('[id*="ChatSend"]');
     if (sendBtn && !sendBtn.__botClickBound) {
       sendBtn.__botClickBound = true;
       sendBtn.addEventListener('click', function(e) {
-        if (window.__tgBotMode) handleBotSend(e);
+        if (window.__tgBotMode) {
+          handleBotSend(e);
+          e.stopImmediatePropagation();
+        }
       }, true);
     }
   }
