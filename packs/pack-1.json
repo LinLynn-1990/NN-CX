@@ -7629,16 +7629,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"warmth\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "Your warmth makes new hires feel welcome.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "I felt real warmth."
+            "type": "normal",
+            "text": "Your"
+          },
+          {
+            "type": "stress",
+            "text": "warmth"
+          },
+          {
+            "type": "normal",
+            "text": "makes new hires feel welcome."
           }
         ],
-        "speakText": "I felt real warmth.",
-        "meaning": "Tôi cảm nhận được sự ấm áp thật sự.",
-        "zhSentence": "我感受到了真正的温暖。",
-        "zhSentencePinyin": "wēnnuǎn"
+        "meaningVi": "Sự chân thành của bạn giúp nhân sự mới thấy được chào đón.",
+        "zhSentence": "你的温暖让新同事感到很受欢迎。",
+        "zhSentencePinyin": "Nǐ de wēnnuǎn ràng xīn tóngshì gǎndào hěn shòu huānyíng."
       },
       "secondTrap": {
         "display": "w a r m t",
@@ -7730,16 +7738,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"yearning\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "The team shares a yearning for better tools.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "A yearning for home."
+            "type": "normal",
+            "text": "The team shares a"
+          },
+          {
+            "type": "stress",
+            "text": "yearning"
+          },
+          {
+            "type": "normal",
+            "text": "for better tools."
           }
         ],
-        "speakText": "A yearning for home.",
-        "meaning": "Nỗi nhớ mong hướng về gia đình.",
-        "zhSentence": "心中充满对家的向往。",
-        "zhSentencePinyin": "xiàngwǎng"
+        "meaningVi": "Cả nhóm cùng chung mong muốn có công cụ tốt hơn.",
+        "zhSentence": "团队都向往更高效的协作工具。",
+        "zhSentencePinyin": "Tuánduì dōu xiàngwǎng gèng gāoxiào de xiézuò gōngjù."
       },
       "secondTrap": {
         "display": "y e a r n i n",
@@ -7831,16 +7847,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"bravery\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "Thank you for the bravery to speak up.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "Respect her quiet bravery."
+            "type": "normal",
+            "text": "Thank you for the"
+          },
+          {
+            "type": "stress",
+            "text": "bravery"
+          },
+          {
+            "type": "normal",
+            "text": "to speak up."
           }
         ],
-        "speakText": "Respect her quiet bravery.",
-        "meaning": "Trân trọng sự dũng cảm thầm lặng của cô ấy.",
-        "zhSentence": "敬佩她无声的勇敢。",
-        "zhSentencePinyin": "yǒnggǎn"
+        "meaningVi": "Cảm ơn bạn đã dũng cảm lên tiếng trong buổi họp.",
+        "zhSentence": "谢谢你勇敢地在会议上提出意见。",
+        "zhSentencePinyin": "Xièxie nǐ yǒnggǎn de zài huìyì shàng tíchū yìjiàn."
       },
       "secondTrap": {
         "display": "b r a v e r",
@@ -7932,16 +7956,20 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"elegance\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "This layout balances clarity and elegance.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "Simple natural elegance."
+            "type": "normal",
+            "text": "This layout balances clarity and"
+          },
+          {
+            "type": "stress",
+            "text": "elegance."
           }
         ],
-        "speakText": "Simple natural elegance.",
-        "meaning": "Nét thanh lịch giản dị tự nhiên.",
-        "zhSentence": "简单而自然的优雅。",
-        "zhSentencePinyin": "yōuyǎ"
+        "meaningVi": "Bố cục này cân bằng giữa sự rõ ràng và nét thanh lịch.",
+        "zhSentence": "这个排版兼顾了清晰度与优雅感。",
+        "zhSentencePinyin": "Zhège páibǎn jiāngùle qīngxīdù yǔ yōuyǎ gǎn."
       },
       "secondTrap": {
         "display": "e l e g a n c",
@@ -8033,16 +8061,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"fidelity\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "Keep high fidelity to the brand guidelines.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "Fidelity to our values."
+            "type": "normal",
+            "text": "Keep high"
+          },
+          {
+            "type": "stress",
+            "text": "fidelity"
+          },
+          {
+            "type": "normal",
+            "text": "to the brand guidelines."
           }
         ],
-        "speakText": "Fidelity to our values.",
-        "meaning": "Giữ vững giá trị cốt lõi của chúng ta.",
-        "zhSentence": "坚守我们的核心价值。",
-        "zhSentencePinyin": "zhōngchéng"
+        "meaningVi": "Hãy tuân thủ sát hướng dẫn thương hiệu trong bản thiết kế.",
+        "zhSentence": "请保持对品牌规范的高度忠诚。",
+        "zhSentencePinyin": "Qǐng bǎochí duì pǐnpái guīfàn de gāodù zhōngchéng."
       },
       "secondTrap": {
         "display": "f i d e l i t",
@@ -8134,16 +8170,20 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"humility\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "Strong leaders take feedback with humility.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "Lead with humility."
+            "type": "normal",
+            "text": "Strong leaders take feedback with"
+          },
+          {
+            "type": "stress",
+            "text": "humility."
           }
         ],
-        "speakText": "Lead with humility.",
-        "meaning": "Hãy dẫn dắt bằng sự khiêm tốn.",
-        "zhSentence": "保持谦逊的态度。",
-        "zhSentencePinyin": "qiānxùn"
+        "meaningVi": "Người lãnh đạo giỏi đón nhận góp ý bằng sự khiêm tốn.",
+        "zhSentence": "优秀的领导者会以谦逊的态度接受反馈。",
+        "zhSentencePinyin": "Yōuxiù de lǐngdǎozhě huì yǐ qiānxùn de tàidù jiēshòu fǎnkuì."
       },
       "secondTrap": {
         "display": "h u m i l i t",
@@ -8235,16 +8275,20 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"jubilee\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "We celebrated our tenth-year company jubilee.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "A season of jubilee."
+            "type": "normal",
+            "text": "We celebrated our tenth-year company"
+          },
+          {
+            "type": "stress",
+            "text": "jubilee."
           }
         ],
-        "speakText": "A season of jubilee.",
-        "meaning": "Một mùa hân hoan trọn vẹn.",
-        "zhSentence": "大家一起欢庆。",
-        "zhSentencePinyin": "huānqìng"
+        "meaningVi": "Chúng tôi đã kỷ niệm lễ mừng 10 năm thành lập công ty.",
+        "zhSentence": "我们欢庆了公司成立十周年纪念。",
+        "zhSentencePinyin": "Wǒmen huānqìngle gōngsī chénglì shí zhōunián jìniàn."
       },
       "secondTrap": {
         "display": "j u b i l e",
@@ -8336,16 +8380,20 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"kinship\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "Working closely built lasting team kinship.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "We share real kinship."
+            "type": "normal",
+            "text": "Working closely built lasting team"
+          },
+          {
+            "type": "stress",
+            "text": "kinship."
           }
         ],
-        "speakText": "We share real kinship.",
-        "meaning": "Chúng tôi có sự gắn kết chân thành.",
-        "zhSentence": "彼此之间感到非常亲切。",
-        "zhSentencePinyin": "qīnqiè"
+        "meaningVi": "Sự phối hợp chặt chẽ đã tạo nên tình gắn kết bền vững trong nhóm.",
+        "zhSentence": "紧密合作让团队之间建立了亲切感。",
+        "zhSentencePinyin": "Jǐnmì hézuò ràng tuánduì zhījiān jiànlìle qīnqiè gǎn."
       },
       "secondTrap": {
         "display": "k i n s h i",
@@ -8437,16 +8485,20 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"loyalty\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "Our customers show remarkable brand loyalty.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "Loyalty builds trust."
+            "type": "normal",
+            "text": "Our customers show remarkable brand"
+          },
+          {
+            "type": "stress",
+            "text": "loyalty."
           }
         ],
-        "speakText": "Loyalty builds trust.",
-        "meaning": "Sự trung thành xây dựng niềm tin.",
-        "zhSentence": "忠诚建立信任。",
-        "zhSentencePinyin": "zhōngxīn"
+        "meaningVi": "Khách hàng của chúng ta thể hiện sự gắn bó rất cao với thương hiệu.",
+        "zhSentence": "我们的客户对品牌非常忠心。",
+        "zhSentencePinyin": "Wǒmen de kèhù duì pǐnpái fēicháng zhōngxīn."
       },
       "secondTrap": {
         "display": "l o y a l t",
@@ -8538,16 +8590,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"mercy\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "Show mercy when reviewing first-time mistakes.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "Show mercy and care."
+            "type": "normal",
+            "text": "Show"
+          },
+          {
+            "type": "stress",
+            "text": "mercy"
+          },
+          {
+            "type": "normal",
+            "text": "when reviewing first-time mistakes."
           }
         ],
-        "speakText": "Show mercy and care.",
-        "meaning": "Hãy sống bao dung và sẻ chia.",
-        "zhSentence": "心怀仁慈与关怀。",
-        "zhSentencePinyin": "réncí"
+        "meaningVi": "Hãy giữ thái độ bao dung khi xem xét sai sót lần đầu.",
+        "zhSentence": "复盘首次失误时应保持仁慈与理解。",
+        "zhSentencePinyin": "Fùpán shǒucì shīwù shí yīng bǎochí réncí yǔ lǐjiě."
       },
       "secondTrap": {
         "display": "m e r c",
@@ -8639,16 +8699,20 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"nobility\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "She handled the dispute with rare nobility.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "Nobility of character."
+            "type": "normal",
+            "text": "She handled the dispute with rare"
+          },
+          {
+            "type": "stress",
+            "text": "nobility."
           }
         ],
-        "speakText": "Nobility of character.",
-        "meaning": "Sự cao quý trong nhân cách.",
-        "zhSentence": "高尚的品格。",
-        "zhSentencePinyin": "gāoshàng"
+        "meaningVi": "Cô ấy xử lý tranh chấp một cách rất cao thượng và đàng hoàng.",
+        "zhSentence": "她以高尚的姿态化解了这次分歧。",
+        "zhSentencePinyin": "Tā yǐ gāoshàng de zītài huàjiěle zhè cì fēnqí."
       },
       "secondTrap": {
         "display": "n o b i l i t",
@@ -8740,16 +8804,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"optimism\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "His optimism kept the launch on track.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "Choose quiet optimism."
+            "type": "normal",
+            "text": "His"
+          },
+          {
+            "type": "stress",
+            "text": "optimism"
+          },
+          {
+            "type": "normal",
+            "text": "kept the launch on track."
           }
         ],
-        "speakText": "Choose quiet optimism.",
-        "meaning": "Chọn giữ tinh thần lạc quan.",
-        "zhSentence": "保持乐观的心态。",
-        "zhSentencePinyin": "lèguān"
+        "meaningVi": "Sự lạc quan của anh ấy giúp buổi ra mắt diễn ra đúng tiến độ.",
+        "zhSentence": "他的乐观态度让项目如期上线。",
+        "zhSentencePinyin": "Tā de lèguān tàidù ràng xiàngmù rúqī shàngxiàn."
       },
       "secondTrap": {
         "display": "o p t i m i s",
@@ -8841,16 +8913,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"quietude\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "Five minutes of quietude sharpens our focus.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "Morning quietude heals."
+            "type": "normal",
+            "text": "Five minutes of"
+          },
+          {
+            "type": "stress",
+            "text": "quietude"
+          },
+          {
+            "type": "normal",
+            "text": "sharpens our focus."
           }
         ],
-        "speakText": "Morning quietude heals.",
-        "meaning": "Sự tĩnh lặng buổi sớm giúp chữa lành.",
-        "zhSentence": "清晨的安静令人安心。",
-        "zhSentencePinyin": "ānjìng"
+        "meaningVi": "Năm phút yên tĩnh trước cuộc họp giúp cả nhóm tập trung hơn.",
+        "zhSentence": "会前五分钟的安静让大家更专注。",
+        "zhSentencePinyin": "Huì qián wǔ fēnzhōng de ānjìng ràng dàjiā gèng zhuānzhù."
       },
       "secondTrap": {
         "display": "q u i e t u d",
@@ -8942,16 +9022,20 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"radiance\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "The new lighting adds warmth and radiance.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "A smile full of radiance."
+            "type": "normal",
+            "text": "The new lighting adds warmth and"
+          },
+          {
+            "type": "stress",
+            "text": "radiance."
           }
         ],
-        "speakText": "A smile full of radiance.",
-        "meaning": "Nụ cười rạng rỡ tỏa sáng.",
-        "zhSentence": "笑容散发着光彩。",
-        "zhSentencePinyin": "guāngcǎi"
+        "meaningVi": "Hệ thống đèn mới giúp không gian thêm ấm áp và rạng rỡ.",
+        "zhSentence": "新灯光让展厅充满了光彩。",
+        "zhSentencePinyin": "Xīn dēngguāng ràng zhǎntīng chōngmǎnle guāngcǎi."
       },
       "secondTrap": {
         "display": "r a d i a n c",
@@ -9043,16 +9127,20 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"sincerity\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "Clients appreciate our honesty and sincerity.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "Speak with sincerity."
+            "type": "normal",
+            "text": "Clients appreciate our honesty and"
+          },
+          {
+            "type": "stress",
+            "text": "sincerity."
           }
         ],
-        "speakText": "Speak with sincerity.",
-        "meaning": "Hãy nói bằng sự chân thành.",
-        "zhSentence": "请真诚地交流。",
-        "zhSentencePinyin": "zhēnchéng"
+        "meaningVi": "Khách hàng đánh giá cao sự trung thực và chân thành của chúng ta.",
+        "zhSentence": "客户非常欣赏我们的真诚与坦率。",
+        "zhSentencePinyin": "Kèhù fēicháng xīnshǎng wǒmen de zhēnchéng yǔ tǎnshuài."
       },
       "secondTrap": {
         "display": "s i n c e r i t",
@@ -9144,16 +9232,20 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"tenacity\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "The sales team won through pure tenacity.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "Success takes tenacity."
+            "type": "normal",
+            "text": "The sales team won through pure"
+          },
+          {
+            "type": "stress",
+            "text": "tenacity."
           }
         ],
-        "speakText": "Success takes tenacity.",
-        "meaning": "Thành công cần sự bền bỉ.",
-        "zhSentence": "成功需要坚韧不拔。",
-        "zhSentencePinyin": "jiānrèn"
+        "meaningVi": "Đội kinh doanh đã chốt thành công nhờ sự bền bỉ không bỏ cuộc.",
+        "zhSentence": "销售团队凭借坚韧的毅力拿下了订单。",
+        "zhSentencePinyin": "Xiāoshòu tuánduì píngjiè jiānrèn de yìlì náxiàle dìngdān."
       },
       "secondTrap": {
         "display": "t e n a c i t",
@@ -9245,16 +9337,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"uplift\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "A quick thank-you can uplift the whole team.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "Uplift those around you."
+            "type": "normal",
+            "text": "A quick thank-you can"
+          },
+          {
+            "type": "stress",
+            "text": "uplift"
+          },
+          {
+            "type": "normal",
+            "text": "the whole team."
           }
         ],
-        "speakText": "Uplift those around you.",
-        "meaning": "Nâng đỡ tinh thần người xung quanh.",
-        "zhSentence": "互相鼓励与支持。",
-        "zhSentencePinyin": "gǔwǔ"
+        "meaningVi": "Một lời cảm ơn kịp thời có thể nâng đỡ tinh thần cả đội.",
+        "zhSentence": "一句及时的感谢能鼓舞整个团队。",
+        "zhSentencePinyin": "Yī jù jíshí de gǎnxiè néng gǔwǔ zhěnggè tuánduì."
       },
       "secondTrap": {
         "display": "u p l i f",
@@ -9346,16 +9446,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"valor\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "She showed real valor defending the deadline.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "Stand with quiet valor."
+            "type": "normal",
+            "text": "She showed real"
+          },
+          {
+            "type": "stress",
+            "text": "valor"
+          },
+          {
+            "type": "normal",
+            "text": "defending the deadline."
           }
         ],
-        "speakText": "Stand with quiet valor.",
-        "meaning": "Đứng vững với khí phách điềm tĩnh.",
-        "zhSentence": "坚定而勇敢地前行。",
-        "zhSentencePinyin": "yǒngyì"
+        "meaningVi": "Cô ấy đã giữ vững bản lĩnh khi bảo vệ mốc thời gian giao hàng.",
+        "zhSentence": "她在守住交付期限时展现了勇毅。",
+        "zhSentencePinyin": "Tā zài shǒuzhù jiāofù qīxiàn shí zhǎnxiànle yǒngyì."
       },
       "secondTrap": {
         "display": "v a l o",
@@ -9447,16 +9555,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"whimsy\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "Add a touch of whimsy to the onboarding deck.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "A touch of whimsy."
+            "type": "normal",
+            "text": "Add a touch of"
+          },
+          {
+            "type": "stress",
+            "text": "whimsy"
+          },
+          {
+            "type": "normal",
+            "text": "to the onboarding deck."
           }
         ],
-        "speakText": "A touch of whimsy.",
-        "meaning": "Một chút nét dí dỏm dễ thương.",
-        "zhSentence": "增添一点生活童趣。",
-        "zhSentencePinyin": "tóngqù"
+        "meaningVi": "Thêm một chút dí dỏm vào bộ slide chào đón nhân sự mới nhé.",
+        "zhSentence": "在入职演示文稿里加一点童趣会更生动。",
+        "zhSentencePinyin": "Zài rùzhí yǎnshì wéngǎo lǐ jiā yīdiǎn tóngqù huì gèng shēngdòng."
       },
       "secondTrap": {
         "display": "w h i m s",
@@ -9548,16 +9664,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"zenith\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "Our product reached its zenith in Q4.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "At the zenith of skill."
+            "type": "normal",
+            "text": "Our product reached its"
+          },
+          {
+            "type": "stress",
+            "text": "zenith"
+          },
+          {
+            "type": "normal",
+            "text": "in Q4."
           }
         ],
-        "speakText": "At the zenith of skill.",
-        "meaning": "Ở đỉnh cao của sự thành thạo.",
-        "zhSentence": "达到事业的巅峰。",
-        "zhSentencePinyin": "diānfēng"
+        "meaningVi": "Sản phẩm của chúng ta đạt đỉnh cao doanh số vào quý 4.",
+        "zhSentence": "我们的产品在第四季度达到了巅峰。",
+        "zhSentencePinyin": "Wǒmen de chǎnpǐn zài dì sì jìdù dádàole diānfēng."
       },
       "secondTrap": {
         "display": "z e n i t",
@@ -9649,16 +9773,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"amiable\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "She is an amiable partner to collaborate with.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "An amiable neighbor."
+            "type": "normal",
+            "text": "She is an"
+          },
+          {
+            "type": "stress",
+            "text": "amiable"
+          },
+          {
+            "type": "normal",
+            "text": "partner to collaborate with."
           }
         ],
-        "speakText": "An amiable neighbor.",
-        "meaning": "Một người hàng xóm thân thiện.",
-        "zhSentence": "他是一位和蔼的同事。",
-        "zhSentencePinyin": "hé'ǎi"
+        "meaningVi": "Cô ấy là một đối tác rất hòa nhã và dễ phối hợp.",
+        "zhSentence": "她是一位非常和蔼的合作对象。",
+        "zhSentencePinyin": "Tā shì yī wèi fēicháng hé'ǎi de hézuò duìxiàng."
       },
       "secondTrap": {
         "display": "a m i a b l",
@@ -9750,16 +9882,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"buoyant\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "Demand remained buoyant throughout the quarter.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "In a buoyant mood."
+            "type": "normal",
+            "text": "Demand remained"
+          },
+          {
+            "type": "stress",
+            "text": "buoyant"
+          },
+          {
+            "type": "normal",
+            "text": "throughout the quarter."
           }
         ],
-        "speakText": "In a buoyant mood.",
-        "meaning": "Trong tâm trạng thật phấn khởi.",
-        "zhSentence": "心情非常轻快。",
-        "zhSentencePinyin": "qīngkuài"
+        "meaningVi": "Nhu cầu thị trường giữ mức tăng tích cực suốt cả quý.",
+        "zhSentence": "本季度市场氛围始终轻快向好。",
+        "zhSentencePinyin": "Běn jìdù shìchǎng fēnwéi shǐzhōng qīngkuài xiànghǎo."
       },
       "secondTrap": {
         "display": "b u o y a n",
@@ -9851,16 +9991,20 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"dignity\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "Handle every layoff review with dignity.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "Treat everyone with dignity."
+            "type": "normal",
+            "text": "Handle every layoff review with"
+          },
+          {
+            "type": "stress",
+            "text": "dignity."
           }
         ],
-        "speakText": "Treat everyone with dignity.",
-        "meaning": "Tôn trọng phẩm giá của mọi người.",
-        "zhSentence": "尊重每个人的尊严。",
-        "zhSentencePinyin": "zūnyán"
+        "meaningVi": "Hãy xử lý mọi buổi trao đổi nhân sự một cách tôn trọng.",
+        "zhSentence": "每次人事沟通都应维护对方的尊严。",
+        "zhSentencePinyin": "Měi cì rénshì gōutōng dōu yīng wéihù duìfāng de zūnyán."
       },
       "secondTrap": {
         "display": "d i g n i t",
@@ -9952,16 +10096,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"earnest\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "We sent an earnest apology to the client.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "An earnest effort."
+            "type": "normal",
+            "text": "We sent an"
+          },
+          {
+            "type": "stress",
+            "text": "earnest"
+          },
+          {
+            "type": "normal",
+            "text": "apology to the client."
           }
         ],
-        "speakText": "An earnest effort.",
-        "meaning": "Một nỗ lực thật sự chân thành.",
-        "zhSentence": "非常诚恳的态度。",
-        "zhSentencePinyin": "chéngkěn"
+        "meaningVi": "Chúng tôi đã gửi lời xin lỗi chân thành tới khách hàng.",
+        "zhSentence": "我们向客户致以诚恳的歉意。",
+        "zhSentencePinyin": "Wǒmen xiàng kèhù zhìyǐ chéngkěn de qiànyì."
       },
       "secondTrap": {
         "display": "e a r n e s",
@@ -10053,16 +10205,20 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"fervor\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "They pitched the idea with remarkable fervor.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "Work with steady fervor."
+            "type": "normal",
+            "text": "They pitched the idea with remarkable"
+          },
+          {
+            "type": "stress",
+            "text": "fervor."
           }
         ],
-        "speakText": "Work with steady fervor.",
-        "meaning": "Làm việc với nhiệt huyết bền bỉ.",
-        "zhSentence": "保持工作热忱。",
-        "zhSentencePinyin": "rèchén"
+        "meaningVi": "Họ trình bày ý tưởng với sự nhiệt huyết rất ấn tượng.",
+        "zhSentence": "他们带着满满的热忱展示了新方案。",
+        "zhSentencePinyin": "Tāmen dàizhe mǎnmǎn de rèchén zhǎnshìle xīn fāng'àn."
       },
       "secondTrap": {
         "display": "f e r v o",
@@ -10154,16 +10310,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"genial\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "A genial manager keeps meetings relaxed.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "A genial host."
+            "type": "normal",
+            "text": "A"
+          },
+          {
+            "type": "stress",
+            "text": "genial"
+          },
+          {
+            "type": "normal",
+            "text": "manager keeps meetings relaxed."
           }
         ],
-        "speakText": "A genial host.",
-        "meaning": "Một chủ nhà vui vẻ mến khách.",
-        "zhSentence": "氛围十分亲和。",
-        "zhSentencePinyin": "qīnhé"
+        "meaningVi": "Người quản lý hòa nhã giúp các buổi họp luôn thoải mái.",
+        "zhSentence": "亲和的管理者能让会议氛围更轻松。",
+        "zhSentencePinyin": "Qīnhé de guǎnlǐzhě néng ràng huìyì fēnwéi gèng qīngsōng."
       },
       "secondTrap": {
         "display": "g e n i a",
@@ -10255,16 +10419,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"jovial\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "The offsite opened with a jovial lunch.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "A jovial conversation."
+            "type": "normal",
+            "text": "The offsite opened with a"
+          },
+          {
+            "type": "stress",
+            "text": "jovial"
+          },
+          {
+            "type": "normal",
+            "text": "lunch."
           }
         ],
-        "speakText": "A jovial conversation.",
-        "meaning": "Một cuộc trò chuyện vui vẻ.",
-        "zhSentence": "他性格非常开朗。",
-        "zhSentencePinyin": "kāilǎng"
+        "meaningVi": "Buổi teambuilding mở màn bằng một bữa trưa thật vui vẻ.",
+        "zhSentence": "团建活动在开朗愉快的午餐中开始。",
+        "zhSentencePinyin": "Tuánjiàn huódòng zài kāilǎng yúkuài de wǔcān zhōng kāishǐ."
       },
       "secondTrap": {
         "display": "j o v i a",
@@ -10356,16 +10528,20 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"aplomb\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "He answered tough board questions with aplomb.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "Answer with aplomb."
+            "type": "normal",
+            "text": "He answered tough board questions with"
+          },
+          {
+            "type": "stress",
+            "text": "aplomb."
           }
         ],
-        "speakText": "Answer with aplomb.",
-        "meaning": "Trả lời với sự tự tin điềm tĩnh.",
-        "zhSentence": "他回答得非常沉着。",
-        "zhSentencePinyin": "chénzhuó"
+        "meaningVi": "Anh ấy trả lời các câu hỏi khó từ ban lãnh đạo đầy điềm tĩnh.",
+        "zhSentence": "他沉着地回答了董事会的所有提问。",
+        "zhSentencePinyin": "Tā chénzhuó de huídále dǒngshìhuì de suǒyǒu tíwèn."
       },
       "secondTrap": {
         "display": "a p l o m",
@@ -10457,16 +10633,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"ardent\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "She is an ardent advocate for clean design.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "An ardent supporter."
+            "type": "normal",
+            "text": "She is an"
+          },
+          {
+            "type": "stress",
+            "text": "ardent"
+          },
+          {
+            "type": "normal",
+            "text": "advocate for clean design."
           }
         ],
-        "speakText": "An ardent supporter.",
-        "meaning": "Một người ủng hộ rất nhiệt thành.",
-        "zhSentence": "她是一位热切的支持者。",
-        "zhSentencePinyin": "rèqiè"
+        "meaningVi": "Cô ấy là người ủng hộ nhiệt thành cho thiết kế tối giản.",
+        "zhSentence": "她是简洁设计的最热切支持者。",
+        "zhSentencePinyin": "Tā shì jiǎnjié shèjì de zuì rèqiè zhīchízhě."
       },
       "secondTrap": {
         "display": "a r d e n",
@@ -10558,16 +10742,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"bountiful\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "Early adopters shared bountiful feedback.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "A bountiful harvest."
+            "type": "normal",
+            "text": "Early adopters shared"
+          },
+          {
+            "type": "stress",
+            "text": "bountiful"
+          },
+          {
+            "type": "normal",
+            "text": "feedback."
           }
         ],
-        "speakText": "A bountiful harvest.",
-        "meaning": "Một mùa thu hoạch dồi dào.",
-        "zhSentence": "今年获得了丰盛的收获。",
-        "zhSentencePinyin": "fēngshèng"
+        "meaningVi": "Những người dùng đầu tiên đã gửi rất nhiều phản hồi hữu ích.",
+        "zhSentence": "首批用户提供了非常丰盛的反馈。",
+        "zhSentencePinyin": "Shǒupī yònghù tígōngle fēicháng fēngshèng de fǎnkuì."
       },
       "secondTrap": {
         "display": "b o u n t i f u",
@@ -10659,16 +10851,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"caring\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "Build a caring culture that retains talent.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "A caring listener."
+            "type": "normal",
+            "text": "Build a"
+          },
+          {
+            "type": "stress",
+            "text": "caring"
+          },
+          {
+            "type": "normal",
+            "text": "culture that retains talent."
           }
         ],
-        "speakText": "A caring listener.",
-        "meaning": "Một người biết lắng nghe chu đáo.",
-        "zhSentence": "他是一个很体贴的人。",
-        "zhSentencePinyin": "tǐtiē"
+        "meaningVi": "Xây dựng văn hóa quan tâm sẽ giúp giữ chân nhân tài.",
+        "zhSentence": "营造体贴的团队文化更容易留住人才。",
+        "zhSentencePinyin": "Yíngzào tǐtiē de tuánduì wénhuà gèng róngyì liúzhù réncái."
       },
       "secondTrap": {
         "display": "c a r i n",
@@ -10760,16 +10960,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"composed\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "Stay composed during the live client demo.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "Stay composed under pressure."
+            "type": "normal",
+            "text": "Stay"
+          },
+          {
+            "type": "stress",
+            "text": "composed"
+          },
+          {
+            "type": "normal",
+            "text": "during the live client demo."
           }
         ],
-        "speakText": "Stay composed under pressure.",
-        "meaning": "Giữ vẻ điềm tĩnh dưới áp lực.",
-        "zhSentence": "在压力下保持镇定。",
-        "zhSentencePinyin": "zhèndìng"
+        "meaningVi": "Hãy giữ vẻ điềm tĩnh khi demo trực tiếp cho khách hàng.",
+        "zhSentence": "向客户现场演示时请保持镇定。",
+        "zhSentencePinyin": "Xiàng kèhù xiànchǎng yǎnshì shí qǐng bǎochí zhèndìng."
       },
       "secondTrap": {
         "display": "c o m p o s e",
@@ -10861,16 +11069,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"cordial\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "Both parties reached a cordial agreement.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "A cordial welcome."
+            "type": "normal",
+            "text": "Both parties reached a"
+          },
+          {
+            "type": "stress",
+            "text": "cordial"
+          },
+          {
+            "type": "normal",
+            "text": "agreement."
           }
         ],
-        "speakText": "A cordial welcome.",
-        "meaning": "Một lời chào đón thật niềm nở.",
-        "zhSentence": "受到热情的欢迎。",
-        "zhSentencePinyin": "rèqíng"
+        "meaningVi": "Hai bên đã đạt được thỏa thuận trong không khí thân mật.",
+        "zhSentence": "双方在热情友好的氛围中达成协议。",
+        "zhSentencePinyin": "Shuāngfāng zài rèqíng yǒuhǎo de fēnwéi zhōng dáchéng xiéyì."
       },
       "secondTrap": {
         "display": "c o r d i a",
@@ -10962,16 +11178,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"courteous\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "Always send a courteous follow-up email.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "Keep a courteous reply."
+            "type": "normal",
+            "text": "Always send a"
+          },
+          {
+            "type": "stress",
+            "text": "courteous"
+          },
+          {
+            "type": "normal",
+            "text": "follow-up email."
           }
         ],
-        "speakText": "Keep a courteous reply.",
-        "meaning": "Giữ lời phản hồi thật nhã nhặn.",
-        "zhSentence": "请保持礼貌的回复。",
-        "zhSentencePinyin": "lǐmào"
+        "meaningVi": "Luôn gửi một email theo dõi thật lịch sự sau buổi họp.",
+        "zhSentence": "会后请记得发送一封礼貌的跟进邮件。",
+        "zhSentencePinyin": "Huì hòu qǐng jìdé fāsòng yī fēng lǐmào de gēnjìn yóujiàn."
       },
       "secondTrap": {
         "display": "c o u r t e o u",
@@ -11063,16 +11287,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"decisive\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "We need a decisive call on the budget.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "Take decisive action."
+            "type": "normal",
+            "text": "We need a"
+          },
+          {
+            "type": "stress",
+            "text": "decisive"
+          },
+          {
+            "type": "normal",
+            "text": "call on the budget."
           }
         ],
-        "speakText": "Take decisive action.",
-        "meaning": "Hành động thật quyết đoán.",
-        "zhSentence": "采取果断的行动。",
-        "zhSentencePinyin": "guǒduàn"
+        "meaningVi": "Chúng ta cần một quyết định dứt khoát về ngân sách.",
+        "zhSentence": "我们需要在预算问题上做出果断决定。",
+        "zhSentencePinyin": "Wǒmen xūyào zài yùsuàn wèntí shàng zuòchū guǒduàn juédìng."
       },
       "secondTrap": {
         "display": "d e c i s i v",
@@ -11164,16 +11396,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"devoted\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "She is a devoted lead on this project.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "A devoted mentor."
+            "type": "normal",
+            "text": "She is a"
+          },
+          {
+            "type": "stress",
+            "text": "devoted"
+          },
+          {
+            "type": "normal",
+            "text": "lead on this project."
           }
         ],
-        "speakText": "A devoted mentor.",
-        "meaning": "Một người hướng dẫn tận tụy.",
-        "zhSentence": "他是一位忠实的导师。",
-        "zhSentencePinyin": "zhōngshí"
+        "meaningVi": "Cô ấy là trưởng nhóm rất tận tụy với dự án này.",
+        "zhSentence": "她是这个项目非常忠实可靠的负责人。",
+        "zhSentencePinyin": "Tā shì zhège xiàngmù fēicháng zhōngshí kěkào de fùzérén."
       },
       "secondTrap": {
         "display": "d e v o t e",
@@ -11265,16 +11505,20 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"diligent\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "Diligent testing caught the bug early.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "A diligent team member."
+            "type": "stress",
+            "text": "Diligent"
+          },
+          {
+            "type": "normal",
+            "text": "testing caught the bug early."
           }
         ],
-        "speakText": "A diligent team member.",
-        "meaning": "Một thành viên làm việc rất chăm chỉ.",
-        "zhSentence": "她工作非常勤奋。",
-        "zhSentencePinyin": "qínfèn"
+        "meaningVi": "Việc kiểm thử cẩn thận đã giúp phát hiện lỗi sớm.",
+        "zhSentence": "勤奋细致的测试让我们提前发现了问题。",
+        "zhSentencePinyin": "Qínfèn xìzhì de cèshì ràng wǒmen tíqián fāxiànle wèntí."
       },
       "secondTrap": {
         "display": "d i l i g e n",
@@ -11366,16 +11610,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"forgiving\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "A forgiving schedule reduces team burnout.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "A forgiving spirit."
+            "type": "normal",
+            "text": "A"
+          },
+          {
+            "type": "stress",
+            "text": "forgiving"
+          },
+          {
+            "type": "normal",
+            "text": "schedule reduces team burnout."
           }
         ],
-        "speakText": "A forgiving spirit.",
-        "meaning": "Một tinh thần rộng lượng vị tha.",
-        "zhSentence": "保持宽容的心态。",
-        "zhSentencePinyin": "kuānróng"
+        "meaningVi": "Lịch trình linh hoạt, dễ thở giúp giảm áp lực cho cả nhóm.",
+        "zhSentence": "宽容合理的排期能减轻团队压力。",
+        "zhSentencePinyin": "Kuānróng hélǐ de páiqī néng jiǎnqīng tuánduì yālì."
       },
       "secondTrap": {
         "display": "f o r g i v i n",
@@ -11467,16 +11719,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"forthright\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "Clients value a forthright status update.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "Give a forthright answer."
+            "type": "normal",
+            "text": "Clients value a"
+          },
+          {
+            "type": "stress",
+            "text": "forthright"
+          },
+          {
+            "type": "normal",
+            "text": "status update."
           }
         ],
-        "speakText": "Give a forthright answer.",
-        "meaning": "Đưa ra câu trả lời thẳng thắn.",
-        "zhSentence": "请给出直率的回答。",
-        "zhSentencePinyin": "zhíshuài"
+        "meaningVi": "Khách hàng trân trọng những bản cập nhật tiến độ thẳng thắn.",
+        "zhSentence": "客户非常看重直率透明的进度汇报。",
+        "zhSentencePinyin": "Kèhù fēicháng kànzhòng zhíshuài tòumíng de jìndù huìbào."
       },
       "secondTrap": {
         "display": "f o r t h r i g h",
@@ -11568,16 +11828,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"gallant\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "They made a gallant effort to meet launch day.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "A gallant gesture."
+            "type": "normal",
+            "text": "They made a"
+          },
+          {
+            "type": "stress",
+            "text": "gallant"
+          },
+          {
+            "type": "normal",
+            "text": "effort to meet launch day."
           }
         ],
-        "speakText": "A gallant gesture.",
-        "meaning": "Một cử chỉ thật lịch thiệp hào hiệp.",
-        "zhSentence": "非常绅士的举动。",
-        "zhSentencePinyin": "yīngyǒng"
+        "meaningVi": "Họ đã nỗ lực hết mình để kịp ngày ra mắt sản phẩm.",
+        "zhSentence": "大家英勇地顶住压力赶上了上线日。",
+        "zhSentencePinyin": "Dàjiā yīngyǒng de dǐngzhù yālì gǎnshàngle shàngxiàn rì."
       },
       "secondTrap": {
         "display": "g a l l a n",
@@ -11669,16 +11937,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"grounded\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "Keep every roadmap decision grounded in data.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "Stay grounded every day."
+            "type": "normal",
+            "text": "Keep every roadmap decision"
+          },
+          {
+            "type": "stress",
+            "text": "grounded"
+          },
+          {
+            "type": "normal",
+            "text": "in data."
           }
         ],
-        "speakText": "Stay grounded every day.",
-        "meaning": "Luôn giữ tâm thế vững chãi thực tế.",
-        "zhSentence": "做人做事都要踏实。",
-        "zhSentencePinyin": "tāshi"
+        "meaningVi": "Hãy để mọi quyết định lộ trình luôn dựa trên dữ liệu thực tế.",
+        "zhSentence": "让每个规划决策都踏实建立在数据之上。",
+        "zhSentencePinyin": "Ràng měi gè guīhuà juécè dōu tāshi jiànlì zài shùjù zhīshàng."
       },
       "secondTrap": {
         "display": "g r o u n d e",
@@ -11770,16 +12046,24 @@
       ],
       "trapQuestion": "Tìm bản thiết kế \"inventive\" bị SAI CHÍNH TẢ:",
       "office": {
-        "chunks": [
+        "speakText": "Her inventive pitch won the design sprint.",
+        "enChunks": [
           {
-            "type": "fast",
-            "text": "An inventive solution."
+            "type": "normal",
+            "text": "Her"
+          },
+          {
+            "type": "stress",
+            "text": "inventive"
+          },
+          {
+            "type": "normal",
+            "text": "pitch won the design sprint."
           }
         ],
-        "speakText": "An inventive solution.",
-        "meaning": "Một giải pháp đầy sáng tạo.",
-        "zhSentence": "很有创意的想法。",
-        "zhSentencePinyin": "yǒu chuàngyì"
+        "meaningVi": "Ý tưởng sáng tạo của cô ấy đã thắng giải buổi thi thiết kế.",
+        "zhSentence": "她有创意的提案赢得了设计冲刺。",
+        "zhSentencePinyin": "Tā yǒu chuàngyì de tí'àn yíngdéle shèjì chōngcì."
       },
       "secondTrap": {
         "display": "i n v e n t i v",
