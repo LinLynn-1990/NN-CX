@@ -3657,7 +3657,7 @@
       <!-- Multi-Level Review & Single Toggle Show/Hide Bar (h6) -->
       <div id="nbLevelActionRow" class="flex items-center justify-between gap-2 mb-2.5 shrink-0">
         <div class="flex items-center gap-1.5">
-          <button id="btnNbMultiReview" type="button" class="theme-solid-btn px-3 py-1.5 rounded-lg text-[11.5px] font-bold transition-all cursor-pointer shadow-sm">Chọn nhiều MỨC</button>
+          <button id="btnNbMultiReview" type="button" class="theme-solid-btn px-3 py-1.5 rounded-full text-[11.5px] font-bold transition-all cursor-pointer shadow-sm">Chọn nhiều MỨC</button>
           <button id="btnNbConfirmMultiReview" type="button" class="hidden px-3 py-1.5 rounded-lg text-[11.5px] font-extrabold border transition-all cursor-pointer" style="background-color: var(--theme-accent-bg); color: var(--theme-accent-text); border-color: var(--theme-accent-border);">OK</button>
         </div>
         <button id="btnNbToggleAllLevels" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[11.5px] font-semibold bg-white/5 hover:bg-white/10 text-slate-200 border border-white/15 transition-all cursor-pointer">
@@ -3667,7 +3667,7 @@
       </div>
 
       <!-- Ruled Notebook List -->
-      <div id="savedWordsList" class="flex-1 min-h-[210px] max-h-[390px] overflow-y-auto rounded-2xl bg-black/30 border border-white/10 divide-y divide-white/10 mb-3 shrink-0"></div>
+      <div id="savedWordsList" class="flex-1 min-h-[210px] max-h-[390px] overflow-y-auto overflow-x-hidden rounded-2xl bg-black/30 border border-white/10 divide-y divide-white/10 mb-3 shrink-0"></div>
 
       <!-- Collapsible Sync & Backup Section -->
       <div class="rounded-2xl bg-white/[0.03] border border-white/10 shrink-0 overflow-hidden">
@@ -4662,7 +4662,7 @@
 
     function getLevelThreshold(lvl) {
       // Mức 1: 50 từ, Mức 2+: mỗi mức 100 từ (150, 250, 350, ...)
-      return lvl <= 1 ? 50 : 50 + (lvl - 1) * 100;
+      return lvl * 100;
     }
 
     function computeLevelProgress(learnedCount) {

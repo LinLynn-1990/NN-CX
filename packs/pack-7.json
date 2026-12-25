@@ -116,6 +116,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "习惯",
+          "color": "#fb7185",
+          "note": "1. 习惯"
+        },
+        {
+          "text": "xíguàn",
+          "color": "#fbbf24",
+          "note": "2. xíguàn"
+        }
       ]
     },
     {
@@ -232,6 +244,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "日常",
+          "color": "#fb7185",
+          "note": "1. 日常"
+        },
+        {
+          "text": "rìcháng",
+          "color": "#fbbf24",
+          "note": "2. rìcháng"
         }
       ]
     },
@@ -350,6 +374,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "仪式",
+          "color": "#fb7185",
+          "note": "1. 仪式"
+        },
+        {
+          "text": "yíshì",
+          "color": "#fbbf24",
+          "note": "2. yíshì"
+        }
       ]
     },
     {
@@ -466,6 +502,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "自律",
+          "color": "#fb7185",
+          "note": "1. 自律"
+        },
+        {
+          "text": "zìlǜ",
+          "color": "#fbbf24",
+          "note": "2. zìlǜ"
         }
       ]
     },
@@ -584,6 +632,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "练习",
+          "color": "#fb7185",
+          "note": "1. 练习"
+        },
+        {
+          "text": "liànxí",
+          "color": "#fbbf24",
+          "note": "2. liànxí"
+        }
       ]
     },
     {
@@ -700,6 +760,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "排练",
+          "color": "#fb7185",
+          "note": "1. 排练"
+        },
+        {
+          "text": "páiliàn",
+          "color": "#fbbf24",
+          "note": "2. páiliàn"
         }
       ]
     },
@@ -818,6 +890,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "培养",
+          "color": "#fb7185",
+          "note": "1. 培养"
+        },
+        {
+          "text": "péiyǎng",
+          "color": "#fbbf24",
+          "note": "2. péiyǎng"
+        }
       ]
     },
     {
@@ -934,6 +1018,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "滋养",
+          "color": "#fb7185",
+          "note": "1. 滋养"
+        },
+        {
+          "text": "zīyǎng",
+          "color": "#fbbf24",
+          "note": "2. zīyǎng"
         }
       ]
     },
@@ -1052,6 +1148,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "承诺",
+          "color": "#fb7185",
+          "note": "1. 承诺"
+        },
+        {
+          "text": "chéngnuò",
+          "color": "#fbbf24",
+          "note": "2. chéngnuò"
+        }
       ]
     },
     {
@@ -1168,6 +1276,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "坚持",
+          "color": "#fb7185",
+          "note": "1. 坚持"
+        },
+        {
+          "text": "jiānchí",
+          "color": "#fbbf24",
+          "note": "2. jiānchí"
         }
       ]
     },
@@ -1286,6 +1406,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "忍耐",
+          "color": "#fb7185",
+          "note": "1. 忍耐"
+        },
+        {
+          "text": "rěnnài",
+          "color": "#fbbf24",
+          "note": "2. rěnnài"
+        }
       ]
     },
     {
@@ -1402,6 +1534,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "克服",
+          "color": "#fb7185",
+          "note": "1. 克服"
+        },
+        {
+          "text": "kèfú",
+          "color": "#fbbf24",
+          "note": "2. kèfú"
         }
       ]
     },
@@ -1520,6 +1664,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "蜕变",
+          "color": "#fb7185",
+          "note": "1. 蜕变"
+        },
+        {
+          "text": "tuìbiàn",
+          "color": "#fbbf24",
+          "note": "2. tuìbiàn"
+        }
       ]
     },
     {
@@ -1636,6 +1792,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "演变",
+          "color": "#fb7185",
+          "note": "1. 演变"
+        },
+        {
+          "text": "yǎnbiàn",
+          "color": "#fbbf24",
+          "note": "2. yǎnbiàn"
         }
       ]
     },
@@ -1754,6 +1922,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "蓬勃",
+          "color": "#fb7185",
+          "note": "1. 蓬勃"
+        },
+        {
+          "text": "péngbó",
+          "color": "#fbbf24",
+          "note": "2. péngbó"
+        }
       ]
     },
     {
@@ -1870,6 +2050,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "兴旺",
+          "color": "#fb7185",
+          "note": "1. 兴旺"
+        },
+        {
+          "text": "xīngwàng",
+          "color": "#fbbf24",
+          "note": "2. xīngwàng"
         }
       ]
     },
@@ -1988,6 +2180,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "扩展",
+          "color": "#fb7185",
+          "note": "1. 扩展"
+        },
+        {
+          "text": "kuòzhǎn",
+          "color": "#fbbf24",
+          "note": "2. kuòzhǎn"
+        }
       ]
     },
     {
@@ -2104,6 +2308,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "加深",
+          "color": "#fb7185",
+          "note": "1. 加深"
+        },
+        {
+          "text": "jiāshēn",
+          "color": "#fbbf24",
+          "note": "2. jiāshēn"
         }
       ]
     },
@@ -2222,6 +2438,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "磨砺",
+          "color": "#fb7185",
+          "note": "1. 磨砺"
+        },
+        {
+          "text": "mólì",
+          "color": "#fbbf24",
+          "note": "2. mólì"
+        }
       ]
     },
     {
@@ -2338,6 +2566,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "打磨",
+          "color": "#fb7185",
+          "note": "1. 打磨"
+        },
+        {
+          "text": "dǎmó",
+          "color": "#fbbf24",
+          "note": "2. dǎmó"
         }
       ]
     },
@@ -2456,6 +2696,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "简化",
+          "color": "#fb7185",
+          "note": "1. 简化"
+        },
+        {
+          "text": "jiǎnhuà",
+          "color": "#fbbf24",
+          "note": "2. jiǎnhuà"
+        }
       ]
     },
     {
@@ -2572,6 +2824,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "断舍离",
+          "color": "#fb7185",
+          "note": "1. 断舍离"
+        },
+        {
+          "text": "duànshělí",
+          "color": "#fbbf24",
+          "note": "2. duànshělí"
         }
       ]
     },
@@ -2690,6 +2954,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "整理",
+          "color": "#fb7185",
+          "note": "1. 整理"
+        },
+        {
+          "text": "zhěnglǐ",
+          "color": "#fbbf24",
+          "note": "2. zhěnglǐ"
+        }
       ]
     },
     {
@@ -2806,6 +3082,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "安排",
+          "color": "#fb7185",
+          "note": "1. 安排"
+        },
+        {
+          "text": "ānpái",
+          "color": "#fbbf24",
+          "note": "2. ānpái"
         }
       ]
     },
@@ -2924,6 +3212,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "停顿",
+          "color": "#fb7185",
+          "note": "1. 停顿"
+        },
+        {
+          "text": "tíngdùn",
+          "color": "#fbbf24",
+          "note": "2. tíngdùn"
+        }
       ]
     },
     {
@@ -3040,6 +3340,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "反思",
+          "color": "#fb7185",
+          "note": "1. 反思"
+        },
+        {
+          "text": "fǎnsī",
+          "color": "#fbbf24",
+          "note": "2. fǎnsī"
         }
       ]
     },
@@ -3158,6 +3470,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "观察",
+          "color": "#fb7185",
+          "note": "1. 观察"
+        },
+        {
+          "text": "guānchá",
+          "color": "#fbbf24",
+          "note": "2. guānchá"
+        }
       ]
     },
     {
@@ -3274,6 +3598,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "倾听",
+          "color": "#fb7185",
+          "note": "1. 倾听"
+        },
+        {
+          "text": "qīngtīng",
+          "color": "#fbbf24",
+          "note": "2. qīngtīng"
         }
       ]
     },
@@ -3392,6 +3728,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "表达",
+          "color": "#fb7185",
+          "note": "1. 表达"
+        },
+        {
+          "text": "biǎodá",
+          "color": "#fbbf24",
+          "note": "2. biǎodá"
+        }
       ]
     },
     {
@@ -3508,6 +3856,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "连接",
+          "color": "#fb7185",
+          "note": "1. 连接"
+        },
+        {
+          "text": "liánjiē",
+          "color": "#fbbf24",
+          "note": "2. liánjiē"
         }
       ]
     },
@@ -3626,6 +3986,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "分享",
+          "color": "#fb7185",
+          "note": "1. 分享"
+        },
+        {
+          "text": "fēnxiǎng",
+          "color": "#fbbf24",
+          "note": "2. fēnxiǎng"
+        }
       ]
     },
     {
@@ -3742,6 +4114,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "贡献",
+          "color": "#fb7185",
+          "note": "1. 贡献"
+        },
+        {
+          "text": "gòngxiàn",
+          "color": "#fbbf24",
+          "note": "2. gòngxiàn"
         }
       ]
     },
@@ -3860,6 +4244,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "探索",
+          "color": "#fb7185",
+          "note": "1. 探索"
+        },
+        {
+          "text": "tànsuǒ",
+          "color": "#fbbf24",
+          "note": "2. tànsuǒ"
+        }
       ]
     },
     {
@@ -3976,6 +4372,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "发现",
+          "color": "#fb7185",
+          "note": "1. 发现"
+        },
+        {
+          "text": "fāxiàn",
+          "color": "#fbbf24",
+          "note": "2. fāxiàn"
         }
       ]
     },
@@ -4094,6 +4502,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "尝试",
+          "color": "#fb7185",
+          "note": "1. 尝试"
+        },
+        {
+          "text": "chángshì",
+          "color": "#fbbf24",
+          "note": "2. chángshì"
+        }
       ]
     },
     {
@@ -4210,6 +4630,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "学习",
+          "color": "#fb7185",
+          "note": "1. 学习"
+        },
+        {
+          "text": "xuéxí",
+          "color": "#fbbf24",
+          "note": "2. xuéxí"
         }
       ]
     },
@@ -4328,6 +4760,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "吸收",
+          "color": "#fb7185",
+          "note": "1. 吸收"
+        },
+        {
+          "text": "xīshōu",
+          "color": "#fbbf24",
+          "note": "2. xīshōu"
+        }
       ]
     },
     {
@@ -4444,6 +4888,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "掌握",
+          "color": "#fb7185",
+          "note": "1. 掌握"
+        },
+        {
+          "text": "zhǎngwò",
+          "color": "#fbbf24",
+          "note": "2. zhǎngwò"
         }
       ]
     },
@@ -4562,6 +5018,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "达成",
+          "color": "#fb7185",
+          "note": "1. 达成"
+        },
+        {
+          "text": "dáchéng",
+          "color": "#fbbf24",
+          "note": "2. dáchéng"
+        }
       ]
     },
     {
@@ -4678,6 +5146,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "完成",
+          "color": "#fb7185",
+          "note": "1. 完成"
+        },
+        {
+          "text": "wánchéng",
+          "color": "#fbbf24",
+          "note": "2. wánchéng"
         }
       ]
     },
@@ -4796,6 +5276,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "庆祝",
+          "color": "#fb7185",
+          "note": "1. 庆祝"
+        },
+        {
+          "text": "qìngzhù",
+          "color": "#fbbf24",
+          "note": "2. qìngzhù"
+        }
       ]
     },
     {
@@ -4912,6 +5404,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "珍惜",
+          "color": "#fb7185",
+          "note": "1. 珍惜"
+        },
+        {
+          "text": "zhēnxī",
+          "color": "#fbbf24",
+          "note": "2. zhēnxī"
         }
       ]
     },
@@ -5030,6 +5534,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "原谅",
+          "color": "#fb7185",
+          "note": "1. 原谅"
+        },
+        {
+          "text": "yuánliàng",
+          "color": "#fbbf24",
+          "note": "2. yuánliàng"
+        }
       ]
     },
     {
@@ -5146,6 +5662,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "释放",
+          "color": "#fb7185",
+          "note": "1. 释放"
+        },
+        {
+          "text": "shìfàng",
+          "color": "#fbbf24",
+          "note": "2. shìfàng"
         }
       ]
     },
@@ -5264,6 +5792,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "接受",
+          "color": "#fb7185",
+          "note": "1. 接受"
+        },
+        {
+          "text": "jiēshòu",
+          "color": "#fbbf24",
+          "note": "2. jiēshòu"
+        }
       ]
     },
     {
@@ -5380,6 +5920,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "拥抱",
+          "color": "#fb7185",
+          "note": "1. 拥抱"
+        },
+        {
+          "text": "yōngbào",
+          "color": "#fbbf24",
+          "note": "2. yōngbào"
         }
       ]
     },
@@ -5498,6 +6050,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "更新",
+          "color": "#fb7185",
+          "note": "1. 更新"
+        },
+        {
+          "text": "gēngxīn",
+          "color": "#fbbf24",
+          "note": "2. gēngxīn"
+        }
       ]
     },
     {
@@ -5614,6 +6178,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "恢复",
+          "color": "#fb7185",
+          "note": "1. 恢复"
+        },
+        {
+          "text": "huīfù",
+          "color": "#fbbf24",
+          "note": "2. huīfù"
         }
       ]
     },
@@ -5732,6 +6308,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "充电",
+          "color": "#fb7185",
+          "note": "1. 充电"
+        },
+        {
+          "text": "chōngdiàn",
+          "color": "#fbbf24",
+          "note": "2. chōngdiàn"
+        }
       ]
     },
     {
@@ -5848,6 +6436,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "平衡",
+          "color": "#fb7185",
+          "note": "1. 平衡"
+        },
+        {
+          "text": "pínghéng",
+          "color": "#fbbf24",
+          "note": "2. pínghéng"
         }
       ]
     },
@@ -5966,6 +6566,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "姿态",
+          "color": "#fb7185",
+          "note": "1. 姿态"
+        },
+        {
+          "text": "zītài",
+          "color": "#fbbf24",
+          "note": "2. zītài"
+        }
       ]
     },
     {
@@ -6082,6 +6694,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "呼吸",
+          "color": "#fb7185",
+          "note": "1. 呼吸"
+        },
+        {
+          "text": "hūxī",
+          "color": "#fbbf24",
+          "note": "2. hūxī"
         }
       ]
     },
@@ -6200,6 +6824,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "律动",
+          "color": "#fb7185",
+          "note": "1. 律动"
+        },
+        {
+          "text": "lǜdòng",
+          "color": "#fbbf24",
+          "note": "2. lǜdòng"
+        }
       ]
     },
     {
@@ -6316,6 +6952,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "势头",
+          "color": "#fb7185",
+          "note": "1. 势头"
+        },
+        {
+          "text": "shìtóu",
+          "color": "#fbbf24",
+          "note": "2. shìtóu"
         }
       ]
     },
@@ -6434,6 +7082,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "进步",
+          "color": "#fb7185",
+          "note": "1. 进步"
+        },
+        {
+          "text": "jìnbù",
+          "color": "#fbbf24",
+          "note": "2. jìnbù"
+        }
       ]
     },
     {
@@ -6550,6 +7210,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "旅程",
+          "color": "#fb7185",
+          "note": "1. 旅程"
+        },
+        {
+          "text": "lǚchéng",
+          "color": "#fbbf24",
+          "note": "2. lǚchéng"
         }
       ]
     },
@@ -6668,6 +7340,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "道路",
+          "color": "#fb7185",
+          "note": "1. 道路"
+        },
+        {
+          "text": "dàolù",
+          "color": "#fbbf24",
+          "note": "2. dàolù"
+        }
       ]
     },
     {
@@ -6784,6 +7468,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "脚步",
+          "color": "#fb7185",
+          "note": "1. 脚步"
+        },
+        {
+          "text": "jiǎobù",
+          "color": "#fbbf24",
+          "note": "2. jiǎobù"
         }
       ]
     },
@@ -6902,6 +7598,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "方向",
+          "color": "#fb7185",
+          "note": "1. 方向"
+        },
+        {
+          "text": "fāngxiàng",
+          "color": "#fbbf24",
+          "note": "2. fāngxiàng"
+        }
       ]
     },
     {
@@ -7018,6 +7726,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "目的",
+          "color": "#fb7185",
+          "note": "1. 目的"
+        },
+        {
+          "text": "mùdì",
+          "color": "#fbbf24",
+          "note": "2. mùdì"
         }
       ]
     },
@@ -7136,6 +7856,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "初心",
+          "color": "#fb7185",
+          "note": "1. 初心"
+        },
+        {
+          "text": "chūxīn",
+          "color": "#fbbf24",
+          "note": "2. chūxīn"
+        }
       ]
     },
     {
@@ -7252,6 +7984,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "心态",
+          "color": "#fb7185",
+          "note": "1. 心态"
+        },
+        {
+          "text": "xīntài",
+          "color": "#fbbf24",
+          "note": "2. xīntài"
         }
       ]
     },
@@ -7370,6 +8114,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "态度",
+          "color": "#fb7185",
+          "note": "1. 态度"
+        },
+        {
+          "text": "tàidù",
+          "color": "#fbbf24",
+          "note": "2. tàidù"
+        }
       ]
     },
     {
@@ -7486,6 +8242,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "品格",
+          "color": "#fb7185",
+          "note": "1. 品格"
+        },
+        {
+          "text": "pǐngé",
+          "color": "#fbbf24",
+          "note": "2. pǐngé"
         }
       ]
     },
@@ -7604,6 +8372,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "美德",
+          "color": "#fb7185",
+          "note": "1. 美德"
+        },
+        {
+          "text": "měidé",
+          "color": "#fbbf24",
+          "note": "2. měidé"
+        }
       ]
     },
     {
@@ -7720,6 +8500,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "正直",
+          "color": "#fb7185",
+          "note": "1. 正直"
+        },
+        {
+          "text": "zhèngzhí",
+          "color": "#fbbf24",
+          "note": "2. zhèngzhí"
         }
       ]
     },
@@ -7838,6 +8630,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "诚实",
+          "color": "#fb7185",
+          "note": "1. 诚实"
+        },
+        {
+          "text": "chéngshí",
+          "color": "#fbbf24",
+          "note": "2. chéngshí"
+        }
       ]
     },
     {
@@ -7954,6 +8758,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "可靠",
+          "color": "#fb7185",
+          "note": "1. 可靠"
+        },
+        {
+          "text": "kěkào",
+          "color": "#fbbf24",
+          "note": "2. kěkào"
         }
       ]
     },
@@ -8072,6 +8888,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "一贯",
+          "color": "#fb7185",
+          "note": "1. 一贯"
+        },
+        {
+          "text": "yīguàn",
+          "color": "#fbbf24",
+          "note": "2. yīguàn"
+        }
       ]
     },
     {
@@ -8188,6 +9016,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "耐心",
+          "color": "#fb7185",
+          "note": "1. 耐心"
+        },
+        {
+          "text": "nàixīn",
+          "color": "#fbbf24",
+          "note": "2. nàixīn"
         }
       ]
     },
@@ -8306,6 +9146,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "好奇",
+          "color": "#fb7185",
+          "note": "1. 好奇"
+        },
+        {
+          "text": "hàoqí",
+          "color": "#fbbf24",
+          "note": "2. hàoqí"
+        }
       ]
     },
     {
@@ -8422,6 +9274,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "惊奇",
+          "color": "#fb7185",
+          "note": "1. 惊奇"
+        },
+        {
+          "text": "jīngqí",
+          "color": "#fbbf24",
+          "note": "2. jīngqí"
         }
       ]
     },
@@ -8540,6 +9404,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "觉察",
+          "color": "#fb7185",
+          "note": "1. 觉察"
+        },
+        {
+          "text": "juéchá",
+          "color": "#fbbf24",
+          "note": "2. juéchá"
+        }
       ]
     },
     {
@@ -8657,6 +9533,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "临在",
+          "color": "#fb7185",
+          "note": "1. 临在"
+        },
+        {
+          "text": "línzài",
+          "color": "#fbbf24",
+          "note": "2. línzài"
+        }
       ]
     },
     {
@@ -8769,6 +9657,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "沉着",
+          "color": "#fb7185",
+          "note": "1. 沉着"
+        },
+        {
+          "text": "chénzhuó",
+          "color": "#fbbf24",
+          "note": "2. chénzhuó"
         }
       ]
     },
@@ -8887,6 +9787,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "力量",
+          "color": "#fb7185",
+          "note": "1. 力量"
+        },
+        {
+          "text": "lìliàng",
+          "color": "#fbbf24",
+          "note": "2. lìliàng"
+        }
       ]
     },
     {
@@ -9003,6 +9915,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "勇气",
+          "color": "#fb7185",
+          "note": "1. 勇气"
+        },
+        {
+          "text": "yǒngqì",
+          "color": "#fbbf24",
+          "note": "2. yǒngqì"
         }
       ]
     },
@@ -9121,6 +10045,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "自信",
+          "color": "#fb7185",
+          "note": "1. 自信"
+        },
+        {
+          "text": "zìxìn",
+          "color": "#fbbf24",
+          "note": "2. zìxìn"
+        }
       ]
     },
     {
@@ -9237,6 +10173,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "自由",
+          "color": "#fb7185",
+          "note": "1. 自由"
+        },
+        {
+          "text": "zìyóu",
+          "color": "#fbbf24",
+          "note": "2. zìyóu"
         }
       ]
     },
@@ -9355,6 +10303,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "成长",
+          "color": "#fb7185",
+          "note": "1. 成长"
+        },
+        {
+          "text": "chéngzhǎng",
+          "color": "#fbbf24",
+          "note": "2. chéngzhǎng"
+        }
       ]
     },
     {
@@ -9471,6 +10431,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "伸展",
+          "color": "#fb7185",
+          "note": "1. 伸展"
+        },
+        {
+          "text": "shēnzhǎn",
+          "color": "#fbbf24",
+          "note": "2. shēnzhǎn"
         }
       ]
     },
@@ -9589,6 +10561,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "攀登",
+          "color": "#fb7185",
+          "note": "1. 攀登"
+        },
+        {
+          "text": "pāndēng",
+          "color": "#fbbf24",
+          "note": "2. pāndēng"
+        }
       ]
     },
     {
@@ -9705,6 +10689,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "打造",
+          "color": "#fb7185",
+          "note": "1. 打造"
+        },
+        {
+          "text": "dǎzào",
+          "color": "#fbbf24",
+          "note": "2. dǎzào"
         }
       ]
     },
@@ -9823,6 +10819,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "塑造",
+          "color": "#fb7185",
+          "note": "1. 塑造"
+        },
+        {
+          "text": "sùzào",
+          "color": "#fbbf24",
+          "note": "2. sùzào"
+        }
       ]
     },
     {
@@ -9939,6 +10947,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "引导",
+          "color": "#fb7185",
+          "note": "1. 引导"
+        },
+        {
+          "text": "yǐndǎo",
+          "color": "#fbbf24",
+          "note": "2. yǐndǎo"
         }
       ]
     },
@@ -10057,6 +11077,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "支持",
+          "color": "#fb7185",
+          "note": "1. 支持"
+        },
+        {
+          "text": "zhīchí",
+          "color": "#fbbf24",
+          "note": "2. zhīchí"
+        }
       ]
     },
     {
@@ -10173,6 +11205,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "鼓励",
+          "color": "#fb7185",
+          "note": "1. 鼓励"
+        },
+        {
+          "text": "gǔlì",
+          "color": "#fbbf24",
+          "note": "2. gǔlì"
         }
       ]
     },
@@ -10291,6 +11335,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "启发",
+          "color": "#fb7185",
+          "note": "1. 启发"
+        },
+        {
+          "text": "qǐfā",
+          "color": "#fbbf24",
+          "note": "2. qǐfā"
+        }
       ]
     },
     {
@@ -10407,6 +11463,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "保护",
+          "color": "#fb7185",
+          "note": "1. 保护"
+        },
+        {
+          "text": "bǎohù",
+          "color": "#fbbf24",
+          "note": "2. bǎohù"
         }
       ]
     },
@@ -10525,6 +11593,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "保存",
+          "color": "#fb7185",
+          "note": "1. 保存"
+        },
+        {
+          "text": "bǎocún",
+          "color": "#fbbf24",
+          "note": "2. bǎocún"
+        }
       ]
     },
     {
@@ -10641,6 +11721,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "维持",
+          "color": "#fb7185",
+          "note": "1. 维持"
+        },
+        {
+          "text": "wéichí",
+          "color": "#fbbf24",
+          "note": "2. wéichí"
         }
       ]
     },
@@ -10759,6 +11851,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "改善",
+          "color": "#fb7185",
+          "note": "1. 改善"
+        },
+        {
+          "text": "gǎishàn",
+          "color": "#fbbf24",
+          "note": "2. gǎishàn"
+        }
       ]
     },
     {
@@ -10875,6 +11979,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "衡量",
+          "color": "#fb7185",
+          "note": "1. 衡量"
+        },
+        {
+          "text": "héngliáng",
+          "color": "#fbbf24",
+          "note": "2. héngliáng"
         }
       ]
     },
@@ -10993,6 +12109,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "调整",
+          "color": "#fb7185",
+          "note": "1. 调整"
+        },
+        {
+          "text": "tiáozhěng",
+          "color": "#fbbf24",
+          "note": "2. tiáozhěng"
+        }
       ]
     },
     {
@@ -11109,6 +12237,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "准备",
+          "color": "#fb7185",
+          "note": "1. 准备"
+        },
+        {
+          "text": "zhǔnbèi",
+          "color": "#fbbf24",
+          "note": "2. zhǔnbèi"
         }
       ]
     },
@@ -11227,6 +12367,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "开始",
+          "color": "#fb7185",
+          "note": "1. 开始"
+        },
+        {
+          "text": "kāishǐ",
+          "color": "#fbbf24",
+          "note": "2. kāishǐ"
+        }
       ]
     },
     {
@@ -11343,6 +12495,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "继续",
+          "color": "#fb7185",
+          "note": "1. 继续"
+        },
+        {
+          "text": "jìxù",
+          "color": "#fbbf24",
+          "note": "2. jìxù"
         }
       ]
     },
@@ -11461,6 +12625,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "圆满",
+          "color": "#fb7185",
+          "note": "1. 圆满"
+        },
+        {
+          "text": "yuánmǎn",
+          "color": "#fbbf24",
+          "note": "2. yuánmǎn"
+        }
       ]
     },
     {
@@ -11578,6 +12754,18 @@
           "word": "clarity",
           "note": "sáng rõ"
         }
+      ],
+      "zhParts": [
+        {
+          "text": "回顾",
+          "color": "#fb7185",
+          "note": "1. 回顾"
+        },
+        {
+          "text": "huígù",
+          "color": "#fbbf24",
+          "note": "2. huígù"
+        }
       ]
     },
     {
@@ -11694,6 +12882,18 @@
         {
           "word": "clarity",
           "note": "sáng rõ"
+        }
+      ],
+      "zhParts": [
+        {
+          "text": "壮大",
+          "color": "#fb7185",
+          "note": "1. 壮大"
+        },
+        {
+          "text": "zhuàngdà",
+          "color": "#fbbf24",
+          "note": "2. zhuàngdà"
         }
       ]
     }
