@@ -5255,6 +5255,10 @@
         warnIconEl.setAttribute('aria-expanded', 'false');
       }
       if (state.muted || !('speechSynthesis' in window)) return;
+      try {
+        window.speechSynthesis.cancel();
+        if (window.speechSynthesis.paused) window.speechSynthesis.resume();
+      } catch (_) {}
 
       refreshVoices();
       const langPrefix = lang.split('-')[0].toLowerCase();
@@ -5831,14 +5835,7 @@
       clearSentHighlightTimers();
       const sc = state.sessionWords[state.sceneIdx];
       if (!sc) return;
-      if (state.enGuidedStep === 'need_word') {
-        const wordBtn = document.querySelector('#enSentenceRhythm .js-speak-en-word');
-        if (wordBtn) {
-          wordBtn.classList.add('guide-pulse-word');
-          wordBtn.focus({ preventScroll: true });
-          return;
-        }
-      }
+      // Always speak immediately on tap (mobile/Brave friendly)
       state.enGuidedStep = 'sent_done';
       const playBtn = document.getElementById('btnPlayEnglishSentence');
       if (playBtn) playBtn.classList.remove('guide-pulse-btn');
