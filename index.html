@@ -5379,21 +5379,24 @@
                 retryCount++;
                 try { synth.cancel(); } catch (_) {}
                 speakDelayTimer = setTimeout(() => doSpeak(retryCount >= 2), 120);
+              } else if (!started && !finished) {
+                playFallbackTtsAudio(cleanStr, lang);
               }
             };
             synth.speak(utter);
 
             // Watchdog: nếu trình duyệt bỏ qua utterance sau delay (khi tắt nhạc nền), tự động phát lại
             speakDelayTimer = setTimeout(() => {
-              if (!started && !finished && !synth.speaking && retryCount < 2) {
-                retryCount++;
-                try {
-                  synth.cancel();
-                  synth.resume();
-                } catch (_) {}
-                doSpeak(retryCount >= 2);
+              if (!started && !finished && !synth.speaking) {
+                if (retryCount < 2) {
+                  retryCount++;
+                  try { synth.resume(); } catch (_) {}
+                  doSpeak(retryCount >= 2);
+                } else {
+                  playFallbackTtsAudio(cleanStr, lang);
+                }
               }
-            }, 340);
+            }, isIOSVoice ? 1200 : 450);
           } catch (_) {}
         };
 
