@@ -5295,8 +5295,8 @@
         return;
       }
       try {
-        window.speechSynthesis.cancel();
         if (window.speechSynthesis.paused) window.speechSynthesis.resume();
+        if (window.speechSynthesis.speaking) window.speechSynthesis.cancel();
       } catch (_) {}
 
       refreshVoices();
