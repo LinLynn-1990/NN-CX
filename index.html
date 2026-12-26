@@ -2329,14 +2329,27 @@
     font-size: 12.5px !important;
   }
   /* Bot pill blue status dot */
+  #chatOnlineMembersList button {
+    height: 24px !important;
+    min-height: 24px !important;
+    max-height: 24px !important;
+    line-height: 22px !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    box-sizing: border-box !important;
+    vertical-align: middle !important;
+  }
   .tg-bot-dot {
     display: inline-block;
-    width: 8px;
-    height: 8px;
+    width: 6px;
+    height: 6px;
     border-radius: 9999px;
     background: #2563eb;
-    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.22);
+    box-shadow: 0 0 0 1.5px rgba(37, 99, 235, 0.22);
     margin-right: 2px;
+    flex-shrink: 0;
   }
   /* Sticky right icon rail for HDSD modal */
   #helpQuickRail {
@@ -5242,6 +5255,28 @@
       } catch (_) {}
     }
 
+
+    let __nncxFallbackAudio = null;
+    function playFallbackTtsAudio(text, lang) {
+      try {
+        const clean = String(text || '').trim();
+        if (!clean) return false;
+        const tl = (lang && lang.toLowerCase().startsWith('zh')) ? 'zh-CN' : 'en';
+        const url = 'https://translate.googleapis.com/translate_tts?ie=UTF-8&client=tw-ob&tl=' + encodeURIComponent(tl) + '&q=' + encodeURIComponent(clean.slice(0, 180));
+        if (__nncxFallbackAudio) {
+          try { __nncxFallbackAudio.pause(); } catch (_) {}
+        }
+        __nncxFallbackAudio = new Audio(url);
+        __nncxFallbackAudio.onended = () => { if (typeof setEqActive === 'function') setEqActive(false); };
+        __nncxFallbackAudio.onerror = () => { if (typeof setEqActive === 'function') setEqActive(false); };
+        const p = __nncxFallbackAudio.play();
+        if (p && typeof p.catch === 'function') p.catch(() => {});
+        return true;
+      } catch (_) {
+        return false;
+      }
+    }
+
     function speakText(text, lang) {
       const warnEl = document.getElementById('ttsWarningMsg');
       const warnIconEl = document.getElementById('btnTtsWarnIcon');
@@ -5254,7 +5289,11 @@
         warnIconEl.classList.remove('inline-flex');
         warnIconEl.setAttribute('aria-expanded', 'false');
       }
-      if (state.muted || !('speechSynthesis' in window)) return;
+      if (state.muted) return;
+      if (!('speechSynthesis' in window)) {
+        playFallbackTtsAudio(text, lang);
+        return;
+      }
       try {
         window.speechSynthesis.cancel();
         if (window.speechSynthesis.paused) window.speechSynthesis.resume();
@@ -5265,6 +5304,11 @@
       const candidates = langPrefix === 'zh'
         ? availableVoices.filter(isChineseVoice)
         : availableVoices.filter(v => (v.lang || '').toLowerCase().startsWith(langPrefix));
+      if (!candidates || candidates.length === 0) {
+        playFallbackTtsAudio(text, lang);
+        return;
+      }
+
       const isNaturalZh = v => /natural|neural|enhanced|premium|xiaoxiao|yunxi|tingting|meijia/i.test(v.name || '');
       const matchedVoice =
         (langPrefix === 'zh' ? candidates.find(v => isNaturalZh(v) && (v.lang || '').toLowerCase().replace('_', '-') === lang.toLowerCase()) : null) ||
@@ -9523,7 +9567,8 @@
     botBtn.type = 'button';
     botBtn.setAttribute('data-tg-bot', '1');
     // Match exact height and vertical padding of Sảnh / member pills
-    botBtn.className = 'inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] leading-tight font-medium bg-white/95 hover:bg-blue-50 text-slate-700 border border-slate-300/80 whitespace-nowrap shrink-0 transition-all cursor-pointer';
+    botBtn.className = 'inline-flex items-center gap-1 px-2.5 rounded-full text-[11px] leading-none font-medium bg-white/95 hover:bg-blue-50 text-slate-700 border border-slate-200/90 shadow-sm whitespace-nowrap shrink-0 transition-all cursor-pointer';
+    // Unified height enforced via CSS #chatOnlineMembersList > button
     if (lobby) {
       const lh = Math.round(lobby.getBoundingClientRect().height);
       if (lh >= 18 && lh <= 32) {
