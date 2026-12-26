@@ -8458,7 +8458,11 @@
           win.classList.add('yahoo-buzzing');
         }
         playChimeFeedback(false);
-        appendYahooMessage('Hệ thống', `⚡ BUZZ!!! ${senderAv} ${senderName} vừa rung chuông gọi bạn!`, 'system');
+        const __buzzList = document.getElementById('yahooMessagesList');
+        const __lastBuzz = __buzzList && __buzzList.lastElementChild ? __buzzList.lastElementChild.textContent || '' : '';
+        if (!__lastBuzz.includes('BUZZ!!!') || !__lastBuzz.includes(senderName)) {
+          appendYahooMessage('Hệ thống', `⚡ BUZZ!!! ${senderAv} ${senderName} vừa rung chuông gọi bạn!`, 'system');
+        }
       } else if (data.type === 'challenge') {
         handleIncomingPvpChallenge(fromPeer, data.cfg);
       } else if (data.type === 'challenge_accept') {
