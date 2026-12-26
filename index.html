@@ -8848,17 +8848,23 @@
       } else if (kind === 'me') {
         row.className = 'leading-relaxed';
         const scopeIcon = (function() {
-          if (window.__tgBotMode) return '🤖';
+          const msgTxt = String(text || '').trim();
+          if (window.__tgBotMode || /^@bot\b/i.test(msgTxt)) return '🤖';
+          if (msgTxt.startsWith('@')) return '🔒';
           try {
             if (typeof selectedChatTarget !== 'undefined' && selectedChatTarget && selectedChatTarget !== 'all') return '🔒';
             if (typeof state !== 'undefined' && state.chatTargetId && state.chatTargetId !== 'all') return '🔒';
             const listEl = document.getElementById('chatOnlineMembersList');
             if (listEl) {
-              const activeBtn = listEl.querySelector('button.bg-emerald-100, button.bg-emerald-500\/20, button.border-emerald-500, button.ring-2');
-              if (activeBtn) {
-                const t = (activeBtn.textContent || '').trim();
-                if (activeBtn.getAttribute('data-tg-bot') === '1' || t.includes('Bot')) return '🤖';
-                if (!t.includes('Sảnh')) return '🔒';
+              const btns = listEl.querySelectorAll('button');
+              for (const b of btns) {
+                const cls = b.className || '';
+                const isActive = cls.includes('emerald') || cls.includes('ring-2') || b.getAttribute('aria-pressed') === 'true' || b.getAttribute('data-active') === '1';
+                if (isActive) {
+                  const t = (b.textContent || '').trim();
+                  if (b.getAttribute('data-tg-bot') === '1' || t.includes('Bot')) return '🤖';
+                  if (!t.includes('Sảnh')) return '🔒';
+                }
               }
             }
           } catch (_) {}
