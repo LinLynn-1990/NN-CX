@@ -5053,7 +5053,7 @@
         if (!AudioContextClass) return null;
         audioCtx = new AudioContextClass();
       }
-      if (audioCtx.state === 'suspended') {
+      if (audioCtx.state !== 'running') {
         audioCtx.resume().catch(() => {});
       }
       return audioCtx;
@@ -5243,7 +5243,7 @@
         const Ctx = window.AudioContext || window.webkitAudioContext;
         if (Ctx) {
           if (!silentAudioCtx) silentAudioCtx = new Ctx();
-          if (silentAudioCtx.state === 'suspended') silentAudioCtx.resume().catch(() => {});
+          if (silentAudioCtx.state !== 'running') silentAudioCtx.resume().catch(() => {});
           const osc = silentAudioCtx.createOscillator();
           const gain = silentAudioCtx.createGain();
           gain.gain.setValueAtTime(0.00001, silentAudioCtx.currentTime);
@@ -5289,7 +5289,7 @@
         warnIconEl.classList.remove('inline-flex');
         warnIconEl.setAttribute('aria-expanded', 'false');
       }
-      if (state.muted) return;
+      // Music mute (#btnMute) only mutes melody/music, never voice reading!
       if (!('speechSynthesis' in window)) {
         playFallbackTtsAudio(text, lang);
         return;
