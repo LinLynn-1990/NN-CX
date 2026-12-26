@@ -3689,7 +3689,7 @@
           <button id="btnNbMultiReview" type="button" class="theme-solid-btn px-3 py-1.5 rounded-full text-[11.5px] font-bold transition-all cursor-pointer shadow-sm">Chọn nhiều MỨC</button>
           <button id="btnNbConfirmMultiReview" type="button" class="hidden px-3 py-1.5 rounded-lg text-[11.5px] font-extrabold border transition-all cursor-pointer" style="background-color: var(--theme-accent-bg); color: var(--theme-accent-text); border-color: var(--theme-accent-border);">OK</button>
         </div>
-        <button id="btnNbToggleAllLevels" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[11.5px] font-semibold bg-white/5 hover:bg-white/10 text-slate-200 border border-white/15 transition-all cursor-pointer">
+        <button id="btnNbToggleAllLevels" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[11.5px] font-semibold bg-white/5 hover:bg-white/10 text-slate-200 border border-white/15 transition-all cursor-pointer">
           <span id="nbToggleAllText">Hide</span>
           <span id="nbToggleAllArrow" class="text-[10px] leading-none">▴</span>
         </button>
@@ -6268,7 +6268,7 @@
       hideNotebookMeaningPopover();
       const devUnlocked = (typeof localStorage !== 'undefined' && localStorage.getItem('nncx_dev_unlock') === '1');
       const learnedEntries = devUnlocked
-        ? WORD_BANK.map((w, idx) => [w.id, (state.notebook.learned && state.notebook.learned[w.id]) || { count: 0, order: idx + 1, devPreview: true }])
+        ? WORD_BANK.map((w, idx) => [w.id, (state.notebook.learned && state.notebook.learned[w.id]) || { count: 0, times: 0, views: 0, order: idx + 1, devPreview: true }])
         : Object.entries(state.notebook.learned);
       document.getElementById('statSavedWords').textContent = String(Object.keys(state.notebook.learned || {}).length);
       document.getElementById('statTotalPool').textContent = String(WORD_BANK.length);
@@ -6310,7 +6310,11 @@
       let validOrder = 0;
 
       learnedEntries.forEach(([id, info]) => {
-        const w = WORD_BANK.find(item => item.id === id);
+        let w = WORD_BANK.find(item => item.id === id);
+        if (!w && info && info.enWord) {
+          w = { id, enWord: info.enWord, label: info.label || info.enWord, difficulty: info.difficulty || 'short', zhChar: info.zhChar || '词', zhPinyin: '', zhHanViet: '', enMeaning: info.label || info.enWord, enSpeakText: info.enWord, enSentence: [{ text: info.enWord, type: 'stress' }], zhSentence: '', zhSentencePinyin: '' };
+          WORD_BANK.push(w);
+        }
         if (!w) return;
         validOrder += 1;
         const lvl = getLevelForOrder(validOrder);
@@ -9788,7 +9792,10 @@ Bạn thử gõ từ tiếng Anh (vd: wait, dream, fade, serendipity) hoặc ngh
                 try {
                   if (typeof state !== 'undefined' && state.notebook && state.notebook.learned) {
                     const id = 'bot_' + text.toLowerCase().replace(/[^a-z0-9]/g, '_');
-                    state.notebook.learned[id] = { count: 1, lastSeen: Date.now(), label: tr, enWord: text };
+                    state.notebook.learned[id] = { count: 1, lastSeen: Date.now(), label: tr, enWord: text, difficulty: (text.length > 7 ? 'long' : 'short'), zhChar: '词' };
+                    if (typeof WORD_BANK !== 'undefined' && Array.isArray(WORD_BANK) && !WORD_BANK.some(x => x.id === id)) {
+                      WORD_BANK.push({ id, enWord: text, label: tr, difficulty: (text.length > 7 ? 'long' : 'short'), zhChar: '词', zhPinyin: '', zhHanViet: '', enMeaning: tr, enSpeakText: text, enSentence: [{ text, type: 'stress' }], zhSentence: '', zhSentencePinyin: '' });
+                    }
                     if (typeof saveState === 'function') saveState();
                   }
                 } catch (_) {}
@@ -10046,6 +10053,28 @@ Bạn thử gõ từ tiếng Anh (vd: wait, dream, fade, serendipity) hoặc ngh
     injectUnlockTrigger();
   }, 900);
 })();
+
+    // Ensure #btnNbToggleAllLevels always toggles ALL levels cleanly
+    (function() {
+      const btn = document.getElementById('btnNbToggleAllLevels');
+      if (!btn || btn.__allLevelsPatched) return;
+      btn.__allLevelsPatched = true;
+      btn.addEventListener('click', function() {
+        setTimeout(() => {
+          const txtEl = document.getElementById('nbToggleAllText');
+          const isHideShown = txtEl && txtEl.textContent.trim().toLowerCase() === 'hide';
+          if (!isHideShown) {
+            // User just clicked Hide -> collapse ALL level groups
+            if (typeof state !== 'undefined' && state.collapsedNotebookLevels && typeof state.collapsedNotebookLevels.add === 'function') {
+              const totalLvls = Math.max(1, Math.ceil((typeof WORD_BANK !== 'undefined' ? WORD_BANK.length : 900) / 100));
+              for (let i = 1; i <= totalLvls; i++) state.collapsedNotebookLevels.add(i);
+              if (typeof renderNotebookModal === 'function') renderNotebookModal();
+            }
+          }
+        }, 0);
+      });
+    })();
+
 </script>
 </body>
 </html>
