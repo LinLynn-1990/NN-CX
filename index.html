@@ -2341,6 +2341,22 @@
     box-sizing: border-box !important;
     vertical-align: middle !important;
   }
+
+  /* Persistent Bot tab highlight & un-highlight Sảnh when Bot mode is active */
+  body[data-tg-bot-active="1"] #chatOnlineMembersList button[data-tg-bot="1"] {
+    background: #dbeafe !important;
+    border-color: #60a5fa !important;
+    color: #1e3a8a !important;
+    font-weight: 600 !important;
+    box-shadow: 0 0 0 1px rgba(96, 165, 250, 0.35) !important;
+  }
+  body[data-tg-bot-active="1"] #chatOnlineMembersList button:not([data-tg-bot="1"]) {
+    background: rgba(255, 255, 255, 0.92) !important;
+    border-color: rgba(148, 163, 184, 0.45) !important;
+    color: #334155 !important;
+    box-shadow: none !important;
+  }
+
   .tg-bot-dot {
     display: inline-block;
     width: 6px;
@@ -3543,7 +3559,7 @@
   </div>
 
   <!-- PROFILE EDIT & CONFIRMATION POPUP MODAL (h2) -->
-  <div id="chatProfileModal" class="hidden fixed inset-0 z-[65] flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
+  <div id="chatProfileModal" class="hidden fixed inset-0 z-[10000] flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
     <div id="chatProfileCard" class="yahoo-theme-subbar w-full max-w-sm rounded-3xl border border-white/15 p-5 shadow-2xl space-y-3.5" style="background: var(--theme-card-bg, rgba(15, 23, 42, 0.96));">
       <div class="flex items-center justify-between pb-2 border-b border-white/10">
         <h3 class="text-sm font-extrabold">Thiết Lập Tên &amp; Avatar Thách Đấu</h3>
@@ -9609,8 +9625,18 @@
         input.focus();
       }
       window.__tgBotMode = true;
-      list.querySelectorAll('button').forEach(b => b.classList.remove('ring-2', 'ring-blue-500'));
-      botBtn.classList.add('ring-2', 'ring-blue-500');
+      document.body.setAttribute('data-tg-bot-active', '1');
+      try {
+        const oppSel = document.querySelector('#yahooChatWindow select');
+        const chalBtn = document.getElementById('btnToggleChallenge') || document.querySelector('#yahooChatWindow button[id*="Challenge"]');
+        if (oppSel) { oppSel.disabled = true; oppSel.style.opacity = '0.45'; }
+        if (chalBtn) { chalBtn.disabled = true; chalBtn.style.opacity = '0.45'; }
+      } catch (_) {}
+      list.querySelectorAll('button').forEach(b => b.classList.remove('ring-2', 'ring-blue-500', 'bg-emerald-100', 'bg-emerald-500/20', 'border-emerald-500', 'text-emerald-900'));
+      botBtn.classList.add('ring-2', 'ring-blue-400');
+      botBtn.style.background = '#dbeafe';
+      botBtn.style.borderColor = '#60a5fa';
+      botBtn.style.color = '#1e3a8a';
       appendBotBubble('🤖 Đang chat riêng với Bot Tra Từ. Bạn gõ từ tiếng Anh hoặc tiếng Việt để mình tra nhanh nhé!', false);
     });
     if (lobby && lobby.nextSibling) list.insertBefore(botBtn, lobby.nextSibling);
@@ -9622,8 +9648,20 @@
         otherBtn.__botOffBound = true;
         otherBtn.addEventListener('click', function() {
           window.__tgBotMode = false;
+          document.body.removeAttribute('data-tg-bot-active');
+          try {
+            const oppSel = document.querySelector('#yahooChatWindow select');
+            const chalBtn = document.getElementById('btnToggleChallenge') || document.querySelector('#yahooChatWindow button[id*="Challenge"]');
+            if (oppSel) { oppSel.disabled = false; oppSel.style.opacity = ''; }
+            if (chalBtn) { chalBtn.disabled = false; chalBtn.style.opacity = ''; }
+          } catch (_) {}
           const b = list.querySelector('[data-tg-bot="1"]');
-          if (b) b.classList.remove('ring-2', 'ring-blue-500');
+          if (b) {
+            b.classList.remove('ring-2', 'ring-blue-400', 'ring-blue-500');
+            b.style.background = '';
+            b.style.borderColor = '';
+            b.style.color = '';
+          }
           const input = document.getElementById('yahooChatInput');
           if (input) input.placeholder = 'Nhập tin nhắn...';
         });
@@ -9632,7 +9670,8 @@
   }
 
   function findChatBox() {
-    return document.getElementById('yahooChatMessages')
+    return document.getElementById('yahooMessagesList')
+      || document.getElementById('yahooChatMessages')
       || document.getElementById('chatMessages')
       || document.querySelector('#yahooChatPanel .overflow-y-auto')
       || document.querySelector('[id*="ChatMessages"]');
@@ -9645,8 +9684,13 @@
     row.className = isUser ? 'flex justify-end my-1.5' : 'flex justify-start my-1.5';
     const bubble = document.createElement('div');
     bubble.className = isUser
-      ? 'max-w-[82%] px-3 py-1.5 rounded-2xl rounded-br-sm bg-blue-600 text-white text-[13px] leading-snug shadow-sm'
+      ? 'max-w-[82%] px-3 py-1.5 rounded-2xl rounded-br-sm border text-[13px] font-medium leading-snug shadow-sm'
       : 'max-w-[86%] px-3 py-2 rounded-2xl rounded-bl-sm bg-white text-slate-800 border border-blue-200 text-[13px] leading-snug shadow-sm';
+    if (isUser) {
+      bubble.style.background = 'rgba(37, 99, 235, 0.06)';
+      bubble.style.borderColor = '#bfdbfe';
+      bubble.style.color = '#0f172a';
+    }
     if (!isUser) {
       const hdr = document.createElement('div');
       hdr.className = 'text-[10.5px] font-semibold text-blue-600 mb-0.5';
@@ -9718,7 +9762,50 @@ Bạn thử gõ từ tiếng Anh (vd: wait, dream, fade, serendipity) hoặc ngh
     input.value = '';
     appendBotBubble(text, true);
     const reply = lookupWordForBot(text);
-    setTimeout(() => appendBotBubble(reply, false), 180);
+    if (reply && !String(reply).includes('Mình chưa thấy')) {
+      setTimeout(() => appendBotBubble(reply, false), 160);
+    } else {
+      (async function() {
+        try {
+          const isVi = /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/i.test(text);
+          const sl = isVi ? 'vi' : 'en';
+          const tl = isVi ? 'en' : 'vi';
+          const url = 'https://translate.googleapis.com/translate_a/single?client=gtx&sl=' + sl + '&tl=' + tl + '&dt=t&q=' + encodeURIComponent(text);
+          const res = await fetch(url);
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const data = await res.json();
+          const tr = (data && data[0] && data[0][0] && data[0][0][0]) ? data[0][0][0] : '';
+          if (tr) {
+            appendBotBubble('🌐 Dịch nhanh: ' + text + ' → ' + tr, false);
+            const box = findChatBox();
+            if (box) {
+              const pRow = document.createElement('div');
+              pRow.className = 'flex items-center gap-1.5 text-[11px] text-slate-600 pl-1 my-1';
+              pRow.innerHTML = '<span>Lưu vào sổ học?</span>'
+                + '<button type="button" class="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-emerald-600 text-white hover:bg-emerald-700 cursor-pointer" data-bot-save="1">Lưu</button>'
+                + '<button type="button" class="px-2 py-0.5 rounded-full text-[10px] font-medium bg-slate-200 text-slate-700 hover:bg-slate-300 cursor-pointer" data-bot-save="0">Không</button>';
+              pRow.querySelector('[data-bot-save="1"]').addEventListener('click', function() {
+                try {
+                  if (typeof state !== 'undefined' && state.notebook && state.notebook.learned) {
+                    const id = 'bot_' + text.toLowerCase().replace(/[^a-z0-9]/g, '_');
+                    state.notebook.learned[id] = { count: 1, lastSeen: Date.now(), label: tr, enWord: text };
+                    if (typeof saveState === 'function') saveState();
+                  }
+                } catch (_) {}
+                pRow.innerHTML = '<span class="text-emerald-700 font-medium">✓ Đã lưu "' + text + '" vào sổ học.</span>';
+              });
+              pRow.querySelector('[data-bot-save="0"]').addEventListener('click', function() { pRow.remove(); });
+              box.appendChild(pRow);
+              box.scrollTop = box.scrollHeight;
+            }
+          } else {
+            appendBotBubble('🌐 Hiện chưa kết nối được dịch tự động. Hiện chỉ tra được các từ có sẵn trong kho.', false);
+          }
+        } catch (_) {
+          appendBotBubble('🌐 Hiện chưa kết nối được dịch tự động (đang offline hoặc API bị chặn trên môi trường này). Hiện chỉ tra được các từ có sẵn trong kho.', false);
+        }
+      })();
+    }
   }
 
   function bindBotSendHandlers() {
