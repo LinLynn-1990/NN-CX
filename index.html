@@ -5312,7 +5312,6 @@
       }
       try {
         if (window.speechSynthesis.paused) window.speechSynthesis.resume();
-        if (window.speechSynthesis.speaking) window.speechSynthesis.cancel();
       } catch (_) {}
 
       refreshVoices();
@@ -5320,10 +5319,7 @@
       const candidates = langPrefix === 'zh'
         ? availableVoices.filter(isChineseVoice)
         : availableVoices.filter(v => (v.lang || '').toLowerCase().startsWith(langPrefix));
-      if (!candidates || candidates.length === 0) {
-        playFallbackTtsAudio(text, lang);
-        return;
-      }
+      // Do not bail out when getVoices() is empty on iOS: allow default OS voice via utter.lang
 
       const isNaturalZh = v => /natural|neural|enhanced|premium|xiaoxiao|yunxi|tingting|meijia/i.test(v.name || '');
       const matchedVoice =
