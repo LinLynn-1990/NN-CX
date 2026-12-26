@@ -8847,7 +8847,24 @@
         row.innerHTML = formatYahooEmojis(text);
       } else if (kind === 'me') {
         row.className = 'leading-relaxed';
-        row.innerHTML = `<span class="theme-accent-text font-extrabold">${chatUserProfile.avatar} ${chatUserProfile.name}</span> <span class="text-[10px] text-slate-400">(${hh}:${mm})</span>: <span class="text-slate-100">${formatYahooEmojis(text)}</span>`;
+        const scopeIcon = (function() {
+          if (window.__tgBotMode) return '🤖';
+          try {
+            if (typeof selectedChatTarget !== 'undefined' && selectedChatTarget && selectedChatTarget !== 'all') return '🔒';
+            if (typeof state !== 'undefined' && state.chatTargetId && state.chatTargetId !== 'all') return '🔒';
+            const listEl = document.getElementById('chatOnlineMembersList');
+            if (listEl) {
+              const activeBtn = listEl.querySelector('button.bg-emerald-100, button.bg-emerald-500\/20, button.border-emerald-500, button.ring-2');
+              if (activeBtn) {
+                const t = (activeBtn.textContent || '').trim();
+                if (activeBtn.getAttribute('data-tg-bot') === '1' || t.includes('Bot')) return '🤖';
+                if (!t.includes('Sảnh')) return '🔒';
+              }
+            }
+          } catch (_) {}
+          return '🌐';
+        })();
+        row.innerHTML = `<span class="theme-accent-text font-extrabold">${chatUserProfile.avatar} ${chatUserProfile.name}</span> <span class="text-[10px] text-slate-400">(${hh}:${mm})</span> <span title="Phạm vi gửi">${scopeIcon}</span>: <span class="text-slate-100">${formatYahooEmojis(text)}</span>`;
       } else {
         row.className = 'leading-relaxed';
         row.innerHTML = `<span class="font-extrabold text-amber-300">${sender}</span> <span class="text-[10px] text-slate-400">(${hh}:${mm})</span>: <span class="text-slate-200">${formatYahooEmojis(text)}</span>`;
