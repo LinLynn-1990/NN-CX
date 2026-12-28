@@ -384,6 +384,28 @@
       "note": "Ngữ cảnh: Khuyên con người biết thuận theo tự nhiên trong các mối quan hệ: trân trọng khi đang có duyên gặp gỡ và giữ tâm bình thản, không cưỡng cầu hay bi lụy khi duyên đã tận."
     },
     {
+      "id": "cn_huuduyenthienly",
+      "title": "Hữu duyên thiên lý năng tương ngộ (有緣千里來相會)",
+      "author": "Cổ ngữ · Tăng Quảng Hiền Văn / Thủy Hử",
+      "script": "Cổ ngữ · Triết lý duyên",
+      "lines": [
+        {
+          "han": "有緣千里來相會，",
+          "hv": "Hữu duyên thiên lý năng tương ngộ (lai tương hội),"
+        },
+        {
+          "han": "無緣對面不相逢。",
+          "hv": "Vô duyên đối diện bất tương phùng."
+        }
+      ],
+      "vi": "Có duyên thì cách nhau ngàn dặm vẫn có thể gặp gỡ; không có duyên thì dù mặt đối mặt nhau cũng chẳng thể quen biết hay nên duyên.",
+      "viLines": [
+        "Có duyên thì cách nhau ngàn dặm vẫn có thể gặp gỡ;",
+        "Không có duyên thì dù mặt đối mặt nhau cũng chẳng thể quen biết hay nên duyên."
+      ],
+      "note": "Lưu ý dùng từ tiếng Anh (tránh dùng sai ngữ cảnh): chữ \"duyên\" trong vế trên (有緣 – hữu duyên) mới mang nghĩa gặp gỡ may mắn bất ngờ (serendipity). Còn chữ \"duyên\" trong vế dưới (無緣 – vô duyên) mang nghĩa không có duyên phận / không thuộc về nhau (not meant to be / lack of fate), hoàn toàn không dùng \"serendipity\" cho ngữ cảnh này."
+    },
+    {
       "id": "cn_vosocaunhitudac",
       "title": "Vô sở cầu nhi tự đắc (無所求而自得)",
       "author": "Đại sư Lý Hồng Chí · Chuyển Pháp Luân",
