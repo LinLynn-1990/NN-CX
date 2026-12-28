@@ -2357,6 +2357,27 @@
     box-shadow: none !important;
   }
 
+
+  /* Sleek thin scrollbar for Sổ Học Tập (#savedWordsList) */
+  #savedWordsList::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  #savedWordsList::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  #savedWordsList::-webkit-scrollbar-thumb {
+    background: rgba(100, 116, 139, 0.35);
+    border-radius: 9999px;
+  }
+  #savedWordsList::-webkit-scrollbar-thumb:hover {
+    background: rgba(15, 118, 110, 0.55);
+  }
+  #savedWordsList {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(100, 116, 139, 0.35) transparent;
+  }
+
   .tg-bot-dot {
     display: inline-block;
     width: 6px;
@@ -10212,6 +10233,87 @@ Bạn thử gõ từ tiếng Anh (vd: wait, dream, fade, serendipity) hoặc ngh
         }, 0);
       });
     })();
+
+
+  // Notebook UX: click dark backdrop outside modal to close + "Ghi Chép Riêng" section above MỨC 1
+  (function() {
+    const nbModal = document.getElementById('notebookModal');
+    if (nbModal && !nbModal.__outsideCloseBound) {
+      nbModal.__outsideCloseBound = true;
+      nbModal.addEventListener('click', function(e) {
+        if (e.target === nbModal) {
+          nbModal.classList.add('hidden');
+        }
+      });
+    }
+
+    function showSyncNotePopup(wordText, lvlNum) {
+      let pop = document.getElementById('nncxSyncNotePopup');
+      if (pop) pop.remove();
+      pop = document.createElement('div');
+      pop.id = 'nncxSyncNotePopup';
+      pop.className = 'fixed inset-0 z-[10050] flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm';
+      pop.innerHTML = '<div class="w-full max-w-xs rounded-2xl bg-white text-slate-800 border border-emerald-200 shadow-2xl p-4 text-center space-y-3">'
+        + '<div class="text-sm font-bold text-emerald-800">Đồng bộ từ vựng</div>'
+        + '<p class="text-xs leading-relaxed text-slate-600">Đã đồng bộ từ vựng <strong class="text-slate-900">&ldquo;' + String(wordText).replace(/</g, '&lt;') + '&rdquo;</strong> từ <strong>Ghi Chép Riêng</strong> vào <strong>Mức ' + lvlNum + '</strong>.</p>'
+        + '<button type="button" id="nncxSyncOkBtn" class="px-5 py-1.5 rounded-full text-xs font-semibold bg-emerald-700 hover:bg-emerald-800 text-white cursor-pointer">OK</button>'
+        + '</div>';
+      document.body.appendChild(pop);
+      pop.querySelector('#nncxSyncOkBtn').addEventListener('click', () => pop.remove());
+      pop.addEventListener('click', (e) => { if (e.target === pop) pop.remove(); });
+    }
+    window.showSyncNotePopup = showSyncNotePopup;
+
+    // Render "Ghi Chép Riêng" container strictly ABOVE MỨC 1 whenever notebook renders
+    function renderPrivateNotesHeader() {
+      const listEl = document.getElementById('savedWordsList');
+      if (!listEl) return;
+      const learned = (typeof state !== 'undefined' && state.notebook && state.notebook.learned) ? state.notebook.learned : {};
+      const notes = Object.entries(learned).filter(([id, info]) => id.startsWith('bot_') || (info && info.isNote));
+      const oldBox = listEl.querySelector('#nncxPrivateNotesBox');
+      if (oldBox) oldBox.remove();
+      if (notes.length === 0) return;
+      const box = document.createElement('div');
+      box.id = 'nncxPrivateNotesBox';
+      box.className = 'bg-amber-50/70 border-b border-amber-200/80';
+      const hdr = document.createElement('div');
+      hdr.className = 'px-3 py-2 flex items-center justify-between text-[11.5px] font-bold text-amber-900';
+      hdr.innerHTML = '<span>📌 Ghi Chép Riêng</span><span class="text-[11px] font-medium text-amber-700">' + notes.length + ' mục (không tính điểm mức)</span>';
+      box.appendChild(hdr);
+      notes.forEach(([id, info]) => {
+        const row = document.createElement('div');
+        row.className = 'px-3 py-1.5 flex items-center justify-between gap-2 text-xs border-t border-amber-200/50 text-slate-700';
+        const label = (info && info.label) ? info.label : '';
+        const en = (info && info.enWord) ? info.enWord : id.replace(/^bot_/, '');
+        row.innerHTML = '<div class="min-w-0 truncate"><strong class="text-slate-900">' + String(en).replace(/</g, '&lt;') + '</strong>' + (label ? ' <span class="text-slate-500">— ' + String(label).replace(/</g, '&lt;') + '</span>' : '') + '</div>'
+          + '<button type="button" class="text-[10px] px-2 py-0.5 rounded-full bg-white border border-amber-300 text-amber-800 hover:bg-amber-100 shrink-0 cursor-pointer">Xóa</button>';
+        row.querySelector('button').addEventListener('click', () => {
+          delete learned[id];
+          if (typeof saveState === 'function') saveState();
+          renderPrivateNotesHeader();
+        });
+        box.appendChild(row);
+      });
+      listEl.insertBefore(box, listEl.firstChild);
+    }
+    window.renderPrivateNotesHeader = renderPrivateNotesHeader;
+
+    const origRender = window.renderNotebookModal;
+    if (typeof origRender === 'function' && !origRender.__withNotes) {
+      const wrapped = function() {
+        origRender.apply(this, arguments);
+        renderPrivateNotesHeader();
+      };
+      wrapped.__withNotes = true;
+      window.renderNotebookModal = wrapped;
+    }
+    // Also refresh whenever Sổ Học Tập button is clicked
+    document.addEventListener('click', (e) => {
+      if (e.target.closest('#btnOpenNotebook, [data-open-notebook]')) {
+        setTimeout(renderPrivateNotesHeader, 60);
+      }
+    });
+  })();
 
 </script>
 </body>
