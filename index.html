@@ -5272,6 +5272,27 @@
     }
 
 
+
+    // iPhone-only reusable Audio element unlocked during user gesture (desktop & iPad untouched)
+    const __isIPhoneTTS = () => /iPhone|iPod/.test(navigator.userAgent || '');
+    let __nncxUnlockedAudio = null;
+    function __buildTtsUrl(text, lang) {
+      const clean = String(text || '').trim().slice(0, 180);
+      const tl = (lang && lang.toLowerCase().startsWith('zh')) ? 'zh-CN' : 'en';
+      return 'https://translate.googleapis.com/translate_tts?ie=UTF-8&client=tw-ob&tl=' + encodeURIComponent(tl) + '&q=' + encodeURIComponent(clean);
+    }
+    function primeTtsAudioForIOS(text, lang) {
+      if (!__isIPhoneTTS()) return;
+      try {
+        if (!__nncxUnlockedAudio) __nncxUnlockedAudio = new Audio();
+        const a = __nncxUnlockedAudio;
+        a.pause();
+        a.src = __buildTtsUrl(text, lang);
+        a.preload = 'auto';
+        a.load();
+      } catch (_) {}
+    }
+
     let __nncxFallbackAudio = null;
     function playFallbackTtsAudio(text, lang) {
       try {
@@ -5282,7 +5303,8 @@
         if (__nncxFallbackAudio) {
           try { __nncxFallbackAudio.pause(); } catch (_) {}
         }
-        __nncxFallbackAudio = new Audio(url);
+        __nncxFallbackAudio = (__isIPhoneTTS() && __nncxUnlockedAudio) ? __nncxUnlockedAudio : new Audio();
+        if (__nncxFallbackAudio.src !== url) __nncxFallbackAudio.src = url;
         __nncxFallbackAudio.onended = () => { if (typeof setEqActive === 'function') setEqActive(false); };
         __nncxFallbackAudio.onerror = () => { if (typeof setEqActive === 'function') setEqActive(false); };
         const p = __nncxFallbackAudio.play();
@@ -5806,6 +5828,7 @@
       clearRevealTimers();
       keepAudioSessionAwakeOnGesture();
       const sc = state.sessionWords[state.sceneIdx];
+      if (sc && sc.enWord) primeTtsAudioForIOS(sc.enWord, 'en-US');
       if (!sc) return;
       markWordTouched(sc.id);
 
@@ -5850,6 +5873,7 @@
       clearRevealTimers();
       if (speakZh) keepAudioSessionAwakeOnGesture();
       const sc = state.sessionWords[state.sceneIdx];
+      if (speakZh && sc && sc.zhChar) primeTtsAudioForIOS(sc.zhChar, 'zh-CN');
       if (!sc) return;
       if (speakZh) markWordTouched(sc.id);
 
