@@ -4539,8 +4539,8 @@
         ],
         speakText: 'Finding the right partner was pure serendipity.',
         meaning: 'Việc tìm thấy người bạn đồng hành phù hợp hoàn toàn là một sự tình cờ đầy may mắn.',
-        zhSentence: '能遇到合适的合作伙伴真是一场美丽的巧合。',
-        zhSentencePinyin: 'Néng yùdào héshì de hézuò huǒbàn zhēnshì yìchǎng měilì de qiǎohé.'
+        zhSentence: '能遇到合适的合作伙伴真是难得的缘分。',
+        zhSentencePinyin: 'Néng yùdào héshì de hézuò huǒbàn zhēn shì nándé de yuánfèn.'
       },
       "breathe": {"chunks": [{"type": "fast", "text": "Take a"}, {"type": "fast", "text": "second to"}, {"type": "stress", "text": "BREATHE"}, {"type": "pause", "ms": 400}, {"type": "fast", "text": "before replying."}], "speakText": "Take a second to breathe before replying.", "meaning": "Hãy hít thở một nhịp trước khi trả lời email.", "zhSentence": "回复前先深呼吸一下。", "zhSentencePinyin": "Huífù qián xiān shēn hūxī yíxià."},
       "gentle": {"chunks": [{"type": "fast", "text": "We need a"}, {"type": "stress", "text": "GENTLE"}, {"type": "pause", "ms": 400}, {"type": "fast", "text": "reminder to the client."}], "speakText": "We need a gentle reminder to the client.", "meaning": "Mình cần gửi lời nhắc nhẹ nhàng tới khách hàng.", "zhSentence": "我们需要温和地提醒一下客户。", "zhSentencePinyin": "Wǒmen xūyào wēnhé de tíxǐng yíxià kèhù."},
@@ -5856,7 +5856,7 @@
       clearRevealTimers();
       keepAudioSessionAwakeOnGesture();
       const sc = state.sessionWords[state.sceneIdx];
-      if (sc && sc.enWord) primeTtsAudioForIOS(sc.enWord, 'en-US');
+      if (__isIPhoneTTS() && sc && sc.enWord) speakText(sc.enWord, 'en-US');
       if (!sc) return;
       markWordTouched(sc.id);
 
@@ -5891,9 +5891,7 @@
 
       const endDelay = 80 + chunks.length * stepDelay + 180;
       const endTimer = setTimeout(() => {
-        if (typeof __isIPhoneTTS === 'function' && __isIPhoneTTS()) {
-          playFallbackTtsAudio(sc.enWord, 'en-US');
-        } else {
+        if (typeof __isIPhoneTTS !== 'function' || !__isIPhoneTTS()) {
           speakText(sc.enWord, 'en-US');
         }
         setEqActive(false);
@@ -5905,7 +5903,7 @@
       clearRevealTimers();
       if (speakZh) keepAudioSessionAwakeOnGesture();
       const sc = state.sessionWords[state.sceneIdx];
-      if (speakZh && sc && sc.zhChar) primeTtsAudioForIOS(sc.zhChar, 'zh-CN');
+      if (speakZh && __isIPhoneTTS() && sc && sc.zhChar) speakText(sc.zhChar, 'zh-CN');
       if (!sc) return;
       if (speakZh) markWordTouched(sc.id);
 
@@ -5934,12 +5932,8 @@
 
       const endDelay = 120 + sc.zhBlocks.length * stepDelay + 240;
       const endTimer = setTimeout(() => {
-        if (speakZh) {
-          if (typeof __isIPhoneTTS === 'function' && __isIPhoneTTS()) {
-            playFallbackTtsAudio(sc.zhChar, 'zh-CN');
-          } else {
-            speakText(sc.zhChar, 'zh-CN');
-          }
+        if (speakZh && (typeof __isIPhoneTTS !== 'function' || !__isIPhoneTTS())) {
+          speakText(sc.zhChar, 'zh-CN');
         }
         setEqActive(false);
       }, endDelay);
