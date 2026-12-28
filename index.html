@@ -2270,33 +2270,70 @@
     }
 
   
-/* === Thanh cuộn mảnh, bo tròn, ẩn mũi tên 2 đầu (toàn trang & modal) === */
-html, body, #notebookModal, #notebookModal *, #savedWordsList, #yahooMessagesList {
-  scrollbar-width: thin;
-  scrollbar-color: rgba(15, 118, 110, 0.28) transparent;
+/* === Thanh cuộn mảnh, bo tròn, ẩn mũi tên 2 đầu & theo theme (Chromium + Firefox) === */
+@supports not selector(::-webkit-scrollbar) {
+  html, body, #notebookModal, #notebookModal *, #savedWordsList, #yahooMessagesList {
+    scrollbar-width: thin;
+    scrollbar-color: var(--theme-accent, rgba(15, 118, 110, 0.35)) transparent;
+  }
 }
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;
 }
-::-webkit-scrollbar-button {
+::-webkit-scrollbar-button,
+::-webkit-scrollbar-button:single-button,
+::-webkit-scrollbar-button:vertical:decrement,
+::-webkit-scrollbar-button:vertical:increment,
+::-webkit-scrollbar-button:horizontal:decrement,
+::-webkit-scrollbar-button:horizontal:increment {
   display: none !important;
   width: 0 !important;
   height: 0 !important;
+  background: transparent !important;
 }
 ::-webkit-scrollbar-track {
   background: transparent;
   margin: 8px 0;
 }
 ::-webkit-scrollbar-thumb {
-  background: rgba(15, 118, 110, 0.26);
+  background: var(--theme-accent-border, var(--theme-accent, rgba(15, 118, 110, 0.30)));
   border-radius: 9999px;
+  opacity: 0.7;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(15, 118, 110, 0.45);
+  background: var(--theme-accent-text, var(--theme-accent, rgba(15, 118, 110, 0.55)));
 }
 ::-webkit-scrollbar-corner {
   background: transparent;
+}
+
+/* Chống lòi 2 góc vuông của thanh MỨC khi cuộn lên/xuống trong #savedWordsList */
+#savedWordsList {
+  border-radius: 14px !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  clip-path: inset(0 round 14px) !important;
+}
+
+/* Đồng bộ màu thanh tab cuộn (sticky) với tab gốc theo theme Đồng Hoa & Sen */
+#stickyTabBar button,
+.sticky-tab-btn {
+  border: none !important;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.14), 0 4px 10px rgba(0, 0, 0, 0.08) !important;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease !important;
+}
+#stickyTabBar button:not(.active):not([aria-selected="true"]),
+.sticky-tab-btn:not(.active):not([aria-selected="true"]) {
+  background: var(--theme-paper, #efe6d6) !important;
+  color: var(--theme-ink, #1e293b) !important;
+}
+#stickyTabBar button.active,
+#stickyTabBar button[aria-selected="true"],
+.sticky-tab-btn.active,
+.sticky-tab-btn[aria-selected="true"] {
+  background: var(--theme-tab-active-bg, var(--theme-accent-bg, #0d5c7d)) !important;
+  color: var(--theme-tab-active-text, #ffffff) !important;
 }
 </style>
 
@@ -2415,10 +2452,7 @@ html, body, #notebookModal, #notebookModal *, #savedWordsList, #yahooMessagesLis
   #savedWordsList::-webkit-scrollbar-thumb:hover {
     background: rgba(15, 118, 110, 0.55);
   }
-  #savedWordsList {
-    scrollbar-width: thin;
-    scrollbar-color: rgba(100, 116, 139, 0.35) transparent;
-  }
+  /* scrollbar-width moved to @supports for Firefox only */
 
   .tg-bot-dot {
     display: inline-block;
@@ -2768,6 +2802,30 @@ html, body, #notebookModal, #notebookModal *, #savedWordsList, #yahooMessagesLis
     color: #ffffff !important;
     border-color: rgba(125, 211, 252, 0.52) !important;
     border-bottom-color: #0369a1 !important;
+  }
+
+  /* === Đồng bộ chuẩn màu #mobileStickyDock .sticky-tab với #sceneTabs (Theme Đồng Hoa & Sen) === */
+  body.theme-flower #mobileStickyDock .sticky-tab:not(.theme-pill-active):not(.active):not([aria-selected="true"]),
+  body.theme-lotus #mobileStickyDock .sticky-tab:not(.theme-pill-active):not(.active):not([aria-selected="true"]) {
+    background-color: #efe6d6 !important;
+    color: #2c2419 !important;
+    border: 1px solid rgba(140, 118, 86, 0.22) !important;
+    border-bottom: 3px solid rgba(120, 98, 68, 0.34) !important;
+    box-shadow: 0 3px 8px rgba(44, 36, 25, 0.12) !important;
+    border-radius: 10px !important;
+  }
+  body.theme-flower #mobileStickyDock .sticky-tab.theme-pill-active,
+  body.theme-flower #mobileStickyDock .sticky-tab.active,
+  body.theme-flower #mobileStickyDock .sticky-tab[aria-selected="true"],
+  body.theme-lotus #mobileStickyDock .sticky-tab.theme-pill-active,
+  body.theme-lotus #mobileStickyDock .sticky-tab.active,
+  body.theme-lotus #mobileStickyDock .sticky-tab[aria-selected="true"] {
+    background-color: #0e5a7c !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(9, 62, 86, 0.35) !important;
+    border-bottom: 3px solid #083d55 !important;
+    box-shadow: 0 4px 10px rgba(8, 61, 85, 0.28) !important;
+    border-radius: 10px !important;
   }
 </style>
 </head>
@@ -6870,7 +6928,15 @@ html, body, #notebookModal, #notebookModal *, #savedWordsList, #yahooMessagesLis
 
     document.getElementById('btnNbToggleAllLevels').addEventListener('click', () => {
       const grouped = getLearnedWordsGroupedByLevel();
-      const allLevels = Array.from(grouped.keys());
+      const levelSet = new Set(Array.from(grouped.keys()));
+      if (localStorage.getItem('nncx_dev_unlock') === '1' && Array.isArray(window.WORD_BANK)) {
+        const totalLvls = Math.ceil(window.WORD_BANK.length / 100);
+        for (let i = 1; i <= totalLvls; i++) levelSet.add(i);
+      } else if (localStorage.getItem('nncx_dev_unlock') === '1' && typeof WORD_BANK !== 'undefined' && Array.isArray(WORD_BANK)) {
+        const totalLvls = Math.ceil(WORD_BANK.length / 100);
+        for (let i = 1; i <= totalLvls; i++) levelSet.add(i);
+      }
+      const allLevels = Array.from(levelSet);
       const allCollapsed = allLevels.length > 0 && allLevels.every(lvl => state.collapsedNotebookLevels.has(lvl));
       if (allCollapsed) {
         state.collapsedNotebookLevels.clear();
