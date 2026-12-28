@@ -5289,7 +5289,14 @@
         a.pause();
         a.src = __buildTtsUrl(text, lang);
         a.preload = 'auto';
-        a.load();
+        const p = a.play();
+        if (p && typeof p.then === 'function') {
+          p.then(() => {
+            try { a.pause(); a.currentTime = 0; } catch (_) {}
+          }).catch(() => {});
+        } else {
+          try { a.pause(); a.currentTime = 0; } catch (_) {}
+        }
       } catch (_) {}
     }
 
@@ -5863,7 +5870,11 @@
 
       const endDelay = 80 + chunks.length * stepDelay + 180;
       const endTimer = setTimeout(() => {
-        speakText(sc.enWord, 'en-US');
+        if (typeof __isIPhoneTTS === 'function' && __isIPhoneTTS()) {
+          playFallbackTtsAudio(sc.enWord, 'en-US');
+        } else {
+          speakText(sc.enWord, 'en-US');
+        }
         setEqActive(false);
       }, endDelay);
       revealTimers.push(endTimer);
@@ -5902,7 +5913,13 @@
 
       const endDelay = 120 + sc.zhBlocks.length * stepDelay + 240;
       const endTimer = setTimeout(() => {
-        if (speakZh) speakText(sc.zhChar, 'zh-CN');
+        if (speakZh) {
+          if (typeof __isIPhoneTTS === 'function' && __isIPhoneTTS()) {
+            playFallbackTtsAudio(sc.zhChar, 'zh-CN');
+          } else {
+            speakText(sc.zhChar, 'zh-CN');
+          }
+        }
         setEqActive(false);
       }, endDelay);
       revealTimers.push(endTimer);
