@@ -6335,7 +6335,7 @@
       learnedEntries.forEach(([id, info]) => {
         let w = WORD_BANK.find(item => item.id === id);
         if (!w && info && info.enWord) {
-          w = { id, enWord: info.enWord, label: info.label || info.enWord, difficulty: info.difficulty || 'short', zhChar: info.zhChar || '词', zhPinyin: '', zhHanViet: '', enMeaning: info.label || info.enWord, enSpeakText: info.enWord, enSentence: [{ text: info.enWord, type: 'stress' }], zhSentence: '', zhSentencePinyin: '' };
+          w = { id, enWord: info.enWord, label: info.label || info.enWord, difficulty: info.difficulty || 'short', zhChar: info.zhChar || '记', isNote: true, zhPinyin: '', zhHanViet: '', enMeaning: info.label || info.enWord, enSpeakText: info.enWord, enSentence: [{ text: info.enWord, type: 'stress' }], zhSentence: '', zhSentencePinyin: '' };
           WORD_BANK.push(w);
         }
         if (!w) return;
@@ -9783,6 +9783,55 @@ Bạn thử gõ từ tiếng Anh (vd: wait, dream, fade, serendipity) hoặc ngh
     return parts.join('\n');
   }
 
+
+  function isGibberishInput(raw) {
+    const s = String(raw || '').trim().toLowerCase();
+    if (!s) return true;
+    // Allow Vietnamese diacritics & normal sentences with spaces
+    if (/[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/i.test(s)) return false;
+    if (s.includes(' ')) return false;
+    if (/^[0-9\W_]+$/.test(s)) return true;
+    // Single word >= 6 chars with no vowels
+    if (s.length >= 6 && !/[aeiouy]/i.test(s)) return true;
+    // Obvious keyboard mash repeating same letter 4+ times
+    if (/(.)\1{3,}/.test(s)) return true;
+    return false;
+  }
+
+  function levDist(a, b) {
+    const m = a.length, n = b.length;
+    if (Math.abs(m - n) > 2) return 99;
+    const dp = Array.from({ length: m + 1 }, (_, i) => i);
+    for (let j = 1; j <= n; j++) {
+      let prev = dp[0];
+      dp[0] = j;
+      for (let i = 1; i <= m; i++) {
+        const tmp = dp[i];
+        dp[i] = Math.min(dp[i] + 1, dp[i - 1] + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1));
+        prev = tmp;
+      }
+    }
+    return dp[m];
+  }
+
+  function findSpellSuggestions(raw) {
+    const q = String(raw || '').trim().toLowerCase();
+    if (!q || q.includes(' ') || q.length < 3 || typeof WORD_BANK === 'undefined' || !Array.isArray(WORD_BANK)) return [];
+    const scored = [];
+    const seen = new Set();
+    for (const w of WORD_BANK) {
+      const en = String(w.enWord || '').trim().toLowerCase();
+      if (!en || seen.has(en) || en === q) continue;
+      const d = levDist(q, en);
+      if (d <= 2) {
+        seen.add(en);
+        scored.push({ en: w.enWord, d });
+      }
+    }
+    scored.sort((x, y) => x.d - y.d);
+    return scored.slice(0, 3).map(x => x.en);
+  }
+
   function handleBotSend(e) {
     if (!window.__tgBotMode) return;
     const input = document.getElementById('yahooChatInput');
@@ -9792,54 +9841,99 @@ Bạn thử gõ từ tiếng Anh (vd: wait, dream, fade, serendipity) hoặc ngh
     if (e) { e.preventDefault(); e.stopPropagation(); }
     input.value = '';
     appendBotBubble(text, true);
-    const reply = lookupWordForBot(text);
-    if (reply && !String(reply).includes('Mình chưa thấy')) {
-      setTimeout(() => appendBotBubble(reply, false), 160);
-    } else {
-      (async function() {
-        try {
-          const isVi = /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/i.test(text);
-          const sl = isVi ? 'vi' : 'en';
-          const tl = isVi ? 'en' : 'vi';
-          const url = 'https://translate.googleapis.com/translate_a/single?client=gtx&sl=' + sl + '&tl=' + tl + '&dt=t&q=' + encodeURIComponent(text);
-          const res = await fetch(url);
-          if (!res.ok) throw new Error('HTTP ' + res.status);
-          const data = await res.json();
-          const tr = (data && data[0] && data[0][0] && data[0][0][0]) ? data[0][0][0] : '';
-          if (tr) {
-            appendBotBubble('🌐 Dịch nhanh: ' + text + ' → ' + tr, false);
-            const box = findChatBox();
-            if (box) {
-              const pRow = document.createElement('div');
-              pRow.className = 'flex items-center gap-1.5 text-[11px] text-slate-600 pl-1 my-1';
-              pRow.innerHTML = '<span>Lưu vào sổ học?</span>'
-                + '<button type="button" class="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-emerald-600 text-white hover:bg-emerald-700 cursor-pointer" data-bot-save="1">Lưu</button>'
-                + '<button type="button" class="px-2 py-0.5 rounded-full text-[10px] font-medium bg-slate-200 text-slate-700 hover:bg-slate-300 cursor-pointer" data-bot-save="0">Không</button>';
-              pRow.querySelector('[data-bot-save="1"]').addEventListener('click', function() {
-                try {
-                  if (typeof state !== 'undefined' && state.notebook && state.notebook.learned) {
-                    const id = 'bot_' + text.toLowerCase().replace(/[^a-z0-9]/g, '_');
-                    state.notebook.learned[id] = { count: 1, lastSeen: Date.now(), label: tr, enWord: text, difficulty: (text.length > 7 ? 'long' : 'short'), zhChar: '词' };
-                    if (typeof WORD_BANK !== 'undefined' && Array.isArray(WORD_BANK) && !WORD_BANK.some(x => x.id === id)) {
-                      WORD_BANK.push({ id, enWord: text, label: tr, difficulty: (text.length > 7 ? 'long' : 'short'), zhChar: '词', zhPinyin: '', zhHanViet: '', enMeaning: tr, enSpeakText: text, enSentence: [{ text, type: 'stress' }], zhSentence: '', zhSentencePinyin: '' });
-                    }
-                    if (typeof saveState === 'function') saveState();
-                  }
-                } catch (_) {}
-                pRow.innerHTML = '<span class="text-emerald-700 font-medium">✓ Đã lưu "' + text + '" vào sổ học.</span>';
-              });
-              pRow.querySelector('[data-bot-save="0"]').addEventListener('click', function() { pRow.remove(); });
-              box.appendChild(pRow);
-              box.scrollTop = box.scrollHeight;
-            }
-          } else {
-            appendBotBubble('🌐 Hiện chưa kết nối được dịch tự động. Hiện chỉ tra được các từ có sẵn trong kho.', false);
-          }
-        } catch (_) {
-          appendBotBubble('🌐 Hiện chưa kết nối được dịch tự động (đang offline hoặc API bị chặn trên môi trường này). Hiện chỉ tra được các từ có sẵn trong kho.', false);
-        }
-      })();
+
+    if (isGibberishInput(text)) {
+      setTimeout(() => {
+        appendBotBubble('Mình chưa hiểu cụm này lắm — bạn gõ từ tiếng Anh, tiếng Việt hoặc câu muốn dịch nhé!', false);
+      }, 140);
+      return;
     }
+
+    const isSentence = text.trim().split(/\s+/).length >= 2;
+    const reply = !isSentence ? lookupWordForBot(text) : null;
+    if (reply && !String(reply).includes('Mình chưa thấy')) {
+      setTimeout(() => appendBotBubble(reply, false), 150);
+      return;
+    }
+
+    // Spell-check suggestions for single words not found directly
+    const suggs = !isSentence ? findSpellSuggestions(text) : [];
+    if (suggs.length > 0) {
+      const box = findChatBox();
+      appendBotBubble('Hình như bạn gõ hơi lệch chính tả — ý bạn là:', false);
+      if (box) {
+        const sRow = document.createElement('div');
+        sRow.className = 'flex flex-wrap items-center gap-1.5 pl-1 my-1';
+        suggs.forEach(sg => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-blue-50 text-blue-800 border border-blue-200 hover:bg-blue-100 cursor-pointer';
+          btn.textContent = sg;
+          btn.addEventListener('click', () => {
+            const inp = document.getElementById('yahooChatInput');
+            if (inp) { inp.value = sg; handleBotSend(null); }
+          });
+          sRow.appendChild(btn);
+        });
+        box.appendChild(sRow);
+        box.scrollTop = box.scrollHeight;
+      }
+      return;
+    }
+
+    // Full-sentence or single-word 2-way translation (Anh <-> Việt)
+    (async function() {
+      try {
+        const isVi = /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/i.test(text);
+        const sl = isVi ? 'vi' : 'en';
+        const tl = isVi ? 'en' : 'vi';
+        const url = 'https://translate.googleapis.com/translate_a/single?client=gtx&sl=' + sl + '&tl=' + tl + '&dt=t&q=' + encodeURIComponent(text);
+        const res = await fetch(url);
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+        const tr = (data && Array.isArray(data[0])) ? data[0].map(seg => (seg && seg[0]) ? seg[0] : '').join('').trim() : '';
+        if (tr) {
+          appendBotBubble((isSentence ? '📝 Dịch câu: ' : '🌐 Dịch nhanh: ') + tr, false);
+          const box = findChatBox();
+          if (box) {
+            const pRow = document.createElement('div');
+            pRow.className = 'flex items-center gap-1.5 text-[11px] text-slate-600 pl-1 my-1';
+            pRow.innerHTML = '<span>Lưu vào Ghi chép riêng?</span>'
+              + '<button type="button" class="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-emerald-600 text-white hover:bg-emerald-700 cursor-pointer" data-bot-save="1">Lưu</button>'
+              + '<button type="button" class="px-2 py-0.5 rounded-full text-[10px] font-medium bg-slate-200 text-slate-700 hover:bg-slate-300 cursor-pointer" data-bot-save="0">Không</button>';
+            pRow.querySelector('[data-bot-save="1"]').addEventListener('click', function() {
+              try {
+                if (typeof state !== 'undefined' && state.notebook && state.notebook.learned) {
+                  // Match existing WORD_BANK word if single word exists
+                  const existing = (!isSentence && typeof WORD_BANK !== 'undefined')
+                    ? WORD_BANK.find(x => String(x.enWord || '').toLowerCase() === text.toLowerCase())
+                    : null;
+                  if (existing) {
+                    state.notebook.learned[existing.id] = state.notebook.learned[existing.id] || { count: 1, lastSeen: Date.now() };
+                  } else {
+                    const id = 'bot_' + Date.now().toString(36) + '_' + text.toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 12);
+                    const rec = { count: 1, lastSeen: Date.now(), label: tr, enWord: text, difficulty: (text.length > 7 ? 'long' : 'short'), zhChar: '记', isNote: true };
+                    state.notebook.learned[id] = rec;
+                    if (typeof WORD_BANK !== 'undefined' && Array.isArray(WORD_BANK)) {
+                      WORD_BANK.push({ id, enWord: text, label: tr, difficulty: rec.difficulty, zhChar: '记', zhPinyin: '', zhHanViet: '', enMeaning: tr, enSpeakText: text, enSentence: [{ text, type: 'stress' }], zhSentence: '', zhSentencePinyin: '', isNote: true });
+                    }
+                  }
+                  if (typeof saveState === 'function') saveState();
+                }
+              } catch (_) {}
+              pRow.innerHTML = '<span class="text-emerald-700 font-medium">✓ Đã lưu vào Ghi chép riêng.</span>';
+            });
+            pRow.querySelector('[data-bot-save="0"]').addEventListener('click', function() { pRow.remove(); });
+            box.appendChild(pRow);
+            box.scrollTop = box.scrollHeight;
+          }
+        } else {
+          appendBotBubble('🌐 Hiện chưa kết nối được dịch tự động. Hiện chỉ tra được các từ có sẵn trong kho.', false);
+        }
+      } catch (_) {
+        appendBotBubble('🌐 Hiện chưa kết nối được dịch tự động (đang offline hoặc API bị chặn trên môi trường này). Hiện chỉ tra được các từ có sẵn trong kho.', false);
+      }
+    })();
   }
 
   function bindBotSendHandlers() {
