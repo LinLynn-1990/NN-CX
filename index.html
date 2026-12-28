@@ -2359,6 +2359,19 @@
 
 
   /* Sleek thin scrollbar for Sổ Học Tập (#savedWordsList) */
+
+  /* Clip top & bottom corners flush inside #savedWordsList when collapsed or filtered */
+  #savedWordsList > :first-child {
+    border-top-left-radius: 15px !important;
+    border-top-right-radius: 15px !important;
+    overflow: hidden;
+  }
+  #savedWordsList > :last-child {
+    border-bottom-left-radius: 15px !important;
+    border-bottom-right-radius: 15px !important;
+    overflow: hidden;
+  }
+
   #savedWordsList::-webkit-scrollbar {
     width: 6px;
     height: 6px;
@@ -4267,8 +4280,8 @@
         zhPinyin: 'yuán',
         zhHanViet: 'Hán-Việt: Duyên',
         zhLayout: 'Trái → Phải',
-        zhSentence: '遇见你是一种缘分。',
-        zhSentencePinyin: 'Yùjiàn nǐ shì yì zhǒng yuánfèn.',
+        zhSentence: '有缘千里来相会，无缘对面不相逢。',
+        zhSentencePinyin: 'Yǒuyuán qiānlǐ lái xiānghuì, wúyuán duìmiàn bù xiāngféng.',
         zhStory: 'Bên trái (Hồng) là sợi tơ mảnh (Mịch), bên phải (Vàng) là mối nối (Thoán) — những sợi chỉ vô hình tình cờ nối lại thành Duyên.',
         zhBlocks: [{"name": "纟 (Mịch)", "color": "#fb7185", "clip": "polygon(0% 0%, 38% 0%, 37% 62%, 34% 100%, 0% 100%)", "badge": {"x": 20, "y": 48}}, {"name": "彖 (Thoán)", "color": "#fbbf24", "clip": "polygon(38% 0%, 100% 0%, 100% 100%, 34% 100%, 37% 62%)", "badge": {"x": 67, "y": 48}}],
         traps: [
@@ -6519,8 +6532,8 @@
             </div>
             <div class="flex items-center justify-between gap-2 flex-1 min-w-[220px]">
               <div class="flex items-center gap-1.5 min-w-0">
-                <span class="nb-meaning text-xs text-slate-400 truncate" data-hits="×${info.hits}" data-meaning="${w.label.replace(/&/g, '&amp;').replace(/"/g, '&quot;')}">${w.label}</span>
-                <span class="nb-hits text-[10px] font-mono text-slate-500 bg-white/5 px-1.5 py-0.5 rounded shrink-0">×${info.hits}</span>
+                <span class="nb-meaning text-xs text-slate-400 truncate" data-hits="×${info.hits ?? 0}" data-meaning="${w.label.replace(/&/g, '&amp;').replace(/"/g, '&quot;')}">${w.label}</span>
+                <span class="nb-hits text-[10px] font-mono text-slate-500 bg-white/5 px-1.5 py-0.5 rounded shrink-0">×${info.hits ?? 0}</span>
               </div>
               <div class="flex items-center gap-1.5 shrink-0 ml-auto">
                 <button type="button" class="js-nb-toggle-ex px-2.5 py-1 rounded-lg text-[11px] font-medium border transition-all ${
@@ -10271,9 +10284,15 @@ Bạn thử gõ từ tiếng Anh (vd: wait, dream, fade, serendipity) hoặc ngh
       box.id = 'nncxPrivateNotesBox';
       box.className = 'bg-amber-50/70 border-b border-amber-200/80';
       const hdr = document.createElement('div');
-      hdr.className = 'px-3 py-2 flex items-center justify-between text-[11.5px] font-bold text-amber-900';
-      hdr.innerHTML = '<span>📌 Ghi Chép Riêng</span><span class="text-[11px] font-medium text-amber-700">' + notes.length + ' mục (không tính điểm mức)</span>';
+      hdr.className = 'px-3 py-2 flex items-center justify-between text-[11.5px] font-bold text-amber-900 cursor-pointer select-none';
+      const isCollapsed = !!window.__nncxNotesCollapsed;
+      hdr.innerHTML = '<span>' + (isCollapsed ? '▸' : '▾') + ' 📌 Ghi Chép Riêng</span><span class="text-[11px] font-medium text-amber-700">' + notes.length + ' mục (không tính điểm mức)</span>';
+      hdr.addEventListener('click', () => {
+        window.__nncxNotesCollapsed = !window.__nncxNotesCollapsed;
+        renderPrivateNotesHeader();
+      });
       box.appendChild(hdr);
+      if (isCollapsed) { listEl.insertBefore(box, listEl.firstChild); return; }
       notes.forEach(([id, info]) => {
         const row = document.createElement('div');
         row.className = 'px-3 py-1.5 flex items-center justify-between gap-2 text-xs border-t border-amber-200/50 text-slate-700';
